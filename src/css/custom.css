@@ -1,0 +1,20 @@
+dl dt {
+  font-weight: bold;
+}
+
+.alert,
+.alert a,
+.admonition,
+.admonition-icon svg {
+  color: var(--ifm-font-color-base);
+  fill: var(--ifm-font-color-base);
+  stroke: var(--ifm-font-color-base);
+}
+
+.center {
+  text-align: center;
+}
+
+img {
+  color: red; /* color of alt text for images with invalid src url */
+}
