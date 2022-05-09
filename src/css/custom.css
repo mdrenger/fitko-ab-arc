@@ -18,3 +18,25 @@ dl dt {
 img {
   color: red; /* color of alt text for images with invalid src url */
 }
+
+.navbar__items {
+  position: relative;
+}
+
+.navbar__brand {
+  margin-left: 0.5rem;
+}
+
+.fitko-navbar-icon--back {
+  width: 24px;
+  height: 24px;
+  display: inline-flex;
+  padding: 0;
+  position: absolute;
+  left: -16px;
+  top: 10px;
+}
+
+.fitko-navbar-icon--back.hidden {
+  display: none;
+}

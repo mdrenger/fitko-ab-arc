@@ -15,6 +15,11 @@ module.exports = {
     locales: ['de'],
   },
   themeConfig: {
+    docs: {
+      sidebar: {
+        hideable: true,
+      }
+    },
     colorMode: {
       disableSwitch: true,
     },
@@ -24,12 +29,19 @@ module.exports = {
         alt: 'FITKO',
         src: 'fitko-logo.svg',
       },
+      items: [
+        {
+          to: '/',
+          html: '<img src="/assets/icons/caret-left-fluent.svg" alt="Zurück" />',
+          position: 'left',
+          className: 'fitko-navbar-icon--back',
+        },
+      ],
     },
     footer: {
       style: 'light',
       copyright: `Copyright © ${new Date().getFullYear()} FITKO (Föderale IT-Kooperation) | Zum Gottschalkhof 3 | 60594 Frankfurt am Main | E-Mail: poststelle@fitko.de | https://www.fitko.de | Die FITKO ist eine Anstalt des öffentlichen Rechts. Sie wird vertreten durch die Präsidentin Frau Dr. Annette Schmidt.`,
     },
-    hideableSidebar: true,
   },
   presets: [
     [
@@ -45,4 +57,10 @@ module.exports = {
       },
     ],
   ],
+  scripts: [ {
+      src: '/js/custom.js',
+      async: false,
+    },
+  ]
+
 }
