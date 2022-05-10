@@ -2,16 +2,13 @@
   - apk add rsync openssh-client
   - eval $(ssh-agent -s)
   - echo "$CI_DEPLOYMENT_PRIVATE_KEY" | tr -d '\r' | ssh-add -
-  - mkdir -p ~/.ssh
-  - chmod 700 ~/.ssh
+  - mkdir --mode 700 -p ~/.ssh
   - echo "$UBERSPACE_KNOWN_HOST" >> ~/.ssh/known_hosts
 
-workflow:
-  rules:
-    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
-    - if: '$CI_COMMIT_BRANCH && $CI_OPEN_MERGE_REQUESTS'
-      when: never
-    - if: '$CI_COMMIT_BRANCH'
+include:
+  - project: 'fit-connect/pipeline'
+    ref: main
+    file: 'workflows/no-duplicate-pipelines.gitlab-ci.yml'
 
 stages:
   - build
@@ -26,7 +23,7 @@ build:
     - apk add git
     - yarn
   script:
-    - export DOCUSAURUS_BASE_URL="/PROJECT_SLUG/" && [[ "$CI_COMMIT_REF_NAME" != "main" ]] && export DOCUSAURUS_BASE_URL="/preview/PROJECT_SLUG/$CI_COMMIT_REF_SLUG/"
+    - export DOCUSAURUS_BASE_URL="/PROJECT_SLUG/" && [[ "$CI_COMMIT_REF_NAME" != "main" ]] && export DOCUSAURUS_BASE_URL="/PROJECT_SLUG/$CI_COMMIT_REF_SLUG/"
     - yarn build
   artifacts:
     expose_as: 'Built Documentation'
@@ -36,14 +33,14 @@ build:
   rules:
     - when: always
 
-upload:review:
+upload:preview:
   stage: upload
   image: alpine:latest
   environment:
-    name: review/$CI_COMMIT_REF_NAME
-    on_stop: stop:review
+    name: preview/$CI_COMMIT_REF_NAME
+    on_stop: stop:preview
     auto_stop_in: 2 week
-    url: https://docs.fitko.de/preview/PROJECT_SLUG/$CI_COMMIT_REF_SLUG/
+    url: https://preview.docs.fitko.dev/PROJECT_SLUG/$CI_COMMIT_REF_SLUG/
   needs:
     - build
   rules:
@@ -51,7 +48,8 @@ upload:review:
   before_script:
     - *pre-deploy-uber-space-setup
   script:
-    - rsync -rLvz --delete --checksum -e "ssh -o CheckHostIP=no" --ipv4 --progress ./build/. fitko@dorado.uberspace.de:html/preview/PROJECT_SLUG/$CI_COMMIT_REF_SLUG
+    - ssh -o CheckHostIP=no fitko@dorado.uberspace.de mkdir -p preview.docs.fitko.dev/PROJECT_SLUG
+    - rsync -rLvz --delete --checksum -e "ssh -o CheckHostIP=no" --ipv4 --progress ./build/. fitko@dorado.uberspace.de:preview.docs.fitko.dev/PROJECT_SLUG/$CI_COMMIT_REF_SLUG
 
 upload:production:
   stage: upload
@@ -66,20 +64,21 @@ upload:production:
   before_script:
     - *pre-deploy-uber-space-setup
   script:
-    - rsync -rLvz --delete --checksum -e "ssh -o CheckHostIP=no" --ipv4 --progress ./build/. fitko@dorado.uberspace.de:html/PROJECT_SLUG
+    - ssh -o CheckHostIP=no fitko@dorado.uberspace.de mkdir -p docs.fitko.de/PROJECT_SLUG
+    - rsync -rLvz --delete --checksum -e "ssh -o CheckHostIP=no" --ipv4 --progress ./build/. fitko@dorado.uberspace.de:docs.fitko.de/PROJECT_SLUG
 
-stop:review:
+stop:preview:
   stage: .post
   image: alpine:latest
   environment:
-    name: review/$CI_COMMIT_REF_NAME
+    name: preview/$CI_COMMIT_REF_NAME
     action: stop
   needs:
-    - upload:review
+    - upload:preview
   rules:
     - if: $CI_MERGE_REQUEST_ID
       when: manual
   before_script:
     - *pre-deploy-uber-space-setup
   script:
-    - ssh fitko@dorado.uberspace.de "rm -rf html/preview/PROJECT_SLUG/$CI_COMMIT_REF_SLUG"
+    - ssh fitko@dorado.uberspace.de "rm -rf preview.docs.fitko.dev/PROJECT_SLUG/$CI_COMMIT_REF_SLUG"
