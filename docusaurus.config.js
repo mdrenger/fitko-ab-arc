@@ -25,14 +25,14 @@ module.exports = {
     },
     navbar: {
       title: 'PROJECT_NAME',
-      logo: {
-        alt: 'FITKO',
-        src: 'fitko-logo.svg',
-      },
+      // logo: {
+      //   alt: 'FITKO',
+      //   src: 'fitko-logo.svg',
+      // },
       items: [
         {
-          to: '/',
-          html: '<img src="/assets/icons/caret-left-fluent.svg" alt="Zurück" />',
+          type: 'html',
+          value: `<a href="/"><img src="${baseUrl}assets/icons/caret-left-fluent.svg" alt="Zurück" /></a>`,
           position: 'left',
           className: 'fitko-navbar-icon--back',
         },

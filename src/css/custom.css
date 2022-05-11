@@ -24,17 +24,17 @@ img {
 }
 
 .navbar__brand {
-  margin-left: 0.5rem;
+  margin-left: 0.3rem;
 }
 
 .fitko-navbar-icon--back {
-  width: 24px;
-  height: 24px;
+  width: 18px;
+  height: 18px;
   display: inline-flex;
   padding: 0;
   position: absolute;
-  left: -16px;
-  top: 10px;
+  left: -14px;
+  top: 13px;
 }
 
 .fitko-navbar-icon--back.hidden {
