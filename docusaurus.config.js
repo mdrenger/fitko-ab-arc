@@ -18,17 +18,13 @@ module.exports = {
     docs: {
       sidebar: {
         hideable: true,
-      }
+      },
     },
     colorMode: {
       disableSwitch: true,
     },
     navbar: {
       title: 'PROJECT_NAME',
-      // logo: {
-      //   alt: 'FITKO',
-      //   src: 'fitko-logo.svg',
-      // },
       items: [
         {
           type: 'html',
