@@ -32,7 +32,7 @@ module.exports = {
       items: [
         {
           type: 'html',
-          value: `<a href="/"><img src="${baseUrl}assets/icons/caret-left-fluent.svg" alt="Zurück" /></a>`,
+          value: `<a href="/"><img src="${baseUrl}assets/icons/chevron-left.svg" alt="Zurück" /></a>`,
           position: 'left',
           className: 'fitko-navbar-icon--back',
         },

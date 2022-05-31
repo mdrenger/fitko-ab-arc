@@ -19,6 +19,7 @@ img {
   color: red; /* color of alt text for images with invalid src url */
 }
 
+/* custom navbar back-to-root link */
 .navbar__items {
   position: relative;
 }
@@ -28,15 +29,22 @@ img {
 }
 
 .fitko-navbar-icon--back {
-  width: 18px;
-  height: 18px;
-  display: inline-flex;
+  display: inline-block !important;
   padding: 0;
   position: absolute;
-  left: -14px;
-  top: 13px;
+  left: -10px;
+  top: 10px;
+}
+
+.fitko-navbar-icon--back a {
+  width: 18px;
+  height: 18px;
+}
+
+.fitko-navbar-icon--back img {
+  height: 14px;
 }
 
 .fitko-navbar-icon--back.hidden {
-  display: none;
+  display: none !important;
 }
