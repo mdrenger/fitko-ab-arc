@@ -1,5 +1,4 @@
 window.addEventListener("load", function() {
-    console.log('load: ');
     // checks URL to see if "back to root" caret should be visible
     const checkCaretVisibility = () => {
         const caret = document.getElementsByClassName('fitko-navbar-icon--back')[0];
