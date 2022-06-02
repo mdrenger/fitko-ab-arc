@@ -45,7 +45,8 @@ module.exports = {
       {
         docs: {
           sidebarPath: require.resolve('./sidebar.js'),
-          routeBasePath: '/'
+          routeBasePath: '/',
+          breadcrumbs: false,
         },
         theme: {
           customCss: require.resolve('./src/css/custom.css'),
