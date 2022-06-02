@@ -57,6 +57,5 @@ module.exports = {
       src: '/js/custom.js',
       async: false,
     },
-  ]
-
+  ],
 }
