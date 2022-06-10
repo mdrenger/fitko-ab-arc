@@ -18,3 +18,42 @@ dl dt {
 img {
   color: red; /* color of alt text for images with invalid src url */
 }
+
+/* custom navbar back-to-root link */
+.navbar__items {
+  position: relative;
+}
+
+@media screen and (min-width: 1000px) {
+  .has-back-btn .navbar__brand {
+    margin-left: 32px;
+  }
+}
+
+.has-back-btn .navbar__toggle.clean-btn {
+  margin-left: 32px;
+}
+
+.fitko-navbar-icon--back {
+  display: inline-block !important;
+  padding: 0;
+  position: absolute;
+  left: 2px;
+  top: 13px;
+}
+
+.fitko-navbar-icon--back a {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  text-align: center;
+}
+
+.fitko-navbar-icon--back img {
+  display: inline-block;
+  height: 18px;
+}
+
+.fitko-navbar-icon--back.hidden {
+  display: none !important;
+}
