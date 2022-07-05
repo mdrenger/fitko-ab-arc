@@ -39,6 +39,9 @@ module.exports = {
       copyright: `Copyright © ${new Date().getFullYear()} FITKO (Föderale IT-Kooperation) | Zum Gottschalkhof 3 | 60594 Frankfurt am Main | E-Mail: poststelle@fitko.de | https://www.fitko.de | Die FITKO ist eine Anstalt des öffentlichen Rechts. Sie wird vertreten durch die Präsidentin Frau Dr. Annette Schmidt.`,
     },
   },
+  plugins: [
+    require.resolve("@cmfcmf/docusaurus-search-local"),
+  ],
   presets: [
     [
       '@docusaurus/preset-classic',
