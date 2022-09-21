@@ -57,3 +57,40 @@ img {
 .fitko-navbar-icon--back.hidden {
   display: none !important;
 }
+
+/* subscribe form START */
+.subscribe-form label {
+  font-size: smaller;
+  display: block;
+  font-weight: 700;
+}
+
+.subscribe-form input {
+  margin-bottom: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid rgb(229 231 235);
+  border-radius: 0.5rem;
+  width: 100vw;
+  max-width: 320px;
+}
+
+.subscribe-form .get-subscribe {
+  margin: 1rem 0;
+  width: 190px;
+  color: #ffffff;
+  font-weight: 700;
+  border-color: var(--ifm-color-primary);
+  background-color: var(--ifm-color-primary);
+  cursor: pointer;
+}
+
+.subscribe-form .no-subscribe {
+  display: inline-block;
+  text-decoration: none;
+  font-size: x-small;
+  padding-left: 2.5rem;
+  margin-bottom: 1rem;
+  width: 120px;
+  text-align: right;
+}
+/* subscribe form END */
