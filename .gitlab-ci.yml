@@ -1,8 +1,6 @@
-.pre-deploy-uber-space-setup: &pre-deploy-uber-space-setup
-  - apk add rsync openssh-client
+.ssh-setup: &ssh-setup
   - eval $(ssh-agent -s)
   - echo "$CI_DEPLOYMENT_PRIVATE_KEY" | tr -d '\r' | ssh-add -
-  - mkdir --mode 700 -p ~/.ssh
   - echo "$UBERSPACE_KNOWN_HOST" >> ~/.ssh/known_hosts
 
 include:
@@ -35,7 +33,7 @@ build:
 
 upload:preview:
   stage: upload
-  image: alpine:latest
+  image: ${CI_REGISTRY}/fit-connect/baseimage:latest
   environment:
     name: preview/$CI_COMMIT_REF_NAME
     on_stop: stop:preview
@@ -46,14 +44,14 @@ upload:preview:
   rules:
     - if: $CI_COMMIT_BRANCH != $CI_DEFAULT_BRANCH
   before_script:
-    - *pre-deploy-uber-space-setup
+    - *ssh-setup
   script:
     - ssh -o CheckHostIP=no fitko@dorado.uberspace.de mkdir -p preview.docs.fitko.dev/PROJECT_SLUG
     - rsync -rLvz --delete --checksum -e "ssh -o CheckHostIP=no" --ipv4 --progress ./build/. fitko@dorado.uberspace.de:preview.docs.fitko.dev/PROJECT_SLUG/$CI_COMMIT_REF_SLUG
 
 upload:production:
   stage: upload
-  image: alpine:latest
+  image: ${CI_REGISTRY}/fit-connect/baseimage:latest
   environment:
     name: production
     url: https://docs.fitko.de/PROJECT_SLUG/
@@ -62,14 +60,14 @@ upload:production:
   rules:
     - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
   before_script:
-    - *pre-deploy-uber-space-setup
+    - *ssh-setup
   script:
     - ssh -o CheckHostIP=no fitko@dorado.uberspace.de mkdir -p docs.fitko.de/PROJECT_SLUG
     - rsync -rLvz --delete --checksum -e "ssh -o CheckHostIP=no" --ipv4 --progress ./build/. fitko@dorado.uberspace.de:docs.fitko.de/PROJECT_SLUG
 
 stop:preview:
   stage: .post
-  image: alpine:latest
+  image: ${CI_REGISTRY}/fit-connect/baseimage:latest
   environment:
     name: preview/$CI_COMMIT_REF_NAME
     action: stop
@@ -79,6 +77,6 @@ stop:preview:
     - if: $CI_MERGE_REQUEST_ID
       when: manual
   before_script:
-    - *pre-deploy-uber-space-setup
+    - *ssh-setup
   script:
     - ssh fitko@dorado.uberspace.de "rm -rf preview.docs.fitko.dev/PROJECT_SLUG/$CI_COMMIT_REF_SLUG"
