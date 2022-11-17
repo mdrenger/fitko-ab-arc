@@ -21,7 +21,7 @@ build:
     - apk add git
     - yarn
   script:
-    - export DOCUSAURUS_BASE_URL="/PROJECT_SLUG/" && [[ "$CI_COMMIT_REF_NAME" != "main" ]] && export DOCUSAURUS_BASE_URL="/PROJECT_SLUG/$CI_COMMIT_REF_SLUG/"
+    - export DOCUSAURUS_BASE_URL="/arc/" && [[ "$CI_COMMIT_REF_NAME" != "main" ]] && export DOCUSAURUS_BASE_URL="/arc/$CI_COMMIT_REF_SLUG/"
     - yarn build
   artifacts:
     expose_as: 'Built Documentation'
@@ -38,7 +38,7 @@ upload:preview:
     name: preview/$CI_COMMIT_REF_NAME
     on_stop: stop:preview
     auto_stop_in: 2 week
-    url: https://preview.docs.fitko.dev/PROJECT_SLUG/$CI_COMMIT_REF_SLUG/
+    url: https://preview.docs.fitko.dev/arc/$CI_COMMIT_REF_SLUG/
   needs:
     - build
   rules:
@@ -46,15 +46,15 @@ upload:preview:
   before_script:
     - *ssh-setup
   script:
-    - ssh -o CheckHostIP=no fitko@dorado.uberspace.de mkdir -p preview.docs.fitko.dev/PROJECT_SLUG
-    - rsync -rLvz --delete --checksum -e "ssh -o CheckHostIP=no" --ipv4 --progress ./build/. fitko@dorado.uberspace.de:preview.docs.fitko.dev/PROJECT_SLUG/$CI_COMMIT_REF_SLUG
+    - ssh -o CheckHostIP=no fitko@dorado.uberspace.de mkdir -p preview.docs.fitko.dev/arc
+    - rsync -rLvz --delete --checksum -e "ssh -o CheckHostIP=no" --ipv4 --progress ./build/. fitko@dorado.uberspace.de:preview.docs.fitko.dev/arc/$CI_COMMIT_REF_SLUG
 
 upload:production:
   stage: upload
   image: ${CI_REGISTRY}/fit-connect/baseimage:latest
   environment:
     name: production
-    url: https://docs.fitko.de/PROJECT_SLUG/
+    url: https://docs.fitko.de/arc/
   needs:
     - build
   rules:
@@ -62,8 +62,8 @@ upload:production:
   before_script:
     - *ssh-setup
   script:
-    - ssh -o CheckHostIP=no fitko@dorado.uberspace.de mkdir -p docs.fitko.de/PROJECT_SLUG
-    - rsync -rLvz --delete --checksum -e "ssh -o CheckHostIP=no" --ipv4 --progress ./build/. fitko@dorado.uberspace.de:docs.fitko.de/PROJECT_SLUG
+    - ssh -o CheckHostIP=no fitko@dorado.uberspace.de mkdir -p docs.fitko.de/arc
+    - rsync -rLvz --delete --checksum -e "ssh -o CheckHostIP=no" --ipv4 --progress ./build/. fitko@dorado.uberspace.de:docs.fitko.de/arc
 
 stop:preview:
   stage: .post
@@ -79,4 +79,4 @@ stop:preview:
   before_script:
     - *ssh-setup
   script:
-    - ssh fitko@dorado.uberspace.de "rm -rf preview.docs.fitko.dev/PROJECT_SLUG/$CI_COMMIT_REF_SLUG"
+    - ssh fitko@dorado.uberspace.de "rm -rf preview.docs.fitko.dev/arc/$CI_COMMIT_REF_SLUG"

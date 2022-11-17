@@ -4,8 +4,8 @@ const gitBranch = process.env.GIT_BRANCH || 'main'
 const baseUrl = process.env.DOCUSAURUS_BASE_URL || '/'
 
 module.exports = {
-  title: 'PROJECT_NAME',
-  url: 'https://docs.fitko.de/PROJECT_SLUG',
+  title: 'Dokumentation zur Föderalen IT-Architektur',
+  url: 'https://docs.fitko.de/arc',
   baseUrl,
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'throw',
@@ -21,10 +21,10 @@ module.exports = {
       },
     },
     colorMode: {
-      disableSwitch: true,
+      disableSwitch: false,
     },
     navbar: {
-      title: 'PROJECT_NAME',
+      title: 'Dokumentation zur Föderalen IT-Architektur',
       items: [
         {
           type: 'html',
