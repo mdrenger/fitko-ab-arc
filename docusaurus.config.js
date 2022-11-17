@@ -48,6 +48,8 @@ module.exports = {
       {
         docs: {
           sidebarPath: require.resolve('./sidebar.js'),
+          editUrl: ({ version, versionDocsDirPath, docPath }) =>
+            `https://git.fitko.de/-/ide/project/fit-connect/docs-arc/edit/${gitBranch}/-/${versionDocsDirPath}/${docPath}`,
           routeBasePath: '/',
           breadcrumbs: false,
         },
