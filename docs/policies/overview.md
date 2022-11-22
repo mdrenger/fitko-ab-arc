@@ -19,12 +19,20 @@ Die vom Architekturboard des IT-Planungsrat definierten Architekturrichtlinien h
 
 
 ### Eckpunkte Umsetzung des OZG mit Mitteln des Konjunkturpakets
+Mit dem IT-Planungsrat [Beschluss 2020/39](https://www.it-planungsrat.de/beschluss/beschluss-2020-39) schafft die Bundesregierung mit einem Konjunkturprogramm einen neuen Handlungsrahmen, um schnell ein
+flächendeckendes digitales Verwaltungsangebot in Deutschland zu aufzubauen – und dabei
+Länder und Kommunen gezielt zu entlasten. Die Voraussetzungen für die Nutzung dieser Mittel sind im folgenden beschrieben:
+
 - [Eckpunkte Umsetzung des OZG mit Mitteln des Konjunkturpakets](./eckpunkte-umsetzung-ozg.md)
 
 
 ### Servicestandard für die OZG-Umsetzung
+Die Nutzerorientierung ist das oberste Prinzip bei der Verwaltungsdigitalisierung, denn schließlich ist die OZG-Umsetzung nur dann erfolgreich, wenn sowohl Bürgerinnen und Bürger als auch Unternehmen die Online-Services tatsächlich nutzen. Die Anwendung des programmübergreifenden Servicestandards soll sicherstellen, dass die Digitalisierung von Verwaltungsleistungen nutzerfreundlich vonstattengeht.
+
 - [Servicestandard für die OZG-Umsetzung](./servicestandard-ozg-umsetzung.md)
 
 
 ### Verwaltungsabkommen zur Umsetzung des Onlinezugangsgesetzes
+Bund und Länder streben die kooperative, einheitliche, zukunftsweisende und effiziente Umsetzung des OZGs an und haben sich aus diesem Grund zu diesem Verwalungsabkommen geeinigt. Es wird ein interdisziplinäres Arbeiten, eine agile Arbeitsweise, arbeitsteiliges Vorgehen und die konsequente Nutzerzentrierung zugrunde gelegt. Die Digitalisierung erfolgt nach dem Modell „Einer für Alle/Einer für Viele“. 
+
 - [Verwaltungsabkommen zur Umsetzung des Onlinezugangsgesetzes](./verwaltungsabkommen-ozg.md)
