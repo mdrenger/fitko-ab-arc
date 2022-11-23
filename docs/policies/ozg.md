@@ -1,3 +1,7 @@
+---
+sidebar_position: 2
+---
+
 # OZG
 
 Das Gesetz zur Verbesserung des Onlinezugangs zu Verwaltungsleistungen (Onlinezugangsgesetz) ...

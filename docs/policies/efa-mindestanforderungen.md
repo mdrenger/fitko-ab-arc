@@ -1,3 +1,7 @@
+---
+sidebar_position: 3
+---
+
 # EfA-Mindestanforderungen
 
 Die EfA-Mindestanforderungen...
