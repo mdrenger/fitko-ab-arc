@@ -136,7 +136,7 @@ Dies kann auch durch Weiterleitung auf bestehende/neue bundesweite Themenportale
 Das Digitalisierungsprogramm Föderal setzt seit Programmstart alle Kraft auf eine Umsetzung der digitalen Verwaltungsleistungen nach dem **Modell „Einer für Alle“ (EfA)**. 
 Im Kern bedeutet dies, dass eine OZG-Leistung von einer Stelle aus entwickelt und betrieben wird und diese Leistung dann anderen Ländern oder dem Bund zur Nutzung zur Verfügung steht.
 
-!["Einer für Alle"-Leistungen](/images/eckpunkte-umsetzung-ozg/02_EfA.png)
+!["Einer für Alle"-Leistungen](/images/eckpunkte-umsetzung-ozg/02-EfA.png)
 
 EfA-Leistungen haben eine Reihe von Vorzügen, insbesondere hinsichtlich **Nutzerfreundlichkeit**, **Umsetzungskapazität** der Verwaltung und **Ressourceneffizienz**.
 Nutzer:innen können mit einem einzigen Online-Dienst in Deutschland ihr Anliegen erledigen – beispielsweise ihren BAföG-Antrag digital stellen. 
