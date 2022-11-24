@@ -60,7 +60,7 @@ In dem Plattform-System können zügig bundesweite Online-Dienste für Bürger:i
 Standardisierte Datenübermittlungswege ermöglichen eine schnelle, weitreichende, wettbewerbsoffene Anbindung von Fachverfahren und Registern für alle Verwaltungsebenen.
 Auffindbar sind die Leistungen für Nutzer:innen vor allem über das zentrale Bundesportal und Portale der Länder.
 
-![Zieldesign Plattform-System](/images/eckpunkte-umsetzung-ozg/01_Zieldesign_Plattform_System.png)
+![Zieldesign Plattform-System](/assets/images/assets/eckpunkte-umsetzung-ozg/01_Zieldesign_Plattform_System.png)
 
 Im **Plattform-System** lassen sich daher **vier Ebenen oder Schichten** unterscheiden:
 1. **Integrationsschicht** durch IT-Architekturvorgaben (standardisierte Schnittstellen und Verzeichnisse)  
@@ -136,7 +136,7 @@ Dies kann auch durch Weiterleitung auf bestehende/neue bundesweite Themenportale
 Das Digitalisierungsprogramm Föderal setzt seit Programmstart alle Kraft auf eine Umsetzung der digitalen Verwaltungsleistungen nach dem **Modell „Einer für Alle“ (EfA)**. 
 Im Kern bedeutet dies, dass eine OZG-Leistung von einer Stelle aus entwickelt und betrieben wird und diese Leistung dann anderen Ländern oder dem Bund zur Nutzung zur Verfügung steht.
 
-!["Einer für Alle"-Leistungen](/images/eckpunkte-umsetzung-ozg/02_EfA.png)
+!["Einer für Alle"-Leistungen](/assets/images/eckpunkte-umsetzung-ozg/02_EfA.png)
 
 EfA-Leistungen haben eine Reihe von Vorzügen, insbesondere hinsichtlich **Nutzerfreundlichkeit**, **Umsetzungskapazität** der Verwaltung und **Ressourceneffizienz**.
 Nutzer:innen können mit einem einzigen Online-Dienst in Deutschland ihr Anliegen erledigen – beispielsweise ihren BAföG-Antrag digital stellen. 
@@ -149,7 +149,7 @@ Das Digitalisierungsprogramm Föderal kann so die Bereitstellung von digitalen L
 Die Digitalisierung von aus Nutzersicht zusammenhängenden
 Leistungen im Rahmen eines integrierten Umsetzungsprojektes – statt einzelner leistungsspezifischer Umsetzungsprojekte – bietet ein **großes Beschleunigungspotential und stärkt die Nutzerperspektive** weiter.
 
-![Themenfelder](/images/eckpunkte-umsetzung-ozg/03_Themenfelder.png)
+![Themenfelder](/assets/images/eckpunkte-umsetzung-ozg/03_Themenfelder.png)
 
 Es bestehen **zwei zentrale Wege, um die Mittel des Konjunkturpakets zur schnellen und umfangreichen Leistungsdigitalisierung einzusetzen**. 
 Soweit dies möglich ist, wird der im Folgenden unter 1. beschriebene Weg gewählt. 
@@ -159,7 +159,7 @@ Sollte dieser Weg aufgrund des Fehlens der zuvor benannten Voraussetzungen oder 
 1. **Mit den Ländern:** Zurverfügungstellung der Mittel durch den Bund im Rahmen einer übergreifenden Kooperationsvereinbarung zwischen Bund und Ländern, die als Grundlage für bilaterale Verträge zwischen in dem im jeweiligen Themenfeld federführenden bzw. umsetzungskoordinierenden Bundesressort und Land dient
 2. **Mit externen Dienstleistern:** Im Rahmen bestehender Vertragssituationen des Bundes und in neuen OZG-Rahmenverträgen; direkter Zugriff auf breites Spektrum an Dienstleistern ("freier Markt").
 
-![Digitalisierungs- und Beauftragungswege](/images/eckpunkte-umsetzung-ozg/04_Beauftragungsweg.png)
+![Digitalisierungs- und Beauftragungswege](/assets/images/eckpunkte-umsetzung-ozg/04_Beauftragungsweg.png)
 
 Die finanzielle Unterstützung von Umsetzungsprojekten mit Mitteln des Konjunkturpakets im Programm Föderal muss – unabhängig vom gewählten Weg (s. oben) – an klare Voraussetzungen und Umsetzungskriterien für eine Digitalisierung nach dem EfA-Prinzip geknüpft sein.
 
