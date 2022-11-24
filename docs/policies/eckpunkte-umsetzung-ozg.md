@@ -69,7 +69,7 @@ Kern des Plattform-Systems:“ zwischen Frontend 2) +4) und Backend 3)
 3. **Backend** (Fachverfahren und Register)5
 4. **Portale** (vor allem Bundesportal und Landesportale)
 
-#### 1. Integrationsschicht durch IT-Architekturvorgaben (standardisierte Schnittstellen und Verzeichnisse)</br>  Kern des Plattform-Systems:“ zwischen Frontend 2) +4) und Backend 3) ####
+#### 1. Integrationsschicht durch IT-Architekturvorgaben (standardisierte Schnittstellen und Verzeichnisse)  Kern des Plattform-Systems:“ zwischen Frontend 2) +4) und Backend 3) ####
 
 Den Kern des Plattform-Systems bilden in erster Linie gemeinsame IT-Standards im Sinne von IT-Architekturvorgaben. 
 Die Länder und ihre Kommunen sollen das Plattform-System dazu nutzen können, insbesondere an ihre Fachverfahren zügig und niedrigschwellig über standardisierte Schnittstellen des Bundes die Online-Dienste anschließen zu können.
