@@ -232,6 +232,8 @@ BMI kann zentral Mittel für ein „Anreizprogramm Start-ups“ bereitstellen.
 Im offenen Angebotswettbewerb können sich Start-ups dabei auf die Förderung für die Entwicklung von bestimmten Basiskomponenten bewerben (z.B. Chatbot als Assistenz beim Leistungsantrag) oder auf die Digitalisierung kleiner Leistungen im Auftrag des BMI (z.B. Leistungen des Bundesprogramms).
 
 ## Primärquellen
-Mindestanforderungen an „Einer für Alle“-Services:
+OZG-Umsetzung (Digitalisierung von Verwaltungsleistungen) Konjunkturpaket:  
+https://www.it-planungsrat.de/beschluss/beschluss-2020-39
 
-https://leitfaden.ozg-umsetzung.de/display/OZG/Arbeitshilfen?preview=/12583387/49316400/EfA_Mindestanforderungen.pdf
+Beschluss 2020-39:  
+https://www.it-planungsrat.de/fileadmin/beschluesse/2020/Beschluss2020-39_Eckpunkte_Umsetzung_des_OZG.pdf
