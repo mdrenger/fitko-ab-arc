@@ -74,7 +74,7 @@ Sie basieren auf der Zielsetzung, alle Verwaltungsleistungen bis 31.12.2022 Bür
 Das föderale IT-Architekturboard achtet auf die Einhaltung dieser Richtlinien. 
 Die Zusammenarbeit des Architekturboards mit Gremien und föderalen Infrastrukturprojekten zeigt [Abbildung 1](#abbildung-1):
 
-<a name="abbildung-1"></a>![Die Organisation des föderalen Architekturboards](/images/foederale-it-architekturrichtlinien/01-foederales-it-architekturboard.png)
+<a name="abbildung-1"></a> ![Die Organisation des föderalen Architekturboards](/images/foederale-it-architekturrichtlinien/01-foederales-it-architekturboard.png)
 
 Das Architekturboard ist mit umfassenden Kompetenzen versehen. Aufgaben und Organisation des Architekturboards sind ausführlich im Dokument „Zusammenwirken im föderalenArchitekturboard (Organisation)“ [^4] beschrieben.
 
@@ -96,7 +96,7 @@ Hierzu werden die Daten aus den Bereichen Standards, Projekte und Produkte erhob
 ### 3.1 Betrachtete Dimensionen
 Der Zielkorridor für die Anwendung der föderalen Architekturrichtlinien ergibt sich aus der additiven Betrachtung der folgenden Dimensionen, siehe [Abbildung 2](#abbildung-2).
 
-<a name="abbildung-2"></a>![Dimensionen mit Einfluss auf die föderalen Architekturrichtlinien](/images/foederale-it-architekturrichtlinien/02-dimensionen-far.png)
+<a name="abbildung-2"></a> ![Dimensionen mit Einfluss auf die föderalen Architekturrichtlinien](/images/foederale-it-architekturrichtlinien/02-dimensionen-far.png)
 
 #### Strategische Ziele:
 - S1 Digitale Souveränität: Der IT-Planungsrat hat am 17. März 2021 die „Strategie zur Stärkung der Digitalen Souveränität für die IT der öffentlichen Verwaltung“ beschlossen ([Beschluss 2021/09](https://www.it-planungsrat.de/beschluss/beschluss-2021-09)). 
@@ -190,7 +190,7 @@ berücksichtigt werden:
 - Informationssystemarchitektur, d. h. Anwendungen und Daten von Informationssystemen
 - Technische Architektur, d. h. die unterstützende technische Infrastruktur
 
-<a name="abbildung-3"></a>![Architekturdomänen am Beispiel des TOGAF Content-Framework Metamodell](/images/foederale-it-architekturrichtlinien/03-togaf.png)
+<a name="abbildung-3"></a> ![Architekturdomänen am Beispiel des TOGAF Content-Framework Metamodell](/images/foederale-it-architekturrichtlinien/03-togaf.png)
 
 [^8]: Siehe https://www.opengroup.org/togaf
 
@@ -201,7 +201,7 @@ Deren konkrete Verwendung wird separat im Rahmen des noch zu erstellenden Dokume
 ## 4 Struktur der Architekturrichtlinien
 Die Strukturierung der Architekturrichtlinien orientiert sich an den Architekturrichtlinien Bund und ist in [Abbildung 4](#abbildung-4) aufgeführt.
 
-<a name="abbildung-4"></a>![Struktur der Architekturrichtlinien](/images/foederale-it-architekturrichtlinien/04-struktur-ar.png)
+<a name="abbildung-4"></a> ![Struktur der Architekturrichtlinien](/images/foederale-it-architekturrichtlinien/04-struktur-ar.png)
 
 Abgeleitet aus den strategischen Zielen und normativen Vorgaben werden übergreifende strategische Architekturrichtlinien festgehalten. 
 Diese dienen wiederum als Ausgangspunkt für eine Ableitung von spezifischen Architekturrichtlinien, rechts in der [Abbildung 4](#abbildung-4). 
