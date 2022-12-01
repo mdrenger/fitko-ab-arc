@@ -4,6 +4,20 @@ sidebar_position: 4
 
 # Föderale IT-Architekturrichtlinien
 
+:::info Zusammenfassung
+Architekturrichtlinien helfen Architekturentscheidungen bei der Entwicklung von Softwarelösungen effizient zu treffen und wiederkehrende Grundsatzdiskussionen zu vermeiden.
+Somit werden Auswahlprozesse beschleunigt, Fehlentscheidungen reduziert und Beschlussergebnisse vereinheitlicht.
+Das Architekturboard definiert die föderalen IT-Architekturrichtlinien und entwickelt diese weiter.
+Die Richtlinien gelten für alle laufenden und neuen Projekte und Vorhaben, die Einfluss auf die föderale IT-Landschaft haben.
+
+In der aktuellen Fassung werden die strategischen Architekturrichtlinien definiert (siehe [Kapitel 5](#5-strategische-architekturrichtlinien)).
+Die Einhaltung dieser Vorgaben dient unmittelbar der Erreichung der vereinbarten Ziele zur Digitalisierung der Verwaltung.
+
+Die verpflichtende Anwendung der Architekturrichtlinien wurde vom IT-Planungsrat mit [Beschluss 2021/37](https://www.it-planungsrat.de/beschluss/beschluss-2021-37) verbindlich festgelegt.
+:::
+
+-----
+
 ## 1 Management Summary
 Die vorliegende Version dieses Dokuments enthält eine erste Fassung übergreifender strategischer Architekturrichtlinien. 
 Es ist beabsichtigt bei der weiteren Fortschreibung die strategischen Architekturrichtlinien um weitere domänenspezifische Architekturrichtlinien zu ergänzen. 
@@ -441,9 +455,8 @@ Architekturboard von der AL-Runde verabschiedet.
 
 [^11]:  https://www.fitko.de/mm/Organisation_Architekturboard_1.0.pdf
 
-## Primärquellen:
-Föderales Architekturboard:  
-https://www.fitko.de/foederale-koordination/gremienarbeit/foederales-it-architekturboard
+-----
 
-Föderale Architekturrichtlinien:  
-https://www.fitko.de/fileadmin/fitko/foederale-koordination/gremienarbeit/Foederales_IT-Architekturboard/Foederale_IT-Architekturrichtlinien_V1.0.pdf
+## Primärquellen:
+
+- [Version 1 der Föderalen Architekturrichtlinien (pdf)](https://www.fitko.de/fileadmin/fitko/foederale-koordination/gremienarbeit/Foederales_IT-Architekturboard/Foederale_IT-Architekturrichtlinien_V1.0.pdf) findet sich auf der Webseite des [Föderalen Architekturboards](https://www.fitko.de/foederale-koordination/gremienarbeit/foederales-it-architekturboard).
