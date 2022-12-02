@@ -460,3 +460,5 @@ Architekturboard von der AL-Runde verabschiedet.
 ## Primärquellen:
 
 - [Version 1 der Föderalen Architekturrichtlinien (pdf)](https://www.fitko.de/fileadmin/fitko/foederale-koordination/gremienarbeit/Foederales_IT-Architekturboard/Foederale_IT-Architekturrichtlinien_V1.0.pdf) findet sich auf der Webseite des [Föderalen Architekturboards](https://www.fitko.de/foederale-koordination/gremienarbeit/foederales-it-architekturboard).
+
+## Fußnoten:
