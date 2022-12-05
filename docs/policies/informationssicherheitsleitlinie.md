@@ -203,4 +203,11 @@ Eine enge Zusammenarbeit und Abstimmung mit den Arbeitsgremien der Innenminister
 
 Das IT-Notfallmanagement, das IT-Krisenmanagement sowie die Zusammenarbeit mit dem allg. Krisenmanagement, ist auch länderübergreifend und mit dem Bund mit geeigneten Übungen (intern u. extern) zu verbessern
 
+## Primärquellen
+Informationssicherheitsleitlinie des T-PlanungsratesVersion Version 1.8:  
+https://www.it-planungsrat.de/beschluss/beschluss-2013-01
+
+Informationssicherheitsleitlinie des T-PlanungsratesVersion Version Version 2.0:  
+https://www.it-planungsrat.de/beschluss/beschluss-2019-04
+
 ## Fußnoten
