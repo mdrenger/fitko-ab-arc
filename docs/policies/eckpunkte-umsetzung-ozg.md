@@ -1,6 +1,12 @@
 ---
 sidebar_position: 5
 ---
+
+:::info Zusammenfassung
+Das Onlinezugangsgesetz definiert die Ziele für die Digitalisierung der deutschen Verwaltungslandschaft. Dieser angestrebte Wandel wird vom mit einem Konjunkturpaket unterstützt. Das folgende Dokument setzt den Rahmen für den Abruf von Fördermitteln aus diesem Konjunkturpaket.
+:::
+
+-----
 # Eckpunkte Umsetzung des OZG mit Mitteln des Konjunkturpakets
 
 ## Hintergrund und politischer Auftrag
@@ -11,30 +17,22 @@ Die Bundesregierung hat in ihrem 2018 beschlossenen OZG-Umsetzungskonzept dabei 
 Maßstab des Erfolgs der OZG-Umsetzung ist die tatsächliche Nutzung der digitalen Angebote. 
 Das Potenzial für Bürger:innen, Unternehmen und die Verwaltung liegt im Milliardenbereich.
 
-**Das Konjunkturprogramm der Bundesregierung schafft mit zusätzlichen Finanzmitteln in
-Höhe von drei Mrd. Euro einen neuen Handlungsrahmen, um schnell ein
-flächendeckendes digitales Verwaltungsangebot in Deutschland zu schaffen – und dabei
-Länder und Kommunen gezielt zu entlasten.** 
+**Das Konjunkturprogramm der Bundesregierung schafft mit zusätzlichen Finanzmitteln in Höhe von drei Mrd. Euro einen neuen Handlungsrahmen, um schnell ein flächendeckendes digitales Verwaltungsangebot in Deutschland zu schaffen – und dabei Länder und Kommunen gezielt zu entlasten.** 
 Damit verbunden ist der klar formulierte Anspruch, im Zuge der OZG-Umsetzung ein bundesweites digitales Angebot nach dem Modell „Einer für alle“ zu schaffen. 
 Im Fokus aller Digitalisierungsbemühungen stehen dabei die Leistungsempfänger:innen – Bürger:innen und Unternehmen. 
 Auch stärker in den Fokus rücken nun aber auch die staatlichen Leistungserbringer:innen – vor allem die Kommunen, die den weitaus größten Teil der Verwaltungsleistungen vor Ort erbringen. 
 Nur durch einen Anschluss möglichst vieler Kommunen an die im Modell „Einer für alle“ an einer Stelle entwickelten und implementierten Online-Dienste ist eine flächendeckend digitale Verwaltungslandschaft mit hohem Standard schnell und für die Kommunen kostengünstig/-frei erreichbar.
 
-**Wesentlicher Bestandteil der Umsetzung des OZG ist eine moderne technische
-Infrastruktur, über die Länder und Kommunen digitale und nutzerfreundliche
-Verwaltungsleistungen und so ein bundesweit nutzbares Angebot schaffen.** 
+**Wesentlicher Bestandteil der Umsetzung des OZG ist eine moderne technische Infrastruktur, über die Länder und Kommunen digitale und nutzerfreundliche Verwaltungsleistungen und so ein bundesweit nutzbares Angebot schaffen.** 
 Moderne Lösungen setzen eine moderne Infrastruktur voraus. 
 Diese ist derzeit noch nicht überall vorhanden. 
-Die Digitalisierung nach dem „Einer für alle“-Modell setzt leistungsfähige digitale
-Plattformen in Bund und Ländern voraus. 
+Die Digitalisierung nach dem „Einer für alle“-Modell setzt leistungsfähige digitale Plattformen in Bund und Ländern voraus. 
 Diese müssen die kosteneffiziente Bereitstellung nutzerfreundlicher Services für Leistungsempfänger:innen ermöglichen (Front-End). 
 Gleichzeitig müssen sie die Anschlussfähigkeit aller Länder und Kommunen an die Services gewährleisten sowie die Anbindung der Fachverfahren (Back-End). 
 Nur so kann ein bundesweit vollständig digitales und nutzerorientiertes Angebot der Verwaltungsleistungen von Bund, Ländern und Kommunen ermöglicht werden. 
 Die bestehende „Landschaft“ kann dabei zu einem entsprechend leistungsfähigen „Plattform-System“ ausgebaut werden, über das schnell und effizient „Einer für alle“-Services bereitgestellt werden können.
 
-**Mit ganzheitlichem Blick auf eine Verwaltungsdigitalisierung für Nutzer:innen, die
-zuständige Behörden nachhaltig entlastet und technische Innovation in der deutschen
-Verwaltung befördert, ergeben sich somit drei zentrale Handlungsschwerpunkte:**
+**Mit ganzheitlichem Blick auf eine Verwaltungsdigitalisierung für Nutzer:innen, die zuständige Behörden nachhaltig entlastet und technische Innovation in der deutschen Verwaltung befördert, ergeben sich somit drei zentrale Handlungsschwerpunkte:**
 - **Digitale Infrastruktur** (Plattform-System, digitale Basiskomponenten/-dienste, moderne Register)
 - **Digitale Verwaltungsleistungen** (mit standardisierten Schnittstellen, insb. zu Fachverfahren)
 - **Digitalkompetentes Verwaltungspersonal** auf allen föderalen Ebenen
