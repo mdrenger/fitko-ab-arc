@@ -3,7 +3,9 @@ sidebar_position: 5
 ---
 
 :::info Zusammenfassung
-Das Onlinezugangsgesetz definiert die Ziele für die Digitalisierung der deutschen Verwaltungslandschaft. Dieser angestrebte Wandel wird vom mit einem Konjunkturpaket unterstützt. Das folgende Dokument setzt den Rahmen für den Abruf von Fördermitteln aus diesem Konjunkturpaket.
+Das Onlinezugangsgesetz definiert die Ziele für die Digitalisierung der deutschen Verwaltungslandschaft. 
+Dieser angestrebte Wandel wird vom Bund mit einem Konjunkturpaket unterstützt. 
+Das folgende Dokument setzt den Rahmen für den Abruf von Fördermitteln aus diesem Konjunkturpaket.
 :::
 
 -----

@@ -1,6 +1,14 @@
 ---
 sidebar_position: 8
 ---
+
+:::info Zusammenfassung
+Mit der Entscheidung hin zur Digitalisierung der Verwaltung öffnen sich Bund, Länder und Kommunen für Angriffe aus dem Cyberraum.
+Mit der Leitlinie für die Informationssicherheit in der öffentlichen Verwaltung sollen für betroffenen Institutionen grundlegende Sicherheitsstandards und Maßnahmen zum Schutz etabliert werden.
+:::
+
+-----
+
 # Leitlinie für die Informationssicherheit in der öffentlichen Verwaltung (Stand 06.12.2018, Version 2.0)
 
 ## 1 Einleitung
