@@ -2,6 +2,13 @@
 sidebar_position: 7
 ---
 
+:::info Zusammenfassung
+Der Bund, die Länder und Kommunen haben sich darauf verständigt bei der Digitalisierung von Verwaltungsleistungen zu kooperieren.
+Im Zuge dieses Verwaltungsabkommens werden Ziele, Umfang und Rahmenbedingungen die dieser Kooperation festgehalten.
+:::
+
+-----
+
 # Verwaltungsabkommen zur Umsetzung des Onlinezugangsgesetzes
 
 Die Bundesrepublik Deutschland vertreten durch das Bundesministerium des Innern, für Bau und Heimat - nachfolgend „Bund“ genannt – und das Land Baden-Württemberg, der Freistaat Bayern, das Land Berlin, das Land Brandenburg, die Freie Hansestadt Bremen, die Freie und Hansestadt Hamburg, das Land Hessen, das Land Mecklenburg-Vorpommern, das Land Niedersachsen, das Land Nordrhein-Westfalen, das Land Rheinland-Pfalz, das Saarland, der Freistaat Sachsen, das Land Sachsen-Anhalt, das Land Schleswig-Holstein, der Freistaat Thüringen, - nachfolgend „Länder“ genannt bzw. Bund und Länder werden auch gemeinsam oder einzeln als „Kooperationspartner“ bezeichnet - schließen folgendes Verwaltungsabkommen:
