@@ -20,6 +20,20 @@ Die verpflichtende Anwendung der Architekturrichtlinien wurde vom IT-Planungsrat
 # Föderale IT-Architekturrichtlinien
 Version 1.0, Stand: 29.10.2021
 
+:::info Zusammenfassung
+Architekturrichtlinien helfen Architekturentscheidungen bei der Entwicklung von Softwarelösungen effizient zu treffen und wiederkehrende Grundsatzdiskussionen zu vermeiden.
+Somit werden Auswahlprozesse beschleunigt, Fehlentscheidungen reduziert und Beschlussergebnisse vereinheitlicht.
+Das Architekturboard definiert die föderalen IT-Architekturrichtlinien und entwickelt diese weiter.
+Die Richtlinien gelten für alle laufenden und neuen Projekte und Vorhaben, die Einfluss auf die föderale IT-Landschaft haben.
+
+In der aktuellen Fassung werden die strategischen Architekturrichtlinien definiert (siehe [Kapitel 5](#5-strategische-architekturrichtlinien)).
+Die Einhaltung dieser Vorgaben dient unmittelbar der Erreichung der vereinbarten Ziele zur Digitalisierung der Verwaltung.
+
+Die verpflichtende Anwendung der Architekturrichtlinien wurde vom IT-Planungsrat mit [Beschluss 2021/37](https://www.it-planungsrat.de/beschluss/beschluss-2021-37) verbindlich festgelegt.
+:::
+
+-----
+
 ## 1 Management Summary
 Die vorliegende Version dieses Dokuments enthält eine erste Fassung übergreifender strategischer Architekturrichtlinien. 
 Es ist beabsichtigt bei der weiteren Fortschreibung die strategischen Architekturrichtlinien um weitere domänenspezifische Architekturrichtlinien zu ergänzen. 

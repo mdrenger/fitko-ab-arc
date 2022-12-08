@@ -1,11 +1,11 @@
 /** @type {import('@docusaurus/types').DocusaurusConfig} */
 const gitBranch = process.env.GIT_BRANCH || 'main'
 
-const baseUrl = process.env.DOCUSAURUS_BASE_URL || '/'
+const baseUrl = process.env.DOCUSAURUS_BASE_URL || '/arc/'
 
 module.exports = {
   title: 'Dokumentation zur Föderalen IT-Architektur',
-  url: 'https://docs.fitko.de/arc',
+  url: 'https://docs.fitko.de',
   baseUrl,
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'throw',
