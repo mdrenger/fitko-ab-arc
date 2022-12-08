@@ -1,5 +1,4 @@
 ---
-sidebar_position: 7
 title: Verwaltungsabkommen zur Umsetzung des OZG
 ---
 

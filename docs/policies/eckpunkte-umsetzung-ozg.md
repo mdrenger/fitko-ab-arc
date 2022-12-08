@@ -1,5 +1,4 @@
 ---
-sidebar_position: 5
 title: Eckpunkte zur OZG-Umsetzung (Konjunkturpaket)
 ---
 
