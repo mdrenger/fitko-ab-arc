@@ -1,5 +1,5 @@
 ---
-title: Eckpunkte zur OZG-Umsetzung (Konjunkturpaket)
+title: Eckpunkte zur OZG-Umsetzung
 ---
 
 :::info Zusammenfassung

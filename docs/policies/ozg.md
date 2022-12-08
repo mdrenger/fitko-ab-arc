@@ -1,5 +1,5 @@
 ---
-title: OZG
+title: Onlinezugangsgesetz (OZG)
 ---
 
 :::info Zusammenfassung
