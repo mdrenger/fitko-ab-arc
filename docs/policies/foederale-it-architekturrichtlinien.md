@@ -278,6 +278,8 @@ Architekturboard auf Grundlage der Dokumentenlage.
 ## 5 Strategische Architekturrichtlinien
 Nachstehend werden die strategischen Architekturrichtlinien beschrieben. 
 
+### SR1: Verwendung von Standards
+
 | SR1: Verwendung von Standards<a class="hash-link" name="sr1" href="#sr1"></a> | MUSS |
 | -----	| -----	|
 | Beschreibung| Eine der Hauptaufgaben des IT-Planungsrates ist die Bereitstellung fachübergreifender Standards (vgl. Staatsvertrag). Der IT-Planungsrat hat bereits einige Standards verbindlich verabschiedet. Sie sind daher konsequent anzuwenden. Bedarfe für neue Standards sind über die bei der FITKO geführte Standardisierungsagenda anzumelden.<br/><br/> Standards werden auf alle architekturrelevante Ebenen gemäß European Interoperability Framwork (EIF) verwendet. Betrachtet werden die Ebenen Prozesse, Semantik und Technik sofern föderal relevant. Standards dienen u. a. dazu, Daten effizient zwischen und innerhalb der föderalen Ebenen digital auszutauschen. Ergänzend dazu müssen Standards betrachtet werden, die für eine einheitliche Qualität der IT-Architektur sorgen, z. B. zum Thema IT-Sicherheit und Nutzerorientierung. <br/><br/>Unter Standards werden auch einheitliche Methoden betrachtet, sofern diese für die Gestaltung der föderalen IT-Architektur relevant sind. |
