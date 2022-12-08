@@ -278,7 +278,7 @@ Architekturboard auf Grundlage der Dokumentenlage.
 ## 5 Strategische Architekturrichtlinien
 Nachstehend werden die strategischen Architekturrichtlinien beschrieben. 
 
-| SR1: Verwendung von Standards <a name="sr1" href="#sr1"></a> | MUSS |
+| SR1: Verwendung von Standards<a class="hash-link" name="sr1" href="#sr1">#</a> | MUSS |
 | -----	| -----	|
 | Beschreibung| Eine der Hauptaufgaben des IT-Planungsrates ist die Bereitstellung fachübergreifender Standards (vgl. Staatsvertrag). Der IT-Planungsrat hat bereits einige Standards verbindlich verabschiedet. Sie sind daher konsequent anzuwenden. Bedarfe für neue Standards sind über die bei der FITKO geführte Standardisierungsagenda anzumelden.<br/><br/> Standards werden auf alle architekturrelevante Ebenen gemäß European Interoperability Framwork (EIF) verwendet. Betrachtet werden die Ebenen Prozesse, Semantik und Technik sofern föderal relevant. Standards dienen u. a. dazu, Daten effizient zwischen und innerhalb der föderalen Ebenen digital auszutauschen. Ergänzend dazu müssen Standards betrachtet werden, die für eine einheitliche Qualität der IT-Architektur sorgen, z. B. zum Thema IT-Sicherheit und Nutzerorientierung. <br/><br/>Unter Standards werden auch einheitliche Methoden betrachtet, sofern diese für die Gestaltung der föderalen IT-Architektur relevant sind. |
 | Begründung| Für ein effizientes Zusammenspiel der IT-Lösungen in Deutschland bedarf es einer Standardisierung auf der föderalen Ebene (horizontal Land - Land und vertikal – Bund, Land, Kommune). Diese orientieren sich in erster Linie an Aspekten, die eine föderale Interoperabilität gewährleisten. Standardisierte Methoden vereinfachen den Austausch zwischen Projektbeteiligten und sorgen für eine effiziente Projektdurchführung.|
@@ -291,7 +291,7 @@ Nachstehend werden die strategischen Architekturrichtlinien beschrieben.
 
 <br/>
 
-| SR2: Sicherstellung von Wiederverwendung <a name="sr2" href="#sr2"></a> | MUSS |
+| SR2: Sicherstellung von Wiederverwendung<a class="hash-link" name="sr2" href="#sr2">#</a> | MUSS |
 | -----	| -----	|
 | Beschreibung| Bei der Neu- und Weiterentwicklung von IT-Lösungen und -Diensten soll die Wiederverwendung von Komponenten/Modulen anderer IT-Lösungen und Dienste geprüft werden. Geeignete Komponenten/Module sollen als Bestandteil der zu entwickelnden Lösung integriert werden. Bei der Abgrenzung des Funktionsumfangs und der qualitativen Eigenschaften von Komponenten/Modulen soll speziell deren Wiederverwendbarkeit im Kontext mehrerer Lösungen berücksichtigt und gewährleistet werden. |
 | Begründung| Die systematische Wiederverwendung von (Teil-)Lösungen in einer IT- Landschaft vermeidet unnötige Redundanzen und konzeptionell unterschiedliche Lösungen derselben Problemstellung und trägt damit wesentlich zur Reduzierung des Aufwands und der Kosten für die Entwicklung, die Wartung und den Betrieb von Lösungen bei. Durch spezifische Maßgaben hinsichtlich des Designs von (Teil-)Lösungen kann die Wiederverwendbarkeit optimiert werden (Design for Reuse)|
@@ -302,7 +302,7 @@ Nachstehend werden die strategischen Architekturrichtlinien beschrieben.
 
 <br/>
 
-| SR3: Bestehende Marktstandards verwenden <a name="sr3" href="#sr3"></a> | MUSS |
+| SR3: Bestehende Marktstandards verwenden<a class="hash-link" name="sr3" href="#sr3">#</a> | MUSS |
 | -----	| -----	|
 | Beschreibung| Bestehende Marktstandards sind zu verwenden.|
 | Begründung| Bestehende Marktstandards haben eine breite Nutzungsbasis, die über die öffentliche Verwaltung in Deutschland hinaus geht. Sie öffnen Möglichkeiten einer schnelleren Umsetzung, bewährter sowie von Nutzern bekannten und somit akzeptierten IT-Lösungen sowie die Umsetzung neuer bisher ohne den Marktstandards nicht umsetzbaren fachlichen Anforderungen.|
@@ -313,7 +313,7 @@ Nachstehend werden die strategischen Architekturrichtlinien beschrieben.
 
 <br/>
 
-| SR4: Sichere Systemgrundkonfiguration („Security-by-Default“ und “Privacy-by-Default”) <a name="sr4" href="#sr4"></a> | MUSS |
+| SR4: Sichere Systemgrundkonfiguration („Security-by-Default“ und “Privacy-by-Default”)<a class="hash-link" name="sr4" href="#sr4">#</a> | MUSS |
 | -----	| -----	|
 | Beschreibung| Alle relevanten Sicherheitseinstellungen müssen bereits in der Grundkonfiguration des Dienstes aktiviert sein (Security-by-Default und „Privacy-by-Default“)|
 | Begründung| Nur wenn bereits in der Grundkonfiguration eines Dienstes relevante Sicherheitsfestlegungen getroffen werden (z. B. DENY ALL Regeln), kann sichergestellt werden, dass unautorisierte Zugriffe (z. B. bei Nicht-Verfügbarkeit von Sicherheitsdiensten) verhindert werden.|
@@ -324,7 +324,7 @@ Nachstehend werden die strategischen Architekturrichtlinien beschrieben.
 
 <br/>
 
-| SR5: API-First Ansatz <a name="sr5" href="#sr5"></a> | MUSS |
+| SR5: API-First Ansatz<a class="hash-link" name="sr5" href="#sr5">#</a> | MUSS |
 | -----	| -----	|
 | Beschreibung| Bei der Entwicklung von neuen IT-Lösungen und Interoperabilitätskonzepten sind diese nach dem API-First Ansatz zu konzipieren. Konkret bedeutet dies, dass zuerst die Schnittstellen spezifiziert, mit allen Beteiligten getestet und abgestimmt werden. Erst danach erfolgt die Umsetzung der konkreten IT-Lösungen.|
 | Begründung| Dies führt zu einer Vermeidung von Missverständnissen bzgl. des Funktionsumfangs und zur frühzeitigen Klärung von offenen fachlichen Fragen. Außerdem kann mit diesem Ansatz die Integration neuer Lösungen in bestehende Architekturenfrühzeitig verprobt werden.|
@@ -335,7 +335,7 @@ Nachstehend werden die strategischen Architekturrichtlinien beschrieben.
 
 <br/>
 
-| SR6: Sicherstellung der Nutzereinbindung („Usability by Design“) <a name="sr6" href="#sr6"></a> | MUSS |
+| SR6: Sicherstellung der Nutzereinbindung („Usability by Design“)<a class="hash-link" name="sr6" href="#sr6">#</a> | MUSS |
 | -----	| -----	|
 | Beschreibung| Die Gestaltung und Bedienung von IT-Lösungen muss für jeden Benutzenden einfach, einheitlich und intuitiv sein. Die zugrundeliegenden Bedienungskonzepte müssen den Anwendenden bekannt und transparent sein. Insbesondere müssen muss hierbei der Industriestandard DIN EN ISO 9241 beachtet werden.|
 | Begründung| Wenn die zugrundeliegenden Bedienkonzepte einer IT-Lösung den Benutzerinnen und Benutzern unbekannt sind, wird deren Produktivität negativ beeinträchtigt. Benutzerfreundliche IT-Lösungen erreichen eine höhere Akzeptanz bei den Anwendenden und fördern ein produktiveres Arbeiten, eine höhere Qualität und verringern Fehlbedienungen durch die Anwendenden. Aufwände und Kosten werden gespart, da die Bedienung ähnlich zu anderen, gängigen IT-Lösungen erfolgt, der Schulungsaufwand begrenzt und das Risiko einer unsachgemäßen Bedienung der IT-Lösung gering ist.|
@@ -346,7 +346,7 @@ Nachstehend werden die strategischen Architekturrichtlinien beschrieben.
 
 <br/>
 
-| SR7: Sicherstellung der Herstellerunabhängigkeit <a name="sr7" href="#sr7"></a> | MUSS |
+| SR7: Sicherstellung der Herstellerunabhängigkeit<a class="hash-link" name="sr7" href="#sr7">#</a> | MUSS |
 | -----	| -----	|
 | Beschreibung| IT-Lösungen sollen derart gestaltet werden, dass eine realisierte IT-Unterstützung nicht nur durch einen einzigen Hersteller erbracht werden kann bzw. nur ein einziges IT-Produkt in Frage kommt (Verfolgung einer Dual- bzw. Multi-Vendor-Strategie). Um dies zu gewährleisten, sollen IT-Lösungen gem. Europäischem Interoperabilitätsrahmen ([COM/2017/0134](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A52017DC0134)), soweit sinnvoll und wirtschaftlich, herstellerunabhängige/(quell-)offene Standards und Technologien nutzen. Dies betrifft sowohl die Beschaffung von Standardlösungen als auch die Entwicklung von Individuallösungen und die Implementierung von Schnittstellen zwischen den IT-Lösungen. Insbesondere für Austauschformate gelten folgende Mindestanforderungen an die Offenheit als Leitlinie:<br/> <br/>- Die Spezifikation wurde vollständig publiziert und die Publikation ist kostenfrei erhältlich.<br/><br/> - Die Verwendung der Spezifikation ist für Hersteller und Nutzerinnen und Nutzer der Software-Systeme uneingeschränkt und kostenfrei möglich.<br/><br/> - Zum Zeitpunkt der Bewertung ist nicht erkennbar, dass die Spezifikation in Zukunft die vorherstehenden Anforderungen nicht mehr erfüllen wird. |
 | Begründung| Herstellerunabhängigkeit ist gerade für die öffentliche Verwaltung ein wesentliches IT-architektonisches Leitprinzip zur Sicherstellung architektonischer Flexibilität, Gestaltungs- und Handlungshoheit und Vermeidung von Abhängigkeitsverhältnissen zu einzelnen Herstellern („Herstellermonopole“). Solche Abhängigkeitsbeziehungen zu einzelnen Anbietern führen z. B. zu <br/><br/> - eingeschränkten Mitspracherechten seitens öffentlicher Verwaltung hinsichtlich geschäftlicher Konditionen und technischer Umsetzungen (z. B. der Zwang, Nutzungsdaten an den Hersteller zu übermitteln), <br/><br/> - potenziell höheren Kosten bei der Beschaffung von IT-Produkten und der Beeinträchtigung des Prinzips der Wirtschaftlichkeit (z. B. durch das Risiko ungünstiger Lizenzbedingungen für die öffentliche Verwaltung),<br/><br/> - Risiken für den IT-Betrieb (z. B. durch das Kündigen des Supports durch den Hersteller),<br/><br/> - einer Erhöhung der Systemkomplexität durch Vorhalten funktionsähnlicher IT-Produkte unterschiedlicher Hersteller zur Erbringung einer konkreten Leistung, <br/><br/> - einer schlechteren Verhandlungsbasis und Verringerung der Innovationsfähigkeit durch das Entstehen von „Lock-in-Effekten“. IT-Lösungen sollen daher nicht an bestimmte herstellerspezifische Funktionen, Austauschformate oder an spezielle Hardware-Technologien/-Plattformen individueller Hersteller gebunden sein, solange diese nicht explizit notwendig sind. Insbesondere für Fachanwendungen können definierte Ausnahmen hiervon begründet sein.Falls die öffentliche Verwaltung nicht in der Lage wäre, kurz- bzw. mittelfristig auf ein anderes IT-Produkt (ggf. auch das eines anderen Herstellers) auszuweichen, könnte dies in letzter Konsequenz die effiziente Erbringung hoheitlicher Aufgaben beeinträchtigen. Um auch in Zukunft selbstbestimmt und selbständig sowie flexibel auf Herausforderungen des digitalen Wandels reagieren zu können, ist es auch im Sinne der digitalen Souveränität der deutschen Verwaltung eine langfristige Abhängigkeit von einzelnen Herstellern zu vermeiden.|
@@ -357,7 +357,7 @@ Nachstehend werden die strategischen Architekturrichtlinien beschrieben.
 
 <br/>
 
-| SR8: Einsatz von Open Source <a name="sr8" href="#sr8"></a> | MUSS |
+| SR8: Einsatz von Open Source<a class="hash-link" name="sr8" href="#sr8">#</a> | MUSS |
 | -----	| -----	|
 | Beschreibung| Der Quellcode aus der Realisierung digitaler Angebote der Verwaltung (Eigenentwicklung) ist als Open Source, d. h. in nachnutzbarer Form zur Verfügung zu stellen. Open Source Lösungen sind Nicht-Open Source Lösungen vorzuziehen, sofern geeignet und wirtschaftlich.|
 | Begründung| Der Einsatz von Open Source unterstützt die Wiederverwendbarkeit und Herstellerunabhängigkeit. Etablierte Open Source Lösungen werden gemeinsam (durch eine breite Nutzerbasis) weiterentwickelt. Es ist möglich Einfluss auf Open Source Lösungen zu nehmen. Durch die Bereitstellung der eigenen Lösungen als Open Source wird die Wiederverwendung gefördert.|
@@ -368,7 +368,7 @@ Nachstehend werden die strategischen Architekturrichtlinien beschrieben.
 
 <br/>
 
-| SR9: Gewährleistung der Interoperabilität von IT-Lösungen <a name="sr9" href="#sr9"></a> | MUSS |
+| SR9: Gewährleistung der Interoperabilität von IT-Lösungen<a class="hash-link" name="sr9" href="#sr9">#</a> | MUSS |
 | -----	| -----	|
 | Beschreibung| Bei der Neu- und Weiterentwicklung von IT-Lösungen sollen Interoperabilitätsstandards angewendet werden. Dies umfasst neben Anwendungen insbesondere auch Schnittstellen, Daten, Protokolle und Netze. Hierfür sollen u. a. geeignete Austauschformate (z. B. XML, XÖV-Standards) und relevante semantische Standards angewendet werden. Für IT-Lösungen, die europaweit eingesetzt werden können, muss weiterhin das European Interoperability Framework (EIF) berücksichtigt werden. |
 | Begründung| Ein maßgeblicher Faktor bei der Neu- und Weiterentwicklung sowie der Beschaffung von IT-Lösungen ist die Interoperabilität. Interoperabilität erleichtert den Datenaustausch zwischen den IT-Lösungen, ermöglicht eine einfache Integration unterschiedlicher Anwendungen und Technologien über Daten und Schnittstellen. Interoperabilität hilft dabei, die grenz- und sektorübergreifende Interaktion zwischen europäischen Verwaltungen zu erleichtern und zu fördern. Ähnliches gilt für die Zusammenarbeit mit anderen Bundesländern. Neben den bekannten Vorteilen der Nutzung von Standards (u. a. Austauschbarkeit, Flexibilität, erhöhte Kompatibilität) ermöglicht die Nutzung von Interoperabilitätsstandards auch die Zusicherung mehrerer Hersteller hinsichtlich Produktunterstützung und fördert das Zusammenspiel und die Integration zu anderen Anwendungen und Technologien. Weitere Vorteile, die durch Einhaltung dieser Vorgabe entstehen, sind die Vermeidung von Medienbrüchen und die Ermöglichung von „Best-of-Breed“-Architekturen im Gegensatz zu den Lock-in-Effekt begünstigenden, monolithischen Architekturen.|
@@ -379,7 +379,7 @@ Nachstehend werden die strategischen Architekturrichtlinien beschrieben.
 
 <br/>
 
-| SR10: Sicherstellung von loser Kopplung/Modularität <a name="sr10" href="#sr10"></a> | MUSS |
+| SR10: Sicherstellung von loser Kopplung/Modularität<a class="hash-link" name="sr10" href="#sr10">#</a> | MUSS |
 | -----	| -----	|
 | Beschreibung| Die föderale IT-Architektur muss nach dem Baukastenprinzip modular aufgebaut werden. Jeder Baustein soll eigenständig nutzbar sein und entsprechend unabhängig weiterentwickelt, aktualisiert und betrieben werden können. Der funktionale Umfang eines Bausteins soll sich hierbei an etablierten Referenzmodellen und -architekturen sowie sinnvollen Kriterien für den jeweiligen Zuschnitt (z. B. der Abdeckung fachlich abgegrenzter Funktionen, Wirtschaftlichkeit, Wiederverwendbarkeit) orientieren.|
 | Begründung| Das Ergebnis nicht-modular aufgebauter Anwendungen und Dienste sind schwer anpassbare und inflexible Lösungen, mit denen hohe Kosten und Aufwände einhergehen. Eine lose Kopplung ermöglicht es, Änderungen an einzelnen Komponenten eines Systems einfacher durchzuführen und vereinfacht auch die Wartbarkeit der Komponenten, da diese unabhängig von anderen Komponenten durchgeführt werden kann (ausgenommen Schnittstellen). Weiterhin ist die Modularisierung eine wesentliche Voraussetzung für die Wiederverwendbarkeit/Nachnutzung und ermöglicht ein strukturiertes Testvorgehen bei der Weiterentwicklung/Wartung. Außerdem sind modularisierte Anwendungen und Dienste aufgrund der klaren Abgrenzungen der Teilkomponenten einfacher zu verwalten. Funktional sinnvoll und schlank geschnittene Module, die eine eindeutige Verantwortlichkeit wahrnehmen, beugen unnötiger Komplexität und mangelnder Flexibilität vor. <br/><br/>Die lose Kopplung kann des Weiteren auch die Stabilität des Gesamtsystems begünstigen, da der Ausfall von losen gekoppelten Modulen ggf. nur einzelne Funktionalitäten der IT-Lösung beeinflussen. <br/><br/> Auch die Herstellerunabhängigkeit ([SR7](#sr7)) wird durch die Anwendung begünstigt.|
@@ -390,7 +390,7 @@ Nachstehend werden die strategischen Architekturrichtlinien beschrieben.
 
 <br/>
 
-| SR11: Gewährleistung einer umweltfreundlichen und nachhaltigen Nutzung von Informationstechnik <a name="sr11" href="#sr11"></a> | MUSS |
+| SR11: Gewährleistung einer umweltfreundlichen und nachhaltigen Nutzung von Informationstechnik<a class="hash-link" name="sr11" href="#sr11">#</a> | MUSS |
 | -----	| -----	|
 | Beschreibung| Es muss über den gesamten Lebenszyklus der Informationstechnik auf einen umweltfreundlichen und nachhaltigen Einsatz geachtet werden. Rechenzentren und deren Infrastruktur sollen so ausgewählt und gestaltet werden, dass eine hohe Energieeffizienz und hohe Auslastung der Hardware-Ressourcen (z. B. Serverkapazitäten) erreicht wird. Darüber hinaus sind die Anforderungen des “Blauen Engels” für einen energieeffizienten Rechenzentrumsbetrieb in den Rechenzentren der öffentlichen Verwaltung einzuhalten. Ein flexibles Up-/Downsizing an kapazitative Anforderungen soll dabei Berücksichtigung finden. Um natürliche Ressourcen zu schonen, soll funktionstüchtige IKT nach dem Nutzungsende in den Behörden für eine Wiederverwendung Verfügung gestellt oder fachgerecht verwertet werden. Zusätzlich sollen jegliche IT-Lösungen so konzipiert werden, dass der Ressourcenverbrauch über den gesamten Lebenszyklus minimiert wird und gleichzeitig möglichst optimale Auslastungszeiten realisiert werden.|
 | Begründung| Umsetzung der Green-IT-Strategie des IT-Planungsrates|
@@ -401,7 +401,7 @@ Nachstehend werden die strategischen Architekturrichtlinien beschrieben.
 
 <br/>
 
-| SR12: Umsetzung des „Once Only“ Prinzips <a name="sr12" href="#sr12"></a> | SOLL |
+| SR12: Umsetzung des „Once Only“ Prinzips<a class="hash-link" name="sr12" href="#sr12">#</a> | SOLL |
 | -----	| -----	|
 | Beschreibung| Bürgerinnen und Bürger sollten ihre Daten und Dokumente nur einmal mitteilen müssen. Nachweisdokumente werden schrittweise durch Registerabfragen und zwischenbehördliche Datenaustausche ersetzt.|
 | Begründung| Das Once-Only-Prinzip ist nicht nur eine Entlastung der Bürgerinnen und Bürger, sondern auch der Verwaltung selbst. Durch den Austausch, das Abrufen und gemeinsame Speichern bereits gesammelter Informationen verringern sich der Aufwand und die Kosten für die Verwaltung.|
@@ -412,7 +412,7 @@ Beispiele für die Anwendung|  Online-Dienstanträge werden mit Informationen au
 
 <br/>
 
-| SR13: Open Data by Design <a name="sr13" href="#sr13"></a> | MUSS |
+| SR13: Open Data by Design<a class="hash-link" name="sr13" href="#sr13">#</a> | MUSS |
 | -----	| -----	|
 | Beschreibung| IT-Lösungen sind bereits während des Designs so zu gestalten, damit Daten über öffentliche Netze verfügbar gemacht werden können. Dies gilt für alle Daten, die nicht geschützt werden müssen.|
 | Begründung| Daten der öffentlichen Verwaltung öffnen Möglichkeiten für externe Akteure (Wirtschaft und Privatpersonen) Mehrwert-Dienstleistungen zu schaffen.|
