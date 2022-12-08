@@ -1,5 +1,6 @@
 ---
 sidebar_position: 7
+title: Verwaltungsabkommen zur Umsetzung des OZG
 ---
 
 :::info Zusammenfassung
@@ -120,8 +121,7 @@ Es werden keine Mittel pauschal zugewiesen.
     f) In der Entwicklung und im Betrieb sind nach Möglichkeit offene Standards zu nutzen. 
     Der Quellcode wird nach Möglichkeit als Open Source zur Verfügung gestellt, d.h. in nachnutzbarer Form (Offene Standards und Open Source).
 
-4. Weitere Einzelheiten zur Finanzierung werden jeweils in den Einzelvereinbarungen 
-geregelt.
+4. Weitere Einzelheiten zur Finanzierung werden jeweils in den Einzelvereinbarungen geregelt.
 
 ## § 7 Laufzeit und Kündigung
 Die Kooperationsvereinbarung tritt einen Tag nach Zeichnung aller Kooperationspartner in Kraft und wird auf unbestimmte Zeit geschlossen. 
@@ -142,6 +142,7 @@ Dasselbe gilt für etwaige Regelungslücken.
 4. Sind Bestimmungen dieser Vereinbarung auslegungs- oder ergänzungsbedürftig, so hat die Auslegung oder Ergänzung in der Weise zu erfolgen, dass sie dem Geist, Inhalt und Zweck dieser Vereinbarung bestmöglich gerecht wird. 
 Dabei soll diejenige Regelung gelten, die die Beteiligten bei Abschluss dieser Vereinbarung getroffen hätten, wenn sie die Auslegungs- oder Ergänzungsbedürftigkeit erkannt hätten.
 
+-----
+
 ## Primärquellen
-Verwaltungsabkommen zur Umsetzung des Onlinezugangsgesetzes:
-https://www.onlinezugangsgesetz.de/SharedDocs/downloads/Webs/OZG/DE/dachabkommen-vorabversion.pdf?__blob=publicationFile&v=1
+- [Verwaltungsabkommen zur Umsetzung des Onlinezugangsgesetzes auf der Webseite des Onlinezugangsgesetzes](https://www.onlinezugangsgesetz.de/SharedDocs/downloads/Webs/OZG/DE/dachabkommen-vorabversion.pdf?__blob=publicationFile&v=1)
