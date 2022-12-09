@@ -1,6 +1,14 @@
 ---
-sidebar_position: 3
+title: EfA-Mindestanforderungen
 ---
+
+:::info Zusammenfassung
+Das Digitalisierungsvorhaben der deutschen Verwaltung, welches durch das Onlinezugangsgesetz deutlich an Fahrt gewonnen hat, baut auf mehreren Säulen auf.#
+Ein zentrale Säule bilden die "Einer für Alle"-Services (EfA-Service) als zentrale Einstiegsstelle. 
+Die folgenden Anforderungen definieren, was einen EfA-Service ausmachen und was dieser leisten muss.
+:::
+
+-----
 
 # Mindestanforderungen an „Einer für Alle“-Services
 <p><center>Verpflichtungserklärung der Länder zur Umsetzung von Leistungen  mit Mitteln des Konjunkturpakets Version 2.0 beschlossen in der OZG-AL-Runde am 9. November 2022</center></p>
@@ -99,6 +107,8 @@ Auf Ebene der AL-Runde unter Beratung der kommunalen Spitzenverbände soll eine 
 | NL3 | Bei einem Routing mithilfe des DVDV muss die Pflegende Stelle zur Registrierung der Behörden und technischen Adressen im DVDV beauftragt werden und Fachverfahren müssen an den jeweiligen DVDV-Server des Landes angebunden werden.|
 | NL4 | ie antragsbearbeitende Behörde MUSS die Übermittlung von Statusnachrichten und Bescheiden rechtssicher gemäß § 41 Abs. 2a VwVfG oder § 9 OZG sicherstellen.  |
 | NL5 | Die nachnutzende Behörde MUSS, sofern eine Bezahlung erforderlich ist, eine Bezahlkomponente sowie die Parameter für deren Aufruf bereitstellen oder die Übermittlung der Zahlungsinformationen an Nutzer eigenständig sicherstellen.|
+
+-----
 
 ## Primärquellen
 Die EfA-Mindestanforderungen wurden ursprünglich in folgenden Fassungen veröffentlicht:
