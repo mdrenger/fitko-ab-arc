@@ -40,3 +40,8 @@ Die Nutzerorientierung ist das oberste Prinzip bei der Verwaltungsdigitalisierun
 Bund und Länder streben die kooperative, einheitliche, zukunftsweisende und effiziente Umsetzung des OZGs an und haben sich aus diesem Grund zu diesem Verwalungsabkommen geeinigt. Es wird ein interdisziplinäres Arbeiten, eine agile Arbeitsweise, arbeitsteiliges Vorgehen und die konsequente Nutzerzentrierung zugrunde gelegt. Die Digitalisierung erfolgt nach dem Modell „Einer für Alle/Einer für Viele“. 
 
 - [Verwaltungsabkommen zur Umsetzung des Onlinezugangsgesetzes](./verwaltungsabkommen-ozg.md)
+
+### Leitlinie für die Informationssicherheit in der öffentlichen Verwaltung
+Um die Chancen zu nutzen, die sich aus einer stärkeren Vernetzung der IT-Systeme von Bund und Ländern ergeben können, ist es notwendig alle beteiligten Partner auf ein angemessenes Sicherheitsniveau zu bringen. In dieser Fortschreibung der Leitlinie aus dem Jahr 2013 soll sich nun verstärkt auf die Wirkung von Sicherheitsmaßnahmen, insbesondere auf die Frage einer lückenlosen Umsetzung von Sicherheitskonzepten, und deren Messbarkeit fokussiert werden.
+
+- [Leitlinie für die Informationssicherheit in der öffentlichen Verwaltung](./informationssicherheitsleitlinie.md)
