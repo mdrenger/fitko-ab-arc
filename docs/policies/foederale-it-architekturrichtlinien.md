@@ -5,7 +5,7 @@ title: Föderale IT-Architekturrichtlinien
 :::info Zusammenfassung
 Architekturrichtlinien helfen Architekturentscheidungen bei der Entwicklung von Softwarelösungen effizient zu treffen und wiederkehrende Grundsatzdiskussionen zu vermeiden.
 Somit werden Auswahlprozesse beschleunigt, Fehlentscheidungen reduziert und Beschlussergebnisse vereinheitlicht.
-Das Architekturboard definiert die föderalen IT-Architekturrichtlinien und entwickelt diese weiter.
+Das [Architekturboard](https://www.fitko.de/foederale-koordination/gremienarbeit/foederales-it-architekturboard) definiert die föderalen IT-Architekturrichtlinien und entwickelt diese weiter.
 Die Richtlinien gelten für alle laufenden und neuen Projekte und Vorhaben, die Einfluss auf die föderale IT-Landschaft haben.
 
 In der aktuellen Fassung werden die strategischen Architekturrichtlinien definiert (siehe [Kapitel 5](#5-strategische-architekturrichtlinien)).
