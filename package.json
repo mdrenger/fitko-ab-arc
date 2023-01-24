@@ -37,7 +37,7 @@
   },
   "resolutions": {
     "loader-utils": "^2.0.4",
-    "minimatch": "^5.0.0",
+    "minimatch": "^6.0.0",
     "trim": "^1.0.0",
     "got": "^12.0.0"
   },
