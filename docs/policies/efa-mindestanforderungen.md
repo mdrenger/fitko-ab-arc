@@ -6,6 +6,10 @@ title: EfA-Mindestanforderungen
 Das Digitalisierungsvorhaben der deutschen Verwaltung, welches durch das Onlinezugangsgesetz deutlich an Fahrt gewonnen hat, baut auf mehreren Säulen auf.#
 Ein zentrale Säule bilden die "Einer für Alle"-Services (EfA-Service) als zentrale Einstiegsstelle. 
 Die folgenden Anforderungen definieren, was einen EfA-Service ausmachen und was dieser leisten muss.
+
+Gemäß Beschluss der [Abteilungsleiterrunde](https://www.it-planungsrat.de/foederale-zusammenarbeit/gremien) vom 8.12.2020 werden die EfA-Mindestanforderungen durch das [Architekturboard des IT-Planungsrates](https://www.fitko.de/foederale-koordination/gremienarbeit/foederales-it-architekturboard) fortgeschrieben. Die Beschlussfassung über Fortschreibungen erfolgt durch die Abteilungsleiterrunde.
+
+Feedback und Anregungen nehmen wir gerne auch über den [Issue-Tracker zur Föderalen IT-Infrastruktur](https://docs.fitko.de/feedback) entegegen.
 :::
 
 -----
