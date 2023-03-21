@@ -3,9 +3,12 @@ title: Servicestandard für die OZG-Umsetzung
 ---
 
 :::info Zusammenfassung
-Die Nutzerorientierung das oberste Prinzip bei der Verwaltungsdigitalisierung. Eine OZG-Umsetzung ist nur dann erfolgreich, wenn sowohl Bürgerinnen und Bürger als auch Unternehmen die Online-Services von Bund, Ländern und Kommunen tatsächlich nutzen.
+Der Servicestandard definiert 19 Qualitätsprinzipien und ist die offizielle Empfehlung von Bund und Ländern zur Digitalisierung von Verwaltungsleistungen für Bürger:innen und Unternehmen.
+
 Als Empfehlung für die Digitalisierung von Verwaltungsleistungen ist der Servicestandard eine Hilfestellung für alle Beteiligten bei der Entwicklung und Optimierung digitaler Verwaltungsangebote im Rahmen der OZG-Umsetzung und darüber hinaus.
-Die Anwendung des programmübergreifenden Servicestandards soll dabei sicherstellen, dass die Digitalisierung von Verwaltungsleistungen nutzerfreundlich vonstattengeht.
+Die Anwendung des programmübergreifenden Servicestandards soll dabei sicherstellen, dass die Digitalisierung von Verwaltungsleistungen nutzer:innenfreundlich vonstattengeht.
+
+Der Servicestandard wird ergänzt durch das zugehörige [Servicehandbuch des Nationalen Normenkontrollrats](https://servicehandbuch.de/), das weitere Unterstützung zur Umsetzung der Prinzipien des Servicestandards bietet.
 :::
 
 ## Primärquellen
