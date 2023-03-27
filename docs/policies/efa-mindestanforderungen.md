@@ -9,7 +9,7 @@ Die folgenden Anforderungen definieren, was einen EfA-Service ausmachen und was 
 
 Gemäß Beschluss der [Abteilungsleiterrunde](https://www.it-planungsrat.de/foederale-zusammenarbeit/gremien) vom 8.12.2020 werden die EfA-Mindestanforderungen durch das [Architekturboard des IT-Planungsrates](https://www.fitko.de/foederale-koordination/gremienarbeit/foederales-it-architekturboard) fortgeschrieben. Die Beschlussfassung über Fortschreibungen erfolgt durch die Abteilungsleiterrunde.
 
-Feedback und Anregungen nehmen wir gerne auch über den [Issue-Tracker zur Föderalen IT-Infrastruktur](https://docs.fitko.de/feedback) entgegen.
+Feedback und Anregungen nehmen wir gerne auch über den [Issue-Tracker zur Föderalen IT-Infrastruktur](https://gitlab.opencode.de/fitko/feedback/-/issues/?label_name%5B%5D=EfA-Mindestanforderungen) entgegen.
 :::
 
 -----
