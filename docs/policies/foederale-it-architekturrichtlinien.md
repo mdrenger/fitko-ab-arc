@@ -12,6 +12,8 @@ In der aktuellen Fassung werden die strategischen Architekturrichtlinien definie
 Die Einhaltung dieser Vorgaben dient unmittelbar der Erreichung der vereinbarten Ziele zur Digitalisierung der Verwaltung.
 
 Die verpflichtende Anwendung der Architekturrichtlinien wurde vom IT-Planungsrat mit [Beschluss 2021/37](https://www.it-planungsrat.de/beschluss/beschluss-2021-37) verbindlich festgelegt.
+
+Feedback und Anregungen nehmen wir gerne auch über den [Issue-Tracker zur Föderalen IT-Infrastruktur](https://docs.fitko.de/feedback) entgegen.
 :::
 
 -----
