@@ -6,10 +6,10 @@ window.addEventListener("load", function() {
     const checkBackBtnVisibility = () => {
         if (window.location.pathname === '/' && !btn.classList.contains('hidden')) {
             btn.classList.add('hidden');
-            nav.classList.remove('has-back-btn');
+            nav.classList.add('hidden-back-btn');
         } else if (window.location.pathname !== '/' && btn.classList.contains('hidden')) {
             btn.classList.remove('hidden');
-            nav.classList.add('has-back-btn');
+            nav.classList.remove('hidden-back-btn');
         }
     };
 
