@@ -25,12 +25,16 @@ img {
 }
 
 @media screen and (min-width: 1000px) {
-  .has-back-btn .navbar__brand {
+  .navbar__brand {
     margin-left: 32px;
+  }
+
+  .hidden-back-btn .navbar__brand {
+    margin-left: 0;
   }
 }
 
-.has-back-btn .navbar__toggle.clean-btn {
+.navbar__toggle.clean-btn {
   margin-left: 32px;
 }
 

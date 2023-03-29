@@ -60,7 +60,7 @@ module.exports = {
     ],
   ],
   scripts: [ {
-      src: '/js/custom.js',
+      src: `${baseUrl}js/custom.js`,
       async: false,
     },
   ],
