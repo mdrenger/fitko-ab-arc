@@ -3,7 +3,6 @@ module.exports = {
     'intro',
     {
       type: 'category',
-      collapsed: false,
       label: 'Vorgaben / Richtlinien',
       link: {
         type: 'doc',
