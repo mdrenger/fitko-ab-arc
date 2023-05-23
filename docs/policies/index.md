@@ -1,9 +1,4 @@
----
-sidebar_position: 1
----
-
 # Überblick
-
 
 ### Gesetz zur Verbesserung des Onlinezugangs zu Verwaltungsleistungen
 Das Onlinezugangsgesetz (OZG) verpflichtet Bund, Länder und Gemeinden, bis spätestens Ende 2022 ihre Verwaltungsleistungen auch elektronisch online über Verwaltungsportale anzubieten. Diese Portale sollen dann miteinander zu einem Portalverbund verknüpft (§ 1 OZG) werden, um so den Zugang zu Verwaltungsleistungen zu beschleunigen und deren Nutzung zu vereinfachen.
