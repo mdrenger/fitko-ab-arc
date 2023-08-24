@@ -1,5 +1,4 @@
 /** @type {import('@docusaurus/types').DocusaurusConfig} */
-const gitBranch = process.env.GIT_BRANCH || 'main'
 
 const baseUrl = process.env.DOCUSAURUS_BASE_URL || '/'
 const gitBranch = process.env.GIT_BRANCH || 'main'
