@@ -1,7 +1,10 @@
 /** @type {import('@docusaurus/types').DocusaurusConfig} */
-const gitBranch = process.env.GIT_BRANCH || 'main'
 
-const baseUrl = process.env.DOCUSAURUS_BASE_URL || '/arc/'
+const baseUrl = process.env.DOCUSAURUS_BASE_URL || '/'
+const gitBranch = process.env.GIT_BRANCH || 'main'
+const gitlabUrl = process.env.GITLAB_SERVER_URL || 'https://gitlab.opencode.de'
+const gitlabProjectPath = process.env.GITLAB_PROJECT_PATH
+
 
 module.exports = {
   title: 'Dokumentation zur Föderalen IT-Architektur',
@@ -49,7 +52,7 @@ module.exports = {
         docs: {
           sidebarPath: require.resolve('./sidebar.js'),
           editUrl: ({ version, versionDocsDirPath, docPath }) =>
-            `https://git.fitko.de/-/ide/project/foederale-it/docs-arc/edit/${gitBranch}/-/${versionDocsDirPath}/${docPath}`,
+            `${gitlabUrl}/-/ide/project/${gitlabProjectPath}/edit/${gitBranch}/-/${versionDocsDirPath}/${docPath}`,
           routeBasePath: '/',
           breadcrumbs: false,
         },
