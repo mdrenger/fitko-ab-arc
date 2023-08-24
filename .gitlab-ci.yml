@@ -1,18 +1,13 @@
-.ssh-setup: &ssh-setup
-  - apk add rsync openssh-client
-  - eval $(ssh-agent -s)
-  - echo "$CI_DEPLOYMENT_PRIVATE_KEY" | tr -d '\r' | ssh-add -
-  - mkdir --mode 700 -p ~/.ssh
-  - echo "$UBERSPACE_KNOWN_HOST" >> ~/.ssh/known_hosts
-
-include:
-  - project: 'fit-connect/pipeline'
-    ref: main
-    file: 'workflows/no-duplicate-pipelines.gitlab-ci.yml'
+include: .gitlab-ci-variables.yml
 
 stages:
   - build
   - upload
+
+workflow: # don't run branch pipelines except for main branch
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event" # merge request pipeline
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH # branch pipeline only for main
 
 build:
   stage: build
@@ -20,10 +15,13 @@ build:
   variables:
     GIT_BRANCH: $CI_COMMIT_REF_NAME
   before_script:
-    - apk add git
     - yarn
   script:
-    - export DOCUSAURUS_BASE_URL="/arc/" && [[ "$CI_COMMIT_REF_NAME" != "main" ]] && export DOCUSAURUS_BASE_URL="/arc/$CI_COMMIT_REF_SLUG/"
+    - export DOCUSAURUS_BASE_URL="/$PROJECT_SLUG/" && [[ "$CI_COMMIT_REF_NAME" != "main" ]] && export DOCUSAURUS_BASE_URL="/$PROJECT_SLUG/!$CI_MERGE_REQUEST_IID/"
+    - export GITLAB_SERVER_URL=$CI_SERVER_URL # used by docusaurus (see docusaurus.config.js)
+    - export GITLAB_PROJECT_PATH=$CI_PROJECT_PATH # used by docusaurus (see docusaurus.config.js)
+    - yarn docusaurus parse
+    - yarn docusaurus glossary
     - yarn build
   artifacts:
     expose_as: 'Built Documentation'
@@ -35,50 +33,57 @@ build:
 
 upload:preview:
   stage: upload
-  image: alpine:latest
+  variables:
+    GIT_STRATEGY: none # don't clone git repo
   environment:
-    name: preview/$CI_COMMIT_REF_NAME
+    name: preview/$CI_MERGE_REQUEST_IID
     on_stop: stop:preview
     auto_stop_in: 2 week
-    url: https://preview.docs.fitko.dev/arc/$CI_COMMIT_REF_SLUG/
+    url: https://preview.docs.fitko.dev/$PROJECT_SLUG/!$CI_MERGE_REQUEST_IID
+  script:
+    - echo "Hey, my name is $CI_JOB_ID! I'm just here so that the upload to the preview environment is triggered."
+    - echo "That's a very important task and I'm very proud to help you finish that great feature you're building! :D"
+    - echo "There is nothing left to do here for me. Deployment will be triggered via a GitLab webhook."
+    - echo "Bye, bye! 👋"
   needs:
-    - build
+    - job: build
+      artifacts: false # don't fetch artifacts from build job
   rules:
     - if: $CI_COMMIT_BRANCH != $CI_DEFAULT_BRANCH
-  before_script:
-    - *ssh-setup
-  script:
-    - ssh -o CheckHostIP=no fitko@dorado.uberspace.de mkdir -p preview.docs.fitko.dev/arc
-    - rsync -rLvz --delete --checksum -e "ssh -o CheckHostIP=no" --ipv4 --progress ./build/. fitko@dorado.uberspace.de:preview.docs.fitko.dev/arc/$CI_COMMIT_REF_SLUG
 
 upload:production:
   stage: upload
-  image: alpine:latest
+  variables:
+    GIT_STRATEGY: none # don't clone git repo
   environment:
     name: production
-    url: https://docs.fitko.de/arc/
+    url: https://docs.fitko.de/$PROJECT_SLUG/
+  script:
+    - echo "Hey, my name is $CI_JOB_ID! I'm just here so that the upload to the preview environment is triggered."
+    - echo "That's a very important task and I'm very proud to help you finish that great feature you're building! :D"
+    - echo "There is nothing left to do here for me. Deployment will be triggered via a GitLab webhook."
+    - echo "Bye, bye! 👋"
   needs:
-    - build
+    - job: build
+      artifacts: false # don't fetch artifacts from build job
   rules:
     - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
-  before_script:
-    - *ssh-setup
-  script:
-    - ssh -o CheckHostIP=no fitko@dorado.uberspace.de mkdir -p docs.fitko.de/arc
-    - rsync -rLvz --delete --checksum -e "ssh -o CheckHostIP=no" --ipv4 --progress ./build/. fitko@dorado.uberspace.de:docs.fitko.de/arc
 
 stop:preview:
   stage: .post
-  image: ${CI_REGISTRY}/fit-connect/baseimage:latest
+  variables:
+    GIT_STRATEGY: none # don't clone git repo
   environment:
-    name: preview/$CI_COMMIT_REF_NAME
+    name: preview/$CI_MERGE_REQUEST_IID
     action: stop
+  script:
+    - echo "Hey, my name is $CI_JOB_ID! I'm just here so that the preview environment gets stopped."
+    - echo "That's a very important task and I'm very proud to help you finish that great feature you're building! :D"
+    - echo "There is nothing left to do here for me. Deployment will be triggered via a GitLab webhook."
+    - echo "Bye, bye! 👋"
   needs:
-    - upload:preview
+    - job: upload:preview
+      artifacts: false # don't fetch artifacts from upload:preview job
   rules:
     - if: $CI_MERGE_REQUEST_ID
       when: manual
-  before_script:
-    - *ssh-setup
-  script:
-    - ssh fitko@dorado.uberspace.de "rm -rf preview.docs.fitko.dev/arc/$CI_COMMIT_REF_SLUG"
