@@ -16,6 +16,8 @@ Feedback und Anregungen nehmen wir gerne auch über den [Issue-Tracker zur Föde
 
 # Mindestanforderungen an den Betrieb von „Einer für Alle“-Services
 
+Verpflichtungserklärung der Länder bezüglich des Betriebs von EfA-Services
+
 **Hintergrund**
 
 Das Konjunkturpaket des Bundes bot eine einmalige Chance, die Digitalisierung von Verwaltungsleistungen entscheidend voran zu bringen.
