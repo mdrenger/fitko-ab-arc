@@ -10,6 +10,10 @@ Die Digitalisierung der deutschen Verwaltungsleistungen kann nur arbeitsteilig g
 
 - [EfA-Mindestanforderungen](./efa-mindestanforderungen.md)
 
+### EfA-Mindestanforderungen Betrieb
+Die EfA-Mindestanforderungen Betrieb definieren Vorgaben zu Rollen und Verantwortlichkeiten für Betrieb und Support von EfA-Online-Services nach dem „Einer für Alle“-Prinzip.
+
+- [EfA-Mindestanforderungen Betrieb](./efa-mindestanforderungen-betrieb.md)
 
 ### Föderale IT-Architekturrichtlinien
 Die vom Architekturboard des IT-Planungsrat definierten Architekturrichtlinien helfen Architekturentscheidungen bei der Entwicklung von Softwarelösungen effizient zu treffen und wiederkehrende Grundsatzdiskussionen zu vermeiden. Die verpflichtende Anwendung wurde vom IT-Planungsrat mit [Beschluss 2021/37](https://www.it-planungsrat.de/beschluss/beschluss-2021-37) verbindlich festgelegt.
