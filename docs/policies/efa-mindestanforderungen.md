@@ -4,6 +4,7 @@ title: EfA-Mindestanforderungen
 
 :::info Zusammenfassung
 Die EfA-Mindestanforderungen definieren Vorgaben zur Umsetzung von Online-Services nach dem sog. „Einer für Alle“-Prinzip.
+Die EfA-Mindestanforderungen sind ein Nachnutzungsstandard im Sinne des [§ 6 Nr. 3d des Verwaltungsabkommen zur Umsetzung des Onlinezugangsgesetzes](./verwaltungsabkommen-ozg.md#p6).
 
 Gemäß Beschluss der [Abteilungsleiterrunde](https://www.it-planungsrat.de/foederale-zusammenarbeit/gremien) vom 8.12.2020 werden die EfA-Mindestanforderungen durch das [Architekturboard des IT-Planungsrates](https://www.fitko.de/foederale-koordination/gremienarbeit/foederales-it-architekturboard) fortgeschrieben. Die Beschlussfassung über Fortschreibungen erfolgt durch die Abteilungsleiterrunde.
 

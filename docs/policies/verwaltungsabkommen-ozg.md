@@ -39,7 +39,7 @@ Die teilweise noch fragmentierte IT-Landschaft soll zu einem leistungsfähigen, 
 Der aus dem Kooperationsvertrag entstehende Sach- und Personalaufwand in den Kommunen ist beachtlich. 
 Die durch diesen Vertrag bei ihnen veranlassten Mehrausgaben werden von den Ländern ausgeglichen.
 
-## § 1 Gegenstand und Ziel der Kooperation
+## § 1 Gegenstand und Ziel der Kooperation {#p1}
 1. Bund und Länder schließen diese Kooperationsvereinbarung, um für die Umsetzung des OZG informationstechnische Lösungen gemeinsam zu entwickeln und dauerhaft zu betreiben. 
 Das OZG verpflichtet Bund und Länder, bis spätestens Ende des Jahres 2022 ihre Verwaltungsleistungen auch elektronisch über Verwaltungsportale anzubieten und ihre Verwaltungsportale miteinander zu einem Portalverbund zu verknüpfen. 
 Bund und Länder verfolgen insofern gemeinsame Ziele.
@@ -47,7 +47,7 @@ Bund und Länder verfolgen insofern gemeinsame Ziele.
 2. Ziel der Kooperation ist es, im Zusammenwirken die im öffentlichen Interesse liegenden Aufgaben zur Digitalisierung von Verwaltungsverfahren umzusetzen, die Ebenen übergreifend im Bund sowie in den Ländern relevant sind. 
 Dabei streben die Kooperationspartner insbesondere die zügige Umsetzung des OZGs sowie die Weiterentwicklung der teilweise noch heterogenen föderalen IT-Landschaft zu einem leistungsstarken, interoperablen Plattformsystem der digitalen Verwaltung an.
 
-## § 2 Grundsätze und Prinzipien der Kooperation
+## § 2 Grundsätze und Prinzipien der Kooperation {#p2}
 1. Die Kooperation ist von folgenden Grundsätzen und Prinzipien geleitet:
 
     a) dem übereinstimmenden Willen zur vertrauensvollen Zusammenarbeit bei der Umsetzung des OZG
@@ -65,17 +65,17 @@ Dabei streben die Kooperationspartner insbesondere die zügige Umsetzung des OZG
 2. Die originären Zuständigkeiten, Aufgaben und Verantwortungsbereiche der 
 Kooperationspartner werden durch diesen Kooperationsvertrag nicht berührt.
 
-## § 3 Konkrete Handlungsfelder der Kooperation
+## § 3 Konkrete Handlungsfelder der Kooperation {#p3}
 Die jeweils zuständigen Kooperationspartner legen die konkreten Handlungsfelder für ihre Zusammenarbeit zur Umsetzung des OZG jeweils in Einzelvereinbarungen fest. 
 Hierbei werden Art und Umfang sowie weitere Details zur vereinbarten Zusammenarbeit für die einzelnen Maßnahmen verbindlich festgeschrieben. 
 Die jeweilige Einzelvereinbarung soll insbesondere Regelungen zu Leistungen und zu den jeweiligen Beiträgen der Kooperationspartner, der Finanzierung, des Controlling/Programmstruktur und Laufzeit enthalten.
 
-## § 4 Organisation der Kooperation
+## § 4 Organisation der Kooperation {#p4}
 1. Die Gesamtkoordinierung und strategische Steuerung erfolgt über den Bund in Abstimmung mit den für die OZG-Umsetzung relevanten Gremien.
 
 2. Im Rahmen der Kooperation werden die Gremienstrukturen der Bundesverwaltung sowie die föderalen Gremienstrukturen des IT-Planungsrats und der Fachministerkonferenzen beteiligt.
 
-## § 5 Leistungen und Beiträge der Kooperationspartner
+## § 5 Leistungen und Beiträge der Kooperationspartner {#p5}
 1. Die Partner verpflichten sich, jeweils Kooperationsbeiträge für einzelne Arbeitspakete zu leisten. 
 Die Beiträge werden in Einzelvereinbarungen präzisiert. 
 Die Beiträge können insbesondere darstellen:
@@ -97,7 +97,7 @@ Die Beiträge können insbesondere darstellen:
 2. Den Kooperationspartnern ist es unter Beachtung der einschlägigen rechtlichen Voraussetzungen möglich, für die ihnen obliegenden Leistungsanteile Aufträge an Dritte zu erteilen. 
 Die Einhaltung der gesetzlichen Regelungen (insb. des Vergabe- und Beihilferechts) liegt in der Verantwortung des jeweils beauftragenden Kooperationspartners.
 
-## § 6 Ergänzende Finanzierung aus Mitteln des Konjunkturpakets
+## § 6 Ergänzende Finanzierung aus Mitteln des Konjunkturpakets {#p6}
 Im Rahmen dieser Vereinbarung können Maßnahmen im Sinne des § 4 OZG aus Mitteln des Konjunkturpakets des Bundes finanziert werden.
 
 1. Diese Maßnahmen müssen zu einer flächendeckenden Verfügbarkeit von Online-Diensten für Nutzerinnen und Nutzer führen.
@@ -122,13 +122,13 @@ Es werden keine Mittel pauschal zugewiesen.
 
 4. Weitere Einzelheiten zur Finanzierung werden jeweils in den Einzelvereinbarungen geregelt.
 
-## § 7 Laufzeit und Kündigung
+## § 7 Laufzeit und Kündigung {#p7}
 Die Kooperationsvereinbarung tritt einen Tag nach Zeichnung aller Kooperationspartner in Kraft und wird auf unbestimmte Zeit geschlossen. 
 Die Kooperationspartner können die Kooperationsvereinbarung nicht mit Wirkung zu einem früheren Zeitpunkt als dem 31.12.2022 kündigen. 
 Die Kündigungsfrist beträgt sechs Monate zum Ende eines Kalenderjahres. 
 Die Kündigung muss schriftlich erfolgen.
 
-## § 8 Allgemeine Bestimmungen
+## § 8 Allgemeine Bestimmungen {#p8}
 1. Sofern die Länder in Bezug auf die Regelungen in § 6 dieses Abkommens bzw. die Einzelvereinbarungen die zeitlichen und inhaltlichen Vorgaben nur anteilig erfüllen, können eventuell überzahlte Mittel des Bundes zurückgefordert oder verrechnet werden. 
 Zurückerstattete Mittel sollen für andere OZG-Leistungen verwendet werden.
 
