@@ -11,6 +11,7 @@ module.exports = {
       items: [
         'policies/eckpunkte-umsetzung-ozg',
         'policies/efa-mindestanforderungen',
+        'policies/efa-mindestanforderungen-betrieb',
         'policies/foederale-it-architekturrichtlinien',
         'policies/informationssicherheitsleitlinie',
         'policies/ozg',
