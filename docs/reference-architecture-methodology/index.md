@@ -1,3 +1,7 @@
+---
+sidebar_class_name: hidden
+---
+
 # Vorgehensmethode Föderale Referenzarchitekturen
 
 Auf den folgenden Seiten beschreiben wir eine Vorgehensmethode zur Erstellung von Föderalen Referenzarchitekturen.
