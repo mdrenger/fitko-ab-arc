@@ -5,7 +5,7 @@ Neben übergreifenden rechtlichen Vorgaben aus Onlinezugangsgesetz (OZG), Regist
 
 Der [Überblick über bestehende Vorgaben & Richtlinien](../../policies/index.md) gibt eine Übersicht über die geltenden Regelungen.
 
-::: warn Hinweis
+:::info Hinweis
 An geeigneter Stelle wird in dieser Referenzarchitektur auf die jeweiligen Kontext relevanten Vorgaben verwiesen.
 :::
 
