@@ -1,3 +1,7 @@
+---
+sidebar_class_name: hidden
+---
+
 # Referenzarchitektur für E-Partizipationssoftware
 
 Referenzarchitektur für E-Partizipationssoftware setzt Standards für erfolgversprechende Online-Angebote, die die Bedürfnisse aller an einem Beteiligungsverfahren beteiligten Akteure berücksichtigt.

@@ -19,6 +19,10 @@ img {
   color: red; /* color of alt text for images with invalid src url */
 }
 
+.hidden {
+  display: none !important;
+}
+
 /* custom navbar back-to-root link */
 .navbar__items {
   position: relative;
