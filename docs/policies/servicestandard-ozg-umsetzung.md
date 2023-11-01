@@ -12,7 +12,7 @@ Der Servicestandard wird ergänzt durch das zugehörige [Servicehandbuch des Nat
 :::
 
 ## Primärquellen
-- [Der Servicestandard für die OZG-Umsetzung auf der Webseite des BMI](https://www.onlinezugangsgesetz.de/Webs/OZG/DE/grundlagen/servicestandard/servicestandard-node.html)
+- [Der Servicestandard für die OZG-Umsetzung auf der Webseite des BMI](https://www.digitale-verwaltung.de/Webs/DV/DE/onlinezugangsgesetz/servicestandard/servicestandard-node.html)
 
 ## Weitere ergänzende Materialien
 - Ergänzendes [Servicehandbuch des Nationalen Normenkontrollrats](https://servicehandbuch.de/) mit konkreten Hinweisen für die Umsetzung des Servicestandards
