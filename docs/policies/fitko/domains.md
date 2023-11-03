@@ -6,7 +6,7 @@ Neben der Domain `fitko.de` für öffentliche Webauftritte nutzen wir die Domain
 
 Um Abstimmungen zw. den Teams verschiedener Infrastruktur-Komponenten zu erleichtern und ein einheitliches Bild nach außen abzugeben, wollen wir uns auf eine einheitliche Terminologie für die Bezeichnung von Betriebsumgebungen einigen.
 
-Typische Umgebungen sind „Produktionsumgebung“, „Stage-Umgebung“ für Integrationstests, „Testumgebung“ und „Entwicklungsumgebung“.
+Typische Umgebungen sind Produktionsumgebungen, Stage-Umgebungen für Integrationstests, Testumgebungen und Entwicklungsumgebungen.
 
 Im Folgenden sollen die Umgebungen gegenübergestellt werden.
 
