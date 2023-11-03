@@ -16,7 +16,18 @@ module.exports = {
         'policies/informationssicherheitsleitlinie',
         'policies/ozg',
         'policies/servicestandard-ozg-umsetzung',
-        'policies/verwaltungsabkommen-ozg'
+        'policies/verwaltungsabkommen-ozg',
+        {
+          type: 'category',
+          label: 'FITKO-intern',
+          link: {
+            type: 'doc',
+            id: 'policies/fitko/index',
+          },
+          items: [
+            'policies/fitko/domains'
+          ],
+        },
       ]
     },
   ]
