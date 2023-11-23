@@ -6,6 +6,52 @@ Ziel des nachfolgenden Glossar ist es, alle wichtigen Abkürzungen und Begriffli
 :::
 
 ## A
+### Architekturbaustein
+Als Architekturbausteinene (_Architecture Building Block_, _ABB_) bezeichnen wir die Elemente einer Architekur.
+Beispiele für Architekturbausteinene sind: Geschäftsprozesse, Geschäftsobjekte, Datenobjekte, IT-Komponenten.
 
-### Abwärtskompatibilität
-Abwärtskompatibilität bezieht sich auf die Fähigkeit einer Software, einer Hardware oder eines Systems, ältere Versionen von Dateien, Anwendungen oder Geräten zu unterstützen und mit ihnen zu arbeiten, ohne dass es zu Inkompatibilitätsproblemen kommt.
+## B
+### Basiskomponente
+Eine Basiskomponente ist eine fachunabhängig nutzbare IT-Komponente, die zur vereinfachten Realisierung von Fachvorhaben (z.B. digital Verwaltungsleistungen nach dem Onlinezugangsgesetz) genutzt werden kann.
+
+Beispiele für Basiskomponenten sind Basisdienste wie Authentifizierungskomponenten (Nutzer:innenkonten), die Komponenten einer PKI-Infrastruktur, Software Development Kits (SDKs), Design-Systeme oder Code-Repositories.
+
+Standards sind keine Basiskomponenten im Sinne dieser Definition.
+
+Siehe auch: [„E-Government-Basiskomponenten“ auf egovernment.sachsen.de](https://www.egovernment.sachsen.de/basiskomponenten.html)
+
+## F
+### Föderale Basiskomponente
+Föderale Basiskomponenten sind Basiskomponenten, die von Bund- und Ländern bereitgestellt werden, i.d.R. über Produkte und Standards des IT-Planungsrates.
+
+siehe [Basiskomponente](#Basiskomponente)
+
+### Föderaler IT-Standard
+siehe [IT-Standard](#IT-Standard)
+
+## I
+### IT-Standard
+...
+
+### IT-Komponente
+tbd
+
+IT-Komponenten können widerum aus mehreren IT-Komponenten bestehen (z.B. aus einzelnen Microservices).
+
+## L
+### Lösungsarchitektur
+tbd
+
+## R
+### Referenzarchitektur
+Eine Referenzarchitektur ist eine idealtypische Musterlösung für einen definierten Anwendungsbereich, die implementierungsunabhängig das Zusammenspiel von Architekturbausteinen beschreibt.
+
+Referenzarchitekturen können als prozessorientierte Referenzarchitekturen oder technologieorientierte Referenzarchitekturen ausgeprägt sein.
+Prozessorientierte Referenzarchitekturen adressieren für konkrete Wertströme schwerpunktmäßig das Zusammenspiel der Geschäfts-, Daten- und Applikationsebene.
+Technologieorientierte Referenzarchitekturen adressieren für technische Anwendungsbereiche schwerpunktmäßig das Zusammenspiel der Applikations- und Technologieebene.
+
+Eine Refernzarchitektur im föderalen Kontext regelt unter anderem die Rolle zentraler föderaler Basiskomponenten und Standards in der Realisierung konkreter Lösungen.
+
+## W
+### Wertstrom
+tbd (siehe Konzept)
