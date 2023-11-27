@@ -44,13 +44,13 @@ tbd
 
 ## R
 ### Referenzarchitektur
-Eine Referenzarchitektur ist eine idealtypische Musterlösung für einen definierten Anwendungsbereich, die implementierungsunabhängig das Zusammenspiel von Architekturbausteinen beschreibt.
+Eine Referenzarchitektur ist eine idealtypische Musterlösung für einen definierten Anwendungsbereich, die implementierungsunabhängig das Verhalten und Zusammenspiel von Architekturbausteinen beschreibt.
 
 Referenzarchitekturen können als prozessorientierte Referenzarchitekturen oder technologieorientierte Referenzarchitekturen ausgeprägt sein.
 Prozessorientierte Referenzarchitekturen adressieren für konkrete Wertströme schwerpunktmäßig das Zusammenspiel der Geschäfts-, Daten- und Applikationsebene.
 Technologieorientierte Referenzarchitekturen adressieren für technische Anwendungsbereiche schwerpunktmäßig das Zusammenspiel der Applikations- und Technologieebene.
 
-Eine Refernzarchitektur im föderalen Kontext regelt unter anderem die Rolle zentraler föderaler Basiskomponenten und Standards in der Realisierung konkreter Lösungen.
+Eine Referenzarchitektur im föderalen Kontext regelt unter anderem die Rolle zentraler föderaler Basiskomponenten und Standards in der Realisierung konkreter Lösungen.
 
 ## W
 ### Wertstrom
