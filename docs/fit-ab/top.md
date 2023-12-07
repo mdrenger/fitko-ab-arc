@@ -1,3 +1,7 @@
+---
+title: Anmeldung von Tagesordnungspunkten
+---
+
 # Anmeldung von Tagesordnungspunkten für Sitzungen des Architekturboards
 
 :::info 🏗️
