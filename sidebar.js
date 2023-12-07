@@ -19,5 +19,16 @@ module.exports = {
         'policies/verwaltungsabkommen-ozg'
       ]
     },
+    {
+      type: 'category',
+      label: 'Föderales IT-Architekturboard',
+      link: {
+        type: 'doc',
+        id: 'fit-ab/index',
+      },
+      items: [
+        'fit-ab/top',
+      ]
+    },
   ]
 }
