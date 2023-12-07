@@ -2,10 +2,13 @@
 
 :::info 🏗️
 Die folgenden Regelungen stellen einen Vorgehensvorschlag dar und sind noch nicht gültig.
-::: 
+:::
 
 ## Verfahren zur Anmeldung von TOPs
 Neue Tagesordnungspunkte können im [öffentlichen Issue-Tracker des Föderalen Architekturboards](https://gitlab.opencode.de/it-planungsrat/fit-ab/-/boards/1181) auf der OpenCoDE-Plattform angemeldet werden.
+
+| [Neuen Tagesordnungspunkt anmelden](https://gitlab.opencode.de/it-planungsrat/fit-ab/-/issues/new?issue[title]=TOP:%20%3CName%20des%20TOPs%3E&issuable_template=TOP-Anmeldung) |
+| ----- |
 
 ## Timeline
 **3 Wochen vor Sitzung:** Frist zur Einreichung von TOP
