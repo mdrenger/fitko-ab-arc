@@ -28,3 +28,5 @@ Das methodische Vorgehen zur Erarbeitung dieser Referenzarchitektur ist in der [
 
 TODO: Add link to Vorgehensmethode
 :::
+
+<iframe width="800" height="600" allow="fullscreen *" scrolling="no" src="https://fitko.horizzon.cloud/viewer/object/d_J_ruj6JPi_i9_daou-6HPEdLoloo1QlBn9DS3CAb4oFJHflGGdkw" frameborder="0" style="box-shadow: 0 0 5px; color: #cccccc;"></iframe>
