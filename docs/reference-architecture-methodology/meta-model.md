@@ -7,4 +7,4 @@ Das Metamodell definiert die in den Referenzarchitekturen verwendeten ArchiMate-
 Hierbei erfolgt zur Komplexitätsreduktion eine Einschränkung auf ein Subset der Elemente und Realtionen aus dem ArchiMate-Standard.
 Bei Bedarf werden wir das hier dargestellte Metamodell nachträglich erweitern oder anpassen.
 
-![Metamodell der Föderalen Referenzarchitekturen](/static/images/reference-architecture-methodology/meta-model.svg)
+![Metamodell der Föderalen Referenzarchitekturen](/images/reference-architecture-methodology/meta-model.svg)
