@@ -1,3 +1,0 @@
-# Capability Map
-Eine Capability Map stellt eine mögliche Sicht innerhalb einer Referenzarchitektur dar.
-Sie ermöglicht ...
