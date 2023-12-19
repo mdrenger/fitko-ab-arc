@@ -1,3 +1,7 @@
+---
+sidebar_position: 1
+---
+
 # Einleitung
 
 ## Was verstehen wir unter einer Föderale Referenzarchitektur?

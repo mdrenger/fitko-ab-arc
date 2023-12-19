@@ -1,3 +1,7 @@
+---
+sidebar_position: 3
+---
+
 # Metamodell
 
 Als Grundlage für die Modellierung von Architekturen verwenden wir die [Modellierungssprache ArchiMate](https://www.opengroup.org/archimate-forum/archimate-overview).
