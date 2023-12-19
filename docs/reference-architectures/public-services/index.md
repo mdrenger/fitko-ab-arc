@@ -2,7 +2,7 @@
 sidebar_class_name: hidden
 ---
 
-# Referenzarchitktur „Digitale Verwaltungsleistungen“
+# Referenzarchitektur „Digitale Verwaltungsleistungen“
 
 Die Referenzarchitektur für die Umsetzung digitaler Verwaltungsleistungen beschreibt eine idealtypische Architektur für die digitale Gestaltung von Verwaltungsleistungen.
 
