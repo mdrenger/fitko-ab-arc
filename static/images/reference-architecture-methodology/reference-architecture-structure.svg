@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" bizzid="54442" width="20.04cm" height="9.04cm" viewBox="-82.00 -62.00 2004.00 904.00" preserveAspectRatio="none">
+<g>
+<use xlink:href="#background"></use>
+<g bizzid="54442" bizzconcept="Canvas" bizztype="">
+<g bizzid="56316" bizzsemantic="56316" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="roundrectangle">
+<g style="fill:#ffffff;stroke:#d9d9d9;stroke-width:3.00;stroke-dasharray:16.00,4.00">
+<path d="M 45.00,40.00 h 1750.00 a 25.00,25.00 0 0 1 25.00,25.00 v 650.00 a 25.00,25.00 0 0 1 -25.00,25.00 h -1750.00 a 25.00,25.00 0 0 1 -25.00,-25.00 v -650.00 a 25.00,25.00 0 0 1 25.00,-25.00 z"/>
+</g>
+<g bizzid="label56316" bizzconcept="label" bizztype="text" bizzsymbol="text">
+</g>
+<g bizzid="55611" bizzsemantic="54607" bizzconcept="StrategyValueStream" bizztype="node" bizzsymbol="flowarrow">
+<g style="fill:#ffc685;stroke:#d9801a;stroke-width:3.00">
+<path d="M 60.00 80.00 h 1570.00 l 90.00 150.00 l -90.00 150.00 h -1570.00 l 90.00 -150.00 l -90.00 -150.00"/>
+</g>
+<g bizzid="label55611" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="Arial" font-size="56.44" fill="#000000">
+<text x="758.50" y="248.50">Wertstrom</text>
+</g>
+</g>
+</g>
+<g bizzid="54443" bizzsemantic="54386" bizzconcept="StrategyOnAPageView" bizztype="node" bizzsymbol="rectangle">
+<g style="fill:#e1e1e1;stroke:#bbbbbb;stroke-width:6.00">
+<rect x="500.00" y="440.00" width="340.00" height="180.00"/>
+</g>
+<g bizzid="icon54443" bizzconcept="icon" bizztype="node" bizzsymbol="MetaModels/ArchiMate/StrategyOnAPageView">
+<g style="fill:none;stroke:#000000;stroke-width:18.80" transform=" translate(785.000000, 450.000000) scale(0.106383,0.106383) translate(-0.000000, -0.000000)">
+<g>
+<g bizzid="1766" bizzconcept="Canvas" bizztype="">
+<g bizzid="13592" bizzsemantic="13592" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="rectangle">
+<g style="fill:#ffffff;fill-opacity:0.00;stroke:#000000;stroke-opacity:0.00;stroke-width:3.00;stroke-dasharray:16.00,4.00">
+<rect x="2.00" y="2.00" width="420.00" height="420.00"/>
+</g>
+<g bizzid="label13592" bizzconcept="label" bizztype="text" bizzsymbol="text"/>
+<g bizzid="13588" bizzsemantic="13588" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="dogear-icon">
+<g style="fill:#ffffff;stroke:#000000;stroke-width:3.83" transform=" translate(12.000000, 12.000000) scale(4.301075,3.539823) translate(-88.000000, -720.000000)">
+<path d="m 90,722.36218 0,110 90,0 0,-70 -40,-40 z"/>
+<path d="m 140,722.36218 0,40 40,0"/>
+</g>
+<g bizzid="label13588" bizzconcept="label" bizztype="text" bizzsymbol="text"/>
+<g bizzid="13586" bizzsemantic="13586" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="rectangle">
+<g style="fill:#00b6f9;stroke:none;stroke-width:3.00">
+<rect x="60.00" y="100.00" width="75.00" height="75.00"/>
+</g>
+<g bizzid="label13586" bizzconcept="label" bizztype="text" bizzsymbol="text"/>
+</g>
+<g bizzid="13587" bizzsemantic="13587" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="rectangle">
+<g style="fill:#bd63b7;stroke:none;stroke-width:3.00">
+<rect x="60.00" y="197.50" width="75.00" height="75.00"/>
+</g>
+<g bizzid="label13587" bizzconcept="label" bizztype="text" bizzsymbol="text"/>
+</g>
+<g bizzid="13589" bizzsemantic="13589" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="rectangle">
+<g style="fill:#2387c4;stroke:none;stroke-width:3.00">
+<rect x="60.00" y="295.00" width="75.00" height="75.00"/>
+</g>
+<g bizzid="label13589" bizzconcept="label" bizztype="text" bizzsymbol="text"/>
+</g>
+<g bizzid="13590" bizzsemantic="13590" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="rectangle">
+<g style="fill:#00aca0;stroke:none;stroke-width:3.00">
+<rect x="180.00" y="197.50" width="75.00" height="75.00"/>
+</g>
+<g bizzid="label13590" bizzconcept="label" bizztype="text" bizzsymbol="text"/>
+</g>
+<g bizzid="13591" bizzsemantic="13591" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="rectangle">
+<g style="fill:#ff692f;stroke:none;stroke-width:3.00">
+<rect x="300.00" y="197.50" width="75.00" height="75.00"/>
+</g>
+<g bizzid="label13591" bizzconcept="label" bizztype="text" bizzsymbol="text"/>
+</g>
+<g bizzid="13593" bizzsemantic="13593" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="rectangle">
+<g style="fill:#00b861;stroke:none;stroke-width:3.00">
+<rect x="180.00" y="295.00" width="75.00" height="75.00"/>
+</g>
+<g bizzid="label13593" bizzconcept="label" bizztype="text" bizzsymbol="text"/>
+</g>
+<g bizzid="13594" bizzsemantic="13594" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="rectangle">
+<g style="fill:#fac234;stroke:none;stroke-width:3.00">
+<rect x="300.00" y="295.00" width="75.00" height="75.00"/>
+</g>
+<g bizzid="label13594" bizzconcept="label" bizztype="text" bizzsymbol="text"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<g bizzid="label54443" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="arial" font-size="35.28" fill="#000000">
+<text x="595.50" y="521.00">Referenz-&#xa;</text>
+<text x="621.00" y="562.00">modell</text>
+</g>
+</g>
+</g>
+<g bizzid="55609" bizzsemantic="54481" bizzconcept="StrategyOnAPageView" bizztype="node" bizzsymbol="rectangle">
+<g style="fill:#e1e1e1;stroke:#bbbbbb;stroke-width:6.00">
+<rect x="940.00" y="440.00" width="340.00" height="180.00"/>
+</g>
+<g bizzid="icon55609" bizzconcept="icon" bizztype="node" bizzsymbol="MetaModels/ArchiMate/StrategyOnAPageView">
+<g style="fill:none;stroke:#000000;stroke-width:18.80" transform=" translate(1225.000000, 450.000000) scale(0.106383,0.106383) translate(-0.000000, -0.000000)">
+<g>
+<g bizzid="1766" bizzconcept="Canvas" bizztype="">
+<g bizzid="13592" bizzsemantic="13592" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="rectangle">
+<g style="fill:#ffffff;fill-opacity:0.00;stroke:#000000;stroke-opacity:0.00;stroke-width:3.00;stroke-dasharray:16.00,4.00">
+<rect x="2.00" y="2.00" width="420.00" height="420.00"/>
+</g>
+<g bizzid="label13592" bizzconcept="label" bizztype="text" bizzsymbol="text"/>
+<g bizzid="13588" bizzsemantic="13588" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="dogear-icon">
+<g style="fill:#ffffff;stroke:#000000;stroke-width:3.83" transform=" translate(12.000000, 12.000000) scale(4.301075,3.539823) translate(-88.000000, -720.000000)">
+<path d="m 90,722.36218 0,110 90,0 0,-70 -40,-40 z"/>
+<path d="m 140,722.36218 0,40 40,0"/>
+</g>
+<g bizzid="label13588" bizzconcept="label" bizztype="text" bizzsymbol="text"/>
+<g bizzid="13586" bizzsemantic="13586" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="rectangle">
+<g style="fill:#00b6f9;stroke:none;stroke-width:3.00">
+<rect x="60.00" y="100.00" width="75.00" height="75.00"/>
+</g>
+<g bizzid="label13586" bizzconcept="label" bizztype="text" bizzsymbol="text"/>
+</g>
+<g bizzid="13587" bizzsemantic="13587" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="rectangle">
+<g style="fill:#bd63b7;stroke:none;stroke-width:3.00">
+<rect x="60.00" y="197.50" width="75.00" height="75.00"/>
+</g>
+<g bizzid="label13587" bizzconcept="label" bizztype="text" bizzsymbol="text"/>
+</g>
+<g bizzid="13589" bizzsemantic="13589" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="rectangle">
+<g style="fill:#2387c4;stroke:none;stroke-width:3.00">
+<rect x="60.00" y="295.00" width="75.00" height="75.00"/>
+</g>
+<g bizzid="label13589" bizzconcept="label" bizztype="text" bizzsymbol="text"/>
+</g>
+<g bizzid="13590" bizzsemantic="13590" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="rectangle">
+<g style="fill:#00aca0;stroke:none;stroke-width:3.00">
+<rect x="180.00" y="197.50" width="75.00" height="75.00"/>
+</g>
+<g bizzid="label13590" bizzconcept="label" bizztype="text" bizzsymbol="text"/>
+</g>
+<g bizzid="13591" bizzsemantic="13591" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="rectangle">
+<g style="fill:#ff692f;stroke:none;stroke-width:3.00">
+<rect x="300.00" y="197.50" width="75.00" height="75.00"/>
+</g>
+<g bizzid="label13591" bizzconcept="label" bizztype="text" bizzsymbol="text"/>
+</g>
+<g bizzid="13593" bizzsemantic="13593" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="rectangle">
+<g style="fill:#00b861;stroke:none;stroke-width:3.00">
+<rect x="180.00" y="295.00" width="75.00" height="75.00"/>
+</g>
+<g bizzid="label13593" bizzconcept="label" bizztype="text" bizzsymbol="text"/>
+</g>
+<g bizzid="13594" bizzsemantic="13594" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="rectangle">
+<g style="fill:#fac234;stroke:none;stroke-width:3.00">
+<rect x="300.00" y="295.00" width="75.00" height="75.00"/>
+</g>
+<g bizzid="label13594" bizzconcept="label" bizztype="text" bizzsymbol="text"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<g bizzid="label55609" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="arial" font-size="35.28" fill="#000000">
+<text x="1021.00" y="521.00">Architektur-</text>
+<text x="1057.00" y="562.00">muster</text>
+</g>
+</g>
+</g>
+<g bizzid="55610" bizzsemantic="54487" bizzconcept="StrategyOnAPageView" bizztype="node" bizzsymbol="rectangle">
+<g style="fill:#e1e1e1;stroke:#bbbbbb;stroke-width:6.00">
+<rect x="1380.00" y="440.00" width="340.00" height="180.00"/>
+</g>
+<g bizzid="icon55610" bizzconcept="icon" bizztype="node" bizzsymbol="MetaModels/ArchiMate/StrategyOnAPageView">
+<g style="fill:none;stroke:#000000;stroke-width:18.80" transform=" translate(1665.000000, 450.000000) scale(0.106383,0.106383) translate(-0.000000, -0.000000)">
+<g>
+<g bizzid="1766" bizzconcept="Canvas" bizztype="">
+<g bizzid="13592" bizzsemantic="13592" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="rectangle">
+<g style="fill:#ffffff;fill-opacity:0.00;stroke:#000000;stroke-opacity:0.00;stroke-width:3.00;stroke-dasharray:16.00,4.00">
+<rect x="2.00" y="2.00" width="420.00" height="420.00"/>
+</g>
+<g bizzid="label13592" bizzconcept="label" bizztype="text" bizzsymbol="text"/>
+<g bizzid="13588" bizzsemantic="13588" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="dogear-icon">
+<g style="fill:#ffffff;stroke:#000000;stroke-width:3.83" transform=" translate(12.000000, 12.000000) scale(4.301075,3.539823) translate(-88.000000, -720.000000)">
+<path d="m 90,722.36218 0,110 90,0 0,-70 -40,-40 z"/>
+<path d="m 140,722.36218 0,40 40,0"/>
+</g>
+<g bizzid="label13588" bizzconcept="label" bizztype="text" bizzsymbol="text"/>
+<g bizzid="13586" bizzsemantic="13586" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="rectangle">
+<g style="fill:#00b6f9;stroke:none;stroke-width:3.00">
+<rect x="60.00" y="100.00" width="75.00" height="75.00"/>
+</g>
+<g bizzid="label13586" bizzconcept="label" bizztype="text" bizzsymbol="text"/>
+</g>
+<g bizzid="13587" bizzsemantic="13587" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="rectangle">
+<g style="fill:#bd63b7;stroke:none;stroke-width:3.00">
+<rect x="60.00" y="197.50" width="75.00" height="75.00"/>
+</g>
+<g bizzid="label13587" bizzconcept="label" bizztype="text" bizzsymbol="text"/>
+</g>
+<g bizzid="13589" bizzsemantic="13589" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="rectangle">
+<g style="fill:#2387c4;stroke:none;stroke-width:3.00">
+<rect x="60.00" y="295.00" width="75.00" height="75.00"/>
+</g>
+<g bizzid="label13589" bizzconcept="label" bizztype="text" bizzsymbol="text"/>
+</g>
+<g bizzid="13590" bizzsemantic="13590" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="rectangle">
+<g style="fill:#00aca0;stroke:none;stroke-width:3.00">
+<rect x="180.00" y="197.50" width="75.00" height="75.00"/>
+</g>
+<g bizzid="label13590" bizzconcept="label" bizztype="text" bizzsymbol="text"/>
+</g>
+<g bizzid="13591" bizzsemantic="13591" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="rectangle">
+<g style="fill:#ff692f;stroke:none;stroke-width:3.00">
+<rect x="300.00" y="197.50" width="75.00" height="75.00"/>
+</g>
+<g bizzid="label13591" bizzconcept="label" bizztype="text" bizzsymbol="text"/>
+</g>
+<g bizzid="13593" bizzsemantic="13593" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="rectangle">
+<g style="fill:#00b861;stroke:none;stroke-width:3.00">
+<rect x="180.00" y="295.00" width="75.00" height="75.00"/>
+</g>
+<g bizzid="label13593" bizzconcept="label" bizztype="text" bizzsymbol="text"/>
+</g>
+<g bizzid="13594" bizzsemantic="13594" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="rectangle">
+<g style="fill:#fac234;stroke:none;stroke-width:3.00">
+<rect x="300.00" y="295.00" width="75.00" height="75.00"/>
+</g>
+<g bizzid="label13594" bizzconcept="label" bizztype="text" bizzsymbol="text"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<g bizzid="label55610" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="arial" font-size="35.28" fill="#000000">
+<text x="1461.00" y="500.50">Architektur-</text>
+<text x="1473.50" y="541.50">vision und&#xa;</text>
+<text x="1484.00" y="582.50">-planung</text>
+</g>
+</g>
+</g>
+<g bizzid="55612" bizzsemantic="54484" bizzconcept="StrategyOnAPageView" bizztype="node" bizzsymbol="rectangle">
+<g style="fill:#e1e1e1;stroke:#bbbbbb;stroke-width:6.00">
+<rect x="60.00" y="440.00" width="340.00" height="180.00"/>
+</g>
+<g bizzid="icon55612" bizzconcept="icon" bizztype="node" bizzsymbol="MetaModels/ArchiMate/StrategyOnAPageView">
+<g style="fill:none;stroke:#000000;stroke-width:18.80" transform=" translate(345.000000, 450.000000) scale(0.106383,0.106383) translate(-0.000000, -0.000000)">
+<g>
+<g bizzid="1766" bizzconcept="Canvas" bizztype="">
+<g bizzid="13592" bizzsemantic="13592" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="rectangle">
+<g style="fill:#ffffff;fill-opacity:0.00;stroke:#000000;stroke-opacity:0.00;stroke-width:3.00;stroke-dasharray:16.00,4.00">
+<rect x="2.00" y="2.00" width="420.00" height="420.00"/>
+</g>
+<g bizzid="label13592" bizzconcept="label" bizztype="text" bizzsymbol="text"/>
+<g bizzid="13588" bizzsemantic="13588" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="dogear-icon">
+<g style="fill:#ffffff;stroke:#000000;stroke-width:3.83" transform=" translate(12.000000, 12.000000) scale(4.301075,3.539823) translate(-88.000000, -720.000000)">
+<path d="m 90,722.36218 0,110 90,0 0,-70 -40,-40 z"/>
+<path d="m 140,722.36218 0,40 40,0"/>
+</g>
+<g bizzid="label13588" bizzconcept="label" bizztype="text" bizzsymbol="text"/>
+<g bizzid="13586" bizzsemantic="13586" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="rectangle">
+<g style="fill:#00b6f9;stroke:none;stroke-width:3.00">
+<rect x="60.00" y="100.00" width="75.00" height="75.00"/>
+</g>
+<g bizzid="label13586" bizzconcept="label" bizztype="text" bizzsymbol="text"/>
+</g>
+<g bizzid="13587" bizzsemantic="13587" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="rectangle">
+<g style="fill:#bd63b7;stroke:none;stroke-width:3.00">
+<rect x="60.00" y="197.50" width="75.00" height="75.00"/>
+</g>
+<g bizzid="label13587" bizzconcept="label" bizztype="text" bizzsymbol="text"/>
+</g>
+<g bizzid="13589" bizzsemantic="13589" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="rectangle">
+<g style="fill:#2387c4;stroke:none;stroke-width:3.00">
+<rect x="60.00" y="295.00" width="75.00" height="75.00"/>
+</g>
+<g bizzid="label13589" bizzconcept="label" bizztype="text" bizzsymbol="text"/>
+</g>
+<g bizzid="13590" bizzsemantic="13590" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="rectangle">
+<g style="fill:#00aca0;stroke:none;stroke-width:3.00">
+<rect x="180.00" y="197.50" width="75.00" height="75.00"/>
+</g>
+<g bizzid="label13590" bizzconcept="label" bizztype="text" bizzsymbol="text"/>
+</g>
+<g bizzid="13591" bizzsemantic="13591" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="rectangle">
+<g style="fill:#ff692f;stroke:none;stroke-width:3.00">
+<rect x="300.00" y="197.50" width="75.00" height="75.00"/>
+</g>
+<g bizzid="label13591" bizzconcept="label" bizztype="text" bizzsymbol="text"/>
+</g>
+<g bizzid="13593" bizzsemantic="13593" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="rectangle">
+<g style="fill:#00b861;stroke:none;stroke-width:3.00">
+<rect x="180.00" y="295.00" width="75.00" height="75.00"/>
+</g>
+<g bizzid="label13593" bizzconcept="label" bizztype="text" bizzsymbol="text"/>
+</g>
+<g bizzid="13594" bizzsemantic="13594" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="rectangle">
+<g style="fill:#fac234;stroke:none;stroke-width:3.00">
+<rect x="300.00" y="295.00" width="75.00" height="75.00"/>
+</g>
+<g bizzid="label13594" bizzconcept="label" bizztype="text" bizzsymbol="text"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<g bizzid="label55612" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="arial" font-size="35.28" fill="#000000">
+<text x="130.00" y="521.00">Stategischer </text>
+<text x="166.00" y="562.00">Rahmen</text>
+</g>
+</g>
+</g>
+</g>
+</g>
+<use xlink:href="#foreground"></use>
+</g>
+</svg>
