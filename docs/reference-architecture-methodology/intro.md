@@ -12,6 +12,10 @@ Es handelt sich bei Referenzarchitekturen also *nicht* um Lösungsarchitekturen,
 Vielmehr sind Referenzarchitekturen Verallgemeinerungen über eine Vielzahl ähnlicher Lösungen für wiederkehrende Problemstellungen.
 Referenzarchitekturen unterstützen Entscheidungsträger:innen, Architekt:innen, Verfahrensverantwortliche und viele anderen Stakeholder, zum Beispiel als gemeinsame Gesprächsgrundlage, Referenzrahmen, Entscheidungshilfe, Anleitung oder Best Practice.
 
+:::tip Glossar
+Eine Definition des Begriffs „Referenzarchitektur“ findet sich auch [im übergreifenden Architekturmanagement-Glossar](../glossary.md#referenzarchitektur).
+:::
+
 ## Was ist eine Föderale Referenzarchitektur?
 
 Föderale Referenzarchitekturen beziehen sich auf übergreifende Anwendungsbereiche im Kontext der öffentlichen Verwaltung, welche die gemeinsame IT-Infrastruktur von Bund und Ländern oder gemeinsame IT-Vorhaben betreffen (z.B. Umsetzungsprojekte des IT-Planungsrates, Einer-für-Alle-Leistungen, etc.).
