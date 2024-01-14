@@ -4,7 +4,7 @@ sidebar_position: 1
 
 # Wertstromebene
 
-Prozessorientierte Referenzarchitekturen beziehen sich immer auf einen **Wertstrom**.  
+Prozessorientierte Referenzarchitekturen beziehen sich immer auf einen **Wertstrom**.
 Ein Wertstrom kann als eine Ende-zu-Ende Betrachtung aller Wertschöpfungsschritte verstanden werden, die nacheinander oder parallel durchgeführt werden, um einem Stakeholder ein definiertes Resultat (Ergebnis) zu liefern (vgl. [Beziehung von Wertströmen zu anderen Konzepten der Unternehmensarchitektur in TOGAF](https://pubs.opengroup.org/togaf-standard/business-architecture/value-streams.html#_Toc95288330)).
 Wertströme können durch Einrichtungen der öffentlichen Verwaltung auf verschiedensten föderalen Ebenen realisiert werden.
 
