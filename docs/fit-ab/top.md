@@ -4,10 +4,6 @@ title: Anmeldung von Tagesordnungspunkten
 
 # Anmeldung von Tagesordnungspunkten für Sitzungen des Architekturboards
 
-:::info 🏗️
-Die folgenden Regelungen stellen einen Vorgehensvorschlag dar und sind noch nicht gültig.
-:::
-
 ## Verfahren zur Anmeldung von TOPs
 Neue Tagesordnungspunkte können im [Sitzungsmanagement-Tracker des Föderalen Architekturboards](https://gitlab.opencode.de/it-planungsrat/fit-ab/sitzungsmanagement/-/boards/1217) auf der OpenCoDE-Plattform angemeldet werden.
 
