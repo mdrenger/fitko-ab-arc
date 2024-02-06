@@ -2,11 +2,12 @@
 sidebar_position: 1
 ---
 
-# Wertstrom-Architektur
+# Wertstrom-Architekturmodell
 
 Die Wertstrom-Architektur beschreibt die Architektur eines Wertstroms inkl. der darunterliegenden Ebene (Prozess-, Informations-, Applikations- und Datenebene).
 
-Die im Rahmen der Wertstrom-Architektur genutzten Sichten finden sich in Kapitel [Sichten der Wertstrom-Architektur].
+Die im Rahmen des Wertstrom-Architekturmodells genutzten Sichten werden im Folgenden beschrieben.
+Ziel ist, über verschiedenen Referenzarchitekturen hinweg eine konsistente Verwendung von Sichten zu etablieren.
 
 ## Sichten {#views}
 
