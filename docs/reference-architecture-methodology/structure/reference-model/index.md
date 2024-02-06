@@ -1,11 +1,12 @@
 # Referenzmodell
 
 Das Referenzmodell stellt den Kern der in der Referenzarchitektur abgebildeten Architektur dar.
-Zur Strukturierung unterscheiden wir in drei unterschiedliche Ebenen:
-- [Wertstromebene](./value-stream.md)
-- [Prozess- und Informationsebene](./process-and-information.md)
-- [Applikations- und Datenebene](./application-and-data.md)
+Das Referenzmodell besteht auf der höchsten Ebene aus mehreren Wertströmen, die über eine [übergreifende Wertstromlandkarte](./value-stream-map.md) miteinander in Beziehung gesetzt werden.
+
+Die einzelnen Wertströme werden anschließend gemäß der Struktur im Abschnitt [Modellierung eines Wertstroms](./value-stream/index.md) modelliert.
 
 ## Sichten und adressierte Fragestellungen
-Jede der aufgeführten Ebenen beinhaltet ein definiertes Set an Sichten, die jeweils andere Fragestellungen beantworten können.
-Die Beschreibung der Sichten in der Vorgehensmethode gibt einen Rahmen, der eine konsistente Verwendung und eine einheitliche Benennung der jeweiligen Sichten über verschiedene Referenzarchitekturen hinweg erlaubt.
+
+Das Referenzmodell einer Referenzarchitektur greift auf ein definiertes Set an Sichten zurück.
+Jede Sicht kann dabei andere Fragestellungen beantworten.
+Die Beschreibung der Sichten in der hier beschriebenen Methodik gibt einen Rahmen, der eine konsistente Verwendung und eine einheitliche Benennung der jeweiligen Sichten über verschiedene Referenzarchitekturen hinweg erlaubt.
