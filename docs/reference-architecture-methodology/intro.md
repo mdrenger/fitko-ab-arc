@@ -34,7 +34,7 @@ Referenzarchitekturen können zudem sogenannte Architekturmuster enthalten. Dies
 
 :::info
 Eine Föderale Referenzarchitektur sollte in sich konsistent und verständlich sein, sodass diese auch ohne Zuhilfenahme des hier vorliegenden methodischen Rahmenwerks verstanden und genutzt werden kann.
-Die vorliegende Vorgehensmethode liefert darüber hinaus weitere Informationen über Sinn und Zweck von Referenzarchitekturen und unterstützt durch methodische Vorgaben bei der Entwicklung und Fortschreibung von Referenzarchitekturen.
+Die vorliegende Methodik liefert darüber hinaus weitere Informationen über Sinn und Zweck von Referenzarchitekturen und unterstützt durch methodische Vorgaben bei der Entwicklung und Fortschreibung von Referenzarchitekturen.
 So soll insbesondere sichergestellt werden, dass alle Föderalen Referenzarchitekturen untereinander konsistent aufgebaut sind und eine einheitliche Methodik und Sprache verwenden.
 :::
 

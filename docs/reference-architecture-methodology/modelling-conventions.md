@@ -5,7 +5,7 @@ sidebar_position: 3
 # Modellierungskonventionen
 
 Referenzarchitekturen werden in erster Linie durch konzeptionelle Architekturmodelle (hier in erster Linie in der Modellierungssprache [Archimate](https://www.opengroup.org/archimate-forum/archimate-overview)) und textuelle Ausarbeitungen beschrieben.
-Einige wiederkehrende Ausschnitte solcher Architekturmodelle (hier: *Ansichten* oder *Sichten*) werden in dieser Methode explizit beschrieben.
+Einige wiederkehrende Ausschnitte solcher Architekturmodelle (hier: *Ansichten* oder *Sichten*) werden in dieser Methodik explizit beschrieben.
 Auf niedrigen Abstraktionsebenen und in konkreten Architekturmustern werden zudem ergänzende Prozessmodelle (z.B. in BPMN 2.0) und logische Datenmodelle (z.B. UML der ERM Klassendiagramme) genutzt.
 
 Archimate ist ein offener und unabhängiger Standard für die Beschreibung, Visualisierung und Kommunikation von Architekturen.

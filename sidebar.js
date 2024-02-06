@@ -21,7 +21,7 @@ module.exports = {
     },
     {
       type: 'category',
-      label: 'Vorgehensmethode Föderale Referenzarchitekturen',
+      label: 'Methodik: Föderale Referenzarchitekturen',
       link: {
         type: 'doc',
         id: 'reference-architecture-methodology/index',
