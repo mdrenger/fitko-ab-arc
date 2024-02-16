@@ -1,9 +1,9 @@
 ---
 sidebar_position: 2
-sidebar_label: Strategische Rahmenbedingungen und Anforderungen
+sidebar_label: Handlungsfeld-Analyse
 ---
 
-# Strategische Rahmenbedingungen und Anforderungen an einen Wertstrom
+# Handlungsfeld-Analyse des Wertstroms
 
 ## Sichten {#views}
 
