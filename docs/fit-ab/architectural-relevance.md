@@ -1,3 +1,7 @@
+---
+title: "Definition: „Architekturrelevanz“"
+---
+
 # Definition des Begriffs „Architekturrelevanz“
 
 Entscheidungsvorlagen des IT-Planungsrates mit Auswirkungen auf die föderale IT-Architektur erfordern eine Einbindung des Föderalen IT-Architkturboards.
