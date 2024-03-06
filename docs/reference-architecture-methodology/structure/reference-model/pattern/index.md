@@ -1,7 +1,3 @@
----
-sidebar_position: 3
----
-
 # Architekturmuster
 
 Architekturmuster liefern Umsetzungshinweise zu konkreten **fachlichen** oder **technischen Herausforderung** im Kontext der Referenzarchitektur.
