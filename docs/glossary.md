@@ -11,8 +11,11 @@ Als Architekturbausteinene (_Architecture Building Block_, _ABB_) bezeichnen wir
 Beispiele für Architekturbausteinene sind: Geschäftsprozesse, Geschäftsobjekte, Datenobjekte, IT-Komponenten.
 
 ## B
+### Basisdienst
+Ein Basisdienst ist eine Basiskomponente, die zentral betrieben wird und ihre Funktionalitäten über Schnittstellen bereitstellt.
+
 ### Basiskomponente
-Eine Basiskomponente ist eine fachunabhängig nutzbare IT-Komponente, die zur vereinfachten Realisierung von Fachvorhaben (z.B. digital Verwaltungsleistungen nach dem Onlinezugangsgesetz) genutzt werden kann.
+Eine Basiskomponente ist eine fachunabhängig nutzbare IT-Komponente, die grundlegende oder strategisch relevante Funktionalitäten zur vereinfachten Realisierung von Fachvorhaben (z.B. digital Verwaltungsleistungen nach dem Onlinezugangsgesetz) bereitstellt.
 
 Beispiele für Basiskomponenten sind Basisdienste wie Authentifizierungskomponenten (Nutzer:innenkonten), die Komponenten einer PKI-Infrastruktur, Software Development Kits (SDKs), Design-Systeme oder Code-Repositories.
 
@@ -21,6 +24,9 @@ Standards sind keine Basiskomponenten im Sinne dieser Definition.
 Siehe auch: [„E-Government-Basiskomponenten“ auf egovernment.sachsen.de](https://www.egovernment.sachsen.de/basiskomponenten.html)
 
 ## F
+### Fähigkeit
+tbd
+
 ### Föderale Basiskomponente
 Föderale Basiskomponenten sind Basiskomponenten, die von Bund- und Ländern zur gemeinsamen Nutzung bereitgestellt werden, i.d.R. über Produkte und Standards des IT-Planungsrates.
 
@@ -28,6 +34,9 @@ siehe [Basiskomponente](#Basiskomponente)
 
 ### Föderaler IT-Standard
 siehe [IT-Standard](#IT-Standard)
+
+### Funktionalität
+tbd
 
 ## I
 ### IT-Standard
