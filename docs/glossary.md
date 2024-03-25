@@ -28,7 +28,7 @@ Siehe auch: [„E-Government-Basiskomponenten“ auf egovernment.sachsen.de](htt
 tbd
 
 ### Föderale Basiskomponente
-Föderale Basiskomponenten sind Basiskomponenten, die von Bund- und Ländern zur gemeinsamen Nutzung bereitgestellt werden, i.d.R. über Produkte und Standards des IT-Planungsrates.
+Föderale Basiskomponenten sind Basiskomponenten, die von Bund- und Ländern zur gemeinsamen Nutzung zur Verfügung gestellt werden, i.d.R. über die für das Management der Produkte und Standards des IT-Planungsrates zuständigen Organisation.
 
 siehe [Basiskomponente](#Basiskomponente)
 
