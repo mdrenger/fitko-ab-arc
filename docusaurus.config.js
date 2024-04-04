@@ -17,10 +17,28 @@ module.exports = {
     defaultLocale: 'de',
     locales: ['de'],
   },
+  themes: ['@docusaurus/theme-mermaid'],
+  markdown: {
+    mermaid: true,
+  },
   themeConfig: {
     docs: {
       sidebar: {
         hideable: true,
+      },
+    },
+    mermaid: {
+      options: {
+        startOnLoad: true,
+        sequence: { showSequenceNumbers: true },
+        theme: 'base',
+        themeVariables: {
+          textColor: 'rgb(0,0,0)',
+          primaryBorderColor: 'rgb(87,87,87)',
+          lineColor: 'rgb(87,87,87)',
+          mainBkg: 'rgb(255,200,25)',
+          sequenceNumberColor: 'rgb(255,255,255)',
+        },
       },
     },
     colorMode: {
@@ -61,10 +79,5 @@ module.exports = {
         },
       },
     ],
-  ],
-  scripts: [ {
-      src: `${baseUrl}js/custom.js`,
-      async: false,
-    },
   ],
 }
