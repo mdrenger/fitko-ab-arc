@@ -1,0 +1,11 @@
+{
+  "navbar": {
+    "labels": {
+      "resources": "Entwicklungsressourcen",
+      "fitstandards": "Föderale IT-Standards",
+      "feedback": "Feedback",
+      "sourcecode": "Quellcode",
+      "overview": "Übersicht"
+    }
+  }
+}
