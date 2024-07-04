@@ -13,6 +13,10 @@ module.exports = {
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'throw',
   favicon: 'favicon.png',
+  customFields: {
+    feedbackUrl: 'https://docs.fitko.de/feedback',
+    sourceCodeUrl: `${gitlabUrl}/-/ide/project/${gitlabProjectPath}`,
+  },
   i18n: {
     defaultLocale: 'de',
     locales: ['de'],
@@ -46,14 +50,6 @@ module.exports = {
     },
     navbar: {
       title: 'Dokumentation zur Föderalen IT-Architektur',
-      items: [
-        {
-          type: 'html',
-          value: `<a href="/"><img src="${baseUrl}assets/icons/chevron-left.svg" alt="Zurück" /></a>`,
-          position: 'left',
-          className: 'fitko-navbar-icon--back',
-        },
-      ],
     },
     footer: {
       style: 'light',
@@ -62,6 +58,17 @@ module.exports = {
   },
   plugins: [
     require.resolve("@cmfcmf/docusaurus-search-local"),
+    async function myPlugin(context, options) {
+      return {
+        name: "docusaurus-tailwindcss",
+        configurePostCss(postcssOptions) {
+          // Appends TailwindCSS and AutoPrefixer.
+          postcssOptions.plugins.push(require("tailwindcss"));
+          postcssOptions.plugins.push(require("autoprefixer"));
+          return postcssOptions;
+        },
+      };
+    },
   ],
   presets: [
     [
