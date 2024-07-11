@@ -30,7 +30,6 @@
 }
 
 @layer base {
-
   .portal-header {
       font-family: Prompt, sans-serif;
       min-height: 26px;
@@ -67,50 +66,7 @@ img {
   color: red; /* color of alt text for images with invalid src url */
 }
 
-.hidden {
-  display: none !important;
-}
-
-/* custom navbar back-to-root link */
-.navbar__items {
-  position: relative;
-}
-
-@media screen and (min-width: 1000px) {
-  .navbar__brand {
-    margin-left: 32px;
-  }
-
-  .hidden-back-btn .navbar__brand {
-    margin-left: 0;
-  }
-}
-
-.navbar__toggle.clean-btn {
-  margin-left: 32px;
-}
-
-.fitko-navbar-icon--back {
-  display: inline-block !important;
-  padding: 0;
-  position: absolute;
-  left: 2px;
-  top: 13px;
-}
-
-.fitko-navbar-icon--back a {
-  display: inline-block;
-  width: 24px;
-  height: 24px;
-  text-align: center;
-}
-
-.fitko-navbar-icon--back img {
-  display: inline-block;
-  height: 18px;
-}
-
-.fitko-navbar-icon--back.hidden {
+main .hidden {
   display: none !important;
 }
 
