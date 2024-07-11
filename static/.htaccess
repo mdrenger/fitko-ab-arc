@@ -1,6 +1,6 @@
 <IfModule mod_headers.c>
     <FilesMatch "\.(html|css|js)$">
-        Header set Content-Security-Policy "default-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests"
+        Header set Content-Security-Policy-Report-Only "default-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests"
     </FilesMatch>
     Header always set Strict-Transport-Security "max-age=15768000; includeSubDomains; preload"
     Header always set Referrer-Policy "no-referrer"
