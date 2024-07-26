@@ -68,18 +68,18 @@ export default () => {
                                 <div className='pr-2'>
                                     <IconHome className='h-5 pt-1'/>
                                 </div>
-                                { translate('navbar.labels.overview')}
+                                { translate('navbar.labels.back')}
                             </div>
                         </a>
                     </li>
                     {/* resources/ */}
-                    <li className='my-4'>
+                    {/* <li className='my-4'>
                         <a href={`${routeDevelopmentResources}`} className={`hover:underline`}>{ translate('navbar.labels.resources')}</a>
-                    </li>
+                    </li> */}
                     {/* fit-standards/ */}
-                    <li className='mt-4'>
+                    {/* <li className='mt-4'>
                         <a href={`${routeStandards}`} className={`hover:underline`}>{ translate('navbar.labels.fitstandards')}</a>
-                    </li>
+                    </li> */}
                     <li className='my-4'>
                         <a href={sourceCodeUrl} className='hover:underline' onClick={() => setTheMenuIsOpen(false)}>
                             { translate('navbar.labels.sourcecode')}
@@ -102,14 +102,18 @@ export default () => {
                             <a href={`${routeHome}`} className='hover:underline p-1 flex' title='Home' >
                                 <IconHome style={style} aria-hidden='true'/>
                             </a>
+                            {/* back */}
+                            <a href={`${routeHome}`} className='hover:underline py-1 px-2'>
+                                { translate('navbar.labels.back')}
+                            </a>
                             {/* resources/ */}
-                            <a href={`${routeDevelopmentResources}`} className='hover:underline py-1 px-2'>
+                            {/* <a href={`${routeDevelopmentResources}`} className='hover:underline py-1 px-2'>
                                 { translate('navbar.labels.resources')}
-                            </a>
+                            </a> */}
                             {/* fit-standards/ */}
-                            <a href={`${routeStandards}`} className='hover:underline py-1 px-2'>
+                            {/* <a href={`${routeStandards}`} className='hover:underline py-1 px-2'>
                                 { translate('navbar.labels.fitstandards')}
-                            </a>
+                            </a> */}
                         </div>
                         <div className='flex gap-4 items-center'>
                             <a href={sourceCodeUrl} target='_blank' rel='noopener noreferrer' className='hover:underline'>

@@ -33,6 +33,7 @@
   .portal-header {
       font-family: Prompt, sans-serif;
       min-height: 26px;
+      z-index: 300;
       
       nav {
         min-height: 26px;

@@ -1,6 +1,7 @@
 {
   "navbar": {
     "labels": {
+      "back": "Zurück zum Entwicklungsportal",
       "resources": "Entwicklungsressourcen",
       "fitstandards": "Föderale IT-Standards",
       "feedback": "Feedback",
