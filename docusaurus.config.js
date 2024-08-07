@@ -15,7 +15,7 @@ module.exports = {
   favicon: 'favicon.png',
   customFields: {
     feedbackUrl: 'https://docs.fitko.de/feedback',
-    sourceCodeUrl: `${gitlabUrl}/-/ide/project/${gitlabProjectPath}`,
+    sourceCodeUrl: `${gitlabUrl}/${gitlabProjectPath}`,
   },
   i18n: {
     defaultLocale: 'de',

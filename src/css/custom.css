@@ -31,18 +31,23 @@
 
 @layer base {
   .portal-header {
-      font-family: Prompt, sans-serif;
-      min-height: 26px;
-      z-index: 300;
-      
-      nav {
-        min-height: 26px;
-        font-size: 0.8rem;
+    font-family: Prompt, sans-serif;
+    height: 26px;
+    z-index: 300;
+    
+    nav {
+      height: 26px;
+      font-size: 0.8rem;
+
+      a {
+        color: var(--ifm-font-color-base);
+        text-decoration: none;
       }
+    }
   }
 
   h1 {
-      @apply font-semibold;
+    @apply font-semibold;
   }
 }
 

@@ -92,7 +92,7 @@ export default () => {
                                 <IconHome style={style} aria-hidden='true'/>
                             </a>
                             {/* back */}
-                            <a href={`${routeHome}`} className='hover:underline py-1 px-2'>
+                            <a href={`${routeHome}`} className='hover:underline px-2'>
                                 { translate('navbar.labels.back')}
                             </a>
                         </div>
