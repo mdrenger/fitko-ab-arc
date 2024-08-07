@@ -7,7 +7,6 @@ import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 
 const { translate } = useTranslation()
 const isBrowser = () => typeof window !== 'undefined'
-const elementIds = ['req-close', 'req-open']
 
 // Home icon for NavBar
 const IconHome = (props) => (
@@ -31,8 +30,6 @@ export default () => {
     const location = isBrowser() ? window.location : { pathname: '/' }
     const fitkoDomain = 'https://docs.fitko.de'
     const routeHome = fitkoDomain + '/'
-    const routeDevelopmentResources = fitkoDomain + '/resources/'
-    const routeStandards = fitkoDomain + '/fit-standards/'
 
     const style: CSS.Properties = {
         height: '14px',
@@ -72,14 +69,6 @@ export default () => {
                             </div>
                         </a>
                     </li>
-                    {/* resources/ */}
-                    {/* <li className='my-4'>
-                        <a href={`${routeDevelopmentResources}`} className={`hover:underline`}>{ translate('navbar.labels.resources')}</a>
-                    </li> */}
-                    {/* fit-standards/ */}
-                    {/* <li className='mt-4'>
-                        <a href={`${routeStandards}`} className={`hover:underline`}>{ translate('navbar.labels.fitstandards')}</a>
-                    </li> */}
                     <li className='my-4'>
                         <a href={sourceCodeUrl} className='hover:underline' onClick={() => setTheMenuIsOpen(false)}>
                             { translate('navbar.labels.sourcecode')}
@@ -106,14 +95,6 @@ export default () => {
                             <a href={`${routeHome}`} className='hover:underline py-1 px-2'>
                                 { translate('navbar.labels.back')}
                             </a>
-                            {/* resources/ */}
-                            {/* <a href={`${routeDevelopmentResources}`} className='hover:underline py-1 px-2'>
-                                { translate('navbar.labels.resources')}
-                            </a> */}
-                            {/* fit-standards/ */}
-                            {/* <a href={`${routeStandards}`} className='hover:underline py-1 px-2'>
-                                { translate('navbar.labels.fitstandards')}
-                            </a> */}
                         </div>
                         <div className='flex gap-4 items-center'>
                             <a href={sourceCodeUrl} target='_blank' rel='noopener noreferrer' className='hover:underline'>
