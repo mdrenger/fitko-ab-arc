@@ -92,15 +92,15 @@ export default () => {
                                 <IconHome style={style} aria-hidden='true'/>
                             </a>
                             {/* back */}
-                            <a href={`${routeHome}`} className='hover:underline px-2'>
+                            <a href={`${routeHome}`} className='h-4 hover:underline px-2'>
                                 { translate('navbar.labels.back')}
                             </a>
                         </div>
                         <div className='flex gap-4 items-center'>
-                            <a href={sourceCodeUrl} target='_blank' rel='noopener noreferrer' className='hover:underline'>
+                            <a href={sourceCodeUrl} target='_blank' rel='noopener noreferrer' className='h-4 hover:underline'>
                                 { translate('navbar.labels.sourcecode')}
                             </a>
-                            <a href={feedbackUrl} className='hover:underline flex items-center'>
+                            <a href={feedbackUrl} className='h-4 hover:underline flex items-center'>
                                 <IconConfetti className='mr-1' style={{ height: '1em' }} aria-hidden='true'/>
                                 { translate('navbar.labels.feedback')}
                             </a>
