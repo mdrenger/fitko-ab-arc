@@ -11,25 +11,27 @@
     "write-heading-ids": "docusaurus write-heading-ids"
   },
   "dependencies": {
-    "@cmfcmf/docusaurus-search-local": "1.1.0",
-    "@docusaurus/core": "3.4.0",
-    "@docusaurus/plugin-client-redirects": "3.4.0",
-    "@docusaurus/preset-classic": "3.4.0",
-    "@docusaurus/theme-mermaid": "3.4.0",
+    "@cmfcmf/docusaurus-search-local": "1.2.0",
+    "@docusaurus/core": "3.5.2",
+    "@docusaurus/plugin-client-redirects": "3.5.2",
+    "@docusaurus/preset-classic": "3.5.2",
+    "@docusaurus/theme-mermaid": "3.5.2",
     "@mdx-js/react": "3.0.1",
     "@tabler/icons-react": "^2.32.0",
     "autoprefixer": "^10.4.19",
+    "docusaurus-plugin-sass": "0.2.5",
     "postcss": "^8.4.38",
     "rapidoc": "9.3.4",
     "react": "18.3.1",
     "react-dom": "18.3.1",
-    "tailwindcss": "^3.4.4"
+    "sass": "1.77.8",
+    "tailwindcss": "^3.4.10"
   },
   "devDependencies": {
-    "@docusaurus/module-type-aliases": "3.4.0",
-    "@docusaurus/tsconfig": "3.4.0",
-    "@docusaurus/types": "^3.4.0",
-    "yarn-audit-fix": "^10.0.7"
+    "@docusaurus/module-type-aliases": "3.5.2",
+    "@docusaurus/tsconfig": "3.5.2",
+    "@docusaurus/types": "3.5.2",
+    "yarn-audit-fix": "^10.0.9"
   },
   "browserslist": {
     "production": [
@@ -44,12 +46,9 @@
     ]
   },
   "resolutions": {
-    "got": "^13.0.0",
-    "loader-utils": "^2.0.4",
-    "minimatch": "^9.0.3",
-    "postcss": "^8.4.31",
-    "semver": "^7.5.4",
-    "trim": "^1.0.0"
+    "minimatch": "^3.0.5",
+    "postcss": "^8.4.38",
+    "send": "^0.19.0"
   },
   "engines": {
     "node": ">=16.14"
