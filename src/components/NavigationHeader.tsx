@@ -31,11 +31,6 @@ export default () => {
     const fitkoDomain = 'https://docs.fitko.de'
     const routeHome = fitkoDomain + '/'
 
-    const style: CSS.Properties = {
-        height: '14px',
-        paddingTop: '2px',
-    }
-
     // Calculate breakpoint for mobile menu
     const breakpoint = location.pathname.includes('/fit-standards/') ? 'xl' : 'sm'
 
@@ -89,7 +84,7 @@ export default () => {
                         <div className='flex gap-4 items-center'>
                             {/* home */}
                             <a href={`${routeHome}`} className='hover:underline p-1 flex' title='Home' >
-                                <IconHome style={style} aria-hidden='true'/>
+                                <IconHome className='h-3.5 pt-0.5' aria-hidden='true'/>
                             </a>
                             {/* back */}
                             <a href={`${routeHome}`} className='h-3.5 hover:underline px-2'>
@@ -101,7 +96,7 @@ export default () => {
                                 { translate('navbar.labels.sourcecode')}
                             </a>
                             <a href={feedbackUrl} className='h-3.5 hover:underline flex items-center'>
-                                <IconConfetti className='mr-1' style={{ height: '1em' }} aria-hidden='true'/>
+                                <IconConfetti className='h-3.5 mr-1' aria-hidden='true'/>
                                 { translate('navbar.labels.feedback')}
                             </a>
                         </div>
