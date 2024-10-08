@@ -7,7 +7,7 @@ const gitlabProjectPath = process.env.GITLAB_PROJECT_PATH
 
 
 module.exports = {
-  title: 'Dokumentation zur Föderalen IT-Architektur',
+  title: 'Dokumentationen zu Föderalen IT-Gremien',
   url: 'https://docs.fitko.de',
   baseUrl,
   onBrokenLinks: 'throw',
@@ -45,7 +45,7 @@ module.exports = {
       disableSwitch: false,
     },
     navbar: {
-      title: 'Dokumentation zur Föderalen IT-Architektur',
+      title: 'Dokumentationen zu Föderalen IT-Gremien',
       items: [
         {
           type: 'html',
@@ -62,12 +62,26 @@ module.exports = {
   },
   plugins: [
     require.resolve("@cmfcmf/docusaurus-search-local"),
+    [
+        '@docusaurus/plugin-content-docs',
+        {
+            id: 'sb',
+            sidebarPath: require.resolve('./sidebarSB.js'),
+            editUrl: ({ version, versionDocsDirPath, docPath }) =>
+                `${gitlabUrl}/-/ide/project/${gitlabProjectPath}/edit/${gitBranch}/-/${versionDocsDirPath}/${docPath}`,
+            path: 'fit-sb',
+            routeBasePath: 'fit-sb',
+            breadcrumbs: false
+            // ... other options
+        },
+    ],
   ],
   presets: [
     [
       '@docusaurus/preset-classic',
       {
         docs: {
+          // id: 'arc', // omitted => default instance
           sidebarPath: require.resolve('./sidebar.js'),
           editUrl: ({ version, versionDocsDirPath, docPath }) =>
             `${gitlabUrl}/-/ide/project/${gitlabProjectPath}/edit/${gitBranch}/-/${versionDocsDirPath}/${docPath}`,

@@ -1,5 +1,5 @@
 ---
-slug: /
+slug: /fit-ab/intro/
 ---
 
 # Dokumentation zur Föderalen IT-Architektur
