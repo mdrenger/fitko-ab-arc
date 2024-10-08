@@ -6,4 +6,4 @@ sidebar_class_name: hidden
 
 <a href="fit-ab/">Föderales IT-Architekturboard</a>
 <br/>
-<a href="../fit-sb/">Föderales IT-Standardisierungsboard</a>
+<a href="fit-sb/">Föderales IT-Standardisierungsboard</a>

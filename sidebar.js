@@ -34,5 +34,59 @@ module.exports = {
       ]
     },
   ],
+  sbSidebar: [
+    'fit-sb/index',
+    {
+        type: 'category',
+        label: 'FIT-SB-Prozesse',
+        items: [
+        {
+            type: 'category',
+            label: 'Für FIT-SB-Mitglieder',
+            items: [
+                'fit-sb/processes/members/work_packages',
+                {
+                    type: 'category',
+                    label: 'FIT-SB-Sitzungen',
+                    items: [
+                        'fit-sb/processes/members/meetings/submit', 
+                        'fit-sb/processes/members/meetings/discuss', 
+                        'fit-sb/processes/members/meetings/understand', 
+                        'fit-sb/processes/members/meetings/access-protocols'
+                    ]
+                }
+            ]
+        },
+        {
+            type: 'category',
+            label: 'Für die FIT-SB-Geschäftsstelle',
+            items: [
+                'fit-sb/processes/gs/incoming_requests',
+                {
+                    type: 'category',
+                    label: 'FIT-SB-Sitzungen',
+                    items: [
+                        'fit-sb/processes/gs/meetings/prepare', 
+                        'fit-sb/processes/gs/meetings/conduct', 
+                        'fit-sb/processes/gs/meetings/follow-up_work'
+                    ]
+                }
+            ]
+        },
+        ]
+    },
+    {
+        type: 'category',
+        label: 'openDesk',
+        items: [
+            'fit-sb/openDesk/desktop', 
+            'fit-sb/openDesk/management', 
+            'fit-sb/openDesk/productivity', 
+        ]
+    },
+    'fit-sb/glossary',
+    'fit-sb/changelog',
+]
+
 }
 

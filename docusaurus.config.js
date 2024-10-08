@@ -62,19 +62,6 @@ module.exports = {
   },
   plugins: [
     require.resolve("@cmfcmf/docusaurus-search-local"),
-    [
-        '@docusaurus/plugin-content-docs',
-        {
-            id: 'sb',
-            sidebarPath: require.resolve('./sidebarSB.js'),
-            editUrl: ({ version, versionDocsDirPath, docPath }) =>
-                `${gitlabUrl}/-/ide/project/${gitlabProjectPath}/edit/${gitBranch}/-/${versionDocsDirPath}/${docPath}`,
-            path: 'fit-sb',
-            routeBasePath: 'fit-sb',
-            breadcrumbs: false
-            // ... other options
-        },
-    ],
   ],
   presets: [
     [
