@@ -39,6 +39,10 @@ module.exports = {
     {
         type: 'category',
         label: 'FIT-SB-Prozesse',
+        link: {
+            type: 'doc',
+            id: 'fit-sb/processes/index',
+        },
         items: [
         {
             type: 'category',
@@ -48,13 +52,40 @@ module.exports = {
                 {
                     type: 'category',
                     label: 'FIT-SB-Sitzungen',
+                    link: {
+                        type: 'doc',
+                        id: 'fit-sb/processes/members/meetings/index',
+                    },
                     items: [
                         'fit-sb/processes/members/meetings/submit', 
                         'fit-sb/processes/members/meetings/discuss', 
                         'fit-sb/processes/members/meetings/understand', 
                         'fit-sb/processes/members/meetings/access-protocols'
                     ]
-                }
+                },
+                {
+                    type: 'category',
+                    label: 'Artefakte',
+                    link: {
+                        type: 'doc',
+                        id: 'fit-sb/processes/members/artefacts/index',
+                    },
+                    items: [
+                        'fit-sb/processes/members/artefacts/save', 
+                        'fit-sb/processes/members/artefacts/find', 
+                    ]
+                },
+                {
+                    type: 'category',
+                    label: 'FIT-Standards',
+                    link: {
+                        type: 'doc',
+                        id: 'fit-sb/processes/members/standards/index',
+                    },
+                    items: [
+                        'fit-sb/processes/members/standards/lifecycle',
+                    ]
+                },
             ]
         },
         {
@@ -65,6 +96,10 @@ module.exports = {
                 {
                     type: 'category',
                     label: 'FIT-SB-Sitzungen',
+                    link: {
+                        type: 'doc',
+                        id: 'fit-sb/processes/gs/meetings/index',
+                    },
                     items: [
                         'fit-sb/processes/gs/meetings/prepare', 
                         'fit-sb/processes/gs/meetings/conduct', 
@@ -78,6 +113,10 @@ module.exports = {
     {
         type: 'category',
         label: 'openDesk',
+        link: {
+            type: 'doc',
+            id: 'fit-sb/openDesk/index',
+        },
         items: [
             'fit-sb/openDesk/desktop', 
             'fit-sb/openDesk/management', 

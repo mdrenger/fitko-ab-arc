@@ -4,7 +4,7 @@ sidebar_label: Startseite
 ---
 import SitemapSvg from '/images/fit-standardisierungsboard/FIT-SB_Dokumentation-Navigation.svg'
 
-#### Willkommen auf dem Dokumentationsportal des Standardisierungsboards für Föderale IT-Standards (FIT-SB)
+**Willkommen auf dem Dokumentationsportal des Standardisierungsboards für Föderale IT-Standards (FIT-SB)!**
 
 Diese Online-Dokumentation wird entwickelt und betrieben von der Föderalen IT-Kooperation (FITKO).
 Auf dieser und den folgenden Seiten finden sie Nutzungshinweise zum Umgang mit openDesk, die speziell auf die Aufgaben und Prozesse des FIT-Standardisierungsboards ausgerichtet sind.
