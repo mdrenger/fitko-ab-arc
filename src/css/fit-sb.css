@@ -1,6 +1,10 @@
-.docs-doc-id-fit-sb\2Findex #informationen-zur-sitemap-grafik+p+svg {
-    width:100%;
-}
+/* Hide edit link on FIT-SB pages */
+html[class^="docs-doc-id-fit-sb"], div[class*=" docs-doc-id-fit-sb"] .theme-doc-footer {display:none;}
+
+/* Adjust svg sizes */
+.docs-doc-id-fit-sb\2Findex #informationen-zur-sitemap-grafik+p+svg {width:100%;}
+
+/* Startseite */
 .container.fit-pages {
     height: 40vh;
     position: relative;
@@ -34,24 +38,7 @@
     position: relative;
     transition: transform .3s ease-out,background .3s ease-out,box-shadow .3s ease-out;
   }
-  /*
-  .fit-pages .panel-wrap.arc .panel {
-    background-color: #c1dfb9;
-  }
-  .fit-pages .panel-wrap.stdb .panel {
-    background-color: #67cbde;
-  }
-  .fit-pages .panel-wrap.transition .panel {
-    background-color: #cfeff5;
-  }
-  .fit-pages .panel-wrap.operation .panel {
-    background-color: #edac5e;
-  }
-  .fit-pages .panel-wrap.decommissioning .panel {
-    background-color: #f6d5ad;
-  }
-*/
-  .fit-pages .panel:hover {
+ .fit-pages .panel:hover {
     transform: translateY(-1rem);
     border-color: #fff;
     background-color: #fff;
