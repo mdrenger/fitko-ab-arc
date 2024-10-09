@@ -102,10 +102,11 @@
   .fit-pages .panel h4 {
     line-height: 1.15em;
     color: #004a99;
+    font-size: larger;
   }
-  @media screen and (min-width: 1440px) {
+  @media screen and (min-width: 480px) {
     .fit-pages .panel h4 {
-      font-size: larger;
+      font-size: x-large;
     }
   }
   
