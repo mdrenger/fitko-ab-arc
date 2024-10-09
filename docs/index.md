@@ -4,6 +4,25 @@ sidebar_class_name: hidden
 
 # Dokumentationen zu Föderalen IT-Gremien
 
-<a href="fit-ab/">Föderales IT-Architekturboard</a>
-<br/>
-<a href="fit-sb/">Föderales IT-Standardisierungsboard</a>
+<div className="container fit-pages">
+  <div className="row">
+    <div className="panel-wrap col col--6 arc">
+      <a href="fit-ab/">
+        <div className="panel">
+          <div className="panel__text">
+            <h4>Föderales IT-Architekturboard</h4>
+          </div>
+        </div>
+      </a>
+    </div>
+    <div className="panel-wrap col col--6 stdb">
+      <a href="fit-sb/">
+        <div className="panel">
+          <div className="panel__text">
+            <h4>Föderales IT-Standardisierungsboard</h4>
+          </div>
+        </div>
+      </a>
+    </div>
+  </div>
+</div>
