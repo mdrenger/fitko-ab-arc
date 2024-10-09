@@ -1,6 +1,7 @@
 ---
 title: Anleitung FIT-Standardisierungsboard
 sidebar_label: Startseite
+slug: /fit-sb/
 ---
 import SitemapSvg from '/images/fit-standardisierungsboard/FIT-SB_Dokumentation-Navigation.svg'
 

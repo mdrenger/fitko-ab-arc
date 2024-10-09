@@ -2,7 +2,10 @@
 html[class^="docs-doc-id-fit-sb"], html[class*=" docs-doc-id-fit-sb"] .theme-doc-footer {display:none;}
 
 /* Adjust svg sizes */
-.docs-doc-id-fit-sb\2Findex #informationen-zur-sitemap-grafik+p+svg {width:100%;}
+.docs-doc-id-fit-sb\2Findex #informationen-zur-sitemap-grafik+p+svg {
+    width:100%;
+    height: auto;
+}
 
 /* Panels auf Startseite */
 .container.fit-pages {
