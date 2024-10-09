@@ -47,6 +47,10 @@ module.exports = {
         {
             type: 'category',
             label: 'Für FIT-SB-Mitglieder',
+            link: {
+                type: 'doc',
+                id: 'fit-sb/processes/members/index',
+            },
             items: [
                 'fit-sb/processes/members/work_packages',
                 {
@@ -90,6 +94,10 @@ module.exports = {
         {
             type: 'category',
             label: 'Für die FIT-SB-Geschäftsstelle',
+            link: {
+                type: 'doc',
+                id: 'fit-sb/processes/gs/index',
+            },
             items: [
                 'fit-sb/processes/gs/incoming_requests',
                 {
@@ -117,7 +125,6 @@ module.exports = {
             id: 'fit-sb/openDesk/index',
         },
         items: [
-            'fit-sb/openDesk/desktop', 
             'fit-sb/openDesk/management', 
             'fit-sb/openDesk/productivity', 
         ]
