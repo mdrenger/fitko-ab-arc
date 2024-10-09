@@ -59,7 +59,6 @@ module.exports = {
                     items: [
                         'fit-sb/processes/members/meetings/submit', 
                         'fit-sb/processes/members/meetings/discuss', 
-                        'fit-sb/processes/members/meetings/understand', 
                         'fit-sb/processes/members/meetings/access-protocols'
                     ]
                 },
