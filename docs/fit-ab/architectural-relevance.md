@@ -4,7 +4,7 @@ title: "Definition: „Architekturrelevanz“"
 
 # Definition des Begriffs „Architekturrelevanz“
 
-Entscheidungsvorlagen des IT-Planungsrates mit Auswirkungen auf die föderale IT-Architektur erfordern eine Einbindung des Föderalen IT-Architkturboards **bis eine Woche vor IT-Planungsratssitzung**.
+Entscheidungsvorlagen des IT-Planungsrates mit Auswirkungen auf die föderale IT-Architektur erfordern eine Einbindung des Föderalen IT-Architkturboards **bis eine Woche vor Sitzung der AL-Vorbesprechung**.
 Um bewerten zu können, ob Entscheidungsvorlagen diese Architekturrelevanz aufweisen, dient die folgende Definition des Begriffs „Architekturrelevanz“.
 
 Bei architekturrelevanten Beschlussvorlagen wird eine Abstimmung mit dem Föderalen Architekturboard bereits vor Einreichung des Beschluss-Steckbriefs in den IT-Planungsrat **dringend empfohlen**.
