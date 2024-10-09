@@ -20,8 +20,8 @@ html[class^="docs-doc-id-fit-sb"], html[class*=" docs-doc-id-fit-sb"] .theme-doc
     display:flex;
     justify-content: space-between;
     margin: 20px 0 0;
-  }
-  .fit-pages .panel {
+}
+.fit-pages .panel {
     width: -webkit-fill-available;
     display:grid;
     text-align: center;
@@ -31,26 +31,25 @@ html[class^="docs-doc-id-fit-sb"], html[class*=" docs-doc-id-fit-sb"] .theme-doc
     background-color: rgb(244,244,244);
     height: 100%;
     min-height: 140px;
-    min-width: 240px;
     padding:6px;
     display: grid;
     align-items: center;
     position: relative;
     transition: transform .3s ease-out,background .3s ease-out,box-shadow .3s ease-out;
-  }
- .fit-pages .panel:hover {
+}
+.fit-pages .panel:hover {
     transform: translateY(-1rem);
     border-color: #fff;
     background-color: #fff;
     box-shadow: 0 .8rem 2.1rem .5rem rgba(8,8,66,.15);
 }
-  .panel-wrap a, .panel-wrap a:hover {
+.panel-wrap a, .panel-wrap a:hover {
     width: 100%;
     text-decoration: none;
     color:#000;
     font-weight: 100;
-  }
-  .fit-pages .panel .panel__icon-wrap {
+}
+.fit-pages .panel .panel__icon-wrap {
     position: absolute;
     top: -3rem;
     left: 50%;
@@ -68,32 +67,45 @@ html[class^="docs-doc-id-fit-sb"], html[class*=" docs-doc-id-fit-sb"] .theme-doc
     -ms-flex-pack: center;
     justify-content: center;
     z-index: 2;
-  }
-  .fit-pages .panel .panel__icon-wrap img {
+}
+.fit-pages .panel .panel__icon-wrap img {
     width: 36px;
-  }
-  .fit-pages  .standard .panel .panel__icon-wrap img {
+}
+.fit-pages  .standard .panel .panel__icon-wrap img {
     margin-left: 6px;
     margin-bottom: 2px;
-  }
-  .fit-pages  .info-p .panel .panel__icon-wrap img {
+}
+.fit-pages  .info-p .panel .panel__icon-wrap img {
     margin-left: 0;
     margin-bottom: 2px;
-  }
-  .fit-pages  .lifecycle .panel .panel__icon-wrap img {
+}
+.fit-pages  .lifecycle .panel .panel__icon-wrap img {
     margin-bottom: 2px;
-  }
-  .fit-pages  .pfw .panel .panel__icon-wrap img {
+}
+.fit-pages  .pfw .panel .panel__icon-wrap img {
     margin-bottom: 2px;
-  }
-  .fit-pages .panel h4 {
+}
+.fit-pages .panel h4 {
     line-height: 1.15em;
     color: #004a99;
     font-size: larger;
-  }
-  @media screen and (min-width: 480px) {
+}
+@media screen and (min-width: 480px) and (max-width: 996px) {
     .fit-pages .panel h4 {
       font-size: x-large;
     }
-  }
-  
+}
+@media screen and (min-width: 1440px) {
+    .fit-pages .panel h4 {
+      font-size: x-large;
+    }
+}
+@media screen and (max-width: 996px) {
+    .container.fit-pages {
+        height: unset;
+    }
+    .fit-pages .row {
+        position: unset;
+        transform: unset;
+    }
+}

@@ -10,7 +10,7 @@ sidebar_class_name: hidden
       <a href="policies/">
         <div className="panel">
           <div className="panel__text">
-            <h4>Vorgaben/Richtlinien zur Föderalen IT</h4>
+            <h4>Vorgaben/&#8203;Richtlinien zur Föderalen IT</h4>
           </div>
         </div>
       </a>
@@ -19,7 +19,7 @@ sidebar_class_name: hidden
       <a href="fit-ab/">
         <div className="panel">
           <div className="panel__text">
-            <h4>Föderales IT-Architekturboard</h4>
+            <h4>Föderales IT-Architektur&shy;board</h4>
           </div>
         </div>
       </a>
@@ -28,7 +28,7 @@ sidebar_class_name: hidden
       <a href="fit-sb/">
         <div className="panel">
           <div className="panel__text">
-            <h4>Föderales IT-Standardisierungsboard</h4>
+            <h4>Föderales IT-Standardisierungs&shy;board</h4>
           </div>
         </div>
       </a>
