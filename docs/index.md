@@ -6,7 +6,16 @@ sidebar_class_name: hidden
 
 <div className="container fit-pages">
   <div className="row">
-    <div className="panel-wrap col col--6 arc">
+    <div className="panel-wrap col col--4 arc">
+      <a href="policies/">
+        <div className="panel">
+          <div className="panel__text">
+            <h4>Vorgaben/Richtlinien zur Föderalen IT</h4>
+          </div>
+        </div>
+      </a>
+    </div>
+    <div className="panel-wrap col col--4 arc">
       <a href="fit-ab/">
         <div className="panel">
           <div className="panel__text">
@@ -15,7 +24,7 @@ sidebar_class_name: hidden
         </div>
       </a>
     </div>
-    <div className="panel-wrap col col--6 stdb">
+    <div className="panel-wrap col col--4 stdb">
       <a href="fit-sb/">
         <div className="panel">
           <div className="panel__text">
