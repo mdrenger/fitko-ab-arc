@@ -2,7 +2,7 @@
 sidebar_class_name: hidden
 ---
 
-# Dokumentationen zu Föderalen IT-Gremien
+# Dokumentation zur Föderalen IT
 
 <div className="container fit-pages">
   <div className="row">
@@ -11,6 +11,7 @@ sidebar_class_name: hidden
         <div className="panel">
           <div className="panel__text">
             <h4>Vorgaben/&#8203;Richtlinien zur Föderalen IT</h4>
+            <p>Gesetze, IT-Planungsrats&shy;beschüsse und Leitlinien im Umfeld der Föderalen IT.</p>
           </div>
         </div>
       </a>
@@ -20,6 +21,7 @@ sidebar_class_name: hidden
         <div className="panel">
           <div className="panel__text">
             <h4>Föderales IT-Architektur&shy;board</h4>
+            <p>Begriffsdefinitionen, Vorgehens&shy;weisen und Vorhaben.</p>
           </div>
         </div>
       </a>
@@ -29,6 +31,7 @@ sidebar_class_name: hidden
         <div className="panel">
           <div className="panel__text">
             <h4>Föderales IT-Standardisierungs&shy;board</h4>
+            <p>Dokumentation der defi&shy;nierten Prozesse und ver&shy;wendeten Werkzeuge.</p>
           </div>
         </div>
       </a>

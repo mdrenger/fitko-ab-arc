@@ -9,39 +9,47 @@ html[class^="docs-doc-id-fit-sb"], html[class*=" docs-doc-id-fit-sb"] .theme-doc
 
 /* Panels auf Startseite */
 .container.fit-pages {
-    height: 40vh;
+    /* height: 40vh;*/
     position: relative;
+    margin-top: 2rem;
 }
 .fit-pages .row {
+/*
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
     width: 100%;
-}
-.fit-pages .panel-wrap {
-    text-align: center;
+*/
     display:flex;
+    flex-direction: column;
+}
+
+.fit-pages .panel-wrap {
+    display:block;
     justify-content: space-between;
-    margin: 20px 0 0;
+    margin: 0 0 40px 0;
+    flex-shrink: 0;
+    width: 100%;
+    max-width: unset;
 }
 .fit-pages .panel {
     width: -webkit-fill-available;
     display:grid;
-    text-align: center;
+    text-align: left;
     width: inherit;
     border: 1px solid rgb(177, 177, 177);;
     border-radius: 7px;
     background-color: rgb(244,244,244);
     height: 100%;
-    min-height: 140px;
-    padding:6px;
+    min-height: 6rem;
+    padding:0.5rem 1rem;
     display: grid;
     align-items: center;
     position: relative;
     transition: transform .3s ease-out,background .3s ease-out,box-shadow .3s ease-out;
 }
 .fit-pages .panel:hover {
-    transform: translateY(-1rem);
+    transform: translateY(-.75rem);
     border-color: #fff;
     background-color: #fff;
     box-shadow: 0 .8rem 2.1rem .5rem rgba(8,8,66,.15);
@@ -92,23 +100,18 @@ html[class^="docs-doc-id-fit-sb"], html[class*=" docs-doc-id-fit-sb"] .theme-doc
     line-height: 1.15em;
     color: #004a99;
     font-size: larger;
+    margin-bottom:0.25rem;
 }
-@media screen and (min-width: 480px) and (max-width: 996px) {
+.fit-pages .panel p {
+    font-size: smaller;
+    font-weight: bolder;
+    line-height: 1.15;
+}
+@media screen and (min-width: 480px) {
     .fit-pages .panel h4 {
-      font-size: x-large;
+        font-size: x-large;
     }
-}
-@media screen and (min-width: 1440px) {
-    .fit-pages .panel h4 {
-      font-size: x-large;
-    }
-}
-@media screen and (max-width: 996px) {
-    .container.fit-pages {
-        height: unset;
-    }
-    .fit-pages .row {
-        position: unset;
-        transform: unset;
+      .fit-pages .panel p {
+        font-size: medium;
     }
 }

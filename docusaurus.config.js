@@ -7,7 +7,7 @@ const gitlabProjectPath = process.env.GITLAB_PROJECT_PATH
 
 
 module.exports = {
-  title: 'Dokumentationen zu Föderalen IT-Gremien',
+  title: 'Dokumentation zur Föderalen IT',
   url: 'https://docs.fitko.de',
   baseUrl,
   onBrokenLinks: 'throw',
@@ -45,7 +45,7 @@ module.exports = {
       disableSwitch: false,
     },
     navbar: {
-      title: 'Dokumentationen zu Föderalen IT-Gremien',
+      title: 'Dokumentation zur Föderalen IT',
       items: [
         {
           type: 'html',
@@ -55,7 +55,7 @@ module.exports = {
         },
         {to: 'policies/', label: 'Vorgaben/Richtlinien', position: 'left'},
         {to: 'fit-ab/', label: 'Architekturboard', position: 'left'},
-        {to: 'fit-sb/', label: 'Standardisiserungsboard', position: 'left'},
+        {to: 'fit-sb/', label: 'Standardisierungsboard', position: 'left'},
       ],
     },
     footer: {
