@@ -2,3 +2,31 @@
 title: Umgang mit Arbeitspaketen
 ---
 
+Die Aktivitäten des FIT-Standardisierungsboards sind als [Projekt](https://www.openproject.org/de/docs/glossar/#projekt) [itPLR-24-024_FIT-SB](url:https://project.fitko.opendesk.live/projects/3/?jump=angular) im openDesk Modul [Projekte](https://project.fitko.opendesk.live) zusammengefasst.
+
+Die einzelnen Aktivitäten werden in [Arbeitspaketen](https://www.openproject.org/de/docs/glossar/#arbeitspaket) organisiert und hierarchisch geordnet.
+
+Um die Aktivitäten gut abbilden zu können werden Im Projekt itPLR-24-024_FIT-SB folgende Typen von Arbeitspaketen verwendet:
+
+* Meilenstein
+* Phase
+* Sitzungsthema (FIT-SB)
+* EPIC (FIT-SB)
+* Aufgabe (FIT-SB)
+
+## Projektstruktur
+
+Das FIT-Standardisierungsboard wird im Projekt itPLR-24-024_FIT-SB geführt und ist im Unterprojekt 01_Gremien des Hauptprojekts 01_IT-PLR eingehängt (siehe Abbildung Projektstruktur).
+
+[Abbildung: Projektstruktur des FIT-SB in OpenProject](image:1725892048203-293.png)
+
+
+## Arbeitspaket-Typ Aufgabe (FIT-SB) 
+
+Die Aktivitäten des FIT-SB werden durch Aufgaben und deren Ergebnisse beschrieben.
+
+Der Arbeitspaket-Typ Aufgabe (FIT-SB) erweitert den OpenProject Arbeitspaket-Typ Aufgabe, um die Möglichkeit Schlagworte zu vergeben.
+
+## Arbeitspaket-Typ EPIC (FIT-SB)
+
+Im Arbeitspaket-Typ EPIC (FIT-SB) sind Arbeitspakete thematisch zusammengefasst.  
