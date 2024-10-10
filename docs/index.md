@@ -4,6 +4,11 @@ sidebar_class_name: hidden
 
 # Dokumentation zur Föderalen IT
 
+Diese Online-Dokumentation wird entwickelt und betrieben von der Föderalen IT-Kooperation (FITKO).  
+Sie vermittelt einen Überblick über verschiedene Themen im Kontext der Föderalen IT. Sie unterstützt bei der Entwicklung von IT-Systemen von Bund, Ländern und Kommunen.
+
+Die Online-Dokumentation umfasst derzeit die folgenden Themenbereiche:
+
 <div className="container fit-pages">
   <div className="row">
     <div className="panel-wrap col col--4 arc">
@@ -38,3 +43,11 @@ sidebar_class_name: hidden
     </div>
   </div>
 </div>
+
+:::info 🏗️
+Diese Dokumentation befindet sich derzeit noch im Aufbau.
+
+Wir freuen uns immer über Feedback im [dafür eingerichteten öffentlichen Issue-Tracker](https://docs.fitko.de/feedback).
+Wir schätzen auch kleinere Ergänzungen und Korrekturen - sehr gerne auch in Form von Merge-Requests im [zugrundeliegenden Git-Repository auf der OpenCoDE-Plattform](https://gitlab.opencode.de/fitko/docs/arc)!
+Bitte informiere uns bei größeren Änderungen vorab, um Doppelarbeiten zu vermeiden.
+:::
