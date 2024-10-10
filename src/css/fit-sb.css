@@ -40,16 +40,14 @@ html[class^="docs-doc-id-fit-sb"], html[class*=" docs-doc-id-fit-sb"] .theme-doc
     border: 1px solid rgb(177, 177, 177);;
     border-radius: 7px;
     background-color: rgb(244,244,244);
-    height: 100%;
-    min-height: 6rem;
-    padding:0.5rem 1rem;
+    padding:1rem 2rem 0.5rem;
     display: grid;
     align-items: center;
     position: relative;
     transition: transform .3s ease-out,background .3s ease-out,box-shadow .3s ease-out;
 }
 .fit-pages .panel:hover {
-    transform: translateY(-.75rem);
+    transform: translateY(-.5rem);
     border-color: #fff;
     background-color: #fff;
     box-shadow: 0 .8rem 2.1rem .5rem rgba(8,8,66,.15);
