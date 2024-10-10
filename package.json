@@ -17,9 +17,12 @@
     "@docusaurus/preset-classic": "3.2.1",
     "@docusaurus/theme-mermaid": "3.2.1",
     "@mdx-js/react": "3.0.1",
+    "minimatch": "^9.0.3",
+    "postcss": "^8.4.31",
     "rapidoc": "9.3.4",
     "react": "18.2.0",
-    "react-dom": "18.2.0"
+    "react-dom": "18.2.0",
+    "semver": "^7.5.4"
   },
   "devDependencies": {
     "yarn-audit-fix": "^10.0.7"
