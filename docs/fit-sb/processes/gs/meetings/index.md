@@ -2,4 +2,4 @@
 title: Meetings aus Sicht der FIT-SB-Geschäftsstelle
 ---
 
-Bla-bla...
+![Besprechungen: Zeitliche Abfolge](/images/fit-standardisierungsboard/Besprechungen-Timeline.png)
