@@ -37,7 +37,7 @@ html[class^="docs-doc-id-fit-sb"], html[class*=" docs-doc-id-fit-sb"] .theme-doc
     display:grid;
     text-align: left;
     width: inherit;
-    border: 1px solid rgb(177, 177, 177);;
+    border: 1px solid #959494;;
     border-radius: 7px;
     background-color: rgb(244,244,244);
     padding:1rem 2rem 0.5rem;
@@ -46,11 +46,20 @@ html[class^="docs-doc-id-fit-sb"], html[class*=" docs-doc-id-fit-sb"] .theme-doc
     position: relative;
     transition: transform .3s ease-out,background .3s ease-out,box-shadow .3s ease-out;
 }
+[data-theme="dark"] .fit-pages .panel {
+    background-color: #313847;
+    border-color: #555555
+}
 .fit-pages .panel:hover {
     transform: translateY(-.5rem);
     border-color: #fff;
     background-color: #fff;
     box-shadow: 0 .8rem 2.1rem .5rem rgba(8,8,66,.15);
+}
+[data-theme="dark"] .fit-pages .panel:hover {
+    border-color: #40495c;
+    background-color: #40495c;
+    box-shadow: 0 .8rem 2.1rem .5rem rgba(76, 76, 76, 0.2);
 }
 .panel-wrap a, .panel-wrap a:hover {
     width: 100%;
@@ -100,11 +109,25 @@ html[class^="docs-doc-id-fit-sb"], html[class*=" docs-doc-id-fit-sb"] .theme-doc
     font-size: larger;
     margin-bottom:0.25rem;
 }
+[data-theme="dark"] .fit-pages .panel h4 {
+    color: #869bca;
+}
+
 .fit-pages .panel p {
     font-size: smaller;
     font-weight: bolder;
     line-height: 1.25;
 }
+[data-theme="dark"] .fit-pages .panel p {
+    color: rgb(227, 227, 227)
+}
+[data-theme="dark"] svg .st0 {
+    fill: rgb(227, 227, 227) !important;
+}
+[data-theme="dark"] svg .st1 {
+    fill: rgb(240, 240, 240) !important;
+}
+
 @media screen and (min-width: 480px) {
     .fit-pages .panel h4 {
         font-size: x-large;
