@@ -7,6 +7,10 @@ html[class^="docs-doc-id-fit-sb"], html[class*=" docs-doc-id-fit-sb"] .theme-doc
     height: auto;
 }
 
+/* Darl/light mode: switch images */
+[data-theme="dark"] .meeting-tl.light { display:none; }
+[data-theme="light"] .meeting-tl.dark { display:none; }
+
 /* Panels auf Startseite */
 .container.fit-pages {
     /* height: 40vh;*/

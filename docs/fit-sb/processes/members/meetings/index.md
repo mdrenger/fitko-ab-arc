@@ -8,8 +8,12 @@ Zukünftige FIT-SB-Sitzungen werden überwiegend über openDesk (OpenProject) or
 
 Diese Plattform ermöglicht es, Informationen wie die Agenda, Protokolle sowie verknüpfte Aufgaben und Verantwortlichkeiten übersichtlich und leicht zugänglich für alle FIT-SB-Mitglieder bereitzustellen. Diskussionen und Beschlüsse werden transparent dokumentiert.
 
+<div className="meeting-tl light">
 ![Sitzungen: Zeitliche Abfolge](/images/fit-standardisierungsboard/Besprechungen-Timeline.png)
-
+</div>
+<div className="meeting-tl dark">
+![Sitzungen: Zeitliche Abfolge](/images/fit-standardisierungsboard/Besprechungen-Timeline_dark-mode.png)
+</div>
 
 ## Vor der Sitzung
 
