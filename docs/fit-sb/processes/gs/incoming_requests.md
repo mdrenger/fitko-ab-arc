@@ -2,14 +2,13 @@
 title: Bearbeitung eingehender Anfragen
 ---
 
-# Einführung
+## Einführung
 
 Auf dieser Seite geht es um das **Standardisierungsmanagement**, konkret den  Umgang der FIT-SB-Geschäftsstelle (GS) mit eingehenden Anfragen aller Art.
 
 Die nachfolgende Abbildung vermittelt einen Überblick über den gesamten Prozess:
 
-
-![Überblick Prozess](/images/fit-standardisierungsboard/proc-incoming-req1.png)
+[![Überblick Prozess](/images/fit-standardisierungsboard/proc-incoming-req1.png)](/images/fit-standardisierungsboard/proc-incoming-req1.png)
 
 Wie man bereits an der Abbildung erkennen kann, folgt die Bearbeitung einzelnen Prozessschritten. Die Prozessschritte lauten im einzelnen:
 
@@ -21,7 +20,7 @@ Wie man bereits an der Abbildung erkennen kann, folgt die Bearbeitung einzelnen 
 
 Die Inhalte und die Vorgehensweise bei der Bearbeitung der einzelnen Prozessschritte ist nachfolgend beschrieben.
 
- # Eingang einer Anfrage
+## Eingang einer Anfrage
 
 Anfragen erreichen die GS auf verschiedenen Wegen:
 
@@ -31,7 +30,7 @@ Anfragen erreichen die GS auf verschiedenen Wegen:
 
 In allen Fällen erfolgt zunächst eine Sichtung der Anliegens durch die GS.
 
-##  Prüfung auf Bagatelle
+### Prüfung auf Bagatelle
 
 Die GS nimmt zunächst eine Prüfung auf eine //Bagatelle// vor. Hierzu wird noch keine Aufgabe angelegt. Als Bagetelle werden Anfragen behandelt, welche
 
@@ -52,11 +51,11 @@ Vorhandene Artefakte (z. B. E-Mail, Dateianlagen) werden in Nextcloud (NC) gespe
 
 Abschließend sind die in Nextcloud gespeicherten Artefakte mit dem in OP erstellten Aufgabenpaket zu verknüpfen (Reiter **Dateien** > Abschnitt **Nextcloud** > **Vorhandene Dateien verknüpfen**)
 
-# Klassifizieren, bewerten, priorisieren
+## Klassifizieren, bewerten, priorisieren
 
 Der Prozessschritt Bewerten und Klassifizieren dient der Organisation der Bearbeitung und der Einordnung damit der Vorgang anschließend aufgefunden und mit anderen Vorgängen in Verbindung gebracht werden kann.
 
-## Klassifizieren
+### Klassifizieren
 
 In diesem Prozessschritt (siehe Abbildung unten) wird das eingegangene Artefakt zunächst darauf untersucht, welcher Klasse es zuzuordnen ist.
 
@@ -73,13 +72,12 @@ Derzeit sind folgende Klassen/Themenfeldern definiert:
 
 ![Klassifizieren und Bewerten](/images/fit-standardisierungsboard/proc-incoming-req2.png)
 
-
-### Neues Themenfeld
+#### Neues Themenfeld
 
 Wird im Rahmen der Klassifierung erkannt, dass es sich um ein neues Themenfeld handelt, muss - zusätzlich zum bereits erstellten Arbeitspaket - noch ein entsprechendes Epic (FIT-SB) für dieses Themenfeld angelegt werden. Diesem Epic wird  das Epic 04_Themenfelder als Eltern-Element zugeordnet. 
 Das neu erstellte Epic stellt gleichzeitig das ELtern-Element für das angelegte Arbeitspaket dar.
 
-## Verschlagworten
+### Verschlagworten
 
 Um die Suche nach definierten Schlagworten zu erleichtern, können in NC //Schlagworte// genutzt werden. OpenProject bietet dies aus Bordmitteln nicht an. Arbeitspakete vom Typ Aufgabe (FIT-SB) verfügen jedoch über ein Custom Field vom Typ //liste//. In dieser Liste sind geeignete Schlagworte definiert, aus denen ein oder mehrere Schlagworte selektiert und dem Arbeitspaket zugeordnet werden können.
 
@@ -87,7 +85,7 @@ Im Gegensatz zu der Situation in NC (Schlagworte sollten aus den vorhandenen aus
 
 Eine Verbindung der Schlagwortlisten, bzw. den vergebenen Schlagworten ist zwischen OP und NC nicht vorgesehen.
 
-## Bewerten
+### Bewerten
 
 //to be filled
 
@@ -111,7 +109,6 @@ Vier Prioritätsstufen ergeben sich aus den Bewertungen der Wichtigkeit und Drin
 
 ![Prioritätenmatrix](/images/fit-standardisierungsboard/proc-incoming-req3.png)
 
-
 Die Berechnung der Priorität erfolgt wie folgt:
 
 * Priorität = Wichtigkeit x Dringlichkeit
@@ -124,12 +121,11 @@ Bei Bedarf können Wichtigkeit und Dringlichkeit unterschiedlich gewichtet werde
 
 Die Priorität wird manuell berechnet, um die Aufgabenmaske für den Anwender möglichst übersichtlich zu halten. Zudem wird davon ausgegangen, dass der Ersteller der Aufgabe in vielen Fällen die Priorität direkt selbst einschätzen kann.
 
-
-#### Visuelle Darstellung/Ansichten 
+#### Visuelle Darstellung/Ansichten
 
 In OP-Arbeitspaketen sind die vier Prioritätsstufen im Pflichtfeld **Priorität** hinterlegt.
 
-Neue Epics und Aufgaben werden standardmäßig mit der Priorität „Normal“ angelegt. Dies wird im Tagesgeschäft nur geändert, wenn nach der Bewertung eines Artefakts für deren Aufgabe/Epic eine andere Priorität festgestellt wird. 
+Neue Epics und Aufgaben werden standardmäßig mit der Priorität „Normal“ angelegt. Dies wird im Tagesgeschäft nur geändert, wenn nach der Bewertung eines Artefakts für deren Aufgabe/Epic eine andere Priorität festgestellt wird.
 
 Während der Bearbeitung einer Aufgabe/eines Epics kann die Priorität jederzeit angepasst werden.
 
@@ -146,18 +142,18 @@ Dieser Prozessschritt  wird derzeit überspriungen. in den korrespondierenden F
 In diesem Prozessschritt werden Verantwortliche und Bearbeiter zugewiesen. Gegebenenfalls sind weitere einzubindende Stellen zu informieren, beispielsweise FITKO, Standardisierungsboard, Betreiber, Umsetzungsteam.
 
 ### Daten
+
 //to be filled
 
-# Bearbeiten
+## Bearbeiten
 
 Bei Beginn der Bearbeitung einer Aufgabe wird deren Status zunächst auf //In Bearbeitung// gesetzt. Im weiteren Verlauf der Bearbeitung ist der jeweilige Arbeitsfortschritt, beziehungsweise das jeweilige Arbeitsergebnis im Arbeitspaket zu dokumentieren (Reiter **Aktivität**).
 
 // **Hinweis**: Im Verlauf der Bearbeitung kann es erforderlich sein, Dritte einzubinden. //
 
+## Anfrage abschließen
 
-# Anfrage abschließen
-
-## Abnahme/Review des Ergebnisses durch Auftraggeber
+### Abnahme/Review des Ergebnisses durch Auftraggeber
 
 //
 Sofern _Verantwortlicher_ und _Bearbeiter_ identisch sind, entfällt dieser Schritt.
@@ -165,7 +161,7 @@ Sofern _Verantwortlicher_ und _Bearbeiter_ identisch sind, entfällt dieser Schr
 
 Für die Abnahme/Review ist das Arbeitsergebnis dem Verantwortlichen des Arbeitspakets zur Verfügung zu stellen, d.h. der Auftraggeber ist über die vollständige Bearbeitung zu informieren (durch Erwähnung in **Aktivität**, separate E-Mail, o.ä.).
 
-# Information bereitstellen
+## Information bereitstellen
 
 Ergebnisse eines Arbeitspakets werden nicht nur in OpenProject festgehalten, sondern als Artefakte im openDesk-Modul Dateien (NextCloud) gespeichert.
 
