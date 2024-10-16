@@ -50,7 +50,7 @@ Handelt es sich __nicht__ um eine Bagatelle, wird in OpenProject (OP) ein Arbeit
 
 Vorhandene Artefakte (z. B. E-Mail, Dateianlagen) werden in Nextcloud (NC) gespeichert. Hierbei sind ebenfalls Schlagworte zuzuweisen.
 
-Abschließend sind die in Nextcloud gespeicherten Artefakte mit dem in OP erstellten Aufgabenpaket zu verknüpfen (Reiter **Dateien** > Abschnitt **Nextcloud **> **Vorhandene Dateien verknüpfen**)
+Abschließend sind die in Nextcloud gespeicherten Artefakte mit dem in OP erstellten Aufgabenpaket zu verknüpfen (Reiter **Dateien** > Abschnitt **Nextcloud** > **Vorhandene Dateien verknüpfen**)
 
 # Klassifizieren, bewerten, priorisieren
 

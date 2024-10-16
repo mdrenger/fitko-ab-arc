@@ -14,7 +14,8 @@ Dies kann auf verschiedenen Wegen geschehen:
 
 * Zum Speichern im **Modul Dateien (Nextcloud)** können verschiedene Vorgehensweisen genutzt werden:
     * **Weboberfläche**: Laden von Dokumente mit der Weboberfläche. Dazu ziehen Sie die betreffende Datei in das Browser-Fenster.
-    * **WebDAV**: Laden in das passende Verzeichnis mit dem Windows-Explorer mit der WebDAV-Verbindung (im Menüpunkt Dateien-Einstellungen beschrieben).
+    * **WebDAV**: Das Laden in ein passende Verzeichnis mit dem Windows-Explorer und  der WebDAV-Verbindung ist im Menüpunkt Dateien-Einstellungen beschrieben.
+
     ![Datei hochladen](/images/fit-standardisierungsboard/artefacts-save-2.png)
     * **Nextcloud**-App (nicht in allen Umgebungen verfügbar) : Die Nextcloud App hängt das Dateiverzeichnis der Nextcloud in das lokale Dateiverzeichnis ein (#Verweis). So können Dateien vom lokalen Rechner in beiden Richtungen kopiert und verschoben werden.
 
