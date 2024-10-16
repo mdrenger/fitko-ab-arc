@@ -2,10 +2,6 @@
 title: Bearbeitung eingehender Anfragen
 ---
 
-{{box cssClass="floatinginfobox" title="**Inhalt**"}}
-{{toc/}}
-{{/box}}
-
 # Einführung
 
 Auf dieser Seite geht es um das **Standardisierungsmanagement**, konkret den  Umgang der FIT-SB-Geschäftsstelle (GS) mit eingehenden Anfragen aller Art.
@@ -17,15 +13,15 @@ Die nachfolgende Abbildung vermittelt einen Überblick über den gesamten Prozes
 
 Wie man bereits an der Abbildung erkennen kann, folgt die Bearbeitung einzelnen Prozessschritten. Die Prozessschritte lauten im einzelnen:
 
-1. [[Eingang>>doc:||anchor="HEingangeinerAnfrage"]]
-1. [[Klassifizieren und Bewerten>>doc:||anchor="HKlassifizieren2Cbewerten2Cpriorisieren"]]
-1. [[Bearbeiten>>doc:||anchor="HBearbeiten"]]
-1. [[Anfrage abschließen>>doc:||anchor="HAnfrageabschlieDFen"]]
-1. [[Information bereitstellen>>doc:||anchor="HInformationbereitstellen"]]
+1. [Eingang](#eingang-einer-anfrage)
+1. [Klassifizieren und Bewerten](#klassifizieren-bewerten-priorisieren)
+1. [Bearbeiten](#bearbeiten)
+1. [Anfrage abschließen](#anfrage-abschließen)
+1. [Information bereitstellen](#information-bereitstellen)
 
 Die Inhalte und die Vorgehensweise bei der Bearbeitung der einzelnen Prozessschritte ist nachfolgend beschrieben.
 
-# Eingang einer Anfrage
+ # Eingang einer Anfrage
 
 Anfragen erreichen die GS auf verschiedenen Wegen:
 
@@ -179,5 +175,5 @@ Dies kann auf verschiedenen Wegen geschehen:
  Im Reiter Dateien (rechte Seitenleiste) können Artefakte in der Nextcloud gespeichert werden. Dabei wird eine Verbindung zwischen dem Artefakt und dem Arbeitspaket hergestellt. 
 * Zum **Speichern im Modul Dateien (Nextcloud)** können verschiedene Vorgehensweisen genutzt werden
     * **Weboberfläche**: Laden von Artefakten mit der Weboberfläche. Dazu ziehen Sie die betreffende Datei in das Browser-Fenster.
-    * W**ebDAV**: Laden in das passende Verzeichnis mit dem Windows-Explorer mit der WebDAV-Verbindung (im Menüpunkt Dateien-Einstellungen beschrieben).
+    * **WebDAV**: Laden in das passende Verzeichnis mit dem Windows-Explorer mit der WebDAV-Verbindung (im Menüpunkt Dateien-Einstellungen beschrieben).
     * **Nextcloud-App**: Die Nextcloud App hängt das Dateiverzeichnis der Nextcloud in das lokale Dateiverzeichnis ein. So können Dateien vom lokalen Rechner in beiden Richtungen kopiert und verschoben werden.
