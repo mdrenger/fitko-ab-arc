@@ -2,8 +2,9 @@
 title: Wo finde ich welche Artefakte?
 ---
 
-Die Artefakte für das FIT-Standardisierungsboard finden Sie im Modul [Dateien](https://fs.fitko.opendesk.live/index.php/apps/files) \(Nextcloud\).
-![Modul Dateien)(/images/fit-standardisierungsboard/od-Dateien.png)
+Die Artefakte für das FIT-Standardisierungsboard finden Sie im Modul [Dateien](https://fs.fitko.opendesk.live/index.php/apps/files) (Nextcloud).
+![Modul Dateien](/images/fit-standardisierungsboard/od-Dateien.png)
+
 Die Artefakte sind nach Themen über mehrere Ebenen geordnet.
 
 Ziel ist es Artefakte nach einer klaren Richtline abzulegen, um sie ohne Aufwand wiederzufinden.
@@ -20,7 +21,7 @@ Das Ablagesystem ist in Ordnern über mehreren Ebenen aufgebaut. In der Tabelle 
 |[99_Vorlagen](https://fs.fitko.opendesk.live/index.php/apps/files/files/840?dir=/01_IT-PLR/01_Gremien/itPLR-24-024_FIT-SB/99_Vorlagen)|In diesem Ordner sind Vorlagen abgelegt.|
 |05_Standards|Ordner für die Föderalen IT-Standards des IT-PLR|
 
-Den Verzeichnisbaum zum gegenwärtigen Zeitpunkt zeigt die Abbildung überblickshaft.
+Den Verzeichnisbaum  zeigt die Abbildung überblickshaft.
 
 [![Verzeichnisbaum](/images/fit-standardisierungsboard/NC-Ordnerstruktur.png)](/images/fit-standardisierungsboard/NC-Ordnerstruktur.png)
 
