@@ -14,12 +14,12 @@ Wenn Sie Themen zur Diskussion oder für einen Beschluss in einer der kommenden 
 1. Melden Sie sich im openDesk-Portal an.
 1. Wählen Sie im Bereich "Management" "Projekte" aus.
 1. Wählen Sie im Dropdown-Menü das Projekt "itPLR-24-024_FIT-SB" aus.
-![Arbeitspaket-Typ auswählen](/images/fit-standardisierungsboard/submit-1-AP-Typ_auswaehlen.jpg) 
+![Arbeitspaket-Typ auswählen](/images/fit-standardisierungsboard/submit-1-AP-Typ_auswaehlen2.JPG) 
 1. Klicken Sie auf das „+“-Symbol und erstellen Sie ein neues „Sitzungsthema (FIT-SB)“.
-![Sitzungsthema erstellen](/images/fit-standardisierungsboard/submit-2-Plus-AP_erstellen.JPG) 
+![Sitzungsthema erstellen](/images/fit-standardisierungsboard/submit-2-Plus-AP_erstellen2.JPG) 
 1. Füllen Sie die Felder aus.
 Hinweise zur Befüllung finden Sie unter „Ausfüllhinweise“. Detaillierte Informationen zu den Werten in den Feldern „Priorität“, „Ziel in der Sitzung“ und „Schlagworte“ finden Sie nachfolgend unter den jeweiligen Feldbeschreibungen.
-![Maske Sitzungsthema](/images/fit-standardisierungsboard/submit-3-AP-Maske.png)
+![Maske Sitzungsthema](/images/fit-standardisierungsboard/submit-3-AP-Maske2.png)
 
 
 # Feld "Priorität"
