@@ -70,7 +70,7 @@ Derzeit sind folgende Klassen/Themenfeldern definiert:
 * Themen, die den Standardisierungsprozess betreffen
 * Themen, die Aktivitäten der Geschäftsstelle des Standardisierungsboard betreffen. dies kann organisatorische Themen, wie die Organisation der Sitzungstermine, Protokolle oder Ähnliches betreffen.
 
-![Klassifizieren und Bewerten](/images/fit-standardisierungsboard/proc-incoming-req2.png)
+![Klassifizieren und Bewerten](/images/fit-standardisierungsboard/proc-incoming-req2.png)](/images/fit-standardisierungsboard/proc-incoming-req2.png)
 
 #### Neues Themenfeld
 
@@ -85,9 +85,13 @@ Im Gegensatz zu der Situation in NC (Schlagworte sollten aus den vorhandenen aus
 
 Eine Verbindung der Schlagwortlisten, bzw. den vergebenen Schlagworten ist zwischen OP und NC nicht vorgesehen.
 
-### Bewerten
+## Bewerten
 
-//to be filled
+Im Prozessabschnitt _Bewerten_ werden die eingehenden Anfragen nach folgenden Kriterien eingestuft:
+* [Priorität](#priorisieren-von-aufgaben-und-epics-in-openproject)
+* [Aufwand](#aufwand-abschätzen-über-den-gesamten-prozess)
+* [Bearbeiter](#bearbeiter-festlegen)
+* [Datenart](#daten)
 
 ### Priorisieren von Aufgaben und Epics in OpenProject
 
@@ -143,21 +147,31 @@ In diesem Prozessschritt werden Verantwortliche und Bearbeiter zugewiesen. Gegeb
 
 ### Daten
 
-//to be filled
+Es wird analysiert, wie die Daten der eingehenden Anfrage einzustufen sind.
+Dabei  wird unterschieden zwischen
+* unstrukturierten Daten
+* halbstrukturierten Daten
+* strukturierten Daten
 
 ## Bearbeiten
 
 Bei Beginn der Bearbeitung einer Aufgabe wird deren Status zunächst auf //In Bearbeitung// gesetzt. Im weiteren Verlauf der Bearbeitung ist der jeweilige Arbeitsfortschritt, beziehungsweise das jeweilige Arbeitsergebnis im Arbeitspaket zu dokumentieren (Reiter **Aktivität**).
 
-// **Hinweis**: Im Verlauf der Bearbeitung kann es erforderlich sein, Dritte einzubinden. //
+:::  info Hinweis
+
+Im Verlauf der Bearbeitung kann es erforderlich sein, Dritte einzubinden. 
+
+:::
 
 ## Anfrage abschließen
 
 ### Abnahme/Review des Ergebnisses durch Auftraggeber
 
-//
+:::  info Hinweis
+
 Sofern _Verantwortlicher_ und _Bearbeiter_ identisch sind, entfällt dieser Schritt.
-//
+
+:::
 
 Für die Abnahme/Review ist das Arbeitsergebnis dem Verantwortlichen des Arbeitspakets zur Verfügung zu stellen, d.h. der Auftraggeber ist über die vollständige Bearbeitung zu informieren (durch Erwähnung in **Aktivität**, separate E-Mail, o.ä.).
 
@@ -168,7 +182,7 @@ Ergebnisse eines Arbeitspakets werden nicht nur in OpenProject festgehalten, son
 Dies kann auf verschiedenen Wegen geschehen:
 
 * **Aus dem Modul Projekte (OpenProject)**
- Im Reiter Dateien (rechte Seitenleiste) können Artefakte in der Nextcloud gespeichert werden. Dabei wird eine Verbindung zwischen dem Artefakt und dem Arbeitspaket hergestellt. 
+ Im Reiter Dateien (rechte Seitenleiste) können Artefakte in der Nextcloud gespeichert werden. Dabei wird eine Verbindung zwischen dem Artefakt und dem Arbeitspaket hergestellt.
 * Zum **Speichern im Modul Dateien (Nextcloud)** können verschiedene Vorgehensweisen genutzt werden
     * **Weboberfläche**: Laden von Artefakten mit der Weboberfläche. Dazu ziehen Sie die betreffende Datei in das Browser-Fenster.
     * **WebDAV**: Laden in das passende Verzeichnis mit dem Windows-Explorer mit der WebDAV-Verbindung (im Menüpunkt Dateien-Einstellungen beschrieben).
