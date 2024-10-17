@@ -40,7 +40,3 @@ Bitte geben Sie an, ob es sich bei dem beantragten Thema um eine Diskussion oder
 |Diskussion|Es wird eine Diskussion benötigt, ohne dass ein Beschluss gefasst werden muss.|
 |-|-|
 |Beschluss|Es wird voraussichtlich sowohl eine Diskussion als auch ein Beschluss benötigt.|
-
-# Feld "Schlagwort (e)"
-
-Weitere Informationen zu den Schlagworten finden Sie [hier](https://wiki.fitko.opendesk.live/bin/view/Kurzanleitung%20FIT-Standardisierungsboard/Management%3A%20Projekte/Aufgabenpakete/Aufgabe%20%28FIT-SB%29/). 
