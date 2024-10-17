@@ -157,7 +157,7 @@ Dabei  wird unterschieden zwischen
 
 Bei Beginn der Bearbeitung einer Aufgabe wird deren Status zunächst auf //In Bearbeitung// gesetzt. Im weiteren Verlauf der Bearbeitung ist der jeweilige Arbeitsfortschritt, beziehungsweise das jeweilige Arbeitsergebnis im Arbeitspaket zu dokumentieren (Reiter **Aktivität**).
 
-::: info Hinweis
+:::info
 
 Im Verlauf der Bearbeitung kann es erforderlich sein, Dritte einzubinden. 
 
@@ -167,7 +167,7 @@ Im Verlauf der Bearbeitung kann es erforderlich sein, Dritte einzubinden.
 
 ### Abnahme/Review des Ergebnisses durch Auftraggeber
 
-::: info Hinweis
+:::info
 
 Sofern _Verantwortlicher_ und _Bearbeiter_ identisch sind, entfällt dieser Schritt.
 
