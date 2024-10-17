@@ -58,7 +58,6 @@ module.exports = {
   },
   plugins: [
     require.resolve("@cmfcmf/docusaurus-search-local"),
-    'docusaurus-plugin-sass',
     async function myPlugin(context, options) {
       return {
         name: "docusaurus-tailwindcss",
@@ -83,7 +82,7 @@ module.exports = {
           breadcrumbs: false,
         },
         theme: {
-          customCss: require.resolve('./src/css/custom.scss'),
+          customCss: require.resolve('./src/css/custom.css'),
         },
       },
     ],

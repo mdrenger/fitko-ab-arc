@@ -1,4 +1,4 @@
-@tailwind base; // If not commented breaks the classic theme
+@tailwind base;
 @tailwind components;
 @tailwind utilities;
 
@@ -32,11 +32,11 @@
 @layer base {
   .portal-header {
     font-family: Prompt, sans-serif;
-    height: 26px;
+    min-height: 26px;
     z-index: 300;
     
     nav {
-      height: 26px;
+      min-height: 26px;
       font-size: 0.8rem;
 
       a {
