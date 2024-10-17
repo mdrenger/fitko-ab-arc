@@ -70,7 +70,7 @@ Derzeit sind folgende Klassen/Themenfeldern definiert:
 * Themen, die den Standardisierungsprozess betreffen
 * Themen, die Aktivitäten der Geschäftsstelle des Standardisierungsboard betreffen. dies kann organisatorische Themen, wie die Organisation der Sitzungstermine, Protokolle oder Ähnliches betreffen.
 
-![Klassifizieren und Bewerten](/images/fit-standardisierungsboard/proc-incoming-req2.png)](/images/fit-standardisierungsboard/proc-incoming-req2.png)
+[![Klassifizieren und Bewerten](/images/fit-standardisierungsboard/proc-incoming-req2.png)](/images/fit-standardisierungsboard/proc-incoming-req2.png)
 
 #### Neues Themenfeld
 
@@ -111,7 +111,7 @@ Vier Prioritätsstufen ergeben sich aus den Bewertungen der Wichtigkeit und Drin
 1. Hoch
 1. Sofort
 
-![Prioritätenmatrix](/images/fit-standardisierungsboard/proc-incoming-req3.png)
+[![Prioritätenmatrix](/images/fit-standardisierungsboard/proc-incoming-req3.png)](/images/fit-standardisierungsboard/proc-incoming-req3.png)
 
 Die Berechnung der Priorität erfolgt wie folgt:
 
@@ -157,7 +157,7 @@ Dabei  wird unterschieden zwischen
 
 Bei Beginn der Bearbeitung einer Aufgabe wird deren Status zunächst auf //In Bearbeitung// gesetzt. Im weiteren Verlauf der Bearbeitung ist der jeweilige Arbeitsfortschritt, beziehungsweise das jeweilige Arbeitsergebnis im Arbeitspaket zu dokumentieren (Reiter **Aktivität**).
 
-:::  info Hinweis
+::: info Hinweis
 
 Im Verlauf der Bearbeitung kann es erforderlich sein, Dritte einzubinden. 
 
@@ -167,7 +167,7 @@ Im Verlauf der Bearbeitung kann es erforderlich sein, Dritte einzubinden.
 
 ### Abnahme/Review des Ergebnisses durch Auftraggeber
 
-:::  info Hinweis
+::: info Hinweis
 
 Sofern _Verantwortlicher_ und _Bearbeiter_ identisch sind, entfällt dieser Schritt.
 

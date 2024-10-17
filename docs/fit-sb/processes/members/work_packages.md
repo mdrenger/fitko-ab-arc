@@ -12,13 +12,13 @@ Um die Aktivitäten gut abbilden zu können werden Im Projekt itPLR-24-024_FIT-
 * Phase
 * [Sitzungsthema (FIT-SB)](docs/fit-sb/processes/members/meetings/index.md)
 * [EPIC (FIT-SB)](#arbeitspaket-typ-epic-fit-sb)
-* [[Aufgabe (FIT-SB)](#arbeitspaket-typ-aufgabe-fit-sb)
+* [Aufgabe (FIT-SB)](#arbeitspaket-typ-aufgabe-fit-sb)
 
 ## Projektstruktur
 
 Das FIT-Standardisierungsboard wird im Projekt itPLR-24-024_FIT-SB geführt und ist im Unterprojekt 01_Gremien des Hauptprojekts 01_IT-PLR eingehängt (siehe Abbildung Projektstruktur).
 
-![Projektstruktur des FIT-SB in OpenProject](/images/fit-standardisierungsboard/OP-Projektstruktur.png)](/images/fit-standardisierungsboard/OP-Projektstruktur.png)
+[![Projektstruktur des FIT-SB in OpenProject](/images/fit-standardisierungsboard/OP-Projektstruktur.png)](/images/fit-standardisierungsboard/OP-Projektstruktur.png)
 
 ## Arbeitspaket-Typ Aufgabe (FIT-SB)
 
