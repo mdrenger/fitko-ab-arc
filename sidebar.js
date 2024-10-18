@@ -139,332 +139,332 @@ module.exports = {
         items: [
             {
                 "type": "link",
-                "href": "glossary#anforderungsmanagement",
+                "href": "/fit-sb/glossary#anforderungsmanagement",
                 "label": "Anforderungsmanagement"
             },
             {
                 "type": "link",
-                "href": "glossary#aufgabenmanagement",
+                "href": "/fit-sb/glossary#aufgabenmanagement",
                 "label": "Aufgabenmanagement"
             },
             {
                 "type": "link",
-                "href": "glossary#bedarfsmelder",
+                "href": "/fit-sb/glossary#bedarfsmelder",
                 "label": "Bedarfsmelder"
             },
             {
                 "type": "link",
-                "href": "glossary#bedarfstraeger",
+                "href": "/fit-sb/glossary#bedarfstraeger",
                 "label": "Bedarfsträger"
             },
             {
                 "type": "link",
-                "href": "glossary#bedarfsvertreter",
+                "href": "/fit-sb/glossary#bedarfsvertreter",
                 "label": "Bedarfsvertreter"
             },
             {
                 "type": "link",
-                "href": "glossary#betreiber-eines-foederalen-it-standards",
+                "href": "/fit-sb/glossary#betreiber-eines-foederalen-it-standards",
                 "label": "Betreiber eines Föderalen IT-Standards"
             },
             {
                 "type": "link",
-                "href": "glossary#betriebskonzept",
+                "href": "/fit-sb/glossary#betriebskonzept",
                 "label": "Betriebskonzept"
             },
             {
                 "type": "link",
-                "href": "glossary#dms",
+                "href": "/fit-sb/glossary#dms",
                 "label": "DMS"
             },
             {
                 "type": "link",
-                "href": "glossary#definition-of-done",
+                "href": "/fit-sb/glossary#definition-of-done",
                 "label": "Definition of Done"
             },
             {
                 "type": "link",
-                "href": "glossary#defintion-of-ready",
+                "href": "/fit-sb/glossary#defintion-of-ready",
                 "label": "Defintion of Ready"
             },
             {
                 "type": "link",
-                "href": "glossary#dod",
+                "href": "/fit-sb/glossary#dod",
                 "label": "DoD"
             },
             {
                 "type": "link",
-                "href": "glossary#dor",
+                "href": "/fit-sb/glossary#dor",
                 "label": "DoR"
             },
             {
                 "type": "link",
-                "href": "glossary#docusaurus",
+                "href": "/fit-sb/glossary#docusaurus",
                 "label": "Docusaurus"
             },
             {
                 "type": "link",
-                "href": "glossary#dokumentationsportal",
+                "href": "/fit-sb/glossary#dokumentationsportal",
                 "label": "Dokumentationsportal"
             },
             {
                 "type": "link",
-                "href": "glossary#dokumentenmanagement-system",
+                "href": "/fit-sb/glossary#dokumentenmanagement-system",
                 "label": "Dokumentenmanagement-System"
             },
             {
                 "type": "link",
-                "href": "glossary#eam-tool",
+                "href": "/fit-sb/glossary#eam-tool",
                 "label": "EAM-Tool"
             },
             {
                 "type": "link",
-                "href": "glossary#eu-cloud",
+                "href": "/fit-sb/glossary#eu-cloud",
                 "label": "EU-Cloud"
             },
             {
                 "type": "link",
-                "href": "glossary#enterprise-architecture-management-tool",
+                "href": "/fit-sb/glossary#enterprise-architecture-management-tool",
                 "label": "Enterprise-Architecture-Management Tool"
             },
             {
                 "type": "link",
-                "href": "glossary#fit-ab",
+                "href": "/fit-sb/glossary#fit-ab",
                 "label": "FIT-AB"
             },
             {
                 "type": "link",
-                "href": "glossary#fit-standard",
+                "href": "/fit-sb/glossary#fit-standard",
                 "label": "FIT-Standard"
             },
             {
                 "type": "link",
-                "href": "glossary#fitko",
+                "href": "/fit-sb/glossary#fitko",
                 "label": "FITKO"
             },
             {
                 "type": "link",
-                "href": "glossary#fitko-architekturmanagement-projekte-standards",
+                "href": "/fit-sb/glossary#fitko-architekturmanagement-projekte-standards",
                 "label": "FITKO Architekturmanagement-Projekte-Standards"
             },
             {
                 "type": "link",
-                "href": "glossary#fitko-architekturmanangement",
+                "href": "/fit-sb/glossary#fitko-architekturmanangement",
                 "label": "FITKO Architekturmanangement"
             },
             {
                 "type": "link",
-                "href": "glossary#fitko-finanzmanagement",
+                "href": "/fit-sb/glossary#fitko-finanzmanagement",
                 "label": "FITKO Finanzmanagement"
             },
             {
                 "type": "link",
-                "href": "glossary#fitko-portfolio-management",
+                "href": "/fit-sb/glossary#fitko-portfolio-management",
                 "label": "FITKO Portfolio-Management"
             },
             {
                 "type": "link",
-                "href": "glossary#fitko-projektmanagement",
+                "href": "/fit-sb/glossary#fitko-projektmanagement",
                 "label": "FITKO Projektmanagement"
             },
             {
                 "type": "link",
-                "href": "glossary#fitko-standardisierungsmanagement",
+                "href": "/fit-sb/glossary#fitko-standardisierungsmanagement",
                 "label": "FITKO Standardisierungsmanagement"
             },
             {
                 "type": "link",
-                "href": "glossary#fitko-am",
+                "href": "/fit-sb/glossary#fitko-am",
                 "label": "FITKO-AM"
             },
             {
                 "type": "link",
-                "href": "glossary#fitko-aps",
+                "href": "/fit-sb/glossary#fitko-aps",
                 "label": "FITKO-APS"
             },
             {
                 "type": "link",
-                "href": "glossary#fitko-pm",
+                "href": "/fit-sb/glossary#fitko-pm",
                 "label": "FITKO-PM"
             },
             {
                 "type": "link",
-                "href": "glossary#fitko-ppm",
+                "href": "/fit-sb/glossary#fitko-ppm",
                 "label": "FITKO-PPM"
             },
             {
                 "type": "link",
-                "href": "glossary#fitko-stdm",
+                "href": "/fit-sb/glossary#fitko-stdm",
                 "label": "FITKO-STDM"
             },
             {
                 "type": "link",
-                "href": "glossary#foederale-it-kooperation",
+                "href": "/fit-sb/glossary#foederale-it-kooperation",
                 "label": "Föderale IT-Kooperation"
             },
             {
                 "type": "link",
-                "href": "glossary#foederale-it-standards",
+                "href": "/fit-sb/glossary#foederale-it-standards",
                 "label": "Föderale IT-Standards"
             },
             {
                 "type": "link",
-                "href": "glossary#foederales-entwicklungsportal",
+                "href": "/fit-sb/glossary#foederales-entwicklungsportal",
                 "label": "Föderales Entwicklungsportal"
             },
             {
                 "type": "link",
-                "href": "glossary#foederales-it-architekturboard",
+                "href": "/fit-sb/glossary#foederales-it-architekturboard",
                 "label": "Föderales IT Architekturboard"
             },
             {
                 "type": "link",
-                "href": "glossary#foederales-it-architekturmanagement",
+                "href": "/fit-sb/glossary#foederales-it-architekturmanagement",
                 "label": "Föderales IT-Architekturmanagement"
             },
             {
                 "type": "link",
-                "href": "glossary#it-architekturboard",
+                "href": "/fit-sb/glossary#it-architekturboard",
                 "label": "IT-Architekturboard"
             },
             {
                 "type": "link",
-                "href": "glossary#it-plr",
+                "href": "/fit-sb/glossary#it-plr",
                 "label": "IT-PLR"
             },
             {
                 "type": "link",
-                "href": "glossary#it-planungsrat",
+                "href": "/fit-sb/glossary#it-planungsrat",
                 "label": "IT-Planungsrat"
             },
             {
                 "type": "link",
-                "href": "glossary#it-staatsvertrag",
+                "href": "/fit-sb/glossary#it-staatsvertrag",
                 "label": "IT-Staatsvertrag"
             },
             {
                 "type": "link",
-                "href": "glossary#informationsplattform",
+                "href": "/fit-sb/glossary#informationsplattform",
                 "label": "Informationsplattform"
             },
             {
                 "type": "link",
-                "href": "glossary#kommunikationsmanagement",
+                "href": "/fit-sb/glossary#kommunikationsmanagement",
                 "label": "Kommunikationsmanagement"
             },
             {
                 "type": "link",
-                "href": "glossary#lz-rollen",
+                "href": "/fit-sb/glossary#lz-rollen",
                 "label": "LZ-Rollen"
             },
             {
                 "type": "link",
-                "href": "glossary#lebenszyklus-eines-it-standards",
+                "href": "/fit-sb/glossary#lebenszyklus-eines-it-standards",
                 "label": "Lebenszyklus eines IT-Standards"
             },
             {
                 "type": "link",
-                "href": "glossary#low-code-plattform",
+                "href": "/fit-sb/glossary#low-code-plattform",
                 "label": "Low-Code Plattform"
             },
             {
                 "type": "link",
-                "href": "glossary#on-premise",
+                "href": "/fit-sb/glossary#on-premise",
                 "label": "On-Premise"
             },
             {
                 "type": "link",
-                "href": "glossary#ready-for-decommissioning",
+                "href": "/fit-sb/glossary#ready-for-decommissioning",
                 "label": "Ready for Decommissioning"
             },
             {
                 "type": "link",
-                "href": "glossary#ready-for-service",
+                "href": "/fit-sb/glossary#ready-for-service",
                 "label": "Ready for Service"
             },
             {
                 "type": "link",
-                "href": "glossary#rfd",
+                "href": "/fit-sb/glossary#rfd",
                 "label": "RfD"
             },
             {
                 "type": "link",
-                "href": "glossary#rfs",
+                "href": "/fit-sb/glossary#rfs",
                 "label": "RfS"
             },
             {
                 "type": "link",
-                "href": "glossary#rolle-einer-spezifischen-lebenszyklusphase-eines-fit-standards",
+                "href": "/fit-sb/glossary#rolle-einer-spezifischen-lebenszyklusphase-eines-fit-standards",
                 "label": "Rolle einer spezifischen Lebenszyklusphase eines FIT-Standards"
             },
             {
                 "type": "link",
-                "href": "glossary#stdag",
+                "href": "/fit-sb/glossary#stdag",
                 "label": "STDAG"
             },
             {
                 "type": "link",
-                "href": "glossary#stdag-prozess",
+                "href": "/fit-sb/glossary#stdag-prozess",
                 "label": "STDAG-Prozess"
             },
             {
                 "type": "link",
-                "href": "glossary#stdb",
+                "href": "/fit-sb/glossary#stdb",
                 "label": "STDB"
             },
             {
                 "type": "link",
-                "href": "glossary#semistrukturierte-daten",
+                "href": "/fit-sb/glossary#semistrukturierte-daten",
                 "label": "Semistrukturierte Daten"
             },
             {
                 "type": "link",
-                "href": "glossary#stakeholdermanagement",
+                "href": "/fit-sb/glossary#stakeholdermanagement",
                 "label": "Stakeholdermanagement"
             },
             {
                 "type": "link",
-                "href": "glossary#standardisierungsagenda",
+                "href": "/fit-sb/glossary#standardisierungsagenda",
                 "label": "Standardisierungsagenda"
             },
             {
                 "type": "link",
-                "href": "glossary#standardisierungsbedarf",
+                "href": "/fit-sb/glossary#standardisierungsbedarf",
                 "label": "Standardisierungsbedarf"
             },
             {
                 "type": "link",
-                "href": "glossary#standardisierungsboard",
+                "href": "/fit-sb/glossary#standardisierungsboard",
                 "label": "Standardisierungsboard"
             },
             {
                 "type": "link",
-                "href": "glossary#standards-community",
+                "href": "/fit-sb/glossary#standards-community",
                 "label": "Standards Community"
             },
             {
                 "type": "link",
-                "href": "glossary#strukturierte-daten",
+                "href": "/fit-sb/glossary#strukturierte-daten",
                 "label": "Strukturierte Daten"
             },
             {
                 "type": "link",
-                "href": "glossary#taskmanagement",
+                "href": "/fit-sb/glossary#taskmanagement",
                 "label": "Taskmanagement"
             },
             {
                 "type": "link",
-                "href": "glossary#transitionsplan",
+                "href": "/fit-sb/glossary#transitionsplan",
                 "label": "Transitionsplan"
             },
             {
                 "type": "link",
-                "href": "glossary#umsetzungsteam",
+                "href": "/fit-sb/glossary#umsetzungsteam",
                 "label": "Umsetzungsteam"
             },
             {
                 "type": "link",
-                "href": "glossary#unstrukturierte-daten",
+                "href": "/fit-sb/glossary#unstrukturierte-daten",
                 "label": "Unstrukturierte Daten"
             }
         ]
