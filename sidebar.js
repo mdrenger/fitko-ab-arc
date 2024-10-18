@@ -134,7 +134,7 @@ module.exports = {
         label: 'Glossar',
         link: {
             type: 'doc',
-            id: 'glossary',
+            id: 'fit-sb/glossary',
         },
         items: [
             {
