@@ -115,6 +115,16 @@ module.exports = {
                 }
             ]
         },
+        {
+            type: 'category',
+            label: 'Anwendungsszenarien',
+            link: {
+                type: 'doc',
+                id: 'fit-sb/processes/examples/index',
+            },
+            items: [
+            ]
+        },
         ]
     },
     {
