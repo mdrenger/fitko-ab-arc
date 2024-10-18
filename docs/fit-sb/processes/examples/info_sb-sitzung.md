@@ -53,7 +53,7 @@ Zu \"TOP 06 - XUnternehmen\" wurde ein Beschlusstext vorgeschlagen und beschloss
 Der Tagesordnungspunkt \"TOP 03 - Interoperable Europe Act (IEA)\" wurde in einem Arbeitspaket bearbeitet, das in die Besprechung eingebettet ist.
 Um weitere Informationen zu erhalten, öffnen Sie  das Arbeitspaket  mit dem Link 
 
-[![Arbeitspaket IEA](/images/fit-standardisierungsboard/OP-Besprechungen-Arbeitspaket-IEA.png)](/images/fit-standardisierungsboard/OP-Besprechungen-Arbeitspaket-IEA.png).
+[![Arbeitspaket IEA](/images/fit-standardisierungsboard/OP-Besprechungen-Arbeitspaket-IEA1.png)](/images/fit-standardisierungsboard/OP-Besprechungen-Arbeitspaket-IEA1.png).
 
 
 ### Begleitdokumente zu einem Tagesordnungspunkt
