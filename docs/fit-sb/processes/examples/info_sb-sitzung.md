@@ -31,7 +31,7 @@ FIT-SB-Sitzungen werden in [openProject](https://project.fitko.opendesk.live/aut
 ### Teilnehmende der FIT-SB Sitzung
 
 Eine Liste der Teilnehmenden ist unter TOP 01  Begrüßung und Feststellung der Beschlussfähigkeit zu finden.
-![Teilnehmer](static/images/fit-standardisierungsboard/OP-Besprechungen-Teilnehmer.png)
+![Teilnehmer](/images/fit-standardisierungsboard/OP-Besprechungen-Teilnehmer.png)
 
 ### Welche Sitzungsthemen wurden behandelt?
 
