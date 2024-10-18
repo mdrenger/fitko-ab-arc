@@ -1,5 +1,5 @@
 ---
-title: Wie oder wo kann ich Informationen zur FIT-SB-Sitzung am xx-yy-zzzz finden?
+title: Wie kann ich Informationen zur FIT-SB-Sitzung am 19-09-2024 finden?
 ---
 
 Auf dieser Seite wird dargestellt, wie Informationen zu Sitzungen des Föderalen Standardiserungsboards (FIT-SB) gefunden werden.
@@ -17,7 +17,7 @@ FIT-SB-Sitzungen werden in [OpenProject](https://project.fitko.opendesk.live/aut
 
 [![Modul Projekte](/images/fit-standardisierungsboard/oD-Modul-Management-Projekte.png)](https://project.fitko.opendesk.live/my/page)
 
-2. **Projekt** auswählen: itPLR-24-024_FIT-SB
+2. **Projekt** auswählen: \"itPLR-24-024_FIT-SB\"
 
 ![Projekt auswählen](/images/fit-standardisierungsboard/OP-Projektauswahl-ipPLR-angewaehlt.png)
 
@@ -31,9 +31,9 @@ auswählen: \"2024-09-19_FIT-SB-Sitzung\"
 
 ![2024-09-19_FIT-SB-Sitzung](/images/fit-standardisierungsboard/OP-Besprechungen-2024-09-19_FIT-SB_Sitzung.png)
 
-### Teilnehmenr der FIT-SB Sitzung
+### Teilnehmer der FIT-SB Sitzung
 
-Eine Liste der Teilnehmer ist unter \"TOP 01 Begrüßung und Feststellung der Beschlussfähigkeit\" zu finden.
+Eine Liste der Teilnehmer ist unter \"TOP 01 - Begrüßung und Feststellung der Beschlussfähigkeit\" zu finden.
 ![Teilnehmer](/images/fit-standardisierungsboard/OP-Besprechungen-Teilnehmer.png)
 
 ### Welche Sitzungsthemen wurden behandelt?
@@ -45,8 +45,6 @@ Die Tagesordnungspunkte werden abschnittsweise protokollarisch beschrieben.
 ### Welche Beschlüsse wurden gefasst?
 
 Zu \"TOP 06 - XUnternehmen\" wurde ein Beschlusstext vorgeschlagen und beschlossen.
-
-Im Abschnitt \"TOP 06\" ist der Beschluss festgehalten.
 
 [![Beschluss](/images/fit-standardisierungsboard/OP-Beschluesse.png)](/images/fit-standardisierungsboard/OP-Beschluesse.png)
 
