@@ -18,12 +18,15 @@ Der Bedarfsmelder identifziert den Bedarf und meldet diesen an das Standardisier
 Ein Bedarfsträger kontaktiert das Standardisierungsboard (STDB) mit einem konkreten Standardisierungsbedarf, der bereits wesentliche Anforderungen auf Basis der bereitgestellten Hilfsmittel in schriftlicher Form enthält. Ein Bedarf kann entweder ein Neubedarf sein, für den bisher noch kein IT-Standard existiert. Alternativ kann ein Standardisierungsbedarf auch aus einem bestehenden IT-Standard heraus entstehen, an den grundlegende, neue Anforderungen gestellt werden.
 
 ### Bedarfsvertreter {#bedarfsvertreter}
+
 Siehe [Bedarfsträger](#bedarfstraeger)
 
 ## Betreiber eines Föderalen IT-Standards {#betreiber-eines-foederalen-it-standards}
+
 Der Betreiber eines föderalen IT-Standards ist für dessen ordnungsgemäßen Betrieb verantwortlich.
 
 ## Betriebskonzept {#betriebskonzept}
+
 Der Begriff Betriebskonzept beschreibt die Strukturen und Prozesse für das Management eines föderalen IT-Standards, einschließlich der Zusammenarbeit zwischen den Stakeholdern und der Aufnahme von Änderungswünschen.
 
 ### DMS {#dms}

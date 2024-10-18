@@ -134,14 +134,9 @@ module.exports = {
         label: 'Glossar',
         link: {
             type: 'doc',
-            id: 'fit-sb/glossary',
+            id: 'glossary',
         },
         items: [
-            {
-                "type": "link",
-                "href": "glossaryglossar",
-                "label": "Glossar"
-            },
             {
                 "type": "link",
                 "href": "glossary#anforderungsmanagement",
