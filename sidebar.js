@@ -124,6 +124,7 @@ module.exports = {
             },
             items: [
                 'fit-sb/processes/examples/info_sb-sitzung',
+                'fit-sb/processes/examples/info_themenfeld',
             ]
         },
         ]
