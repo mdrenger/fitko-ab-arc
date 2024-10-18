@@ -123,6 +123,7 @@ module.exports = {
                 id: 'fit-sb/processes/examples/index',
             },
             items: [
+                'fit-sb/processes/examples/info_sb-sitzung',
             ]
         },
         ]

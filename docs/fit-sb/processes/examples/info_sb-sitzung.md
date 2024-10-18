@@ -43,7 +43,7 @@ Die Tagesordnungspunkte werden abschnittsweise protokollarisch beschrieben.
 Zu TOP 06 XUnternehmen wurde ein Beschlusstext vorgeschlagen und beschlossen.
 Im Abschnitt TOP 06 ist der Beschluss festgehalten.
 
-[![Beschluss](static/images/fit-standardisierungsboard/OP-Beschluesse.png)](static/images/fit-standardisierungsboard/OP-Beschluesse.png)
+[![Beschluss](/images/fit-standardisierungsboard/OP-Beschluesse.png)](/images/fit-standardisierungsboard/OP-Beschluesse.png)
 
 ### Einzelheiten zu einem Tagesordnungspunkt
 
