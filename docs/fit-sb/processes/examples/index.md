@@ -4,10 +4,6 @@ title: Anwendungsszenarien
 
 Die nachfolgenden Anwendungsszenarien beschreiben besipielshaft die Überlegungen und Aktivitäten, die ein Nutzender unternimmt, um ein bestimmtes Ziel zu erreichen.
 
-## Beispiel 1
+## Wie oder wo kann ich Informationen zur FIT-SB-Sitzung am xx-yy-zzzz finden?
 
-Bla-bla
-
-## Beispiel 2
-
-Bla-bla
+## Wie ist der Stand der Entwicklungen im Themenfeld AB?
