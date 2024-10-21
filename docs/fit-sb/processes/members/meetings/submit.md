@@ -18,7 +18,7 @@ Wenn Sie Themen zur Diskussion oder für einen Beschluss in einer der kommenden 
 1. Klicken Sie auf das „+“-Symbol und erstellen Sie ein neues „Sitzungsthema (FIT-SB)“.
 [![Sitzungsthema erstellen](/images/fit-standardisierungsboard/submit-2-Plus-AP_erstellen.png)](/images/fit-standardisierungsboard/submit-2-Plus-AP_erstellen.png) 
 1. Füllen Sie die Felder aus.
-Hinweise zur Befüllung finden Sie [hier](#ausfüllhinweise). Detaillierte Informationen zu den Werten in den Feldern „Priorität“, „Ziel in der Sitzung“ und „Schlagworte“ finden Sie nach den Ausfüllhinweisen unter den jeweiligen Feldbeschreibungen.
+Hinweise zur Befüllung finden Sie nachfolgend unter "Ausfüllhinweise". Detaillierte Informationen zu den Werten in den Feldern „Priorität“, „Ziel in der Sitzung“ und „Schlagworte“ finden Sie nach den Ausfüllhinweisen unter den jeweiligen Feldbeschreibungen.
 [![Maske Sitzungsthema](/images/fit-standardisierungsboard/submit-3-AP-Maske.png)](/images/fit-standardisierungsboard/submit-3-AP-Maske.png)
 
 # Ausfüllhinweise
