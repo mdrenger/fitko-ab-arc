@@ -48,6 +48,10 @@ Bitte bestimmen Sie die Priorität, mit der aus Ihrer Sicht das Thema behandelt 
 |Hoch|Das Thema ist dringend und sollte unbedingt in der nächsten Sitzung behandelt werden.|
 |Sofort|Das Thema ist sehr dringend und erfordert eine Sondersitzung.|
 
+# Feld "Schlagwort (e)"
+
+Weitere Informationen zu den Schlagworten finden Sie hier.
+
 # Feld "Ziel in der Sitzung"
 
 Bitte geben Sie an, ob es sich bei dem beantragten Thema um eine Diskussion oder einen erbeteten Beschluss handelt.
@@ -56,7 +60,3 @@ Bitte geben Sie an, ob es sich bei dem beantragten Thema um eine Diskussion oder
 |-|-|
 |Diskussion|Es wird eine Diskussion benötigt, ohne dass ein Beschluss gefasst werden muss.|
 |Beschluss|Es wird voraussichtlich sowohl eine Diskussion als auch ein Beschluss benötigt.|
-
-# Feld "Schlagwort (e)"
-
-Weitere Informationen zu den Schlagworten finden Sie hier.
