@@ -1,6 +1,5 @@
 ---
 title: Erste Schritte
-slug: first_steps/
 ---
 
 ## Herzlich Willkommen in Ihrem openDesk-Zugang
@@ -31,8 +30,7 @@ Aktuell steht Ihnen openDesk für folgende Zwecke zur Verfügung:
 
 ## Navigation in dieser Online-Anleitung
 
-Navigieren sie über das Menü in der Seitenleiste links oder verwenden sie dafür die Sitemap-Grafik auf der [FIT-SB-Startseite](/fit-sb/).
+Navigieren sie über das Menü in der Seitenleiste links (auf kleinen Bildschirmen: Klicken Sie zuerst auf das **☰**-Symbol) oder verwenden sie dafür die Sitemap-Grafik auf der [FIT-SB-Startseite](/fit-sb/).
 
 **Viel Spaß mit openDesk für das FIT-Standardisierungsboard!**  
-Bei Fragen oder Anregungen senden Sie eine E-Mail an [it-standards\@fitko.de](mailto:it-standards@fitko.de).
-
+Bei Fragen, Problemen oder Anregungen senden Sie eine E-Mail an [it-standards\@fitko.de](mailto:it-standards@fitko.de).
