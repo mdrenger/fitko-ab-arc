@@ -52,6 +52,7 @@ module.exports = {
                 id: 'fit-sb/processes/members/index',
             },
             items: [
+                'fit-sb/processes/members/first_steps',
                 'fit-sb/processes/members/work_packages',
                 {
                     type: 'category',
