@@ -3,11 +3,11 @@ title: Ein Sitzungsthema einreichen
 ---
 
 (% class="wikigeneratedid" %)
-# Anmeldefrist
+## Anmeldefrist
 
 Themen für die nächste FIT-SB-Sitzung können bis spätestens zehn Tage vor der Sitzung eingereicht werden.
 
-# Einreichung eines Sitzungsthemas über openDesk
+## Einreichung eines Sitzungsthemas über openDesk
 
 Wenn Sie Themen zur Diskussion oder für einen Beschluss in einer der kommenden FIT-SB-Sitzungen anregen möchten, folgen Sie bitte den untenstehenden Schritten:
 
@@ -21,7 +21,7 @@ Wenn Sie Themen zur Diskussion oder für einen Beschluss in einer der kommenden 
 Hinweise zur Befüllung finden Sie nachfolgend unter "Ausfüllhinweise". Detaillierte Informationen zu den Werten in den Feldern „Priorität“, „Ziel in der Sitzung“ und „Schlagworte“ finden Sie nach den Ausfüllhinweisen unter den jeweiligen Feldbeschreibungen.
 [![Maske Sitzungsthema](/images/fit-standardisierungsboard/submit-3-AP-Maske.png)](/images/fit-standardisierungsboard/submit-3-AP-Maske.png)
 
-# Ausfüllhinweise
+## Ausfüllhinweise
 
 |Feld|Ausfüllhinweis|
 |-|-|
@@ -37,15 +37,13 @@ Hinweise zur Befüllung finden Sie nachfolgend unter "Ausfüllhinweise". Detaill
 |Beschluss (FIT-SB-GS)|Dokumentation des gefassten Beschlusses bei einer Beschlussfassung|
 |Anhänge|(Optional) Relevante Dokumente, die für die Diskussion oder den Beschluss nützlich sind|
 
-
 :::note[Hinweis]
 
 Felder mit dem Zusatz (FIT-SB-GS) werden von der FIT-SB-Geschäftsstelle bearbeitet.
 
 :::
 
-
-## Feld "Priorität"
+### Feld "Priorität"
 
 Bitte bestimmen Sie die Priorität, mit der aus Ihrer Sicht das Thema behandelt werden sollte.
 
@@ -56,13 +54,11 @@ Bitte bestimmen Sie die Priorität, mit der aus Ihrer Sicht das Thema behandelt 
 |Hoch|Das Thema ist dringend und sollte unbedingt in der nächsten Sitzung behandelt werden.|
 |Sofort|Das Thema ist sehr dringend und erfordert eine Sondersitzung.|
 
-
-## Feld "Schlagwort (e)"
+### Feld "Schlagwort (e)"
 
 Weitere Informationen zu den Schlagworten finden Sie hier.
 
-
-## Feld "Ziel in der Sitzung"
+### Feld "Ziel in der Sitzung"
 
 Bitte geben Sie an, ob es sich bei dem beantragten Thema um eine Diskussion oder einen erbeteten Beschluss handelt.
 
