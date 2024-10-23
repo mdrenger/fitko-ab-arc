@@ -1,6 +1,6 @@
 <IfModule mod_headers.c>
     <FilesMatch "\.(html|css|js)$">
-        Header set Content-Security-Policy "default-src 'self'; img-src 'self' data:; script-src 'self' 'sha256-rbL1FS1QyKs7DuiTfaNIZuaoeW4c1vrW0bZFVGcIJtw=' 'sha256-pBkmluod9Ko4GzDfbWgKM/wxzujFXUdGVOePkwOQT+c='; style-src-attr 'self' 'unsafe-hashes' 'sha256-z1feagJIYQX5xSgilbQgdvBTP2Vm7MYfTpWz4KU5sxs=' 'sha256-hnO/FXXmZf4wdCRroOvzCibl0PiD7VTTA+VTv2brO84=' 'sha256-o5A58a8c40yEMDiK8vuT+XhzDig6INUxwaQT5T6IR9s='; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+        Header set Content-Security-Policy "default-src 'self'; img-src 'self' data:; script-src 'self' 'sha256-i73kd7kOyvsO1swfYOEO6BJ7iubFkFtQbUP+VpZPx34=' 'sha256-rbL1FS1QyKs7DuiTfaNIZuaoeW4c1vrW0bZFVGcIJtw=' 'sha256-pBkmluod9Ko4GzDfbWgKM/wxzujFXUdGVOePkwOQT+c='; style-src-attr 'self' 'unsafe-hashes' 'sha256-z1feagJIYQX5xSgilbQgdvBTP2Vm7MYfTpWz4KU5sxs=' 'sha256-hnO/FXXmZf4wdCRroOvzCibl0PiD7VTTA+VTv2brO84=' 'sha256-o5A58a8c40yEMDiK8vuT+XhzDig6INUxwaQT5T6IR9s='; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
     </FilesMatch>
     Header always set Strict-Transport-Security "max-age=15768000; includeSubDomains; preload"
     Header always set Referrer-Policy "no-referrer"
