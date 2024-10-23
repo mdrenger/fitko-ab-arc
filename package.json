@@ -46,6 +46,7 @@
     ]
   },
   "resolutions": {
+    "cookie": "^0.7.2",
     "minimatch": "^3.0.5",
     "path-to-regexp": "^3.3.0",
     "postcss": "^8.4.38",
