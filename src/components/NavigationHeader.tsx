@@ -28,15 +28,12 @@ export default () => {
     const fitkoDomain = 'https://docs.fitko.de'
     const routeHome = fitkoDomain + '/'
 
-    // Calculate breakpoint for mobile menu
-    const breakpoint = 'sm'
-
     return (
         <div className='portal-header'>
             {/* Ensure Tailwind classes are loaded */}
             <div className='sm:block xl:block hidden xl:hidden sm:hidden'></div>
             {/* Navbar for small screens */}
-            <div className={`${breakpoint}:hidden pb-2`}>
+            <div className={`sm:hidden pb-2`}>
                 <div className='bg-gray-100 text-black p-2 shadow shadow-gray-500/50 flex flex-row justify-end'>
                     {!theMenuIsOpen && <button type='button' title='Menü anzeigen' tabIndex={0} id='req-open' onClick={() => setTheMenuIsOpen(true)}>
                         <IconMenu2 aria-hidden='true' className='cursor-pointer'/>
@@ -53,12 +50,12 @@ export default () => {
                     {/* home */}
                     <li className='my-4'>
                         <a href={`${routeHome}`} className='hover:underline' title='Home' onClick={() => setTheMenuIsOpen(false)}>
-                            <div className='inline-flex'>
-                                <div className='pr-2'>
+                            <span className='inline-flex'>
+                                <span className='pr-2'>
                                     <IconHome className='h-5 pt-1'/>
-                                </div>
+                                </span>
                                 { translate('navbar.labels.back')}
-                            </div>
+                            </span>
                         </a>
                     </li>
                     <li className='my-4'>
@@ -75,7 +72,7 @@ export default () => {
             </nav>}
 
             {/* navbar for large screens */}
-            <div className={`hidden ${breakpoint}:block pb-2 sm:pb-4`}>
+            <div className={`hidden sm:block pb-2 sm:pb-4`}>
                 <div className='fixed top-0 left-0 right-0 z-99 tracking-wide'>
                     <nav className='bg-gray-100 text-gray-700 px-8 gap-8 shadow shadow-gray-500/50 flex flex-row justify-between text-xs underline-offset-2 uppercase '>
                         <div className='flex gap-4 items-center'>
