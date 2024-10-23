@@ -8,7 +8,7 @@ FIT-SB-Sitzungen werden überwiegend über openDesk (OpenProject) organisiert.
 
 Diese Plattform ermöglicht es, Informationen wie die Tagesordnung, Protokolle sowie verknüpfte Aufgaben und Verantwortlichkeiten übersichtlich und leicht zugänglich für alle FIT-SB-Mitglieder bereitzustellen. Diskussionen und Beschlüsse werden transparent dokumentiert.
 
-Die folgende Darstellung gibt Ihnen einen umfassenden Überblick über die einzelnen Phasen einer FIT-SB-Sitzung sowie die jeweiligen Aufgaben und Verantwortlichkeiten in jeder Phase.
+Die folgende Darstellung gibt Ihnen einen Überblick über die einzelnen Phasen einer FIT-SB-Sitzung sowie die jeweiligen Aufgaben und Verantwortlichkeiten in jeder Phase.
 
 
 <div className="meeting-tl light">
@@ -50,4 +50,4 @@ Sollte ein Thema nicht für die nächste Sitzung berücksichtigt werden können,
 
 ## Aufgaben zu Sitzungsthemen
 
-Wenn aus Sitzungsthemen Aufgaben entstehen, werden diese nach der Sitzung von der FIT-SB-GS als Arbeitspakete des Typs "Aufgabe (FIT-SB)" erstellt. Wie Aufgaben bearbeitet werden entnehmen Sie bitte LINK
+Wenn aus Sitzungsthemen Aufgaben entstehen, werden diese nach der Sitzung von der FIT-SB-GS als Arbeitspakete des Typs "Aufgabe (FIT-SB)" erstellt.
