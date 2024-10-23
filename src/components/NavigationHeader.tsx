@@ -1,12 +1,10 @@
 import React, { useState } from 'react';
-import CSS from 'csstype'
 import { IconMenu2, IconX, IconConfetti } from '@tabler/icons-react'
 import useTranslation from '../shared/use-translation'
 // @ts-ignore
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 
 const { translate } = useTranslation()
-const isBrowser = () => typeof window !== 'undefined'
 
 // Home icon for NavBar
 const IconHome = (props) => (
@@ -27,18 +25,17 @@ export default () => {
     
     const [theMenuIsOpen, setTheMenuIsOpen] = useState(false)
 
-    const location = isBrowser() ? window.location : { pathname: '/' }
     const fitkoDomain = 'https://docs.fitko.de'
     const routeHome = fitkoDomain + '/'
 
     // Calculate breakpoint for mobile menu
-    const breakpoint = location.pathname.includes('/fit-standards/') ? 'xl' : 'sm'
+    const breakpoint = 'sm'
 
     return (
         <div className='portal-header'>
             {/* Ensure Tailwind classes are loaded */}
             <div className='sm:block xl:block hidden xl:hidden sm:hidden'></div>
-            {/* Navbar for small screens (different break point for info plattform) */}
+            {/* Navbar for small screens */}
             <div className={`${breakpoint}:hidden pb-2`}>
                 <div className='bg-gray-100 text-black p-2 shadow shadow-gray-500/50 flex flex-row justify-end'>
                     {!theMenuIsOpen && <button type='button' title='Menü anzeigen' tabIndex={0} id='req-open' onClick={() => setTheMenuIsOpen(true)}>
@@ -77,7 +74,7 @@ export default () => {
                 </ul>
             </nav>}
 
-            {/* navbar for large screens  (different break point for info plattform) */}
+            {/* navbar for large screens */}
             <div className={`hidden ${breakpoint}:block pb-2 sm:pb-4`}>
                 <div className='fixed top-0 left-0 right-0 z-99 tracking-wide'>
                     <nav className='bg-gray-100 text-gray-700 px-8 gap-8 shadow shadow-gray-500/50 flex flex-row justify-between text-xs underline-offset-2 uppercase '>
