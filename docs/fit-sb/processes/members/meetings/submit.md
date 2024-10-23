@@ -37,7 +37,8 @@ Hinweise zur Befüllung finden Sie nachfolgend unter "Ausfüllhinweise". Detaill
 |Beschluss (FIT-SB-GS)|Dokumentation des gefassten Beschlusses bei einer Beschlussfassung|
 |Anhänge|(Optional) Relevante Dokumente, die für die Diskussion oder den Beschluss nützlich sind|
 
-:::Hinweis
+
+:::note[Hinweis]
 
 Felder mit dem Zusatz (FIT-SB-GS) werden von der FIT-SB-Geschäftsstelle bearbeitet.
 
