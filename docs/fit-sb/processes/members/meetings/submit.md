@@ -5,7 +5,7 @@ title: Ein Sitzungsthema einreichen
 (% class="wikigeneratedid" %)
 # Anmeldefrist
 
-Themen für die nächste FIT-SB-Sitzung können bis spätestens eine Woche vor der Sitzung eingereicht werden.
+Themen für die nächste FIT-SB-Sitzung können bis spätestens zehn Tage vor der Sitzung eingereicht werden.
 
 # Einreichung eines Sitzungsthemas über openDesk
 
