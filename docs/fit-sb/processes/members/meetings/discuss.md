@@ -7,7 +7,10 @@ Für einen umfassenden Überblick über alle offenen oder alle Sitzungsthemen nu
 In diesen Ansichten können Sie alle relevanten Sitzungsthemen einsehen. 
 Um ein Sitzungsthema mit anderen FIT-SB-Mitgliedern zu diskutieren, verwenden Sie das Kommentarfeld im jeweiligen Sitzungsthema.
 
-Hinweis: Sitzungsthemen sind auch in den Standard-Arbeitspaketansichten wie „Alle offenen“ zu finden.
+:::Hinweis
 
+Sitzungsthemen sind auch in den Standard-Arbeitspaketansichten wie „Alle offenen“ zu finden.
+
+:::
 
 [![Sitzungsthemen einsehen](/images/fit-standardisierungsboard/discuss-1.png)](/images/fit-standardisierungsboard/discuss-1.png) 
