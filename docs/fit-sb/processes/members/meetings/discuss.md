@@ -1,5 +1,5 @@
 ---
-title: Sitzungsthemen einsehen und diskutieren
+title: Sitzungsthemen: Einsehen, diskutieren und orientieren
 ---
 
 Für einen umfassenden Überblick über alle offenen oder alle Sitzungsthemen nutzen Sie bitte die als Favoriten gespeicherten Ansichten „Alle offenen Sitzungsthemen“ und „Alle Sitzungsthemen“. 

@@ -6,7 +6,7 @@ Die Aktivitäten des FIT-Standardisierungsboards sind als [Projekt](https://www.
 
 Die einzelnen Aktivitäten werden in [Arbeitspaketen](https://www.openproject.org/de/docs/glossar/#arbeitspaket) organisiert und hierarchisch geordnet.
 
-Um die Aktivitäten gut abbilden zu können werden Im Projekt itPLR-24-024_FIT-SB folgende Typen von Arbeitspaketen verwendet:
+Um die Aktivitäten gut abbilden zu können werden im Projekt itPLR-24-024_FIT-SB folgende Typen von Arbeitspaketen verwendet:
 
 * Meilenstein
 * Phase
@@ -28,4 +28,4 @@ Der Arbeitspaket-Typ Aufgabe (FIT-SB) erweitert den OpenProject Arbeitspaket-Typ
 
 ## Arbeitspaket-Typ EPIC (FIT-SB)
 
-Im Arbeitspaket-Typ EPIC (FIT-SB) sind Arbeitspakete thematisch zusammengefasst.
+Im Arbeitspaket-Typ EPIC (FIT-SB) sind Arbeitspakete thematisch zusammengefasst. Dieser Arbeitspaket-Typ erweitert den OpenProject Arbeitspaket-Typ Epic ebenfalls um die Möglichkeit Schlagworte zu vergeben.
