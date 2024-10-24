@@ -5,11 +5,11 @@ slug: /fit-sb/
 ---
 import SitemapSvg from '/images/fit-standardisierungsboard/FIT-SB_Dokumentation-Navigation.svg'
 
-Auf dieser und den folgenden Seiten finden Sie Nutzungshinweise zum Umgang mit openDesk, die speziell auf die Aufgaben und Prozesse des FIT-Standardisierungsboards ausgerichtet sind.
+Auf dieser und den folgenden Seiten finden Sie Nutzungshinweise zum Umgang mit openDesk, die speziell auf die Aufgaben und Prozesse des FIT-Standardisierungsboards (FIT-SB) ausgerichtet sind.
 
 ## Navigation auf dieser Webpräsenz
 
-Verwenden Sie zur Navigation das Menü oder klicken Sie auf das Element in der Grafik, zu dem Sie Informationen wünschen.
+Verwenden Sie zur Navigation das Menü in der linken Seitenleiste (auf kleinen Bildschirmen öffnen Sie zunächst das Menü durch Anklicken des **☰**-Symbols) oder klicken Sie auf das Element in der Grafik, zu dem Sie Informationen wünschen.
 Alle hinterlegten Informationen sind prinzipiell für jede beteiligte Person geeignet.
 
 ### Informationen zur Sitemap-Grafik
