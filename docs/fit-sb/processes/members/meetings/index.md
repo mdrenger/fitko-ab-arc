@@ -29,15 +29,15 @@ Während der Sitzung werden die geplanten Sitzungsthemen behandelt. Dies kann en
 
 :::note[Hinweis]
 
-Beschlüsse werden sowohl in den Tagesordnungspunkten der FIT-SB-Sitzung als auch im Feld „Beschluss“ des jeweiligen Sitzungsthemas dokumentiert.
+Beschlüsse werden in openDesk (OpenProject) sowohl in einer FIT-SB-Sitzung als auch in den jeweiligen Sitzungsthemen (im Feld „Beschluss“) dokumentiert.
 
 :::
 
 ## Priorisierung und Auswahl der Sitzungsthemen für die anstehende Sitzung
 
-In Abstimmung mit der FIT-SB-GS prorisiert der FIT-SB-Vorsitz bei der Erstellung der Tagesordnung insbesondere Themen, die einen Beschluss des FIT-SB erfordern, sowie Themen, die durch den IT-PLR oder die AL-Runde initiiert wurden.
+In Abstimmung mit dem FIT-SB-Vorsitz priorisiert die FIT-SB-Geschäftsstelle bei der Erstellung der Tagesordnung insbesondere Themen, die einen Beschluss des FIT-SB erfordern, sowie Themen, die durch den IT-PLR oder die AL-Runde initiiert wurden.
 
-Falls nach der Sichtung durch den FIT-SB-Vorsitz und die FIT-SB-GS mehr Themen zur Auswahl stehen, als in der verfügbaren Sitzungszeit behandelt werden können, entscheidet der FIT-SB-Vorsitz über die Aufnahme des Themas für die anstehende Sitzung. Themen, die nicht besprochen werden können, werden auf eine spätere Sitzung verschoben.
+Falls nach der Sichtung durch die FIT-SB-GS und den FIT-SB-Vorsitz mehr Themen zur Auswahl stehen, als in der verfügbaren Sitzungszeit behandelt werden können, entscheidet der FIT-SB-Vorsitz über die Aufnahme des Themas für die anstehende Sitzung. Themen, die nicht besprochen werden können, werden auf eine spätere Sitzung verschoben.
 
 :::note[Hinweis]
 
