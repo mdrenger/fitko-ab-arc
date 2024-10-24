@@ -23,6 +23,12 @@ Die folgende Darstellung gibt Ihnen einen Überblick über die einzelnen Phasen 
 1. Sollen Gäste zur Sitzung eingeladen werden, wenden Sie sich bitte an die FIT-SB-GS [it-standards@fitko.de](mailto:it-standards@fitko.de).
 1. Sie erhalten die finale Tagesordnung sowie alle dazugehörigen Unterlagen per E-Mail von der FIT-SB-GS.
 
+## FIT-SB-Sitzungen in openDesk
+
+FIT-SB-Sitzungen werden in openDesk im Bereich "Besprechungen" angezeigt.
+
+[![FIT-SB-Sitzungen](/images/fit-standardisierungsboard/meetings-index-1.png)](/images/fit-standardisierungsboard/meetings-index-1.png)
+
 ## Behandlung der Sitzungsthemen in einer FIT-SB-Sitzung
 
 Während der Sitzung werden die geplanten Sitzungsthemen behandelt. Dies kann entweder durch Diskussionen, die Festlegung weiterer Arbeitsaufträge oder durch die Fassung eines Beschlusses erfolgen.
