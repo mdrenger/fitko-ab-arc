@@ -9,7 +9,7 @@ Nachdem sie sich in **openDesk** angemeldet haben, sehen sie die **openDesk**-Ar
 
 ![Die openDesk Arbeitsoberfläche](/images/fit-standardisierungsboard/oD-oberflaeche-1.png)
 
-#  Allgemeine Beschreibungen
+# Allgemeine Beschreibungen
 
 Grundsätzlich steht ihnen als Mitglied des FIT-Standardisierungsboards **openDesk** für folgende Zwecke zur Verfügung:
 

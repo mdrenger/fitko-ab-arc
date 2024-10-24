@@ -148,7 +148,7 @@ In diesem Prozessschritt werden Verantwortliche und Bearbeiter zugewiesen. Gegeb
 ### Daten
 
 Es wird analysiert, wie die Daten der eingehenden Anfrage einzustufen sind.
-Dabei  wird unterschieden zwischen
+Dabei wird unterschieden zwischen
 * unstrukturierten Daten
 * halbstrukturierten Daten
 * strukturierten Daten
