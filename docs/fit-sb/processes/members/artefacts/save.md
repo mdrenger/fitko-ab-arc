@@ -13,7 +13,7 @@ Dies kann auf verschiedenen Wegen geschehen:
 
 * Zum Speichern im **Modul Dateien (Nextcloud)** können verschiedene Vorgehensweisen genutzt werden:
     * **Weboberfläche**: Laden von Dokumente mit der Weboberfläche. Dazu ziehen Sie die betreffende Datei in das Browser-Fenster.
-    * **WebDAV**: Das Laden in ein passende Verzeichnis mit dem Windows-Explorer und  der WebDAV-Verbindung ist im Menüpunkt Dateien-Einstellungen beschrieben.
+    * **WebDAV**: Das Laden in ein passendes Verzeichnis mit dem Windows-Explorer und der WebDAV-Verbindung ist im Menüpunkt Dateien-Einstellungen beschrieben.
     
     [![Datei hochladen](/images/fit-standardisierungsboard/artefacts-save-2.png)](/images/fit-standardisierungsboard/artefacts-save-2.png)
 
@@ -21,7 +21,7 @@ Dies kann auf verschiedenen Wegen geschehen:
 
 ## Wo speichere ich Artefakte in der Nextcloud?
 
-Die nextcloud verfügt über ein hierarchisch gegliedertes Dateisystem zum Speichern von Artfakten.
+Die Nextcloud verfügt über ein hierarchisch gegliedertes Dateisystem zum Speichern von Artefakten.
 
 Es ist nach Themenfeldern gegliedert nach denen die Verzeichnisse benannt sind.
 
@@ -31,4 +31,4 @@ Der Aufbau des Dateisystems ist auf der Seite [Wo finde ich Artefakte](docs/fit
 
 ## Welche Dateiformate werden unterstützt?
 
-In openDesk können Artefakte in den gängigen Office-Formaten (Word, Excel, Powerpoint - OOXML-Dateiformat ) mit Collabora online erzeugt und bearbeitet werden. 
+In openDesk können Artefakte in den gängigen Office-Formaten (Word, Excel, Powerpoint - OOXML-Dateiformat) mit Collabora online erzeugt und bearbeitet werden. 
