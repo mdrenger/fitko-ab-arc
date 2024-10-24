@@ -10,7 +10,6 @@ Diese Plattform ermöglicht es, Informationen wie die Tagesordnung, Protokolle s
 
 Die folgende Darstellung gibt Ihnen einen Überblick über die einzelnen Phasen einer FIT-SB-Sitzung sowie die jeweiligen Aufgaben und Verantwortlichkeiten in jeder Phase.
 
-
 <div className="meeting-tl light">
 ![Sitzungen: Zeitliche Abfolge](/images/fit-standardisierungsboard/Besprechungen-Timeline.png)
 </div>
@@ -23,8 +22,6 @@ Die folgende Darstellung gibt Ihnen einen Überblick über die einzelnen Phasen 
 1. Sie erhalten einen Entwurf der Tagesordnung, einschließlich der ausgewählten Sitzungsthemen, per E-Mail von der FIT-SB-GS.
 1. Sollen Gäste zur Sitzung eingeladen werden, wenden Sie sich bitte an die FIT-SB-GS [it-standards@fitko.de](mailto:it-standards@fitko.de).
 1. Sie erhalten die finale Tagesordnung sowie alle dazugehörigen Unterlagen per E-Mail von der FIT-SB-GS.
-
-
 
 ## Behandlung der Sitzungsthemen in einer FIT-SB-Sitzung
 
