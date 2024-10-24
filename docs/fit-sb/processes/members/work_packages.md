@@ -2,7 +2,7 @@
 title: Umgang mit Arbeitspaketen
 ---
 
-Die Aktivitäten des FIT-Standardisierungsboards sind als [Projekt](https://www.openproject.org/de/docs/glossar/#projekt) [itPLR-24-024_FIT-SB](url:https://project.fitko.opendesk.live/projects/3/?jump=angular) im openDesk Modul [Projekte](https://project.fitko.opendesk.live) zusammengefasst.
+Die Aktivitäten des FIT-Standardisierungsboards sind im openDesk-Modul [Projekte](https://project.fitko.opendesk.live) unter dem [Projekt](https://www.openproject.org/de/docs/glossar/#projekt) [itPLR-24-024_FIT-SB](url:https://project.fitko.opendesk.live/projects/3/?jump=angular) zusammengefasst.
 
 Die einzelnen Aktivitäten werden in [Arbeitspaketen](https://www.openproject.org/de/docs/glossar/#arbeitspaket) organisiert und hierarchisch geordnet.
 
