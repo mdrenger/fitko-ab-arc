@@ -10,7 +10,7 @@ Für einen umfassenden Überblick über alle offenen oder alle Sitzungsthemen nu
 
 :::note[Hinweis]
 
-Sitzungsthemen sind auch in den Standard-Arbeitspaketansichten wie „Alle offenen“ zu finden.
+Sitzungsthemen sind auch in den hier angezeigten Standard-Arbeitspaketansichten wie „Alle offenen“ zu finden.
 
 :::
 
@@ -24,9 +24,9 @@ Sitzungsthemen befinden sich einem der folgenden Status:
 
 |Status in openDesk|Bedeutung|
 |-|-|
-|Neu (Besprechung)|Ein neu eingereichtes Thema, das zur Aufnahme in die Tagesordnung einer zukünftigen Sitzung eingereicht wurde.|
+|Neu (Besprechung)|Ein neu eingereichtes Thema.|
 |Themenspeicher|Das Sitzungsthema wurde für zukünftige Sitzungen vorgemerkt und wird regelmäßig auf seine Relevanz überprüft.|
-|Nächste Sitzung|Das Sitzungsthema ist für die kommende FIT-SB-Sitzung vorgesehen.|
+|Nächste Sitzung|Das Sitzungsthema ist für die kommende Sitzung vorgesehen.|
 |Übernächste Sitzung|Das Sitzungsthema ist für die Sitzung nach der kommenden Sitzung vorgesehen.|
 |Abgeschlossen|Das Sitzungsthema <br/> - wurde final besprochen. <br/> - zu dem ein Beschluss gefasst wurde. <br/> - zu dem alle verknüpften Arbeitspakete (Aufgaben) abgeschlossen wurden.|
 
