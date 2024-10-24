@@ -2,11 +2,11 @@
 title: Artefakte verwalten
 ---
 
-In diesem Themenbereich geht es um umfassende Informationen zur Verwaltung von Artefakten in openDesk, konkret: das Speichern und Wiederauffinden von Artefakten.
+In diesem Themenbereich finden Sie umfassende Informationen zur Verwaltung von Artefakten in openDesk, konkret: zum Speichern und Wiederauffinden von Artefakten.
 
 ## Speichern von Artefakten
 
-Die Seite [Speichern von Artefakten](https://preview.docs.fitko.dev/fit/!33/fit-sb/processes/members/artefacts/save) beschreibt, wie sie als nutzende Person Artefakte im System speichern können.  
+Die Seite [Speichern von Artefakten](https://preview.docs.fitko.dev/fit/!33/fit-sb/processes/members/artefacts/save) beschreibt, wie Sie als nutzende Person Artefakte im System speichern können.  
 Dazu gehört die Navigation zum entsprechenden Formular, das Ausfüllen aller erforderlichen Felder, der Upload relevanter Dateien und das Speichern des Artefakts.
 
 ## Finden von Artefakten
