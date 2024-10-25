@@ -232,11 +232,6 @@ module.exports = {
             },
             {
                 "type": "link",
-                "href": "/fit-sb/glossary#eu-cloud",
-                "label": "EU-Cloud"
-            },
-            {
-                "type": "link",
                 "href": "/fit-sb/glossary#enterprise-architecture-management-tool",
                 "label": "Enterprise-Architecture-Management Tool"
             },

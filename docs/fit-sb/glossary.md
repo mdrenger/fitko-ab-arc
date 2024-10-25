@@ -69,10 +69,6 @@ Der Begriff Dokumentenmanagement bezeichnet die datenbankgestützte Verwaltu
 
 Siehe [Enterprise-Architecture-Management Tool](#enterprise-architecture-management-tool)
 
-## EU-Cloud {#eu-cloud}
-
-In Ländern der europäischen Union gespeicherter Datenverbund
-
 ## Enterprise-Architecture-Management Tool {#enterprise-architecture-management-tool}
 
 System zur Abbildung und Modellierung des Gesamtsystems an Komponenten und Schnittstellen (Enterprise-Architektur), das für die digitale Abwicklung vom Verwaltungsleistungen in Deutschland im Einsatz ist bzw. in Zukunft sein wird.
