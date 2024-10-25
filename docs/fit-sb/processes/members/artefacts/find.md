@@ -1,6 +1,7 @@
 ---
 title: Wo finde ich welche Artefakte?
 ---
+## VARIANTE 1
 
 Die Artefakte für das FIT-Standardisierungsboard finden Sie im Modul [Dateien](https://fs.fitko.opendesk.live/index.php/apps/files) (Nextcloud).
 ![Modul Dateien](/images/fit-standardisierungsboard/od-Dateien.png)
@@ -25,16 +26,13 @@ Die folgende Tabelle zeigt die Hauptordner des Verzeichnisses für das FIT-SB (i
 
 
 ---
+## VARIANTE 2
 
-Die Artefakte für das FIT-Standardisierungsboard finden Sie unter [Dateien]
+Die Artefakte für das FIT-Standardisierungsboard finden Sie unter [Dateien](https://fs.fitko.opendesk.live/index.php/apps/files).
 
-//Neuer Screenshot
-
-(https://fs.fitko.opendesk.live/index.php/apps/files).
-![Modul Dateien](/images/fit-standardisierungsboard/od-Dateien.png)
+![Modul Dateien](/images/fit-standardisierungsboard/artefacts-find-2.png)
 
 [![Verzeichnisbaum2](/images/fit-standardisierungsboard/artefacts-find-1.png)](/images/fit-standardisierungsboard/artefacts-find-1.png)
---> Screenshot tauschen
 
 
 Neben der hierarchischen Ordnung nach Themen sollten die Artefakte mit Schlagwörtern versehen werden, um das Auffinden bei einer Suche zu erleichtern.

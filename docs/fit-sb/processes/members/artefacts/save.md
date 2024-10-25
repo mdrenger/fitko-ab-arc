@@ -2,6 +2,8 @@
 title: Artefakte in openDesk speichern
 ---
 
+## VARIANTE 1
+
 Arbeitsergebnisse werden in openDesk unter "Projekte" abgelegt während die dazugehörigen Dateien unter "Dateien" wiederzufinden sind.
 
 Screenshot
@@ -41,6 +43,8 @@ In openDesk können Artefakte in den gängigen Office-Formaten (Word, Excel, Pow
 
 
 ----
+
+## VARIANTE 2
 
 Arbeitsergebnisse werden in openDesk unter "Projekte" abgelegt während die dazugehörigen Dateien unter "Dateien" wiederzufinden sind.
 
