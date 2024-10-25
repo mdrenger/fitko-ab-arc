@@ -2,19 +2,25 @@
 title: Artefakte in openDesk speichern
 ---
 
-Arbeitsergebnisse werden im Modul Projekte (OpenProject) festgehalten und als Artefakte im Modul Dateien (NextCloud) gespeichert.
+Arbeitsergebnisse werden in openDesk unter "Projekte" abgelegt während die dazugehörigen Dateien unter "Dateien" wiederzufinden sind.
 
-Dies kann auf verschiedenen Wegen geschehen:
+Screenshot
 
-* Aus **OpenProject**
-  * Im Reiter Dateien (rechte Seitenleiste) können Artefakte in der Nextcloud gespeichert werden. Dabei wird eine Verbindung zwischen dem Artefakt und dem Arbeitspaket hergestellt.
 
-[![Datei hochladen](/images/fit-standardisierungsboard/artefacts-save-1.png)](/images/fit-standardisierungsboard/artefacts-save-1.png)
+Das Speichern von Dateien kann auf zwei verschiedenen Wegen geschehen:
+
+* Über Projekte
+  * Über den Reiter Dateien (rechte Seitenleiste) lassen sich Dateien hochladen. Dabei wird eine Verbindung zwischen der Datei und dem Arbeitspaket hergestellt.
+
+  Sceenshot 
+
 
 * Zum Speichern im **Modul Dateien (Nextcloud)** können verschiedene Vorgehensweisen genutzt werden:
   * **Weboberfläche**: Laden von Dokumente mit der Weboberfläche. Dazu ziehen Sie die betreffende Datei in das Browser-Fenster.
   * **WebDAV**: Das Laden in ein passendes Verzeichnis mit dem Windows-Explorer und der WebDAV-Verbindung ist im Menüpunkt Dateien-Einstellungen beschrieben.  
-  [![Datei hochladen](/images/fit-standardisierungsboard/artefacts-save-2.png)](/images/fit-standardisierungsboard/artefacts-save-2.png)
+
+
+  [![Datei hochladen](/images/fit-standardisierungsboard/artefacts-save-1.png)](/images/fit-standardisierungsboard/artefacts-save-1.png)
 
   * **Nextcloud**-App (nicht in allen Umgebungen verfügbar): Die Nextcloud App hängt das Dateiverzeichnis der Nextcloud in das lokale Dateiverzeichnis ein. So können Dateien vom lokalen Rechner in beiden Richtungen kopiert und verschoben werden.
 
@@ -31,3 +37,32 @@ Der Aufbau des Dateisystems ist auf der Seite [Wo finde ich Artefakte](docs/fit
 ## Welche Dateiformate werden unterstützt?
 
 In openDesk können Artefakte in den gängigen Office-Formaten (Word, Excel, Powerpoint - OOXML-Dateiformat) mit Collabora online erzeugt und bearbeitet werden. 
+
+
+
+----
+
+Arbeitsergebnisse werden in openDesk unter "Projekte" abgelegt während die dazugehörigen Dateien unter "Dateien" wiederzufinden sind.
+
+//Screenshot
+
+Das Speichern von Dateien kann auf unterschiedliche weise geschehen:
+
+* Über Projekte/Arbeitspakete
+In Arbeitspaketen lassen sich über den Reiter Dateien (rechte Seitenleiste) Dateien durch Hochladen den Arbeitspaketen hinzufügen.
+
+//Screenshot
+
+
+
+* Über Dateien
+Navigieren Sie zum passenden Verzeichnis auf der Weboberfläche und laden Sie Ihre Datei über das "+"-Symbol hoch. 
+
+//Screenshot
+
+
+## Wo speichere ich Artefakte unter Dateien?
+
+Ihre Artefakte speichern Sie im passenden Unterordner im Verzeichnis "04_Themenfelder".
+
+Weitere Informationen zu den Ordnern der Verzeichnisstrukur erhalten Sie auf der Seite "[Wo finde ich Artefakte](docs/fit-sb/processes/members/artefacts/find.md)".
