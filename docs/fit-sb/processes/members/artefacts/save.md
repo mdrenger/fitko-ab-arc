@@ -44,21 +44,21 @@ In openDesk können Artefakte in den gängigen Office-Formaten (Word, Excel, Pow
 
 Arbeitsergebnisse werden in openDesk unter "Projekte" abgelegt während die dazugehörigen Dateien unter "Dateien" wiederzufinden sind.
 
-//Screenshot
+[![Projekte_Dateien](/images/fit-standardisierungsboard/artefacts-save-6.png)](/images/fit-standardisierungsboard/artefacts-save-6.png)
 
-Das Speichern von Dateien kann auf unterschiedliche weise geschehen:
+Das Speichern von Dateien kann auf unterschiedliche Weise erfolgen:
 
-* Über Projekte/Arbeitspakete
+* Über Projekte/Arbeitspakete <br/>
 In Arbeitspaketen lassen sich über den Reiter Dateien (rechte Seitenleiste) Dateien durch Hochladen den Arbeitspaketen hinzufügen.
 
-//Screenshot
+[![Reiter_Dateien](/images/fit-standardisierungsboard/artefacts-save-7.png)](/images/fit-standardisierungsboard/artefacts-save-7.png)
 
 
 
-* Über Dateien
+* Über Dateien <br/>
 Navigieren Sie zum passenden Verzeichnis auf der Weboberfläche und laden Sie Ihre Datei über das "+"-Symbol hoch. 
 
-//Screenshot
+[![Plus_Symbol](/images/fit-standardisierungsboard/artefacts-save-8.png)](/images/fit-standardisierungsboard/artefacts-save-8.png)
 
 
 ## Wo speichere ich Artefakte unter Dateien?
