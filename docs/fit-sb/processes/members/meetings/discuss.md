@@ -18,6 +18,7 @@ Um ein Sitzungsthema mit anderen FIT-SB-Mitgliedern zu diskutieren, verwenden Si
 
 [![Sitzungsthemen diskutieren](/images/fit-standardisierungsboard/discuss-2-Kommentarfeld.png)](/images/fit-standardisierungsboard/discuss-2-Kommentarfeld.png)
 
+
 ## Status der Sitzungsthemen
 
 Sitzungsthemen befinden sich einem der folgenden Status:
