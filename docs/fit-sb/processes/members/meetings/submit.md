@@ -11,16 +11,16 @@ Themen für die nächste FIT-SB-Sitzung können bis spätestens zehn Tage vor de
 Wenn Sie Themen zur Diskussion oder für einen Beschluss in einer der kommenden FIT-SB-Sitzungen anregen möchten, folgen Sie bitte den folgenden Schritten:
 
 1. Melden Sie sich im openDesk-Portal an.
-1. Wählen Sie im Bereich "Management" "Projekte" aus.
-1. Wählen Sie im Dropdown-Menü "Projekt auswählen" das Projekt "itPLR-24-024_FIT-SB" aus.
+2. Wählen Sie im Bereich "Management" "Projekte" aus.
+3. Wählen Sie im Dropdown-Menü "Projekt auswählen" das Projekt "itPLR-24-024_FIT-SB" aus.
 
 [![Arbeitspaket-Typ auswählen](/images/fit-standardisierungsboard/submit-1-AP-Typ_auswaehlen.png)](/images/fit-standardisierungsboard/submit-1-AP-Typ_auswaehlen.png)
 
-1. Klicken Sie auf das „+“-Symbol und erstellen Sie ein neues „Sitzungsthema (FIT-SB)“.
+4. Klicken Sie auf das „+“-Symbol und erstellen Sie ein neues „Sitzungsthema (FIT-SB)“.
 
 [![Sitzungsthema erstellen](/images/fit-standardisierungsboard/submit-2-Plus-AP_erstellen.png)](/images/fit-standardisierungsboard/submit-2-Plus-AP_erstellen.png)
 
-1. Tragen Sie bitte die erforderlichen Informationen in die Felder ein. <br/>
+5. Tragen Sie bitte die erforderlichen Informationen in die Felder ein. <br/>
 Ausfüllhinweise erhalten Sie im unteren Bereich eines Sitzungsthemas. Detaillierte Informationen zu den Eingabewerten für die Felder „Priorität“ und „Ziel in der Sitzung“ finden Sie in den nachfolgenden Feldbeschreibungen.
 [![Maske Sitzungsthema](/images/fit-standardisierungsboard/submit-3-AP-Maske.png)](/images/fit-standardisierungsboard/submit-3-AP-Maske.png)
 
