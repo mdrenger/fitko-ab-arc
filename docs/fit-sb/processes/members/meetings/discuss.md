@@ -6,17 +6,20 @@ title: "Sitzungsthemen: Einsehen, diskutieren und orientieren"
 
 Für einen umfassenden Überblick über alle offenen oder alle Sitzungsthemen nutzen Sie bitte die als Favoriten gespeicherten Ansichten „Alle offenen Sitzungsthemen“ und „Alle Sitzungsthemen“.
 
-[![Sitzungsthemen einsehen](/images/fit-standardisierungsboard/discuss-1.png)](/images/fit-standardisierungsboard/discuss-1.png)
+[![Sitzungsthemen einsehen](/images/fit-standardisierungsboard/discuss-1-Ansichten.png)](/images/fit-standardisierungsboard/discuss-1-Ansichten.png)
+
+[![Sitzungsthemen einsehen2](/images/fit-standardisierungsboard/discuss-2-Ansichten.png)](/images/fit-standardisierungsboard/discuss-2-Ansichten.png)
+
 
 :::note[Hinweis]
 
-Sitzungsthemen sind auch in den hier angezeigten Standard-Arbeitspaketansichten wie „Alle offenen“ zu finden.
+Sitzungsthemen sind auch in den standardmäßig angezeigten Arbeitspaketansichten wie „Alle offenen“ sichtbar.
 
 :::
 
 Um ein Sitzungsthema mit anderen FIT-SB-Mitgliedern zu diskutieren, verwenden Sie das Kommentarfeld im jeweiligen Sitzungsthema.
 
-[![Sitzungsthemen diskutieren](/images/fit-standardisierungsboard/discuss-2-Kommentarfeld.png)](/images/fit-standardisierungsboard/discuss-2-Kommentarfeld.png)
+[![Sitzungsthemen diskutieren](/images/fit-standardisierungsboard/discuss-3-Kommentarfeld.png)](/images/fit-standardisierungsboard/discuss-3-Kommentarfeld.png)
 
 
 ## Status der Sitzungsthemen
