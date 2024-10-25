@@ -17,11 +17,7 @@ Die folgende Darstellung gibt Ihnen einen Überblick über die einzelnen Phasen 
 ![Sitzungen: Zeitliche Abfolge](/images/fit-standardisierungsboard/Besprechungen-Timeline_dark-mode.png)
 </div>
 
-### Vor der Sitzung
 
-1. Sie erhalten einen Entwurf der Tagesordnung, einschließlich der ausgewählten Sitzungsthemen, per E-Mail von der FIT-SB-GS.
-1. Sollen Gäste zur Sitzung eingeladen werden, wenden Sie sich bitte an die FIT-SB-GS [it-standards@fitko.de](mailto:it-standards@fitko.de).
-1. Sie erhalten die finale Tagesordnung sowie alle dazugehörigen Unterlagen per E-Mail von der FIT-SB-GS.
 
 ## FIT-SB-Sitzungen in openDesk
 
