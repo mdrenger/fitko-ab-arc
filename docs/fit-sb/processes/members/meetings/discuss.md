@@ -44,7 +44,7 @@ Sitzungsthemen befinden sich einem der folgenden Status:
 Standardmäßig erhalten Sie keine Benachrichtigungen für Sitzungsthemen, an denen Sie nicht beteiligt sind.
 <br/> Sie gelten als beteiligt, wenn Sie in einem Sitzungsthema erwähnt, als Beobachter hinzugefügt wurden oder das Thema mit Ihnen geteilt wurde. Sie haben die Möglichkeit sich als Beobachter selbst hinzuzufügen.
 
-Screenshot
+[![ALs Beobachter hinzufuegen](/images/fit-standardisierungsboard/discuss-4-Beobachter.png)](/images/fit-standardisierungsboard/discuss-4-Beobachter.png)
 
 
 Anleitungen zur Anpassung der Benachrichtigungseinstellungen entnehmen Sie bitte dem [Open-Project-Nutzungshandbuch](https://www.openproject.org/de/docs/nutzungshandbuch/benachrichtigungen/benachrichtigungseinstellungen).
