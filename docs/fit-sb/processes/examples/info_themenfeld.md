@@ -19,4 +19,3 @@ FIT-SB-Sitzungen werden in [OpenProject](https://project.fitko.opendesk.live/aut
 
 Die Aktivitäten im Themenfeld Interoperability Europe Act (IEA) werden in Arbeitspaketen und dokumetiert.
 
-![alt text](image.png)
