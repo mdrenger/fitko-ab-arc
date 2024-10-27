@@ -13,9 +13,23 @@ FIT-SB-Sitzungen werden in [OpenProject](https://project.fitko.opendesk.live/aut
 
 ![Projekt auswählen](/images/fit-standardisierungsboard/OP-Projektauswahl-ipPLR-angewaehlt.png)
 
-3. **Besprechungen** auswählen
-
-![Besprechungen](/images/fit-standardisierungsboard/OP-Besprechungen.png)
+3. **Arbeitspakte** auswählen
 
 Die Aktivitäten im Themenfeld Interoperability Europe Act (IEA) werden in Arbeitspaketen und dokumetiert.
 
+![alt text][def]
+
+[def]: image.png
+
+Wählen Sie unter Themen das Themenfeld Interoperability Europe Act (IEA) aus.
+
+![alt text][def2]
+
+[def2]: image-1.png
+
+In dem Arbeitspaket Interoperability Europe Act (IEA) werden die vorhandenen Informationen angezeigt. 
+
+Unter Aktivitäten werden die letzten Tätigkeiten an diesem Themenfeld dokumentiert.
+![alt text][def3]
+
+[def3]: image-3.png
