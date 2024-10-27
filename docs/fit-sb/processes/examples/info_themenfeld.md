@@ -3,7 +3,7 @@ title: Wie ist der Stand der Entwicklungen in dem Themenfeld Interoperability Eu
 ---
 Auf dieser Seite wird dargestellt, wie Informationen zu dem Themenfeld Interoperability Europe Act (IEA) werden.
 
-FIT-SB-Sitzungen werden in [OpenProject](https://project.fitko.opendesk.live/auth/keycloak) als Besprechungen abgebildet.
+Themenfelder werden in [OpenProject](https://project.fitko.opendesk.live/auth/keycloak) als Arbeitspakete abgebildet.
 
 1. **OpenProject** aufrufen: Projekte
 
@@ -14,9 +14,6 @@ FIT-SB-Sitzungen werden in [OpenProject](https://project.fitko.opendesk.live/aut
 ![Projekt auswählen](/images/fit-standardisierungsboard/OP-Projektauswahl-ipPLR-angewaehlt.png)
 
 3. **Arbeitspakte** auswählen
-
-Die Aktivitäten im Themenfeld Interoperability Europe Act (IEA) werden in Arbeitspaketen und dokumetiert.
-
 ![alt text][def]
 
 [def]: image.png
@@ -29,7 +26,14 @@ Wählen Sie unter Themen das Themenfeld Interoperability Europe Act (IEA) aus.
 
 In dem Arbeitspaket Interoperability Europe Act (IEA) werden die vorhandenen Informationen angezeigt. 
 
-Unter Aktivitäten werden die letzten Tätigkeiten an diesem Themenfeld dokumentiert.
+Unter Aktivitäten sind die letzten Tätigkeiten an diesem Themenfeld dokumentiert.
 ![alt text][def3]
 
 [def3]: image-3.png
+
+Unter Dateien sind alle dazugehörigen Dateien hinterlegt.
+![alt text][def4]
+
+[def4]: image-6.png
+
+Unter Beobachter wird angezeigt, welche Mitglieder diesen Themenfeld beobachten.
