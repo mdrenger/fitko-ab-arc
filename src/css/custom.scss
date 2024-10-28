@@ -82,6 +82,7 @@
       @apply inline-block;
     }
   }
+
 }
 
 dl dt {
@@ -100,6 +101,12 @@ dl dt {
 .alert a {
   text-decoration: underline;
   text-decoration-color: var(--ifm-alert-border-color);
+}
+
+.markdown hr {
+  margin: var(--ifm-hr-margin-vertical) 0;
+  border-top: 1px solid var(--ifm-border-color) !important;
+  height: var(--ifm-hr-height);
 }
 
 .center {
