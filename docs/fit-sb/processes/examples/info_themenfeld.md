@@ -5,7 +5,7 @@ Auf dieser Seite wird dargestellt, wie Informationen zu dem Themenfeld Interoper
 
 Themenfelder werden in Projekten als Arbeitspakete abgebildet.
 
-1. **OpenProject** aufrufen: Projekte
+1. **OpenProject** aufrufen und Projekte aufrufen
 
 [![Modul Projekte](/images/fit-standardisierungsboard/oD-Modul-Management-Projekte.png)](https://project.fitko.opendesk.live/my/page)
 
