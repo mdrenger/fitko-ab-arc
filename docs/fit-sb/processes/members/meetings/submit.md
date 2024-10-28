@@ -43,3 +43,6 @@ Bitte geben Sie an, ob es sich bei dem beantragten Thema um eine Diskussion oder
 |-|-|
 |Diskussion|Es wird eine Diskussion benötigt, ohne dass ein Beschluss erforderlich ist.|
 |Beschluss|Es wird ein Beschluss benötigt.|
+
+6. Fügen Sie dem Sitzungsthema Unterlagen hinzu <br/>
+Um Ihrem Sitzungsthema Unterlagen hinzuzufügen, folgen Sie den Schritten unter [Artefakte in openDesk speichern](https://preview.docs.fitko.dev/fit/!33/fit-sb/processes/members/artefacts/save). 

@@ -1,12 +1,12 @@
 ---
-title: Sitzungen
+title: Sitzungen aus Sicht der Mitglieder
 ---
 
 ## Prozess-Summary
 
 FIT-SB-Sitzungen werden überwiegend über openDesk (OpenProject) organisiert.
 
-Diese Plattform bietet einen klar strukturierten und leicht zugänglichen Überblick über Sitzungsinformationen wie Tagesordnungspunkte oder zugehörige Aufgaben und Verantwortlichkeiten. Diskussionen und Beschlüsse werden transparent festgehalten und dokumentiert.
+Diese Plattform ermöglicht es, Informationen wie die Tagesordnung, Protokolle sowie verknüpfte Aufgaben und Verantwortlichkeiten übersichtlich und leicht zugänglich für alle FIT-SB-Mitglieder bereitzustellen. Diskussionen und Beschlüsse werden transparent festgehalten und dokumentiert.
 
 Die folgende Darstellung gibt einen Überblick über die einzelnen Phasen einer FIT-SB-Sitzung mit den dazugehörigen Aufgaben und Verantwortlichkeiten.
 
@@ -25,17 +25,6 @@ FIT-SB-Sitzungen werden in openDesk im Bereich "Besprechungen" angezeigt.
 
 [![FIT-SB-Sitzungen](/images/fit-standardisierungsboard/meetings-index-1.png)](/images/fit-standardisierungsboard/meetings-index-1.png)
 
-## Behandlung der Sitzungsthemen in einer FIT-SB-Sitzung
-
-Während der Sitzung werden die geplanten Sitzungsthemen behandelt. Dies kann entweder durch Diskussionen, die Festlegung weiterer Arbeitsaufträge oder durch die Fassung eines Beschlusses erfolgen.
-
-:::note[Hinweis]
-
-Beschlüsse können in openDesk (OpenProject) sowohl in einer FIT-SB-Sitzung (openDesk: Besprechung) als auch in den jeweiligen Sitzungsthemen (im Feld „Beschluss“) (openDesk: Arbeitspaket "Sitzungsthema") eingesehen.
-
-:::
-
-LINK ZU ANWENDUNGSSZENARIO EINFÜGEN
 
 ## Priorisierung und Auswahl der Sitzungsthemen für die anstehende Sitzung
 
@@ -49,6 +38,40 @@ Sollte ein Thema nicht für die nächste Sitzung berücksichtigt werden können,
 
 :::
 
-## Aufgaben zu Sitzungsthemen
+## Tagesordnungsentwurf erhalten
+Den Tagesordnungsentwurf erhalten Sie per E-Mail von der FIT-SB-GS.
+
+
+## Unterlagen zu Sitzungsthemen zur Verfügung stellen
+
+
+
+
+## Behandlung der Sitzungsthemen in einer FIT-SB-Sitzung
+
+Während der Sitzung werden die geplanten Sitzungsthemen behandelt. Dies kann entweder durch Diskussionen, die Festlegung weiterer Arbeitsaufträge oder durch die Fassung eines Beschlusses erfolgen.
+
+:::note[Hinweis]
+
+Beschlüsse können in openDesk (OpenProject) sowohl in einer FIT-SB-Sitzung (openDesk: Besprechung) als auch in den jeweiligen Sitzungsthemen (im Feld „Beschluss“) (openDesk: Arbeitspaket "Sitzungsthema") eingesehen.
+
+:::
+
+LINK ZU ANWENDUNGSSZENARIO EINFÜGEN
+
+
+## Protokoll und Beschlüsse einsehen
+
+
+## Aufgaben zur Sitzung und zu Sitzungsthemen einsehen
 
 Wenn aus Sitzungsthemen Aufgaben entstehen, werden diese nach der Sitzung von der FIT-SB-GS als Arbeitspakete des Typs "Aufgabe (FIT-SB)" erstellt und weisen diese dem verantwortlichen Bearbeiter zu.
+
+
+## Protokollentwurf erhalten
+
+
+## Feedback zum Protokollentwurf mitteilen
+
+
+## Protokoll erhalten

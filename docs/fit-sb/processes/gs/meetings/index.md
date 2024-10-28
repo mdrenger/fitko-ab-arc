@@ -1,5 +1,5 @@
 ---
-title: Meetings aus Sicht der FIT-SB-Geschäftsstelle
+title: Sitzungen aus Sicht der Geschäftsstelle
 ---
 
 <div className="meeting-tl light">
