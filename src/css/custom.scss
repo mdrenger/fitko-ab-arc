@@ -44,6 +44,10 @@
         text-decoration: none;
       }
     }
+
+    ul {
+      @apply list-none ml-8;
+    }
   }
 
   /* fix Tailwind unwanted overrides */
