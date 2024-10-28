@@ -1,14 +1,14 @@
 ---
-title: Meetings aus Sicht der FIT-SB-Mitglieder
+title: Sitzungen
 ---
 
 ## Prozess-Summary
 
 FIT-SB-Sitzungen werden überwiegend über openDesk (OpenProject) organisiert.
 
-Diese Plattform ermöglicht es, Informationen wie die Tagesordnung, Protokolle sowie verknüpfte Aufgaben und Verantwortlichkeiten übersichtlich und leicht zugänglich für alle FIT-SB-Mitglieder bereitzustellen. Diskussionen und Beschlüsse werden transparent dokumentiert.
+Diese Plattform bietet einen klar strukturierten und leicht zugänglichen Überblick über Sitzungsinformationen wie Tagesordnungspunkte oder zugehörige Aufgaben und Verantwortlichkeiten. Diskussionen und Beschlüsse werden transparent festgehalten und dokumentiert.
 
-Die folgende Darstellung gibt Ihnen einen Überblick über die einzelnen Phasen einer FIT-SB-Sitzung sowie die jeweiligen Aufgaben und Verantwortlichkeiten in jeder Phase.
+Die folgende Darstellung gibt einen Überblick über die einzelnen Phasen einer FIT-SB-Sitzung mit den dazugehörigen Aufgaben und Verantwortlichkeiten.
 
 <div className="meeting-tl light">
 ![Sitzungen: Zeitliche Abfolge](/images/fit-standardisierungsboard/Besprechungen-Timeline.png)
@@ -19,7 +19,7 @@ Die folgende Darstellung gibt Ihnen einen Überblick über die einzelnen Phasen 
 
 
 
-## FIT-SB-Sitzungen in openDesk
+## FIT-SB-Sitzungen einsehen
 
 FIT-SB-Sitzungen werden in openDesk im Bereich "Besprechungen" angezeigt.
 
@@ -31,15 +31,17 @@ Während der Sitzung werden die geplanten Sitzungsthemen behandelt. Dies kann en
 
 :::note[Hinweis]
 
-Beschlüsse werden in openDesk (OpenProject) sowohl in einer FIT-SB-Sitzung als auch in den jeweiligen Sitzungsthemen (im Feld „Beschluss“) dokumentiert.
+Beschlüsse können in openDesk (OpenProject) sowohl in einer FIT-SB-Sitzung (openDesk: Besprechung) als auch in den jeweiligen Sitzungsthemen (im Feld „Beschluss“) (openDesk: Arbeitspaket "Sitzungsthema") eingesehen.
 
 :::
+
+LINK ZU ANWENDUNGSSZENARIO EINFÜGEN
 
 ## Priorisierung und Auswahl der Sitzungsthemen für die anstehende Sitzung
 
 In Abstimmung mit dem FIT-SB-Vorsitz priorisiert die FIT-SB-Geschäftsstelle bei der Erstellung der Tagesordnung insbesondere Themen, die einen Beschluss des FIT-SB erfordern, sowie Themen, die durch den IT-PLR oder die AL-Runde initiiert wurden.
 
-Falls nach der Sichtung durch die FIT-SB-GS und den FIT-SB-Vorsitz mehr Themen zur Auswahl stehen, als in der verfügbaren Sitzungszeit behandelt werden können, entscheidet der FIT-SB-Vorsitz über die Aufnahme des Themas für die anstehende Sitzung. Themen, die nicht besprochen werden können, werden auf eine spätere Sitzung verschoben.
+Falls nach der Sichtung durch den FIT-SB-Vorsitz und die FIT-SB-GS mehr Themen zur Auswahl stehen, als in der verfügbaren Sitzungszeit behandelt werden können, entscheidet der FIT-SB-Vorsitz über die Aufnahme des Themas für die anstehende Sitzung. Themen, die nicht in der anstehenden Sitzung besprochen werden können, werden auf eine spätere Sitzung verschoben.
 
 :::note[Hinweis]
 
@@ -49,4 +51,4 @@ Sollte ein Thema nicht für die nächste Sitzung berücksichtigt werden können,
 
 ## Aufgaben zu Sitzungsthemen
 
-Wenn aus Sitzungsthemen Aufgaben entstehen, werden diese nach der Sitzung von der FIT-SB-GS als Arbeitspakete des Typs "Aufgabe (FIT-SB)" erstellt.
+Wenn aus Sitzungsthemen Aufgaben entstehen, werden diese nach der Sitzung von der FIT-SB-GS als Arbeitspakete des Typs "Aufgabe (FIT-SB)" erstellt und weisen diese dem verantwortlichen Bearbeiter zu.
