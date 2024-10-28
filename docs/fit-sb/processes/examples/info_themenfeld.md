@@ -19,7 +19,7 @@ Themenfelder werden in Projekten als Arbeitspakete abgebildet.
 
 4. **Themenfeld** Interoperability Europe Act (IEA) ausauswählen
 
-![alt text](<Arbeitspaket IEA-1.png>)
+![alt text](<Themfeld IEA.png>)
 
 In dem Arbeitspaket Interoperability Europe Act (IEA) werden die vorhandenen Informationen angezeigt. 
 
