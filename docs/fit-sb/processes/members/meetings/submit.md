@@ -20,7 +20,7 @@ Wenn Sie Themen zur Diskussion oder für einen Beschluss in einer der kommenden 
 
 [![Sitzungsthema erstellen](/images/fit-standardisierungsboard/submit-2-Plus-AP_erstellen.png)](/images/fit-standardisierungsboard/submit-2-Plus-AP_erstellen.png)
 
-5. Tragen Sie bitte die erforderlichen Informationen in die Felder ein. <br/>
+5. Tragen Sie die erforderlichen Informationen in die Felder ein. <br/>
 Ausfüllhinweise erhalten Sie im unteren Bereich eines Sitzungsthemas. Detaillierte Informationen zu den Eingabewerten für die Felder „Priorität“ und „Ziel in der Sitzung“ finden Sie in den nachfolgenden Feldbeschreibungen.
 [![Maske Sitzungsthema](/images/fit-standardisierungsboard/submit-3-AP-Maske.png)](/images/fit-standardisierungsboard/submit-3-AP-Maske.png)
 
