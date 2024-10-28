@@ -3,7 +3,7 @@ title: Wie ist der Stand der Entwicklungen in dem Themenfeld Interoperability Eu
 ---
 Auf dieser Seite wird dargestellt, wie Informationen zu dem Themenfeld Interoperability Europe Act (IEA) werden.
 
-Themenfelder werden in [OpenProject](https://project.fitko.opendesk.live/auth/keycloak) als Arbeitspakete abgebildet.
+Themenfelder werden in Projekten als Arbeitspakete abgebildet.
 
 1. **OpenProject** aufrufen: Projekte
 
@@ -15,22 +15,24 @@ Themenfelder werden in [OpenProject](https://project.fitko.opendesk.live/auth/ke
 
 3. **Arbeitspakte** auswählen
 
-![alt text](image.png)
+![alt text](<Menue Arbeitspaket.png>)
 
-4. **Themenfeld Interoperability Europe Act (IEA)** ausauswählen
+4. **Themenfeld** Interoperability Europe Act (IEA) ausauswählen
 
-![alt text](image-1.png)
+![alt text](<Arbeitspaket IEA-1.png>)
 
 In dem Arbeitspaket Interoperability Europe Act (IEA) werden die vorhandenen Informationen angezeigt. 
 
 ![alt text](<Arbeitspaket IEA.png>)
 
-Unter Aktivitäten sind die letzten Tätigkeiten an diesem Themenfeld dokumentiert.
+Unter **Aktivitäten** sind die letzten Tätigkeiten an diesem Themenfeld dokumentiert.
 
 ![alt text](<Themenfeld - Aktivitäten-1.png>)
 
-Unter Dateien sind alle zu diesem Themenfeld gehörigen Dateien hinterlegt.
+Unter **Dateien** sind alle zu diesem Themenfeld gehörigen Dateien hinterlegt.
 
 ![alt text](<Themenfeld - Dateien.png>)
 
-Unter Beobachter wird angezeigt, welche Mitglieder dieses Themenfeld beobachten.
+Unter **Beobachter** wird angezeigt, welche Mitglieder dieses Themenfeld beobachten.
+
+![alt text](<IEA Beobachter.png>)
