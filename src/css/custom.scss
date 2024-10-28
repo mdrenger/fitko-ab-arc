@@ -46,8 +46,45 @@
     }
   }
 
+  /* fix Tailwind unwanted overrides */
+  h1:first-child {
+    @apply font-bold text-5xl;
+  }
+
   h1 {
-    @apply font-semibold;
+    @apply font-bold text-3xl;
+  }
+
+  h2 {
+    @apply font-bold text-3xl;
+  }
+
+  h3 {
+    @apply font-bold text-2xl;
+  }
+
+  h4 {
+    @apply font-bold;
+  }
+
+  hr {
+    @apply border-t border-gray-200 my-8;
+  }
+
+  ul {
+    @apply list-disc ml-6;
+  }
+  
+  ol {
+    @apply list-decimal ml-6;
+  }
+  
+  a {
+    @apply text-blue-500;
+
+    img, svg {
+      @apply inline-block;
+    }
   }
 }
 
@@ -62,6 +99,11 @@ dl dt {
   color: var(--ifm-font-color-base);
   fill: var(--ifm-font-color-base);
   stroke: var(--ifm-font-color-base);
+}
+
+.alert a {
+  text-decoration: underline;
+  text-decoration-color: var(--ifm-alert-border-color);
 }
 
 .center {
