@@ -21,7 +21,7 @@ Themenfelder werden in Projekten als Arbeitspakete abgebildet.
 
 ![alt text](<Themfeld IEA.png>)
 
-In dem Arbeitspaket Interoperability Europe Act (IEA) werden die vorhandenen Informationen angezeigt. 
+In dem **Arbeitspaket** Interoperability Europe Act (IEA) werden die vorhandenen Informationen angezeigt. 
 
 ![alt text](<Arbeitspaket IEA.png>)
 
