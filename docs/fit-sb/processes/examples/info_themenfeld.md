@@ -14,17 +14,19 @@ Themenfelder werden in [OpenProject](https://project.fitko.opendesk.live/auth/ke
 ![Projekt auswählen](/images/fit-standardisierungsboard/OP-Projektauswahl-ipPLR-angewaehlt.png)
 
 3. **Arbeitspakte** auswählen
-\arc\docs\fit-sb\processes\examples\image.png
+![alt text](<Arbeitspaket Themenfeld.jpg>)
 
 
-4. Wählen Sie unter Themen das **Themenfeld Interoperability Europe Act (IEA)** aus.
-![alt text](<Themfeld IEA.png>)
+4. **Themenfeld Interoperability Europe Act (IEA)** ausauswählen
+![alt text](<Themfeld IEA-1.png>)
 
 In dem Arbeitspaket Interoperability Europe Act (IEA) werden die vorhandenen Informationen angezeigt. 
+![alt text](<Arbeitspaket IEA.png>)
 
 Unter Aktivitäten sind die letzten Tätigkeiten an diesem Themenfeld dokumentiert.
+![alt text](<Themenfeld - Aktivitäten-1.png>)
 
+Unter Dateien sind alle zu diesem Themenfeld gehörigen Dateien hinterlegt.
+![alt text](<Themenfeld - Dateien.png>)
 
-Unter Dateien sind alle dazugehörigen Dateien hinterlegt.
-
-Unter Beobachter wird angezeigt, welche Mitglieder diesen Themenfeld beobachten.
+Unter Beobachter wird angezeigt, welche Mitglieder dieses Themenfeld beobachten.
