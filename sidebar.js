@@ -122,7 +122,7 @@ module.exports = {
                     },
                     items: [
                         'fit-sb/processes/basics/artefacts/save', 
-                        'fit-sb/processes/basics/artefacts/find', 
+                        'fit-sb/processes/basics/artefacts/find',
                     ]
                 },
                 {

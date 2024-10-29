@@ -34,7 +34,7 @@ Es ist nach Themenfeldern gegliedert nach denen die Verzeichnisse benannt sind.
 
 Jedes Artefakt wird einem Themenfeld zugeordnet und in dem zugehörigen Verzeichnis zu gespeichert.
 
-Der Aufbau des Dateisystems ist auf der Seite [Wo finde ich Artefakte](docs/fit-sb/processes/members/artefacts/find.md) beschrieben.
+Der Aufbau des Dateisystems ist auf der Seite [Wo finde ich Artefakte](docs/fit-sb/processes/basics/artefacts/find.md) beschrieben.
 
 ## Welche Dateiformate werden unterstützt?
 
