@@ -68,18 +68,6 @@ module.exports = {
                 },
                 {
                     type: 'category',
-                    label: 'Artefakte',
-                    link: {
-                        type: 'doc',
-                        id: 'fit-sb/processes/members/artefacts/index',
-                    },
-                    items: [
-                        'fit-sb/processes/members/artefacts/save', 
-                        'fit-sb/processes/members/artefacts/find', 
-                    ]
-                },
-                {
-                    type: 'category',
                     label: 'FIT-Standards',
                     link: {
                         type: 'doc',
@@ -127,14 +115,27 @@ module.exports = {
                 'fit-sb/processes/basics/basics_sidebar',
                 {
                     type: 'category',
+                    label: 'Artefakte',
+                    link: {
+                        type: 'doc',
+                        id: 'fit-sb/processes/basics/artefacts/index',
+                    },
+                    items: [
+                        'fit-sb/processes/basics/artefacts/save', 
+                        'fit-sb/processes/bascis/artefacts/find', 
+                    ]
+                },
+                {
+                    type: 'category',
                     label: 'openDesk',
                     link: {
                         type: 'doc',
-                        id: 'fit-sb/openDesk/index',
+                        id: 'fit-sb/processes/basics/openDesk/index',
                     },
                     items: [
-                        'fit-sb/openDesk/management', 
-                        'fit-sb/openDesk/productivity', 
+                        'fit-sb/processes/basics/openDesk/management',
+                        'fit-sb/processes/basics/openDesk/workplace', 
+                        'fit-sb/processes/basics/openDesk/productivity', 
                     ]
                 },
             ]
