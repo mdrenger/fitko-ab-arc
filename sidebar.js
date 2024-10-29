@@ -122,7 +122,7 @@ module.exports = {
                     },
                     items: [
                         'fit-sb/processes/basics/artefacts/save', 
-                        'fit-sb/processes/bascis/artefacts/find', 
+                        'fit-sb/processes/basics/artefacts/find', 
                     ]
                 },
                 {
@@ -149,7 +149,6 @@ module.exports = {
             },
             items: [
                 'fit-sb/processes/examples/info_sb-sitzung',
-                'fit-sb/processes/examples/workplace',
                 'fit-sb/processes/examples/info_themenfeld',
             ]
         },

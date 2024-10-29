@@ -34,3 +34,5 @@ Navigieren Sie über das Menü in der Seitenleiste links (auf kleinen Bildschirm
 
 **Viel Spaß mit openDesk für das FIT-Standardisierungsboard!**  
 Bei Fragen, Problemen oder Anregungen senden Sie eine E-Mail an [it-standards\@fitko.de](mailto:it-standards@fitko.de).
+
+## Verknüpfung zu Nextcloud
