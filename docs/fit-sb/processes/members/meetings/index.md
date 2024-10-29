@@ -25,17 +25,6 @@ FIT-SB-Sitzungen sind in openDesk im Bereich „Besprechungen“ unter verschied
 
 [![FIT-SB-Sitzungen](/images/fit-standardisierungsboard/meetings-index-1.png)](/images/fit-standardisierungsboard/meetings-index-1.png)
 
-## Priorisierung und Auswahl der Sitzungsthemen für die anstehende Sitzung
-
-In Abstimmung mit dem FIT-SB-Vorsitz priorisiert die FIT-SB-Geschäftsstelle bei der Erstellung der Tagesordnung insbesondere Themen, die einen Beschluss des FIT-SB erfordern, sowie Themen, die durch den IT-PLR oder die AL-Runde initiiert wurden.
-
-Falls nach der Sichtung durch den FIT-SB-Vorsitz und die FIT-SB-GS mehr Themen zur Auswahl stehen, als in der verfügbaren Sitzungszeit behandelt werden können, entscheidet der FIT-SB-Vorsitz über die Aufnahme des Themas für die anstehende Sitzung. Themen, die nicht in der anstehenden Sitzung besprochen werden können, werden auf eine spätere Sitzung verschoben.
-
-:::note[Hinweis]
-
-Kann ein Thema nicht für die nächste Sitzung berücksichtigt werden, kommentiert die FIT-SB-GS dies im Sitzungsthema und gibt eine Begründung an.
-
-:::
 
 ## Tagesordnungsentwurf erhalten
 

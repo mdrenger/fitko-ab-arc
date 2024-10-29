@@ -1,3 +1,3 @@
 ---
-title: Grundlegende Navigationshinweise
+title: Navigationshinweise
 ---

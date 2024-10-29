@@ -1,5 +1,5 @@
 ---
-title: Grundlegendes
+title: FIT-SB-Besonderheiten
 ---
 
 ## Genutzte Arbeitspaketen

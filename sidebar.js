@@ -125,6 +125,18 @@ module.exports = {
             items: [
                 'fit-sb/processes/basics/index', 
                 'fit-sb/processes/basics/basics_sidebar',
+                {
+                    type: 'category',
+                    label: 'openDesk',
+                    link: {
+                        type: 'doc',
+                        id: 'fit-sb/openDesk/index',
+                    },
+                    items: [
+                        'fit-sb/openDesk/management', 
+                        'fit-sb/openDesk/productivity', 
+                    ]
+                },
             ]
         },
         {
@@ -136,21 +148,10 @@ module.exports = {
             },
             items: [
                 'fit-sb/processes/examples/info_sb-sitzung',
+                'fit-sb/processes/examples/workplace',
                 'fit-sb/processes/examples/info_themenfeld',
             ]
         },
-        ]
-    },
-    {
-        type: 'category',
-        label: 'openDesk',
-        link: {
-            type: 'doc',
-            id: 'fit-sb/openDesk/index',
-        },
-        items: [
-            'fit-sb/openDesk/management', 
-            'fit-sb/openDesk/productivity', 
         ]
     },
     {
