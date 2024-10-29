@@ -4,6 +4,8 @@ title: "Sitzungsthemen: Einsehen, diskutieren und orientieren"
 
 ## Sitzungsthemen einsehen und diskutieren
 
+BOARD erklären
+
 Für einen umfassenden Überblick über alle offenen oder alle Sitzungsthemen nutzen Sie bitte die als Favoriten gespeicherten Ansichten „Alle offenen Sitzungsthemen“ und „Alle Sitzungsthemen“ im Bereich "Arbeitspakete".
 
 [![Sitzungsthemen einsehen](/images/fit-standardisierungsboard/discuss-1-Ansichten.png)](/images/fit-standardisierungsboard/discuss-1-Ansichten.png)

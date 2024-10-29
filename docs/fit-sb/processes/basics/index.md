@@ -29,3 +29,22 @@ Der Arbeitspaket-Typ Aufgabe (FIT-SB) erweitert den OpenProject Arbeitspaket-Typ
 ## Arbeitspaket-Typ EPIC (FIT-SB)
 
 Im Arbeitspaket-Typ EPIC (FIT-SB) sind Arbeitspakete thematisch zusammengefasst. Dieser Arbeitspaket-Typ erweitert den OpenProject Arbeitspaket-Typ Epic ebenfalls um die Möglichkeit Schlagworte zu vergeben.
+
+
+## Sitzungsthemen einsehen und diskutieren
+
+Für einen umfassenden Überblick über alle offenen oder alle Sitzungsthemen nutzen Sie bitte die als Favoriten gespeicherten Ansichten „Alle offenen Sitzungsthemen“ und „Alle Sitzungsthemen“ im Bereich "Arbeitspakete".
+
+[![Sitzungsthemen einsehen](/images/fit-standardisierungsboard/discuss-1-Ansichten.png)](/images/fit-standardisierungsboard/discuss-1-Ansichten.png)
+
+
+Sie erhalten die Auflistung aller offenen Sitzungthemen:
+
+[![Sitzungsthemen einsehen2](/images/fit-standardisierungsboard/discuss-2-Ansichten.png)](/images/fit-standardisierungsboard/discuss-2-Ansichten.png)
+
+
+:::note[Hinweis]
+
+Sitzungsthemen sind auch in den standardmäßig angezeigten Arbeitspaketansichten z.B. „Alle offenen“ sichtbar.
+
+:::

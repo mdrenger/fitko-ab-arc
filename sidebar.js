@@ -123,9 +123,8 @@ module.exports = {
                 id: 'fit-sb/processes/basics/index',
             },
             items: [
-                'fit-sb/processes/members/meetings/submit', 
-                'fit-sb/processes/members/meetings/discuss', 
-                'fit-sb/processes/members/meetings/access-protocols'
+                'fit-sb/processes/basics/index', 
+                'fit-sb/processes/basics/basics_sidebar',
             ]
         },
         {
