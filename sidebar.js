@@ -118,6 +118,19 @@ module.exports = {
         },
         {
             type: 'category',
+            label: 'Grundlegendes',
+            link: {
+                type: 'doc',
+                id: 'fit-sb/processes/basics/index',
+            },
+            items: [
+                'fit-sb/processes/members/meetings/submit', 
+                'fit-sb/processes/members/meetings/discuss', 
+                'fit-sb/processes/members/meetings/access-protocols'
+            ]
+        },
+        {
+            type: 'category',
             label: 'Anwendungsszenarien',
             link: {
                 type: 'doc',

@@ -8,8 +8,6 @@ Die einzelnen Aktivitäten werden in [Arbeitspaketen](https://www.openproject.or
 
 Um die Aktivitäten gut abbilden zu können werden im Projekt itPLR-24-024_FIT-SB folgende Typen von Arbeitspaketen verwendet:
 
-* Meilenstein
-* Phase
 * [Sitzungsthema (FIT-SB)](docs/fit-sb/processes/members/meetings/index.md)
 * [EPIC (FIT-SB)](#arbeitspaket-typ-epic-fit-sb)
 * [Aufgabe (FIT-SB)](#arbeitspaket-typ-aufgabe-fit-sb)
