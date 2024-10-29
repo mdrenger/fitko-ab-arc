@@ -44,7 +44,44 @@ module.exports = {
             id: 'fit-sb/processes/index',
         },
         items: [
-        {
+            {
+                type: 'category',
+                label: 'Grundlegendes',
+                link: {
+                    type: 'doc',
+                    id: 'fit-sb/processes/basics/index',
+                },
+                items: [
+                    'fit-sb/processes/basics/index', 
+                    'fit-sb/processes/basics/basics_sidebar',
+                    {
+                        type: 'category',
+                        label: 'Artefakte',
+                        link: {
+                            type: 'doc',
+                            id: 'fit-sb/processes/basics/artefacts/index',
+                        },
+                        items: [
+                            'fit-sb/processes/basics/artefacts/save', 
+                            'fit-sb/processes/basics/artefacts/find',
+                        ]
+                    },
+                    {
+                        type: 'category',
+                        label: 'openDesk',
+                        link: {
+                            type: 'doc',
+                            id: 'fit-sb/processes/basics/openDesk/index',
+                        },
+                        items: [
+                            'fit-sb/processes/basics/openDesk/management',
+                            'fit-sb/processes/basics/openDesk/workplace', 
+                            'fit-sb/processes/basics/openDesk/productivity', 
+                        ]
+                    },
+                ]
+            },        
+            {
             type: 'category',
             label: 'Für FIT-SB-Mitglieder',
             link: {
@@ -101,43 +138,6 @@ module.exports = {
                         'fit-sb/processes/gs/meetings/follow-up_work'
                     ]
                 }
-            ]
-        },
-        {
-            type: 'category',
-            label: 'Grundlegendes',
-            link: {
-                type: 'doc',
-                id: 'fit-sb/processes/basics/index',
-            },
-            items: [
-                'fit-sb/processes/basics/index', 
-                'fit-sb/processes/basics/basics_sidebar',
-                {
-                    type: 'category',
-                    label: 'Artefakte',
-                    link: {
-                        type: 'doc',
-                        id: 'fit-sb/processes/basics/artefacts/index',
-                    },
-                    items: [
-                        'fit-sb/processes/basics/artefacts/save', 
-                        'fit-sb/processes/basics/artefacts/find',
-                    ]
-                },
-                {
-                    type: 'category',
-                    label: 'openDesk',
-                    link: {
-                        type: 'doc',
-                        id: 'fit-sb/processes/basics/openDesk/index',
-                    },
-                    items: [
-                        'fit-sb/processes/basics/openDesk/management',
-                        'fit-sb/processes/basics/openDesk/workplace', 
-                        'fit-sb/processes/basics/openDesk/productivity', 
-                    ]
-                },
             ]
         },
         {
