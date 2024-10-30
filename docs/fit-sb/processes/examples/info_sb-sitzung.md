@@ -13,20 +13,12 @@ Auf dieser Seite wird dargestellt, wie Informationen zu Sitzungen des Föderalen
 
 :::note[Hinweis]
 
-Stellen Sie sicher, dass Sie das Projekt „itPLR-24-024_FIT-SB" ausgewählt haben.
+Stellen Sie sicher, dass Sie das Projekt „itPLR-24-024_FIT-SB" ausgewählt haben und sich Bereich „Besprechungen" befinden.
 
 :::
 
 
-FIT-SB-Sitzungen werden in [OpenProject](https://project.fitko.opendesk.live/auth/keycloak) als Besprechungen abgebildet.
-
-
-3. Bitte wählen Sie aus der linken Menüleiste „Besprechungen" aus
-
-![Besprechungen](/images/fit-standardisierungsboard/OP-Besprechungen.png)
-
-
-3. Bitte wählen Sie aus der linken Menüleiste „Vergangene Meetings" aus
+Bitte wählen Sie aus der linken Menüleiste „Vergangene Meetings" aus
 
 Es werden alle vergangenen Sitzungen angezeigt. Sie können die gewünschte Sitzung anwählen. 
 

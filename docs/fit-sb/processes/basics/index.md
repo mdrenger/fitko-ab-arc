@@ -48,3 +48,12 @@ Sie erhalten die Auflistung aller offenen Sitzungthemen:
 Sitzungsthemen sind auch in den standardmäßig angezeigten Arbeitspaketansichten z.B. „Alle offenen“ sichtbar.
 
 :::
+
+
+
+FIT-SB-Sitzungen werden in [OpenProject](https://project.fitko.opendesk.live/auth/keycloak) als Besprechungen abgebildet.
+
+
+3. Bitte wählen Sie aus der linken Menüleiste „Besprechungen" aus
+
+![Besprechungen](/images/fit-standardisierungsboard/OP-Besprechungen.png)
