@@ -11,23 +11,28 @@ Auf dieser Seite wird dargestellt, wie Informationen zu Sitzungen des Föderalen
 
 ### Wie kann ich Informationen zu einer FIT-SB-Sitzung finden?
 
+:::note[Hinweise]
+
+Stellen Sie sicher, da Sie das Projekt „itPLR-24-024_FIT-SB" ausgewählt haben.
+
+:::
+
+
 FIT-SB-Sitzungen werden in [OpenProject](https://project.fitko.opendesk.live/auth/keycloak) als Besprechungen abgebildet.
 
-1. **OpenProject** aufrufen: Module  - Projekte
 
-[![Modul Projekte](/images/fit-standardisierungsboard/oD-Modul-Management-Projekte.png)](https://project.fitko.opendesk.live/my/page)
-
-2. **Projekt** auswählen: \"itPLR-24-024_FIT-SB\"
-
-![Projekt auswählen](/images/fit-standardisierungsboard/OP-Projektauswahl-ipPLR-angewaehlt.png)
-
-3. **Besprechungen** auswählen
+3. Bitte wählen Sie aus der linken Menüleiste „Besprechungen" aus
 
 ![Besprechungen](/images/fit-standardisierungsboard/OP-Besprechungen.png)
 
 
-3. **Vergangene Meetings** 
-auswählen: \"2024-09-19_FIT-SB-Sitzung\"
+3. Bitte wählen Sie aus der linken Menüleiste „Vergangene Meetings" aus
+
+Es werden alle vergangenen Sitzungen angezeigt. Sie können die gewünschte Sitzung anwählen. 
+
+Sie haben für Suche auch die Möglichkeit Filter zu nutzen.
+
+Beispiel: Sitzung vom 19.09.2024
 
 ![2024-09-19_FIT-SB-Sitzung](/images/fit-standardisierungsboard/OP-Besprechungen-2024-09-19_FIT-SB_Sitzung.png)
 
@@ -66,10 +71,3 @@ Die Anhänge können durch Anklicken angezeigt werden.
 
 [![Sitzungsthema Anhänge](/images/fit-standardisierungsboard/OP-Besprechungen-IEA-Dateien.png)](/images/fit-standardisierungsboard/OP-Besprechungen-IEA-Dateien.png) 
 
-:::info
-
-Beim ersten Aufruf erhalten Sie möglicherweise die Aufforderung: 
-\"Bitte melden sie sich im Speicher an.\"
-Dazu die angezeigte Schaltfläche **Nextcloud Login** und der Dialog-Schaltfläche "**Zugriff gewähren**" nutzen. Mit Ihren openDesk Zugangsdaten schalten Sie die Verbindung zwischen OpenProject und Nextcloud frei.
-
-::: 
