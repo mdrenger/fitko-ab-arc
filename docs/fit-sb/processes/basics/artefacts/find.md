@@ -2,7 +2,7 @@
 title: Wo finde ich welche Artefakte?
 ---
 
-Die Artefakte für das FIT-Standardisierungsboard finden Sie im Modul [Dateien](https://fs.fitko.opendesk.live/index.php/apps/files).
+Die Artefakte für das FIT-Standardisierungsboard finden Sie im unter [Dateien](https://fs.fitko.opendesk.live/index.php/apps/files).
 
 [![Verzeichnisbaum2](/images/fit-standardisierungsboard/artefacts-find-1.png)](/images/fit-standardisierungsboard/artefacts-find-1.png)
 

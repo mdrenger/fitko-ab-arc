@@ -2,17 +2,17 @@
 title: Artefakte in openDesk speichern
 ---
 
-Arbeitsergebnisse werden in openDesk im Modul [Projekte](https://project.fitko.opendesk.live/my/page/) abgelegt, während die dazugehörigen Dateien im Modul [Dateien](https://fs.fitko.opendesk.live/index.php/apps/files) wiederzufinden sind.
+Arbeitsergebnisse werden in openDesk in [Projekte](https://project.fitko.opendesk.live/my/page/) abgelegt, während die dazugehörigen Dateien unter [Dateien](https://fs.fitko.opendesk.live/index.php/apps/files) wiederzufinden sind.
 
 Das Speichern von Dateien kann auf unterschiedliche Weise erfolgen:
 
-## Speichern im Modul [Projekte](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages)
+## Speichern in [Projekte](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages)
 
 In Arbeitspaketen lassen sich über den Reiter „Dateien" (rechte Seitenleiste) Dateien hochladen und mit den Arbeitspaketen verknüpfen.
 
 [![Reiter_Dateien](/images/fit-standardisierungsboard/artefacts-save-7.png)](/images/fit-standardisierungsboard/artefacts-save-7.png)
 
-## Speichern im Modul [Dateien](https://fs.fitko.opendesk.live/index.php/apps/files)
+## Speichern unter [Dateien](https://fs.fitko.opendesk.live/index.php/apps/files)
 
 Navigieren Sie zum passenden Verzeichnis auf der Weboberfläche und laden Sie Ihre Datei über das "+"-Symbol hoch. 
 
