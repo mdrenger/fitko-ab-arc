@@ -24,7 +24,7 @@ Beispiel: Sitzung vom 19.09.2024
 
 ## Teilnehmer der FIT-SB-Sitzung
 
-Eine Liste der Teilnehmer ist unter \"TOP 01 - Begrüßung und Feststellung der Beschlussfähigkeit\" zu finden.
+Eine Liste der Teilnehmer ist unter \„TOP 01 - Begrüßung und Feststellung der Beschlussfähigkeit\“ zu finden.
 ![Teilnehmer](/images/fit-standardisierungsboard/OP-Besprechungen-Teilnehmer.png)
 
 ### Welche Sitzungsthemen wurden behandelt?
@@ -35,19 +35,19 @@ Die Tagesordnungspunkte werden in einzelnen TOPs protokolliert.
 
 ### Welche Beschlüsse wurden gefasst?
 
-Zu \"TOP 06 - XUnternehmen\" wurde ein Beschlusstext vorgeschlagen und beschlossen. Beschlüsse werden in den Tagesordnungspunkten festgehalten.
+Zu „TOP 06 - XUnternehmen\“ wurde ein Beschlusstext vorgeschlagen und beschlossen. Beschlüsse werden in den Tagesordnungspunkten festgehalten.
 
 [![Beschluss](/images/fit-standardisierungsboard/OP-Beschluesse.png)](/images/fit-standardisierungsboard/OP-Beschluesse.png)
 
 ### Einzelheiten zu einem Tagesordnungspunkt
 
-Das Sitzungsthema zu dem Tagesordnungspunkt \"TOP 03 - Interoperable Europe Act (IEA)\" wurde in den TOP verlinkt. Um weitere Informationen zu erhalten, öffnen Sie das Sitzungsthema indem Sie den Namen anwählen.
+Das Sitzungsthema zu dem Tagesordnungspunkt \„TOP 03 - Interoperable Europe Act (IEA)\“ wurde in den TOP verlinkt. Um weitere Informationen zu erhalten, öffnen Sie das Sitzungsthema indem Sie den Namen anwählen.
 
 [![Arbeitspaket IEA](/images/fit-standardisierungsboard/OP-Besprechungen-Arbeitspaket-IEA1.png)](/images/fit-standardisierungsboard/OP-Besprechungen-Arbeitspaket-IEA1.png)
 
 ### Begleitdokumente zu einem Tagesordnungspunkt
 
-Der Tagesordnungspunkt \"TOP 03 - Interoperable Europe Act (IEA)\" enthält ein Sitzungsthema mit weiteren Informationen.
+Der Tagesordnungspunkt /„TOP 03 - Interoperable Europe Act (IEA)\“ enthält ein Sitzungsthema mit weiteren Informationen.
 
 Die Begleitdokumente zu diesem Sitzungsthema befinden sich im Reiter „Dateien“.
 
