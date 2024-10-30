@@ -43,20 +43,20 @@ Eine Liste der Teilnehmer ist unter \"TOP 01 - Begrüßung und Feststellung der
 
 ### Welche Sitzungsthemen wurden behandelt?
 
-Die Tagesordnungspunkte werden abschnittsweise protokollarisch beschrieben.
+Die Tagesordnungspunkte werden abschnittsweise protokollarisch beschrieben. 
 
 [![Sitzungsthemen](/images/fit-standardisierungsboard/OP-Besprechungen-Sitzungsthemen.png)](/images/fit-standardisierungsboard/OP-Besprechungen-Sitzungsthemen.png)
 
 ### Welche Beschlüsse wurden gefasst?
 
-Zu \"TOP 06 - XUnternehmen\" wurde ein Beschlusstext vorgeschlagen und beschlossen.
+Zu \"TOP 06 - XUnternehmen\" wurde ein Beschlusstext vorgeschlagen und beschlossen. Beschlüsse werden in den Tagesordnungspunkten festgehalten.
 
 [![Beschluss](/images/fit-standardisierungsboard/OP-Beschluesse.png)](/images/fit-standardisierungsboard/OP-Beschluesse.png)
 
 ### Einzelheiten zu einem Tagesordnungspunkt
 
 Der Tagesordnungspunkt \"TOP 03 - Interoperable Europe Act (IEA)\" wurde in einem Arbeitspaket bearbeitet, das in die Besprechung eingebettet ist.
-Um weitere Informationen zu erhalten, öffnen Sie das Arbeitspaket mit dem Link 
+Um weitere Informationen zu erhalten, öffnen Sie das Arbeitspaket indem Sie den Namen des Tagesordnungspunktes anwählen.
 
 [![Arbeitspaket IEA](/images/fit-standardisierungsboard/OP-Besprechungen-Arbeitspaket-IEA1.png)](/images/fit-standardisierungsboard/OP-Besprechungen-Arbeitspaket-IEA1.png).
 
