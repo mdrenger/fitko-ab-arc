@@ -3,7 +3,7 @@ title: Wie kann ich Informationen zu einer FIT-SB-Sitzung finden?
 ---
 
 Auf dieser Seite wird dargestellt, wie Informationen zu Sitzungen des Föderalen Standardisierungsboards (FIT-SB) gefunden werden können.
-- [Wer hat teilgenommen?](#teilnehmende-der-fit-sb-sitzung)
+- [Wer hat teilgenommen?](#teilnehmer-der-fit-sb-sitzung)
 - [Welche Sitzungsthemen wurden behandelt?](#welche-sitzungsthemen-wurden-behandelt)
 - [Welche Beschlüsse wurden gefasst?](#welche-beschlüsse-wurden-gefasst)
 - [Wie kann ich Einzelheiten zu einem Tagesordnungspunkt erhalten?](#einzelheiten-zu-einem-tagesordnungspunkt)
@@ -36,7 +36,7 @@ Beispiel: Sitzung vom 19.09.2024
 
 ![2024-09-19_FIT-SB-Sitzung](/images/fit-standardisierungsboard/OP-Besprechungen-2024-09-19_FIT-SB_Sitzung.png)
 
-### Teilnehmer der FIT-SB Sitzung
+## Teilnehmer der FIT-SB Sitzung
 
 Eine Liste der Teilnehmer ist unter \"TOP 01 - Begrüßung und Feststellung der Beschlussfähigkeit\" zu finden.
 ![Teilnehmer](/images/fit-standardisierungsboard/OP-Besprechungen-Teilnehmer.png)
