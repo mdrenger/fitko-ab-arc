@@ -11,12 +11,12 @@ Auf dieser Seite wird dargestellt, wie Informationen zu Sitzungen des Föderalen
 
 :::note[Hinweis]
 
-Stellen Sie sicher, dass Sie das Projekt „itPLR-24-024_FIT-SB" ausgewählt haben und sich Bereich „Besprechungen" befinden.
+Stellen Sie sicher, dass Sie das Projekt „itPLR-24-024_FIT-SB“ ausgewählt haben und sich Bereich „Besprechungen“ befinden.
 
 :::
 
 
-Bitte wählen Sie aus der linken Menüleiste „Vergangene Meetings" aus,
+Bitte wählen Sie aus der linken Menüleiste „Vergangene Meetings“ aus,
 
 Es werden alle vergangenen Sitzungen angezeigt. Sie können die gewünschte Sitzung anwählen. 
 
@@ -49,7 +49,7 @@ Das Sitzungsthema zu dem Tagesordnungspunkt \"TOP 03 - Interoperable Europe Act 
 
 Der Tagesordnungspunkt \"TOP 03 - Interoperable Europe Act (IEA)\" enthält ein Sitzungsthema mit weiteren Informationen.
 
-Die Begleitdokumente zu diesem Sitzungsthema befinden sich im Reiter „Dateien".
+Die Begleitdokumente zu diesem Sitzungsthema befinden sich im Reiter „Dateien“.
 
 [![Sitzungsthema Anhänge](/images/fit-standardisierungsboard/OP-Besprechungen-IEA-Dateien.png)](/images/fit-standardisierungsboard/OP-Besprechungen-IEA-Dateien.png) 
 
