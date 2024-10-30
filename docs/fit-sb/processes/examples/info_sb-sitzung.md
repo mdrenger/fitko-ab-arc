@@ -13,7 +13,7 @@ Auf dieser Seite wird dargestellt, wie Informationen zu Sitzungen des Föderalen
 
 :::note[Hinweise]
 
-Stellen Sie sicher, da Sie das Projekt „itPLR-24-024_FIT-SB" ausgewählt haben.
+Stellen Sie sicher, dass Sie das Projekt „itPLR-24-024_FIT-SB" ausgewählt haben.
 
 :::
 

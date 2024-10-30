@@ -5,15 +5,15 @@ title: Wie kann ich Themenfelder finden?
 
 :::note[Hinweise]
 
-Stellen Sie sicher, da Sie das Projekt „itPLR-24-024_FIT-SB" ausgewählt haben.
+Stellen Sie sicher, dass Sie das Projekt „itPLR-24-024_FIT-SB" ausgewählt haben.
 
 :::
 
 Themenfelder werden in Projekten als Arbeitspakete abgebildet.
 
-1. Bitte gehen Sie Über die linke Menüleiste auf „Arbeitspakete"->„Alle offenen"
+1. Bitte gehen Sie über die linke Menüleiste auf „Arbeitspakete"->„Alle offenen"
 
-![Arbeitspaket Auswahl](/images/fit-standardisierungsboard/Themenfelder.png)
+![Arbeitspaket Auswahl](/images/fit-standardisierungsboard/Arbeitspaket Themenfeld-1.png)
 
 2. Wählen Sie aus der Liste der Themenfelder das gewünschte Themenfeld an.
 
