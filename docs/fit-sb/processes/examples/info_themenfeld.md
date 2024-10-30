@@ -15,7 +15,7 @@ Themenfelder werden in Projekten als Arbeitspakete abgebildet.
 
 Bitte gehen Sie Über die linke Menüleiste auf Arbeitspakete->Alle offenen
 
-![alt text](<Arbeitspaket Themenfeld-1.png>)
+![Arbeitspaket Auswahl](images/fit-standardisierungsboard/Arbeitspaket Themenfeld-1.png)
 
 2. **Themenfeld** Themenfeld auswählen
 
