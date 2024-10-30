@@ -25,5 +25,6 @@ Unter „04_Themenfelder" werden die aktuellen Themenfelder aufgelistet.
 Beispiel: „OZG Rechtsverordnung"
 
 Die dazugehörigen Arbeitspakete, beispielsweise Sitzungsthemen und Aufgaben, finden Sie unter dem Register „Beziehungen"
+
 [![OZG EPIC](/images/fit-standardisierungsboard/Register_Beziehungen_Themenfelder.png)](/images/fit-standardisierungsboard/Register_Beziehungen_Themenfelder.png)
 

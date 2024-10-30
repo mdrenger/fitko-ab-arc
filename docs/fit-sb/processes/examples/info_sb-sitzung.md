@@ -43,8 +43,7 @@ Zu \"TOP 06 - XUnternehmen\" wurde ein Beschlusstext vorgeschlagen und beschloss
 
 Das Sitzungsthema zu dem Tagesordnungspunkt \"TOP 03 - Interoperable Europe Act (IEA)\" wurde in den TOP verlinkt. Um weitere Informationen zu erhalten, öffnen Sie das Sitzungsthema indem Sie den Namen anwählen.
 
-[![Arbeitspaket IEA](/images/fit-standardisierungsboard/OP-Besprechungen-Arbeitspaket-IEA1.png)](/images/fit-standardisierungsboard/OP-Besprechungen-Arbeitspaket-IEA1.png).
-
+[![Arbeitspaket IEA](/images/fit-standardisierungsboard/OP-Besprechungen-Arbeitspaket-IEA1.png)](/images/fit-standardisierungsboard/OP-Besprechungen-Arbeitspaket-IEA1.png)
 
 ### Begleitdokumente zu einem Tagesordnungspunkt
 
