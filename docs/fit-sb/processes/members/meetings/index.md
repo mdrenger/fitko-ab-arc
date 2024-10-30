@@ -18,6 +18,15 @@ Die folgende Darstellung gibt einen Überblick über die einzelnen Phasen einer 
 </div>
 
 
+Timeline:
+
+|Phase|Timeline|
+|-|-|
+|Themensammlung|Rechtzeitig drei Wochen vor der Sitzung soll diese Phase abgeschlossen sein.|
+|Vorbereitung|Drei Wochen vor der Sitzung soll die Abstimmung des Tagesordnungsentwurfs abgeschlossen sein.<br/> Eine Woche vor der Sitzung sollen die Sitzungsunterlagen zur Verfügung stehen.|
+|Nachbereitung|Eine Woche nach der Sitzung wird der Protokollentwurf bereitgestellt. <br/> Zwei Wochen nach der Sitzung wird das finale Protokoll zur Verfügung gestellt.|
+
+
 
 ## FIT-SB-Sitzungen einsehen
 
