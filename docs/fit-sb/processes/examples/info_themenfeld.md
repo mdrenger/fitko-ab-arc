@@ -1,5 +1,5 @@
 ---
-title: Wie ist der Stand der Entwicklungen in dem Themenfeld Interoperability Europe Act (IEA)?
+title: Wie ist der Stand in einem Themenfeld?
 ---
 Auf dieser Seite wird dargestellt, wie Informationen zu dem Themenfeld Interoperability Europe Act (IEA) werden.
 

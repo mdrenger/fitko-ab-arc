@@ -1,5 +1,5 @@
 ---
-title: Wie kann ich Informationen zur FIT-SB-Sitzung am 19-09-2024 finden?
+title: Wie kann ich Informationen zu einer FIT-SB-Sitzung finden?
 ---
 
 Auf dieser Seite wird dargestellt, wie Informationen zu Sitzungen des Föderalen Standardiserungsboards (FIT-SB) gefunden werden.
