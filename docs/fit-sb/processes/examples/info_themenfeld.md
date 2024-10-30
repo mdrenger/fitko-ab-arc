@@ -17,13 +17,12 @@ Themenfelder werden in Projekten als Arbeitspakete abgebildet.
 
 1. **Arbeitspakte** auswählen
 
-![Menue Arbeitspaket](<Menue Arbeitspaket.png>)
 
-2. **Themenfeld** Interoperability Europe Act (IEA) ausauswählen
+2. **Themenfeld** Themenfeld auswählen
 
 Unter 04_Thermenfelder werden die aktuellen Themenfelder aufgelistet. 
 
-![Themenfelder](/images/fit-standardisierungsboard/Themenfelder.png)](https://project.fitko.opendesk.live/my/page)
+![Themenfelder](/images/fit-standardisierungsboard/Themenfelder.png)]
 
 
-
+Beispiel: 
