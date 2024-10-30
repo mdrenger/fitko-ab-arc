@@ -2,7 +2,7 @@
 title: Wie kann ich Informationen zu einer FIT-SB-Sitzung finden?
 ---
 
-Auf dieser Seite wird dargestellt, wie Informationen zu Sitzungen des Föderalen Standardiserungsboards (FIT-SB) gefunden werden.
+Auf dieser Seite wird dargestellt, wie Informationen zu Sitzungen des Föderalen Standardisierungsboards (FIT-SB) gefunden werden können.
 - [Wer hat teilgenommen?](#teilnehmende-der-fit-sb-sitzung)
 - [Welche Sitzungsthemen wurden behandelt?](#welche-sitzungsthemen-wurden-behandelt)
 - [Welche Beschlüsse wurden gefasst?](#welche-beschlüsse-wurden-gefasst)
