@@ -37,7 +37,7 @@ Sitzungsthemen befinden sich einem der folgenden Status:
 |Neu (Besprechung)|Ein neu eingereichtes Thema.|
 |Themenspeicher|Das Sitzungsthema wurde für zukünftige Sitzungen vorgemerkt.|
 |Nächste Sitzung|Das Sitzungsthema ist für die kommende Sitzung vorgesehen.|
-|Übernächste Sitzung|Das Sitzungsthema ist für die Sitzung nach der kommenden Sitzung vorgesehen.|
+|Aktuelle Sitzung|Das Sitzungsthema ist derzeit in der Phase der Vorbereitung, Durchführung oder Nachbereitung der laufenden Sitzung.|
 |Abgeschlossen|Das Sitzungsthema <br/> - wurde final besprochen. <br/> - zu dem ein Beschluss gefasst wurde. <br/> - zu dem alle verknüpften Arbeitspakete (Aufgaben) abgeschlossen wurden.|
 
 
