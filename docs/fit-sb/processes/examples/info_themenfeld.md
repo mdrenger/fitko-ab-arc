@@ -1,7 +1,7 @@
 ---
-title: Wie kann ich Informationen zu in einem Themenfeld finden?
+title: Wie kann ich Themenfelder finden?
 ---
-## Wie kann ich Informationen zu in einem Themenfeld finden?
+# Wie kann ich Themenfelder finden?
 
 Um Informationen zu einem Themenfeld zu finden, folgen Sie folgenden Schritten.
 
@@ -21,20 +21,9 @@ Themenfelder werden in Projekten als Arbeitspakete abgebildet.
 
 2. **Themenfeld** Interoperability Europe Act (IEA) ausauswählen
 
-![Menue text](<Themfeld IEA.png>)
+Unter 04_Thermenfelder werden die aktuellen Themenfelder aufgelistet. 
 
-In dem **Arbeitspaket** Interoperability Europe Act (IEA) werden die vorhandenen Informationen angezeigt. 
+![Themenfelder](/images/fit-standardisierungsboard/Themenfelder.png)](https://project.fitko.opendesk.live/my/page)
 
-![alt text](<Arbeitspaket IEA.png>)
 
-Unter **Aktivitäten** sind die letzten Tätigkeiten an diesem Themenfeld dokumentiert.
 
-![alt text](<Themenfeld - Aktivitäten-1.png>)
-
-Unter **Dateien** sind alle zu diesem Themenfeld gehörigen Dateien hinterlegt.
-
-![alt text](<Themenfeld - Dateien.png>)
-
-Unter **Beobachter** wird angezeigt, welche Mitglieder dieses Themenfeld beobachten.
-
-![alt text](<IEA Beobachter.png>)
