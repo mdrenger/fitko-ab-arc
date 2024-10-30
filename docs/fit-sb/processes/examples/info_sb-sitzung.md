@@ -18,24 +18,20 @@ Stellen Sie sicher, dass Sie das Projekt „itPLR-24-024_FIT-SB" ausgewählt hab
 :::
 
 
-Bitte wählen Sie aus der linken Menüleiste „Vergangene Meetings" aus
+Bitte wählen Sie aus der linken Menüleiste „Vergangene Meetings" aus,
 
 Es werden alle vergangenen Sitzungen angezeigt. Sie können die gewünschte Sitzung anwählen. 
 
-Sie haben für Suche auch die Möglichkeit Filter zu nutzen.
-
 Beispiel: Sitzung vom 19.09.2024
 
-![2024-09-19_FIT-SB-Sitzung](/images/fit-standardisierungsboard/OP-Besprechungen-2024-09-19_FIT-SB_Sitzung.png)
-
-## Teilnehmer der FIT-SB Sitzung
+## Teilnehmer der FIT-SB-Sitzung
 
 Eine Liste der Teilnehmer ist unter \"TOP 01 - Begrüßung und Feststellung der Beschlussfähigkeit\" zu finden.
 ![Teilnehmer](/images/fit-standardisierungsboard/OP-Besprechungen-Teilnehmer.png)
 
 ### Welche Sitzungsthemen wurden behandelt?
 
-Die Tagesordnungspunkte werden abschnittsweise protokollarisch beschrieben. 
+Die Tagesordnungspunkte werden in einzelnen TOPs protokolliert. 
 
 [![Sitzungsthemen](/images/fit-standardisierungsboard/OP-Besprechungen-Sitzungsthemen.png)](/images/fit-standardisierungsboard/OP-Besprechungen-Sitzungsthemen.png)
 
@@ -47,19 +43,16 @@ Zu \"TOP 06 - XUnternehmen\" wurde ein Beschlusstext vorgeschlagen und beschloss
 
 ### Einzelheiten zu einem Tagesordnungspunkt
 
-Der Tagesordnungspunkt \"TOP 03 - Interoperable Europe Act (IEA)\" wurde in einem Arbeitspaket bearbeitet, das in die Besprechung eingebettet ist.
-Um weitere Informationen zu erhalten, öffnen Sie das Arbeitspaket indem Sie den Namen des Tagesordnungspunktes anwählen.
+Das Sitzungsthema zu dem Tagesordnungspunkt \"TOP 03 - Interoperable Europe Act (IEA)\" wurde in den TOP verlinkt. Um weitere Informationen zu erhalten, öffnen Sie das Sitzungsthema indem Sie den Namen anwählen.
 
 [![Arbeitspaket IEA](/images/fit-standardisierungsboard/OP-Besprechungen-Arbeitspaket-IEA1.png)](/images/fit-standardisierungsboard/OP-Besprechungen-Arbeitspaket-IEA1.png).
 
 
 ### Begleitdokumente zu einem Tagesordnungspunkt
 
-Der Tagesordnungspunkt \"TOP 03 - Interoperable Europe Act (IEA)\" enthält ein Arbeitspaket Sitzungsthema mit weiteren Informationen.
+Der Tagesordnungspunkt \"TOP 03 - Interoperable Europe Act (IEA)\" enthält ein Sitzungsthema mit weiteren Informationen.
 
-In der rechten Seitenleiste im Reiter **Dateien (2)** wird mit der Zahl in Klammern angezeigt, dass es zu diesem Top zwei Anhänge  gibt.
-
-Die Anhänge können durch Anklicken angezeigt werden.
+Die Begleitdokumente zu diesem Sitzungsthema befinden sich im Reiter „Dateien".
 
 [![Sitzungsthema Anhänge](/images/fit-standardisierungsboard/OP-Besprechungen-IEA-Dateien.png)](/images/fit-standardisierungsboard/OP-Besprechungen-IEA-Dateien.png) 
 
