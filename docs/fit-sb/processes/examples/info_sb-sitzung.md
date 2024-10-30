@@ -9,8 +9,6 @@ Auf dieser Seite wird dargestellt, wie Informationen zu Sitzungen des Föderalen
 - [Wie kann ich Einzelheiten zu einem Tagesordnungspunkt erhalten?](#einzelheiten-zu-einem-tagesordnungspunkt)
 - [Wie kann ich Begleitdokumente einsehen?](#begleitdokumente-zu-einem-tagesordnungspunkt)
 
-### Wie kann ich Informationen zu einer FIT-SB-Sitzung finden?
-
 :::note[Hinweis]
 
 Stellen Sie sicher, dass Sie das Projekt „itPLR-24-024_FIT-SB" ausgewählt haben und sich Bereich „Besprechungen" befinden.
