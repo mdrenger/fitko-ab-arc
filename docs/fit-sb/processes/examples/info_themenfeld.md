@@ -1,25 +1,21 @@
 ---
-title: Wie ist der Stand in einem Themenfeld?
+title: Wie kann ich Informationen zu in einem Themenfeld finden?
 ---
-Auf dieser Seite wird dargestellt, wie Informationen zu dem Themenfeld Interoperability Europe Act (IEA) werden.
+Um Informationen zu einem Themenfeld zu finden, folgen Sie folgenden Schritten.
+
+Rufen Sie unter openDesk Projekte auf und wählen Sie anschließend das Projekt itPLR-24-024_FIT-SB aus.
 
 Themenfelder werden in Projekten als Arbeitspakete abgebildet.
 
-1. **OpenProject** aufrufen und Projekte aufrufen
+### Wie kann ich Informationen zu in einem Themenfeld finden?
 
-[![Modul Projekte](/images/fit-standardisierungsboard/oD-Modul-Management-Projekte.png)](https://project.fitko.opendesk.live/my/page)
+1. **Arbeitspakte** auswählen
 
-2. **Projekt** auswählen: \"itPLR-24-024_FIT-SB\"
+![Menue Arbeitspaket](<Menue Arbeitspaket.png>)
 
-![Projekt auswählen](/images/fit-standardisierungsboard/OP-Projektauswahl-ipPLR-angewaehlt.png)
+2. **Themenfeld** Interoperability Europe Act (IEA) ausauswählen
 
-3. **Arbeitspakte** auswählen
-
-![alt text](<Menue Arbeitspaket.png>)
-
-4. **Themenfeld** Interoperability Europe Act (IEA) ausauswählen
-
-![alt text](<Themfeld IEA.png>)
+![Menue text](<Themfeld IEA.png>)
 
 In dem **Arbeitspaket** Interoperability Europe Act (IEA) werden die vorhandenen Informationen angezeigt. 
 

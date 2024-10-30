@@ -9,7 +9,7 @@ Auf dieser Seite wird dargestellt, wie Informationen zu Sitzungen des Föderalen
 - [Wie kann ich Einzelheiten zu einem Tagesordnungspunkt erhalten?](#einzelheiten-zu-einem-tagesordnungspunkt)
 - [Wie kann ich Begleitdokumente einsehen?](#begleitdokumente-zu-einem-tagesordnungspunkt)
 
-### Wo finde ich Informationen zur Sitzung des FIT-Standardisierungsboard vom 19.09.2024?
+### Wie kann ich Informationen zu einer FIT-SB-Sitzung finden?
 
 FIT-SB-Sitzungen werden in [OpenProject](https://project.fitko.opendesk.live/auth/keycloak) als Besprechungen abgebildet.
 
