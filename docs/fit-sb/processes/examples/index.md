@@ -6,4 +6,4 @@ Die nachfolgenden Anwendungsszenarien beschreiben besipielshaft die Überlegunge
 
 ## Wie kann ich Informationen zu einer FIT-SB-Sitzung finden?
 
-## Wie kann ich Informationen zu in einem Themenfeld finden?
+## Wie kann ich Informationen zu Themenfeldern finden?

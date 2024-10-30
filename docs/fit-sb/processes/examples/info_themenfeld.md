@@ -1,7 +1,7 @@
 ---
-title: Wie kann ich Themenfelder finden?
+title: Wie kann ich Informationen zu Themenfeldern finden?
 ---
-# Wie kann ich Themenfelder finden?
+# Wie kann ich Informationen zu Themenfeldern finden?
 
 :::note[Hinweis]
 
@@ -24,6 +24,6 @@ Unter „04_Themenfelder" werden die aktuellen Themenfelder aufgelistet.
 
 Beispiel: „OZG Rechtsverordnung"
 
-Die dazugehörigen Arbeitspakete beispielsweise Sitzungsthemen und Aufgaben finden Sie unter dem Register „Beziehungen"
+Die dazugehörigen Arbeitspakete, beispielsweise Sitzungsthemen und Aufgaben, finden Sie unter dem Register „Beziehungen"
 [![OZG EPIC](/images/fit-standardisierungsboard/Register_Beziehungen_Themenfelder.png)](/images/fit-standardisierungsboard/Register_Beziehungen_Themenfelder.png)
 
