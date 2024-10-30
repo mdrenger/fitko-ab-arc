@@ -11,7 +11,7 @@ Auf dieser Seite wird dargestellt, wie Informationen zu Sitzungen des Föderalen
 
 ### Wie kann ich Informationen zu einer FIT-SB-Sitzung finden?
 
-:::note[Hinweise]
+:::note[Hinweis]
 
 Stellen Sie sicher, dass Sie das Projekt „itPLR-24-024_FIT-SB" ausgewählt haben.
 

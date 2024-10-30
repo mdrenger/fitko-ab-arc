@@ -3,7 +3,7 @@ title: Wie kann ich Themenfelder finden?
 ---
 # Wie kann ich Themenfelder finden?
 
-:::note[Hinweise]
+:::note[Hinweis]
 
 Stellen Sie sicher, dass Sie das Projekt „itPLR-24-024_FIT-SB" ausgewählt haben.
 
@@ -13,7 +13,7 @@ Themenfelder werden in Projekten als Arbeitspakete abgebildet.
 
 1. Gehen Sie über die linke Menüleiste auf „Arbeitspakete"->„Alle offenen"
 
-[![Arbeitspaket Auswahl](/images/fit-standardisierungsboard/Arbeitspaket Themenfeld-1.png)]
+![Arbeitspaket Auswahl](/images/fit-standardisierungsboard/Arbeitspaket-Themenfeld.png)
 
 2. Wählen Sie aus der Liste der Themenfelder das gewünschte Themenfeld aus.
 
@@ -24,6 +24,6 @@ Unter „04_Themenfelder" werden die aktuellen Themenfelder aufgelistet.
 
 Beispiel: „OZG Rechtsverordnung"
 
-Die dazugehöigen Arbeitspakete finden Sie unter dem Register „Beziehungen"
+Die dazugehörigen Arbeitspakete beispielsweise Sitzungsthemen und Aufgaben finden Sie unter dem Register „Beziehungen"
 [![OZG EPIC](/images/fit-standardisierungsboard/Register_Beziehungen_Themenfelder.png)](/images/fit-standardisierungsboard/Register_Beziehungen_Themenfelder.png)
 
