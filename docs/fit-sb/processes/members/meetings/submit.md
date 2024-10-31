@@ -18,7 +18,7 @@ Die Frist zur Anmeldung eines Sitzungsthemas können Sie [hier](https://preview.
 
 ## Einreichung eines Sitzungsthemas über openDesk
 
-Wenn Sie Themen zur Diskussion oder für einen Beschluss in einer der kommenden FIT-SB-Sitzungen anregen möchten, stehen Ihnen verschiedene Möglichkeiten zur Verfügung.
+Wenn Sie Themen zur Diskussion oder für einen Beschluss in einer der kommenden FIT-SB-Sitzungen anregen möchten, stehen Ihnen verschiedene Möglichkeiten zur Verfügung. 
 
 Gehen Sie für die empfohlene Variante wie folgt vor:
 
@@ -55,6 +55,7 @@ Bitte bestimmen Sie die Priorität, mit der aus Ihrer Sicht das Thema behandelt 
 |Normal|Standardwert. Das Thema sollte, wenn möglich, in der nächsten Sitzung besprochen werden.|
 |Hoch|Das Thema ist dringend und sollte unbedingt in der nächsten Sitzung behandelt werden.|
 |Sofort|Das Thema ist sehr dringend und erfordert eine Sondersitzung.|
+
 
 
 3. Sitzungsunterlagen hinzufügen <br/>
