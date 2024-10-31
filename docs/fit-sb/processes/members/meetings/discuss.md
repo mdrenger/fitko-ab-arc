@@ -55,6 +55,6 @@ Anleitungen zur Anpassung der Benachrichtigungseinstellungen entnehmen Sie bitte
 
 ## Aufgaben aus der Sitzung
 
-Für alle entstandenen Aufgaben aus einer Sitzung werden Arbeitspakete (Epics oder Aufgaben) angelegt. Sie finden diese in der Arbeitspaketeansicht "xy".
+Für alle entstandenen Aufgaben aus einer Sitzung werden Arbeitspakete (Epics oder Aufgaben) angelegt.
 
-//PLATZHALTER SCREENSHOT ARBEITSPAKETEANSICHT
+**TODO**: Wo diese zu finden sind beschreiben (Issue 606)
