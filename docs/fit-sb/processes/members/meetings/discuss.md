@@ -8,12 +8,7 @@ BOARD erklären
 
 Für einen umfassenden Überblick über alle offenen oder alle Sitzungsthemen nutzen Sie bitte die als Favoriten gespeicherten Ansichten „Alle offenen Sitzungsthemen“ und „Alle Sitzungsthemen“ im Bereich "Arbeitspakete".
 
-[![Sitzungsthemen einsehen](/images/fit-standardisierungsboard/discuss-1-Ansichten.png)](/images/fit-standardisierungsboard/discuss-1-Ansichten.png)
-
-
-Sie erhalten die Auflistung aller offenen Sitzungthemen:
-
-[![Sitzungsthemen einsehen2](/images/fit-standardisierungsboard/discuss-2-Ansichten.png)](/images/fit-standardisierungsboard/discuss-2-Ansichten.png)
+[![Sitzungsthemen einsehen](/images/fit-standardisierungsboard/discuss-1-Uebersicht-Board.png)](/images/fit-standardisierungsboard/discuss-1-Uebersicht-Board.png)
 
 
 :::note[Hinweis]

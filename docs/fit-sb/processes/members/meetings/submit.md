@@ -8,7 +8,7 @@ Anmeldefristen können Sie [hier](https://preview.docs.fitko.dev/fit/!33/fit-sb/
 
 ## Einreichung eines Sitzungsthemas über openDesk
 
-Wenn Sie Themen zur Diskussion oder für einen Beschluss in einer der kommenden FIT-SB-Sitzungen anregen möchten, gibt es unterschiedliche Variante.
+Wenn Sie Themen zur Diskussion oder für einen Beschluss in einer der kommenden FIT-SB-Sitzungen anregen möchten, gibt es unterschiedliche Varianten.
 
 Für die empfohlene Variante gehen Sie wie folgt vor:
 
@@ -30,7 +30,7 @@ Aktuell erhalten Sie Ausfüllhinweise im unteren Bereich eines Sitzungsthemas od
 Verwenden Sie einen aussagekräftigen Titel.
 
 ### Beschreibung
-Formulieren Sie in der Beschreibung das Ziel und den Zweck der Befassung mit dem Sitzungsthema.
+Formulieren Sie das Ziel und den Zweck der Befassung mit dem Sitzungsthema in der Beschreibung umfassend und deutlich.
 
 ### Feld "Priorität"
 
@@ -45,4 +45,4 @@ Bitte bestimmen Sie die Priorität, mit der aus Ihrer Sicht das Thema behandelt 
 
 
 3. Fügen Sie dem Sitzungsthema Unterlagen hinzu <br/>
-Um Ihrem Sitzungsthema Unterlagen hinzuzufügen, folgen Sie den Schritten unter [Artefakte in openDesk speichern](https://preview.docs.fitko.dev/fit/!33/fit-sb/processes/members/artefacts/save). 
+Um Ihrem Sitzungsthema Unterlagen hinzuzufügen, folgen Sie den Schritten unter [Artefakte in openDesk speichern](https://preview.docs.fitko.dev/fit/!33/fit-sb/processes/basics/artefacts/save). 
