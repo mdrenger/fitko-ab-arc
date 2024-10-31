@@ -28,6 +28,7 @@ Aktuell steht Ihnen openDesk für folgende Zwecke zur Verfügung:
 - zum **Erstellen und Bearbeiten von Dateien** mit Collabora Online, einem leistungsfähigen Online-Dokumentenbearbeitungsprogramm
 - für das **Sitzungs- und Aufgabenmanagement** (OpenProject)
 
+
 ## Verbinden Sie Dateien (Nextcloud) mit Projekten (OpenProject)
 
  Vollziehen Sie nun bitte die Schritte, die in der Anleitung [Verbinden Sie Ihr OpenProject-Konto mit Ihrem Nextcloud-Konto](https://www.openproject.org/de/docs/nutzungshandbuch/dateimanagement/nextcloud-integration/#verbinden-sie-ihr-openproject-konto-mit-ihrem-nextcloud-konto) beschrieben sind.
