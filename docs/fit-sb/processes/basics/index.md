@@ -35,12 +35,12 @@ Im Arbeitspaket-Typ EPIC (FIT-SB) sind Arbeitspakete thematisch zusammengefasst.
 
 Für einen umfassenden Überblick über alle offenen oder alle Sitzungsthemen nutzen Sie bitte die als Favoriten gespeicherten Ansichten „Alle offenen Sitzungsthemen“ und „Alle Sitzungsthemen“ im Bereich "Arbeitspakete".
 
-[![Sitzungsthemen einsehen](/images/fit-standardisierungsboard/discuss-1-Ansichten.png)](/images/fit-standardisierungsboard/discuss-1-Ansichten.png)
+ggfs. Screenshot Sitzungsthemen einsehen
 
 
 Sie erhalten die Auflistung aller offenen Sitzungthemen:
 
-[![Sitzungsthemen einsehen2](/images/fit-standardisierungsboard/discuss-2-Ansichten.png)](/images/fit-standardisierungsboard/discuss-2-Ansichten.png)
+ggfs. Screenshot Sitzungsthemen einsehen
 
 
 :::note[Hinweis]
