@@ -2,7 +2,17 @@
 title: Ein Sitzungsthema einreichen
 ---
 
+**TODO**: Ggfs. Text/Screenshots ändern, wenn <br/>
+-das mit Neu + Neu (Besprechungsthema)(Issue 602) <br/>
+-mit der Zuordnung zu einem Themenfeld (Issue 603)<br/>
+-Attribut schriftliche Sitzungsunterlage (Issue 604)<br/>
+-Personenblock oder Unteraufgabe (Issue 605)<br/>
+geklärt ist.
+
+
 ## Anmeldefrist
+
+**TODO**: Link aktualisieren, wenn die Timeline in die Grafik kommen sollte
 
 Die Frist zur Anmeldung eines Sitzungsthemas können Sie [hier](https://preview.docs.fitko.dev/fit/!33/fit-sb/processes/members/meetings/#timeline) entnehmen.
 
@@ -24,6 +34,7 @@ Stellen Sie sicher, dass Sie das Projekt „itPLR-24-024_FIT-SB“ ausgewählt h
 
 2. Tragen Sie die erforderlichen Informationen in die Felder ein. <br/>
 Aktuell erhalten Sie Ausfüllhinweise im unteren Bereich eines Sitzungsthemas oder zu den Feldern „Titel“, „Beschreibung“ und „Priorität“ nachfolgend.
+
 [![Maske Sitzungsthema](/images/fit-standardisierungsboard/submit-3-AP-Maske.png)](/images/fit-standardisierungsboard/submit-3-AP-Maske.png)
 
 ### Feld „Titel“
