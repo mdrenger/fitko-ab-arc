@@ -44,5 +44,5 @@ Bitte bestimmen Sie die Priorität, mit der aus Ihrer Sicht das Thema behandelt 
 |Sofort|Das Thema ist sehr dringend und erfordert eine Sondersitzung.|
 
 
-3. Fügen Sie dem Sitzungsthema Unterlagen hinzu <br/>
-Um Ihrem Sitzungsthema Unterlagen hinzuzufügen, folgen Sie den Schritten unter [Artefakte in openDesk speichern](https://preview.docs.fitko.dev/fit/!33/fit-sb/processes/basics/artefacts/save). 
+3. Sitzungsunterlagen hinzufügen <br/>
+Um Ihrem Sitzungsthema Unterlagen hinzuzufügen, folgen Sie den Schritten unter [Artefakte in openDesk speichern](https://preview.docs.fitko.dev/fit/!33/fit-sb/processes/basics/artefacts/save).
