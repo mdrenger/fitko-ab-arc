@@ -6,10 +6,9 @@ title: Ein Sitzungsthema einreichen
 
 Anmeldefristen können Sie [hier](https://preview.docs.fitko.dev/fit/!33/fit-sb/processes/members/meetings/#timeline) entnehmen.
 
-
 ## Einreichung eines Sitzungsthemas über openDesk
 
-Wenn Sie Themen zur Diskussion oder für einen Beschluss in einer der kommenden FIT-SB-Sitzungen anregen möchten, gibt es unterschiedliche Varianten.
+Wenn Sie Themen zur Diskussion oder für einen Beschluss in einer der kommenden FIT-SB-Sitzungen anregen möchten, gibt es unterschiedliche Variante.
 
 Für die empfohlene Variante gehen Sie wie folgt vor:
 
@@ -24,7 +23,7 @@ Stellen Sie sicher, dass Sie das Projekt „itPLR-24-024_FIT-SB“ ausgewählt h
 [![Sitzungsthema erstellen](/images/fit-standardisierungsboard/submit-2-Plus-AP_erstellen.png)](/images/fit-standardisierungsboard/submit-2-Plus-AP_erstellen.png)
 
 2. Tragen Sie die erforderlichen Informationen in die Felder ein. <br/>
-Ausfüllhinweise erhalten Sie im unteren Bereich eines Sitzungsthemas. Detaillierte Informationen zu den Eingabewerten für die Felder „Priorität“ und „Ziel in der Sitzung“ finden Sie in den nachfolgenden Feldbeschreibungen.
+Aktuell erhalten Sie Ausfüllhinweise im unteren Bereich eines Sitzungsthemas oder zu den Feldern „Titel“, „Beschreibung“ und „Priorität“ nachfolgend.
 [![Maske Sitzungsthema](/images/fit-standardisierungsboard/submit-3-AP-Maske.png)](/images/fit-standardisierungsboard/submit-3-AP-Maske.png)
 
 ### Titel
