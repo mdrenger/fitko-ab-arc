@@ -18,13 +18,15 @@ Die folgende Darstellung gibt einen Überblick über die einzelnen Phasen einer 
 </div>
 
 
-Timeline:
+## Timeline
 
 |Phase|Timeline|
 |-|-|
-|Themensammlung|Rechtzeitig drei Wochen vor der Sitzung soll diese Phase abgeschlossen sein.|
+|Themensammlung|Rechtzeitig drei Wochen vor der Sitzung soll diese Phase abgeschlossen sein. Themen für die nächste FIT-SB-Sitzung können bis spätestens zehn Tage vor der Sitzung eingereicht werden.|
 |Vorbereitung|Drei Wochen vor der Sitzung soll die Abstimmung des Tagesordnungsentwurfs abgeschlossen sein.<br/> Eine Woche vor der Sitzung sollen die Sitzungsunterlagen zur Verfügung stehen.|
 |Nachbereitung|Eine Woche nach der Sitzung wird der Protokollentwurf bereitgestellt. <br/> Zwei Wochen nach der Sitzung wird das finale Protokoll zur Verfügung gestellt.|
+
+
 
 
 
@@ -49,10 +51,15 @@ Entstehen aus Sitzungsthemen Aufgaben, erstellt die FIT-SB-GS diese nach der Sit
 
 [![FIT-SB-Sitzungen](/images/fit-standardisierungsboard/meetings-index-2.png)](/images/fit-standardisierungsboard/meetings-index-2.png)
 
-## Protokoll und Beschlüsse einsehen
+## Protokoll einsehen
 
 Sitzungsprotokolle können in openDesk direkt in der FIT-SB-Sitzung in den Notizen der jeweiligen Tagesordnungspunkte eingesehen werden. Zusätzlich erhalten Sie einen Protokollentwurf per E-Mail zur Durchsicht und Rückmeldung. Das finale Protokoll wird Ihnen anschließend ebenfalls per E-Mail zugesandt. Weitere Informationen zum Zugriff auf Protokolle finden Sie über [Auf Protokolle zugreifen](https://preview.docs.fitko.dev/fit/!33/fit-sb/processes/members/meetings/access-protocols).
 
 Beschlüsse können in openDesk (OpenProject) sowohl in einer FIT-SB-Sitzung (openDesk: Besprechung) als auch in den jeweiligen Sitzungsthemen (im Feld „Beschluss“) (openDesk: Arbeitspaket "Sitzungsthema") eingesehen werden.
+
+* Nach der Sitzung erhalten Sie von der FIT-SB-Geschäftsstelle per E-Mail einen Link zu dem Entwurf des Protokolls.
+* Einwände gegen das Protokoll sind innerhalb von zwei Wochen zu erheben. Erfolgen innerhalb dieses Zeitraums keine Einwände, gilt das Protokoll als genehmigt.
+* Im Anschluß an die Frist wird Ihnen die finale Version des Protokolls ebenfalls per E-Mail zugesandt.
+* Das finale Protokoll wird zusätzlich auf der [Webseite des Föderalen IT-Standardisierungsboards](https://www.fitko.de/foederale-koordination/gremienarbeit/foederales-it-standardisierungsboard) veröffentlicht.
 
 LINK ZU ANWENDUNGSSZENARIO EINFÜGEN
