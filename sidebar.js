@@ -74,8 +74,7 @@ module.exports = {
                             id: 'fit-sb/processes/basics/openDesk/index',
                         },
                         items: [
-                            'fit-sb/processes/basics/openDesk/management',
-                            'fit-sb/processes/basics/openDesk/workplace', 
+                            'fit-sb/processes/basics/openDesk/management', 
                             'fit-sb/processes/basics/openDesk/productivity', 
                         ]
                     },
