@@ -14,13 +14,13 @@ geklärt ist.
 
 **TODO**: Link aktualisieren, wenn die Timeline in die Grafik kommen sollte
 
-Die Frist zur Anmeldung eines Sitzungsthemas können Sie [hier](https://preview.docs.fitko.dev/fit/!33/fit-sb/processes/members/meetings/#timeline) entnehmen.
+Die Frist zur Anmeldung eines Sitzungsthemas für die nächste Sitzung können Sie [hier](https://preview.docs.fitko.dev/fit/!33/fit-sb/processes/members/meetings/#timeline) entnehmen.
 
 ## Einreichung eines Sitzungsthemas über openDesk
 
 Wenn Sie Themen zur Diskussion oder für einen Beschluss in einer der kommenden FIT-SB-Sitzungen anregen möchten, stehen Ihnen verschiedene Möglichkeiten zur Verfügung. 
 
-Gehen Sie für die empfohlene Variante wie folgt vor:
+Für eine schnelle und einfache Möglichkeit, gehen Sie wie folgt vor:
 
 :::note[Hinweis]
 

@@ -8,12 +8,19 @@ title: "Sitzungsthemen: Einsehen, diskutieren und orientieren"
 geklärt ist.
 
 
-## Sitzungsthemen einsehen und diskutieren
+## Sitzungsthemen einsehen
 
-Einen Überblick über Sitzungsthemen erhalten Sie u.a. im Board „FIT-SB Sitzungsthemen“.
+Einen Überblick über Sitzungsthemen erhalten Sie im Board „FIT-SB Sitzungsthemen“.
 
 
 [![Sitzungsthemen einsehen](/images/fit-standardisierungsboard/discuss-1-Uebersicht-Board.png)](/images/fit-standardisierungsboard/discuss-1-Uebersicht-Board.png)
+
+
+:::note[Hinweis]
+
+Sitzungsthemen sind auch in den Arbeitspaketansichten "Alle offenen Sitzungsthemen" und "Alle Sitzungsthemen" sowie in standardmäßig angezeigten Arbeitspaketansichten, wie z.B. „Alle offenen“, sichtbar.
+
+:::
 
 
 ### Status der Sitzungsthemen
@@ -22,23 +29,18 @@ Sitzungsthemen befinden sich im Board in einem der folgenden Status:
 
 |Status in openDesk|Bedeutung|
 |-|-|
-|Neu (Besprechung)|Ein neu eingereichtes Thema.|
-|Themenspeicher|Das Thema wurde für zukünftige Sitzungen vorgemerkt.|
+|Neu (Besprechung)|Ein neu eingereichtes oder von der FIT-SB-Geschäftsstelle angelegtes Thema.|
+|Themenspeicher|Das Thema wurde bereits vorqualifiziert und kann in zukünftigen Sitzungen eingeplant werden.|
 |Nächste Sitzung|Das Thema ist für die kommende Sitzung vorgesehen.|
 |Aktuelle Sitzung|Das Thema ist derzeit in der Phase der Vorbereitung, Durchführung oder Nachbereitung der laufenden Sitzung.|
-|Abgeschlossen|Das Thema <br/> - wurde final besprochen. <br/> - zu dem ein Beschluss gefasst wurde. <br/> - zu dem alle verknüpften Arbeitspakete (Aufgaben) abgeschlossen wurden.|
+|Abgeschlossen|Das Thema wurde besprochen und die Nachbereitung ist abgeschlossen.|
 
 
-:::note[Hinweis]
-
-Sitzungsthemen sind auch in den standardmäßig angezeigten Arbeitspaketansichten z.B. „Alle offenen“ sichtbar.
-
-:::
 
 
 ## Sitzungsthemen diskutieren
 
-Um ein Sitzungsthema mit anderen FIT-SB-Mitgliedern zu diskutieren, verwenden Sie das Kommentarfeld im jeweiligen Sitzungsthema.
+Um ein Sitzungsthema mit anderen FIT-SB-Mitgliedern zu diskutieren, verwenden Sie das Kommentarfeld auf dem [Reiter "Aktivität"](https://www.openproject.org/de/docs/nutzungshandbuch/aktivitaet/#arbeitspaket-aktivit%C3%A4t) im jeweiligen Sitzungsthema.
 
 [![Sitzungsthemen diskutieren](/images/fit-standardisierungsboard/discuss-3-Kommentarfeld.png)](/images/fit-standardisierungsboard/discuss-3-Kommentarfeld.png)
 
