@@ -17,4 +17,3 @@ Die folgende Tabelle zeigt die übergeordneten Ordner des Verzeichnisses für da
 |[03_STDAG_Prozess](https://fs.fitko.opendesk.live/index.php/apps/files/files/797?dir=/01_IT-PLR/01_Gremien/itPLR-24-024_FIT-SB/06_STDAG_Prozess)|Ablageort für den Prozess der Standardisierungsagenda (z.B. Prozessbeschreibungen).|
 |[04_Themenfelder](https://fs.fitko.opendesk.live/index.php/apps/files/files/798?dir=/01_IT-PLR/01_Gremien/itPLR-24-024_FIT-SB/07_Themenfelder)|Ablageort für die Themenfelder des FIT-Standardisierungsboards (z.B. Arbeitsergebnisse aus den Sitzungsthemen).|
 |[99_Vorlagen](https://fs.fitko.opendesk.live/index.php/apps/files/files/840?dir=/01_IT-PLR/01_Gremien/itPLR-24-024_FIT-SB/99_Vorlagen)|Ablageort für Vorlagen.|
-|05_Standards|Ablageort für die Föderalen IT-Standards des IT-PLR.|
