@@ -6,9 +6,23 @@ title: "Sitzungsthemen: Einsehen, diskutieren und orientieren"
 
 BOARD erklären
 
-Für einen umfassenden Überblick über alle offenen oder alle Sitzungsthemen nutzen Sie bitte die als Favoriten gespeicherten Ansichten „Alle offenen Sitzungsthemen“ und „Alle Sitzungsthemen“ im Bereich "Arbeitspakete".
+Einen Überblick über Sitzungsthemen erhalten Sie bspw. im Board „FIT-SB Sitzungsthemen“.
+
 
 [![Sitzungsthemen einsehen](/images/fit-standardisierungsboard/discuss-1-Uebersicht-Board.png)](/images/fit-standardisierungsboard/discuss-1-Uebersicht-Board.png)
+
+
+## Status der Sitzungsthemen
+
+Sitzungsthemen befinden sich hier in einem der folgenden Status:
+
+|Status in openDesk|Bedeutung|
+|-|-|
+|Neu (Besprechung)|Ein neues Thema.|
+|Themenspeicher|Das Thema wurde für zukünftige Sitzungen vorgemerkt.|
+|Nächste Sitzung|Das Thema ist für die kommende Sitzung vorgesehen.|
+|Aktuelle Sitzung|Das Thema ist derzeit in der Phase der Vorbereitung, Durchführung oder Nachbereitung der laufenden Sitzung.|
+|Abgeschlossen|Das Thema <br/> - wurde final besprochen. <br/> - zu dem ein Beschluss gefasst wurde. <br/> - zu dem alle verknüpften Arbeitspakete (Aufgaben) abgeschlossen wurden.|
 
 
 :::note[Hinweis]
@@ -21,19 +35,6 @@ Sitzungsthemen sind auch in den standardmäßig angezeigten Arbeitspaketansichte
 Um ein Sitzungsthema mit anderen FIT-SB-Mitgliedern zu diskutieren, verwenden Sie das Kommentarfeld im jeweiligen Sitzungsthema.
 
 [![Sitzungsthemen diskutieren](/images/fit-standardisierungsboard/discuss-3-Kommentarfeld.png)](/images/fit-standardisierungsboard/discuss-3-Kommentarfeld.png)
-
-
-## Status der Sitzungsthemen
-
-Sitzungsthemen befinden sich einem der folgenden Status:
-
-|Status in openDesk|Bedeutung|
-|-|-|
-|Neu (Besprechung)|Ein neues Thema.|
-|Themenspeicher|Das Thema wurde für zukünftige Sitzungen vorgemerkt.|
-|Nächste Sitzung|Das Thema ist für die kommende Sitzung vorgesehen.|
-|Aktuelle Sitzung|Das Thema ist derzeit in der Phase der Vorbereitung, Durchführung oder Nachbereitung der laufenden Sitzung.|
-|Abgeschlossen|Das Thema <br/> - wurde final besprochen. <br/> - zu dem ein Beschluss gefasst wurde. <br/> - zu dem alle verknüpften Arbeitspakete (Aufgaben) abgeschlossen wurden.|
 
 
 ## Benachrichtigungen
