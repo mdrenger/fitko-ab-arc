@@ -27,9 +27,11 @@ Aktuell erhalten Sie Ausfüllhinweise im unteren Bereich eines Sitzungsthemas od
 [![Maske Sitzungsthema](/images/fit-standardisierungsboard/submit-3-AP-Maske.png)](/images/fit-standardisierungsboard/submit-3-AP-Maske.png)
 
 ### Feld „Titel“
+
 Verwenden Sie einen aussagekräftigen Titel.
 
 ### Feld „Beschreibung“
+
 Formulieren Sie Ziel und Zweck der Befassung mit dem Sitzungsthema in der Beschreibung klar und umfassend.
 
 ### Feld „Priorität“
