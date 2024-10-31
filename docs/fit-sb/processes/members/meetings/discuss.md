@@ -7,14 +7,11 @@ title: "Sitzungsthemen: Einsehen, diskutieren und orientieren"
 -das mit Neu + Neu (Besprechungsthema)(Issue 602) <br/>
 geklärt ist.
 
-
 ## Sitzungsthemen einsehen
 
 Einen Überblick über Sitzungsthemen erhalten Sie im Board „FIT-SB Sitzungsthemen“.
 
-
 [![Sitzungsthemen einsehen](/images/fit-standardisierungsboard/discuss-1-Uebersicht-Board.png)](/images/fit-standardisierungsboard/discuss-1-Uebersicht-Board.png)
-
 
 :::note[Hinweis]
 
@@ -22,12 +19,11 @@ Sitzungsthemen sind auch in den Arbeitspaketansichten "Alle offenen Sitzungsthem
 
 :::
 
-
 ### Status der Sitzungsthemen
 
 Sitzungsthemen befinden sich im Board in einem der folgenden Status:
 
-|Status in openDesk|Bedeutung|
+|Status|Bedeutung|
 |-|-|
 |Neu (Besprechung)|Ein neu eingereichtes oder von der FIT-SB-Geschäftsstelle angelegtes Thema.|
 |Themenspeicher|Das Thema wurde bereits vorqualifiziert und kann in zukünftigen Sitzungen eingeplant werden.|
@@ -35,15 +31,11 @@ Sitzungsthemen befinden sich im Board in einem der folgenden Status:
 |Aktuelle Sitzung|Das Thema ist derzeit in der Phase der Vorbereitung, Durchführung oder Nachbereitung der laufenden Sitzung.|
 |Abgeschlossen|Das Thema wurde besprochen und die Nachbereitung ist abgeschlossen.|
 
-
-
-
 ## Sitzungsthemen diskutieren
 
-Um ein Sitzungsthema mit anderen FIT-SB-Mitgliedern zu diskutieren, verwenden Sie das Kommentarfeld auf dem [Reiter "Aktivität"](https://www.openproject.org/de/docs/nutzungshandbuch/aktivitaet/#arbeitspaket-aktivit%C3%A4t) im jeweiligen Sitzungsthema.
+Um ein Sitzungsthema mit anderen FIT-SB-Mitgliedern zu diskutieren, verwenden Sie das Kommentarfeld auf dem Reiter "Aktivität" ([s.a. OpenProjekt Nutzungshandbuch](https://www.openproject.org/de/docs/nutzungshandbuch/aktivitaet/#arbeitspaket-aktivit%C3%A4t)) im jeweiligen Sitzungsthema.
 
 [![Sitzungsthemen diskutieren](/images/fit-standardisierungsboard/discuss-3-Kommentarfeld.png)](/images/fit-standardisierungsboard/discuss-3-Kommentarfeld.png)
-
 
 ## Benachrichtigungen
 
@@ -52,9 +44,7 @@ Standardmäßig erhalten Sie keine Benachrichtigungen für Sitzungsthemen, an de
 
 [![ALs Beobachter hinzufuegen](/images/fit-standardisierungsboard/discuss-4-Beobachter.png)](/images/fit-standardisierungsboard/discuss-4-Beobachter.png)
 
-
-Anleitungen zur Anpassung der Benachrichtigungseinstellungen entnehmen Sie bitte dem [Open-Project-Nutzungshandbuch](https://www.openproject.org/de/docs/nutzungshandbuch/benachrichtigungen/benachrichtigungseinstellungen).
-
+Anleitungen zur Anpassung der Benachrichtigungseinstellungen entnehmen Sie bitte dem [OpenProject-Nutzungshandbuch](https://www.openproject.org/de/docs/nutzungshandbuch/benachrichtigungen/benachrichtigungseinstellungen).
 
 :::note[Hinweise]
 
@@ -62,7 +52,6 @@ Anleitungen zur Anpassung der Benachrichtigungseinstellungen entnehmen Sie bitte
 * Die Felder „Zugewiesen an“ und „Verantwortlich“ sind in Sitzungsthemen nicht verfügbar.
 
 :::
-
 
 ## Aufgaben aus der Sitzung
 
