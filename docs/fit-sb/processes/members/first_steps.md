@@ -28,11 +28,13 @@ Aktuell steht Ihnen openDesk für folgende Zwecke zur Verfügung:
 - zum **Erstellen und Bearbeiten von Dateien** mit Collabora Online, einem leistungsfähigen Online-Dokumentenbearbeitungsprogramm
 - für das **Sitzungs- und Aufgabenmanagement** (OpenProject)
 
+## Verbinden Sie Dateien (Nextcloud) mit Projekten (OpenProject)
+
+ Vollziehen Sie nun bitte die Schritte, die in der Anleitung [Verbinden Sie Ihr OpenProject-Konto mit Ihrem Nextcloud-Konto](https://www.openproject.org/de/docs/nutzungshandbuch/dateimanagement/nextcloud-integration/#verbinden-sie-ihr-openproject-konto-mit-ihrem-nextcloud-konto) beschrieben sind.
+
 ## Navigation in dieser Online-Anleitung
 
 Navigieren Sie über das Menü in der Seitenleiste links (auf kleinen Bildschirmen: Klicken Sie zuerst auf das **☰**-Symbol) oder verwenden Sie dafür die Sitemap-Grafik auf der [FIT-SB-Startseite](/fit-sb/).
 
 **Viel Spaß mit openDesk für das FIT-Standardisierungsboard!**  
 Bei Fragen, Problemen oder Anregungen senden Sie eine E-Mail an [it-standards\@fitko.de](mailto:it-standards@fitko.de).
-
-## Verknüpfung zu Nextcloud
