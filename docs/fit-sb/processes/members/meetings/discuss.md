@@ -2,23 +2,27 @@
 title: "Sitzungsthemen: Einsehen, diskutieren und orientieren"
 ---
 
+**TODO**: Ggfs. Text/Screenshots ändern, wenn <br/>
+-das mit den Aufgaben zu Besprechungen darstellen (Issue 606) <br/>
+-das mit Neu + Neu (Besprechungsthema)(Issue 602) <br/>
+geklärt ist.
+
+
 ## Sitzungsthemen einsehen und diskutieren
 
-BOARD erklären
-
-Einen Überblick über Sitzungsthemen erhalten Sie bspw. im Board „FIT-SB Sitzungsthemen“.
+Einen Überblick über Sitzungsthemen erhalten Sie u.a. im Board „FIT-SB Sitzungsthemen“.
 
 
 [![Sitzungsthemen einsehen](/images/fit-standardisierungsboard/discuss-1-Uebersicht-Board.png)](/images/fit-standardisierungsboard/discuss-1-Uebersicht-Board.png)
 
 
-## Status der Sitzungsthemen
+### Status der Sitzungsthemen
 
-Sitzungsthemen befinden sich hier in einem der folgenden Status:
+Sitzungsthemen befinden sich im Board in einem der folgenden Status:
 
 |Status in openDesk|Bedeutung|
 |-|-|
-|Neu (Besprechung)|Ein neues Thema.|
+|Neu (Besprechung)|Ein neu eingereichtes Thema.|
 |Themenspeicher|Das Thema wurde für zukünftige Sitzungen vorgemerkt.|
 |Nächste Sitzung|Das Thema ist für die kommende Sitzung vorgesehen.|
 |Aktuelle Sitzung|Das Thema ist derzeit in der Phase der Vorbereitung, Durchführung oder Nachbereitung der laufenden Sitzung.|
@@ -31,6 +35,8 @@ Sitzungsthemen sind auch in den standardmäßig angezeigten Arbeitspaketansichte
 
 :::
 
+
+## Sitzungsthemen diskutieren
 
 Um ein Sitzungsthema mit anderen FIT-SB-Mitgliedern zu diskutieren, verwenden Sie das Kommentarfeld im jeweiligen Sitzungsthema.
 
