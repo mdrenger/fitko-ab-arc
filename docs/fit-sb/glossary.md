@@ -15,7 +15,7 @@ Siehe [Taskmanagement](#taskmanagement)
 
 ## Bedarfsmelder {#bedarfsmelder}
 
-Der Bedarfsmelder identifziert den Bedarf und meldet diesen an das Standardisierungsmanagement oder Standardisierungsboard
+Der Bedarfsmelder identifziert den Bedarf und meldet diesen an das Standardisierungsmanagement oder Standardisierungsboard.
 
 ## Bedarfsträger {#bedarfstraeger}
 
@@ -159,7 +159,7 @@ Siehe [IT-Planungsrat](#it-planungsrat)
 
 ## IT-Planungsrat {#it-planungsrat}
 
-Der IT-Planungsrat ist das zentrale politische Steuerungsgremium bei der Digitalisierung der öffentlichen Verwaltung in Deutschland
+Der IT-Planungsrat ist das zentrale politische Steuerungsgremium bei der Digitalisierung der öffentlichen Verwaltung in Deutschland.
 
 ## IT-Staatsvertrag {#it-staatsvertrag}
 
@@ -173,7 +173,7 @@ Die Informationsplattform der FITKO gibt einen Überblick über die Föderalen I
 
 Das Kommunikationsmanagement unterstützt eine gelingende Kommunikation im Standardisierungsmanagement.
 Dazu braucht es einen Kommunikationsplan, damit die richtigen Botschaften von den richtigen Personen ausgesandt, empfangen und verstanden werden. 
-- Zielgruppen  Dies ist eine Liste aller Stakeholder, die von dem STDM betroffen sind.
+- Zielgruppen:  Dies ist eine Liste aller Stakeholder, die von dem STDM betroffen sind.
 - Ziel: Welchen Zweck hat die Kommunikation
 - Botschaft: Was ist die Botschaft der einzelnen Mitteilungen? 
 Hier geht es um den eigentlichen Inhalt. Wichtige Komponenten für die Kommunikation sind der Umfang, der Zeitplan, das Budget, die Ziele, die Risiken und die zu erbringenden Leistungen.
@@ -243,7 +243,7 @@ Die Standardisierungsagenda dient der Priorisierung und Steuerung von Aktivität
 
 ## Standardisierungsbedarf {#standardisierungsbedarf}
 
-Standardisierungsbedarfe sind Anwendungsbereiche im Bund-Länder übergreifenden Datenaustausch, für die per Beschluss des IT-Planungsrats ein einheitlicher IT-Interoperabilitätsstandard vorgegeben werden soll
+Standardisierungsbedarfe sind Anwendungsbereiche im Bund-Länder übergreifenden Datenaustausch, für die per Beschluss des IT-Planungsrats ein einheitlicher IT-Interoperabilitätsstandard vorgegeben werden soll.
 
 ## Standardisierungsboard {#standardisierungsboard}
 
@@ -262,7 +262,7 @@ Strukturierte Daten liegen in einer standardisierten Form vor und bestehen übli
 
 ## Taskmanagement {#taskmanagement}
 
-Planen, Verwalten, Überwachen und Umsetzen von Aufgabenstellungen.
+Planen, Verwalten, Überwachen und Umsetzen von Aufgabenstellungen
 
 ## Transitionsplan {#transitionsplan}
 
