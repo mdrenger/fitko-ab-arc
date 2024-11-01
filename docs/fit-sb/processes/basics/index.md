@@ -27,7 +27,10 @@ Eine Übersicht über die geplanten Sitzungsthemen erhalten Sie auf  dem Board [
 ## Arbeitspakete
 
 Die Aktivitäten des FIT-SB werden in [Arbeitspaketen](https://www.openproject.org/de/docs/glossar/#arbeitspaket) organisiert.
-Dabei werden folgende Typen von Arbeitspaketen verwendet: 
+
+Eine Übersicht der Arbeitspakete erhalten Sie mit der Ansicht [Arbeitspakete](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages).
+
+Diese Typen von Arbeitspaketen werden verwendet: 
 
 ### Aufgabe (FIT-SB)
 
