@@ -20,6 +20,10 @@ Um auf Ihr openDesk-Benutzerkonto zuzugreifen, gehen Sie bitte folgendermaßen v
 
 Das war's! Sie können sich ab sofort über [diesen Link](https://portal.fitko.opendesk.live/univention/portal/#/) mit Ihrem openDesk-Usernamen und dem von Ihnen festgelegten Passwort bei openDesk anmelden.
 
+## Verbinden von [Dateien](https://fs.fitko.opendesk.live/index.php/apps/files) mit [Projekten](https://project.fitko.opendesk.live)
+
+ Im nächsten Schritt ist die Dateiablage mit dem Aufgaben-und Sitzungsmanagement zu verbinden. Dazu vollziehen Sie die Schritte, die in der Anleitung [Verbinden Sie Ihr OpenProject-Konto mit Ihrem Nextcloud-Konto](https://www.openproject.org/de/docs/nutzungshandbuch/dateimanagement/nextcloud-integration/#verbinden-sie-ihr-openproject-konto-mit-ihrem-nextcloud-konto) beschrieben sind.
+
 ## Inhalte in openDesk
 
 Aktuell steht Ihnen openDesk für folgende Zwecke zur Verfügung:
@@ -27,11 +31,6 @@ Aktuell steht Ihnen openDesk für folgende Zwecke zur Verfügung:
 - als **Dateiablage** (Cloudspeicher) zum Austausch mit anderen FIT-SB-Mitgliedern und der FIT-SB-Geschäftsstelle
 - zum **Erstellen und Bearbeiten von Dateien** mit Collabora Online, einem leistungsfähigen Online-Dokumentenbearbeitungsprogramm
 - für das **Sitzungs- und Aufgabenmanagement** (OpenProject)
-
-
-## Verbinden Sie Dateien (Nextcloud) mit Projekten (OpenProject)
-
- Vollziehen Sie nun bitte die Schritte, die in der Anleitung [Verbinden Sie Ihr OpenProject-Konto mit Ihrem Nextcloud-Konto](https://www.openproject.org/de/docs/nutzungshandbuch/dateimanagement/nextcloud-integration/#verbinden-sie-ihr-openproject-konto-mit-ihrem-nextcloud-konto) beschrieben sind.
 
 ## Navigation in dieser Online-Anleitung
 
