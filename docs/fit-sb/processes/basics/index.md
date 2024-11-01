@@ -2,58 +2,53 @@
 title: FIT-SB-Besonderheiten
 ---
 
-## Genutzte Arbeitspaketen
+In der openDesk Arbeitsumgebung für das Föderalen IT Standardisierungsboard (FIT-SB) gibt es einige Besonderheiten, um die Prozesse des Föderalen IT Standardisierungsboards (FIT-SB) zu unterstützen.
 
-Die Aktivitäten des FIT-Standardisierungsboards sind im openDesk-Modul [Projekte](https://project.fitko.opendesk.live) unter dem [Projekt](https://www.openproject.org/de/docs/glossar/#projekt) [itPLR-24-024_FIT-SB](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/) zusammengefasst.
+## Besonderheiten in [Dateien](https://fs.fitko.opendesk.live/index.php/apps/files)
 
-Die einzelnen Aktivitäten werden in [Arbeitspaketen](https://www.openproject.org/de/docs/glossar/#arbeitspaket) organisiert und hierarchisch geordnet.
+### Dateiablage auswählen
 
-Um die Aktivitäten gut abbilden zu können werden im Projekt itPLR-24-024_FIT-SB folgende Typen von Arbeitspaketen verwendet:
+In die Dateiablage gelangen sie über diesen [Link](https://fs.fitko.opendesk.live/index.php/apps/files) 
 
-* [Sitzungsthema (FIT-SB)](docs/fit-sb/processes/members/meetings/index.md)
-* [EPIC (FIT-SB)](#arbeitspaket-typ-epic-fit-sb)
-* [Aufgabe (FIT-SB)](#arbeitspaket-typ-aufgabe-fit-sb)
+### Ordner des FIT-SB öffnen
 
-## Projektstruktur
+Zur Ordnerstruktur des FIT-SB gelangen Sie über diesen [Link](https://fs.fitko.opendesk.live/index.php/apps/files/files/647?dir=/01_IT-PLR/01_Gremien/itPLR-24-024_FIT-SB).
 
-Das FIT-Standardisierungsboard wird im Projekt itPLR-24-024_FIT-SB geführt und ist im Unterprojekt 01_Gremien des Hauptprojekts 01_IT-PLR eingehängt (siehe Abbildung Projektstruktur).
+## Besonderheiten im [Sitzungs- und Aufgabenmanagement](https://project.fitko.opendesk.live)
 
-[![Projektstruktur des FIT-SB in OpenProject](/images/fit-standardisierungsboard/OP-Projektstruktur.png)](/images/fit-standardisierungsboard/OP-Projektstruktur.png)
+### [Sitzungs- und Aufgabenmanagement](https://project.fitko.opendesk.live) öffnen
 
-## Arbeitspaket-Typ Aufgabe (FIT-SB)
+In das Sitzungs- und Aufgabenmanagement des Fit-SB gelangen Sie mit diesem [Link](https://project.fitko.opendesk.live)
+
+### Projekt [itPLR-24-024_FIT-SB](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/) auswählen
+
+Die Aktivitäten des FIT-Standardisierungsboards sind im Sitzungs- und Aufgabenmanagement [**Projekte**](https://project.fitko.opendesk.live) unter dem [Projekt](https://www.openproject.org/de/docs/glossar/#projekt) [itPLR-24-024_FIT-SB](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/) zusammengefasst. Das Projekt wählen Sie aus, indem sie in der Auswahlbox Projekte auswählen den Eintrag  **itPLR-24-024_FIT-SB** auswählen.
+
+### Planung der Sitzungsthemen
+
+Eine Übersicht über die geplanten Sitzungsthemen erhalten Sie auf  dem Board [FIT-SB Sitzungsthemen](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/boards/46)
+
+### Arbeitspakete
+
+Die Aktivitäten des FIT-SB werden in [Arbeitspaketen](https://www.openproject.org/de/docs/glossar/#arbeitspaket) organisiert.
+Dabei werden folgende Typen von Arbeitspaketen verwendet: 
+
+#### Aufgabe (FIT-SB)
 
 Die Aktivitäten des FIT-SB werden durch Aufgaben und deren Ergebnisse beschrieben.
 
-Der Arbeitspaket-Typ Aufgabe (FIT-SB) erweitert den OpenProject Arbeitspaket-Typ Aufgabe, um die Möglichkeit Schlagworte zu vergeben.
+#### EPIC (FIT-SB)
 
-## Arbeitspaket-Typ EPIC (FIT-SB)
+Im Arbeitspaket-Typ EPIC (FIT-SB) sind mehrere Arbeitspakete thematisch zusammengefasst.
 
-Im Arbeitspaket-Typ EPIC (FIT-SB) sind Arbeitspakete thematisch zusammengefasst. Dieser Arbeitspaket-Typ erweitert den OpenProject Arbeitspaket-Typ Epic ebenfalls um die Möglichkeit Schlagworte zu vergeben.
+#### Sitzungsthema (FIT-SB)
 
-
-## Sitzungsthemen einsehen und diskutieren
-
+FIT-SB-Sitzungen werden als Besprechungen  mit mehreren Sitzungsthemen abgebildet.
+Die einzelnen Sitzungsthemen können mit dem Arbeitspaket-Typ Sitzungsthema (FIT-SB) geplant und dokumentiert werden.
 Für einen umfassenden Überblick über alle offenen oder alle Sitzungsthemen nutzen Sie bitte die als Favoriten gespeicherten Ansichten „Alle offenen Sitzungsthemen“ und „Alle Sitzungsthemen“ im Bereich "Arbeitspakete".
-
-ggfs. Screenshot Sitzungsthemen einsehen
-
-
-Sie erhalten die Auflistung aller offenen Sitzungthemen:
-
-ggfs. Screenshot Sitzungsthemen einsehen
-
 
 :::note[Hinweis]
 
 Sitzungsthemen sind auch in den standardmäßig angezeigten Arbeitspaketansichten z.B. „Alle offenen“ sichtbar.
 
 :::
-
-
-
-FIT-SB-Sitzungen werden in [OpenProject](https://project.fitko.opendesk.live/auth/keycloak) als Besprechungen abgebildet.
-
-
-3. Bitte wählen Sie aus der linken Menüleiste „Besprechungen" aus
-
-![Besprechungen](/images/fit-standardisierungsboard/OP-Besprechungen.png)
