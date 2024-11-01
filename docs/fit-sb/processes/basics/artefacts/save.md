@@ -8,7 +8,7 @@ Das Speichern von Dateien kann auf unterschiedliche Weise erfolgen:
 
 ## Speichern in [**Projekte**](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages)
 
-In Arbeitspaketen lassen sich über den Reiter **Dateien (rechte Seitenleiste) Dateien hochladen und mit den Arbeitspaketen verknüpfen.
+In Arbeitspaketen lassen sich über den Reiter **Dateien (rechte Seitenleiste) Dateien hochladen und mit den Arbeitspaketen verknüpfen ([Wo speichern?](#wo-speichere-ich-artefakte-unter-dateien))
 
 [![Reiter_Dateien](/images/fit-standardisierungsboard/artefacts-save-7.png)](/images/fit-standardisierungsboard/artefacts-save-7.png)
 
