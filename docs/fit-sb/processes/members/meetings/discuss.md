@@ -2,12 +2,13 @@
 title: "Sitzungsthemen: Einsehen, diskutieren und orientieren"
 ---
 
-**TODO**: Ggfs. Text/Screenshots ändern, wenn <br/>
--das mit den Aufgaben zu Besprechungen darstellen (Issue 606) <br/>
--das mit Neu + Neu (Besprechungsthema)(Issue 602) <br/>
-geklärt ist.
-
 ## Sitzungsthemen einsehen
+
+Derzeit werden neue Sitzungsthemen zuerst mit dem Status "Neu" angelegt. Um ihr neu angelegtes Sitzungsthema schnell zu finden, 
+
+
+
+
 
 Einen Überblick über Sitzungsthemen erhalten Sie im Board „FIT-SB Sitzungsthemen“.
 
