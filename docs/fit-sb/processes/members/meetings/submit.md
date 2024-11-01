@@ -24,14 +24,11 @@ Stellen Sie sicher, dass Sie das Projekt **itPLR-24-024_FIT-SB** ausgewählt hab
 
 2. Tragen Sie die erforderlichen Informationen in die Felder ein. <br/>
 
-:::note[Hinweis]
+[![Maske Sitzungsthema](/images/fit-standardisierungsboard/submit-3-AP-Maske.png)](/images/fit-standardisierungsboard/submit-3-AP-Maske.png)
+
 
 Aktuell erhalten Sie Ausfüllhinweise im unteren Bereich eines Sitzungsthemas oder zu den Feldern **Titel**, **Beschreibung** und **Priorität** nachfolgend.
 
-:::
-
-
-[![Maske Sitzungsthema](/images/fit-standardisierungsboard/submit-3-AP-Maske.png)](/images/fit-standardisierungsboard/submit-3-AP-Maske.png)
 
 ### Feld „Titel“
 

@@ -4,7 +4,7 @@ title: "Sitzungsthemen: Einsehen, diskutieren und orientieren"
 
 ## Sitzungsthemen einsehen
 
-Derzeit werden neue Sitzungsthemen zuerst mit dem Status "Neu" angelegt. Um ihr neu angelegtes Sitzungsthema schnell zu finden, 
+
 
 
 
