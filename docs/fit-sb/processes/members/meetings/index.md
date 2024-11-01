@@ -57,7 +57,7 @@ Sitzungsprotokolle können in openDesk direkt in der FIT-SB-Sitzung in den Notiz
 
 Beschlüsse können in openDesk (OpenProject) sowohl in einer FIT-SB-Sitzung (openDesk: Besprechung) als auch in den jeweiligen Sitzungsthemen (im Feld „Beschluss“) (openDesk: Arbeitspaket "Sitzungsthema") eingesehen werden.
 
-* Nach der Sitzung erhalten Sie von der FIT-SB-Geschäftsstelle per E-Mail einen Link zu dem Entwurf des Protokolls.
+* Nach der Sitzung erhalten Sie den Entwurf des Protokolls von der FIT-SB-Geschäftsstelle in digitaler Form.
 * Einwände gegen das Protokoll sind innerhalb von zwei Wochen zu erheben. Erfolgen innerhalb dieses Zeitraums keine Einwände, gilt das Protokoll als genehmigt.
 * Im Anschluß an die Frist wird Ihnen die finale Version des Protokolls ebenfalls per E-Mail zugesandt.
 * Das finale Protokoll wird zusätzlich auf der [Webseite des Föderalen IT-Standardisierungsboards](https://www.fitko.de/foederale-koordination/gremienarbeit/foederales-it-standardisierungsboard) veröffentlicht.
