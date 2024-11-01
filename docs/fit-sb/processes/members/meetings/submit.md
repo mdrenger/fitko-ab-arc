@@ -64,6 +64,6 @@ Setzen Sie den Status Ihres Sitzungsthemas auf **Neu (Besprechung)**.
 
 :::note[Hinweis]
 
-Sitzungsthemen werden zunächst mit dem Status **Neu** angelegt. Für die [Sitzungsplanung im Board](discuss.md/#sitzungsthemen-einsehen) ist es erforderlich, dass sich das Sitzungsthema im Status **Neu (Besprechung)** befindet. Bitte beachten Sie, dass dieser Status zurzeit manuell umgestellt werden muss.
+Sitzungsthemen werden zunächst mit dem Status **Neu** angelegt. Für die [Sitzungsplanung im Board](discuss#sitzungsthemen-einsehen) ist es erforderlich, dass sich das Sitzungsthema im Status **Neu (Besprechung)** befindet. Bitte beachten Sie, dass dieser Status zurzeit manuell umgestellt werden muss.
 
 :::
