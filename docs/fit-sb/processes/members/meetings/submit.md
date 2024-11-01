@@ -14,11 +14,11 @@ Für eine schnelle und einfache Möglichkeit, gehen Sie wie folgt vor:
 
 :::note[Hinweis]
 
-Stellen Sie sicher, dass Sie das Projekt „itPLR-24-024_FIT-SB“ ausgewählt haben.
+Stellen Sie sicher, dass Sie das Projekt **itPLR-24-024_FIT-SB** ausgewählt haben.
 
 :::
 
-1. Klicken Sie auf das „+“-Symbol und erstellen Sie ein neues „Sitzungsthema (FIT-SB)“.
+1. Klicken Sie auf das **+**-Symbol und erstellen Sie ein neues **Sitzungsthema (FIT-SB)**.
 
 [![Sitzungsthema erstellen](/images/fit-standardisierungsboard/submit-2-Plus-AP_erstellen.png)](/images/fit-standardisierungsboard/submit-2-Plus-AP_erstellen.png)
 
@@ -26,7 +26,7 @@ Stellen Sie sicher, dass Sie das Projekt „itPLR-24-024_FIT-SB“ ausgewählt h
 
 :::note[Hinweis]
 
-Aktuell erhalten Sie Ausfüllhinweise im unteren Bereich eines Sitzungsthemas oder zu den Feldern „Titel“, „Beschreibung“ und „Priorität“ ab nachfolgend.
+Aktuell erhalten Sie Ausfüllhinweise im unteren Bereich eines Sitzungsthemas oder zu den Feldern **Titel**, **Beschreibung** und **Priorität** nachfolgend.
 
 :::
 
@@ -57,7 +57,7 @@ Bitte bestimmen Sie die Priorität, mit der aus Ihrer Sicht das Thema behandelt 
 3. Sitzungsunterlagen hinzufügen <br/>
 Um Ihrem Sitzungsthema Unterlagen hinzuzufügen, folgen Sie den Schritten unter [Artefakte in openDesk speichern](/docs/fit-sb/processes/basics/artefacts/save.md).
 
-4. Status „Neu (Besprechung)“ setzen <br/>
+4. Status **Neu (Besprechung)** setzen <br/>
 Setzen Sie den Status Ihres Sitzungsthemas auf **Neu (Besprechung)**.
 
 [![Status anpassen](/images/fit-standardisierungsboard/submit-4-Status.png)](/images/fit-standardisierungsboard/submit-4-Status.png)
