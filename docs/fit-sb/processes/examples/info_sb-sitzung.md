@@ -11,12 +11,12 @@ Auf dieser Seite wird dargestellt, wie Informationen zu Sitzungen des Föderalen
 
 :::note[Hinweis]
 
-Stellen Sie sicher, dass Sie das Projekt „itPLR-24-024_FIT-SB“ ausgewählt haben und sich Bereich „Besprechungen“ befinden.
+Stellen Sie sicher, dass Sie das Projekt **itPLR-24-024_FIT-SB** ausgewählt haben und sich Bereich **Besprechungen** befinden.
 
 :::
 
 
-Bitte wählen Sie aus der linken Menüleiste „Vergangene Meetings“ aus,
+Bitte wählen Sie aus der linken Menüleiste **Vergangene Meetings** aus,
 
 Es werden alle vergangenen Sitzungen angezeigt. Sie können die gewünschte Sitzung anwählen. 
 
@@ -41,14 +41,14 @@ Zu jedem TOP findet direkt eine Protokollierung statt. Zu verlinkten Arbeitspake
 
 ### Welche Beschlüsse wurden gefasst?
 
-Der Beschlussvorschlag, als auch der getroffene Beschluss werden jeweils im TOP protokolliert. Zusätzlich werden diese Informationen auch im entsprechenden „Sitzungsthema (FIT-SB)“ in den Feldern „Beschlussvorschlag“ und „Beschluss“ dokumentiert. 
+Der Beschlussvorschlag, als auch der getroffene Beschluss werden jeweils im TOP protokolliert. Zusätzlich werden diese Informationen auch im entsprechenden **Sitzungsthema (FIT-SB)** in den Feldern **Beschlussvorschlag** und **Beschluss** dokumentiert. 
 
 [![Beschluss](/images/fit-standardisierungsboard/OP-Beschluesse.png)](/images/fit-standardisierungsboard/OP-Beschluesse.png)
 
 
 ### Begleitdokumente zu einem Tagesordnungspunkt
 
-Mit TOPs verknüpfte Arbeitspakete können Begleitdokumente enthalten. Hierzu das entsprechende Arbeitspaket öffnen und auf den Reiter „Dateien“ gehen.
+Mit TOPs verknüpfte Arbeitspakete können Begleitdokumente enthalten. Hierzu das entsprechende Arbeitspaket öffnen und auf den Reiter **Dateien** gehen.
 
 [![Sitzungsthema Anhänge](/images/fit-standardisierungsboard/OP-Besprechungen-IEA-Dateien.png)](/images/fit-standardisierungsboard/OP-Besprechungen-IEA-Dateien.png) 
 
