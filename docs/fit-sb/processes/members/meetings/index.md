@@ -33,16 +33,65 @@ Klicken Sie zur Navigation auf das Element in der Grafik, zu dem Sie Information
 |Nachbereitung|Eine Woche nach der Sitzung wird der Protokollentwurf bereitgestellt. <br/> Zwei Wochen nach der Sitzung wird das finale Protokoll zur Verfügung gestellt.|
 
 
+## Themensammlung
 
+### Sitzungsthemen einreichen
 
+FIT-SB-Mitglieder reichen Sitzungsthemen ein. Weitere Informationen hierzu erhalten Sie [hier](../meetings/submit.md).
 
+### Sitzungsthemen sammeln
 
+Die FIT-SB-Geschäftsstelle sammelt weitere Themen, die von außen an das FIT-SB herangetragen werden.
 
+## Vorbereitung
 
+### Tagesordnungsentwurf abstimmen
 
-## Protokoll einsehen
+Der FIT-SB-Vorsitz stimmt den Tagesordnungsentwurf mit der FIT-SB-GS ab.
 
-Sitzungsprotokolle können in openDesk direkt in der FIT-SB-Sitzung in den Notizen der jeweiligen Tagesordnungspunkte eingesehen werden. Zusätzlich erhalten Sie einen Protokollentwurf per E-Mail zur Durchsicht und Rückmeldung. Das finale Protokoll wird Ihnen anschließend ebenfalls per E-Mail zugesandt. Weitere Informationen zum Zugriff auf Protokolle finden Sie über [Auf Protokolle zugreifen](https://preview.docs.fitko.dev/fit/!33/fit-sb/processes/members/meetings/access-protocols).
+### Tagesordnungsentwurf verteilen
+
+Die FIT-SB-GS verteilt den Tagesordnungsentwurf über die FIT-SB-Mailingliste.
+
+### Gäste einladen lassen
+
+Mitglieder und Vertreter können Gäste zur Sitzung einladen lassen. Hierzu schreiben Sie eine E-Mail an it-standards@fitko.de.
+
+### Sitzungsunterlagen bereitstellen
+
+Referenten stellen Ihre Sitzungsunterlagen auf der Kollaborationsplattform zur Verfügung.
+
+### Finale Tagesordnung verteilen
+
+Die Geschäftsstelle verteilt die finale Tagesordnung über die FIT-SB-Mailingliste und an Gäste.
+
+ 
+## Durchführung
+
+### Sitzung leiten
+
+Der FIT-SB-Vorsitz leitet die Sitzung.
+
+### Sitzungsthemen besprechen
+
+Alle Teilnehmer behandeln die in der FIT-SB-Sitzung geplanten Sitzungsthemen und beschließen ggf. dazu.
+
+### Protokoll führen
+
+Die FIT-SB-GS führt Protokoll und dokumentiert Beschlüsse.
+
+ 
+## Nachbereitung
+
+### Aufgaben anlegen
+
+Die FIT-SB-GS legt Aufgaben an, die aus der Sitzung resultieren und weist sie den Verantwortlichen zu.
+
+### Protokollentwurf erstellen
+
+Die FIT-SB-GS erstellt einen Protokollentwurf und stellt diesen bereit.
+
+Sitzungsprotokolle können in openDesk direkt in der FIT-SB-Sitzung in den Notizen der jeweiligen Tagesordnungspunkte eingesehen werden. Zusätzlich erhalten Sie einen Protokollentwurf per E-Mail zur Durchsicht und Rückmeldung. Das finale Protokoll wird Ihnen anschließend ebenfalls per E-Mail zugesandt. 
 
 Beschlüsse können in openDesk (OpenProject) sowohl in einer FIT-SB-Sitzung (openDesk: Besprechung) als auch in den jeweiligen Sitzungsthemen (im Feld „Beschluss“) (openDesk: Arbeitspaket "Sitzungsthema") eingesehen werden.
 
@@ -52,3 +101,11 @@ Beschlüsse können in openDesk (OpenProject) sowohl in einer FIT-SB-Sitzung (op
 * Das finale Protokoll wird zusätzlich auf der [Webseite des Föderalen IT-Standardisierungsboards](https://www.fitko.de/foederale-koordination/gremienarbeit/foederales-it-standardisierungsboard) veröffentlicht.
 
 LINK ZU ANWENDUNGSSZENARIO EINFÜGEN
+
+### Protokollentwurf ggf. kommentieren
+
+Alle Teilnehmer können Feedback zum Protokollentwurf geben.
+
+### Finales Protokoll verteilen
+
+Die FIT-SB-GS verteilt das finale Protokoll über die Mailingliste und an Gäste.
