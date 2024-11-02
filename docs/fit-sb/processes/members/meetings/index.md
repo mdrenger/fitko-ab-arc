@@ -102,10 +102,11 @@ Beschlüsse können in openDesk (OpenProject) sowohl in einer FIT-SB-Sitzung (op
 
 LINK ZU ANWENDUNGSSZENARIO EINFÜGEN
 
+
 ### Protokollentwurf ggf. kommentieren
 
 Alle Teilnehmer können Feedback zum Protokollentwurf geben.
 
 ### Finales Protokoll verteilen
 
-Die FIT-SB-GS verteilt das finale Protokoll über die Mailingliste und an Gäste.
+Die FIT-SB-GS verteilt einen Link zum finalen Protokoll über die Mailingliste und an Gäste. Sitzungsprotokolle können in openDesk eingesehen werden (im Besprechungsmodul) als auch als PDF in der Dateiablage (NextCloud). Per Mail werden aber nur Infos verschickt mit dem Link zum Protokoll. In den verschiedenen Abschnitten passt das aber noch nicht zusammen.
