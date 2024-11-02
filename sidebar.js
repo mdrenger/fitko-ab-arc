@@ -98,7 +98,8 @@ module.exports = {
                     },
                     items: [
                         'fit-sb/processes/members/meetings/submit', 
-                        'fit-sb/processes/members/meetings/discuss', 
+                        'fit-sb/processes/members/meetings/discuss',
+                        'fit-sb/processes/members/meetings/working-packages', 
                     ]
                 },
                 {
