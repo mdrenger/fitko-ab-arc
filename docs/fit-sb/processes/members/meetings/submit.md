@@ -1,5 +1,5 @@
 ---
-title: Ein Sitzungsthema einreichen
+title: Sitzungsthemen einreichen
 ---
 
 ## Anmeldefrist
