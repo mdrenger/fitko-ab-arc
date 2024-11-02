@@ -10,11 +10,6 @@ Diese Plattform ermöglicht es, Informationen wie die Tagesordnung, Protokolle s
 
 Die folgende Darstellung gibt einen Überblick über die einzelnen Phasen einer FIT-SB-Sitzung mit den dazugehörigen Aufgaben und Verantwortlichkeiten.
 
-:::note[Hinweis]
-
-Klicken Sie zur Navigation auf das Element in der Grafik, zu dem Sie Informationen wünschen oder verwenden Sie das Menü in der linken Seitenleiste (auf kleinen Bildschirmen öffnen Sie zunächst das Menü durch Anklicken des **☰**-Symbols).
-
-:::
 
 <div className="meeting-tl light">
 ![Sitzungen: Zeitliche Abfolge](/images/fit-standardisierungsboard/Besprechungen-Timeline.png)
@@ -23,6 +18,11 @@ Klicken Sie zur Navigation auf das Element in der Grafik, zu dem Sie Information
 ![Sitzungen: Zeitliche Abfolge](/images/fit-standardisierungsboard/Besprechungen-Timeline_dark-mode.png)
 </div>
 
+:::note[Hinweis]
+
+Klicken Sie zur Navigation auf das Element in der Grafik, zu dem Sie Informationen wünschen oder verwenden Sie das Menü in der linken Seitenleiste (auf kleinen Bildschirmen öffnen Sie zunächst das Menü durch Anklicken des **☰**-Symbols).
+
+:::
 
 ## Timeline
 
@@ -38,11 +38,7 @@ Klicken Sie zur Navigation auf das Element in der Grafik, zu dem Sie Information
 
 
 
-## Aufgaben zur Sitzung und zu Sitzungsthemen einsehen
 
-Entstehen aus Sitzungsthemen Aufgaben, erstellt die FIT-SB-GS diese nach der Sitzung als Arbeitspakete vom Typ "Aufgabe (FIT-SB)" und weist sie den verantwortlichen Bearbeitern zu.
-
-[![FIT-SB-Sitzungen](/images/fit-standardisierungsboard/meetings-index-2.png)](/images/fit-standardisierungsboard/meetings-index-2.png)
 
 ## Protokoll einsehen
 
