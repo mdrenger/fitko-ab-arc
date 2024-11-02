@@ -1,5 +1,5 @@
 ---
-title: "Sitzungsthemen: Einsehen, diskutieren und orientieren"
+title: "Sitzungsthemen einsehen, diskutieren und orientieren"
 ---
 
 ## Sitzungsthemen einsehen
