@@ -13,7 +13,12 @@ img, svg {
   border: .1rem solid #b1b1b1;
   padding: 0.15rem;
 }
-/* Dark/light mode: switch images */
+
+/* Dark/light mode: switch image border to transparent */
+[data-theme="dark"] img, [data-theme="dark"] svg {
+  border-color: transparent;
+}
+
 [data-theme="dark"] .meeting-tl.light { display:none; }
 [data-theme="light"] .meeting-tl.dark { display:none; }
 

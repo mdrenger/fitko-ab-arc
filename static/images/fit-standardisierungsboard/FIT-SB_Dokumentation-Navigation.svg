@@ -36,7 +36,7 @@
      inkscape:window-x="871"
      inkscape:window-y="164"
      inkscape:window-maximized="0"
-     inkscape:current-layer="g2"
+     inkscape:current-layer="layer1"
      showborder="true"
      labelstyle="default"
      inkscape:clip-to-page="false"><inkscape:page
@@ -751,7 +751,7 @@
      inkscape:label="background"
      style="display:inline"
      transform="translate(27.594118,48.749611)"><rect
-       style="opacity:0.99;fill:#ffffff;stroke:#cccccc;stroke-width:0.944881;stroke-linecap:round;stroke-opacity:1"
+       style="opacity:0.99;fill:#ffffff;stroke:none;stroke-width:0.944881;stroke-linecap:round;stroke-opacity:1"
        id="background-rect"
        width="1039.5635"
        height="808.25574"
