@@ -5,8 +5,14 @@ html[class^="docs-doc-id-fit-sb"], html[class*=" docs-doc-id-fit-sb"] .theme-doc
 svg {
     width:100%;
     height: auto;
+    margin-bottom:1rem;
 }
 
+img, svg {
+  border-radius: .7rem;
+  border: .1rem solid #b1b1b1;
+  padding: 0.15rem;
+}
 /* Dark/light mode: switch images */
 [data-theme="dark"] .meeting-tl.light { display:none; }
 [data-theme="light"] .meeting-tl.dark { display:none; }
