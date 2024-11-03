@@ -1,0 +1,717 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="338.66666mm"
+   height="138.1125mm"
+   viewBox="0 0 338.66666 138.1125"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.3 (0e150ed6c4, 2023-07-21)"
+   sodipodi:docname="Besprechungen-Timeline.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="6.5361347"
+     inkscape:cx="173.03805"
+     inkscape:cy="68.771532"
+     inkscape:window-width="3840"
+     inkscape:window-height="1511"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g140"
+     showgrid="false" />
+  <defs
+     id="defs1">
+    <linearGradient
+       x1="131"
+       y1="135"
+       x2="1265"
+       y2="135"
+       gradientUnits="userSpaceOnUse"
+       spreadMethod="reflect"
+       id="fill0">
+      <stop
+         offset="0"
+         stop-color="#EAEDF6"
+         id="stop1" />
+      <stop
+         offset="0.025641"
+         stop-color="#E9ECF5"
+         id="stop2" />
+      <stop
+         offset="0.0512821"
+         stop-color="#E9ECF5"
+         id="stop3" />
+      <stop
+         offset="0.0769231"
+         stop-color="#E9ECF5"
+         id="stop4" />
+      <stop
+         offset="0.102564"
+         stop-color="#E9ECF5"
+         id="stop5" />
+      <stop
+         offset="0.128205"
+         stop-color="#E9ECF5"
+         id="stop6" />
+      <stop
+         offset="0.153846"
+         stop-color="#E8ECF5"
+         id="stop7" />
+      <stop
+         offset="0.179487"
+         stop-color="#E8EBF5"
+         id="stop8" />
+      <stop
+         offset="0.205128"
+         stop-color="#E7EBF5"
+         id="stop9" />
+      <stop
+         offset="0.230769"
+         stop-color="#E7EAF4"
+         id="stop10" />
+      <stop
+         offset="0.25641"
+         stop-color="#E6EAF4"
+         id="stop11" />
+      <stop
+         offset="0.282051"
+         stop-color="#E6EAF4"
+         id="stop12" />
+      <stop
+         offset="0.307692"
+         stop-color="#E5E9F4"
+         id="stop13" />
+      <stop
+         offset="0.333333"
+         stop-color="#E4E8F3"
+         id="stop14" />
+      <stop
+         offset="0.358974"
+         stop-color="#E4E8F3"
+         id="stop15" />
+      <stop
+         offset="0.384615"
+         stop-color="#E3E7F2"
+         id="stop16" />
+      <stop
+         offset="0.410256"
+         stop-color="#E2E6F2"
+         id="stop17" />
+      <stop
+         offset="0.435897"
+         stop-color="#E1E6F2"
+         id="stop18" />
+      <stop
+         offset="0.461538"
+         stop-color="#E0E5F1"
+         id="stop19" />
+      <stop
+         offset="0.487179"
+         stop-color="#DFE4F1"
+         id="stop20" />
+      <stop
+         offset="0.512821"
+         stop-color="#DEE3F0"
+         id="stop21" />
+      <stop
+         offset="0.538462"
+         stop-color="#DDE2F0"
+         id="stop22" />
+      <stop
+         offset="0.564103"
+         stop-color="#DCE2EF"
+         id="stop23" />
+      <stop
+         offset="0.589744"
+         stop-color="#DBE1EF"
+         id="stop24" />
+      <stop
+         offset="0.615385"
+         stop-color="#D9E0EE"
+         id="stop25" />
+      <stop
+         offset="0.641026"
+         stop-color="#D8DFEE"
+         id="stop26" />
+      <stop
+         offset="0.666667"
+         stop-color="#D7DEED"
+         id="stop27" />
+      <stop
+         offset="0.692308"
+         stop-color="#D5DCEC"
+         id="stop28" />
+      <stop
+         offset="0.717949"
+         stop-color="#D4DBEC"
+         id="stop29" />
+      <stop
+         offset="0.74359"
+         stop-color="#D3DAEB"
+         id="stop30" />
+      <stop
+         offset="0.769231"
+         stop-color="#D1D9EA"
+         id="stop31" />
+      <stop
+         offset="0.794872"
+         stop-color="#CFD8EA"
+         id="stop32" />
+      <stop
+         offset="0.820513"
+         stop-color="#CED6E9"
+         id="stop33" />
+      <stop
+         offset="0.846154"
+         stop-color="#CCD5E8"
+         id="stop34" />
+      <stop
+         offset="0.871795"
+         stop-color="#CBD4E8"
+         id="stop35" />
+      <stop
+         offset="0.897436"
+         stop-color="#C9D2E7"
+         id="stop36" />
+      <stop
+         offset="0.923077"
+         stop-color="#C7D1E6"
+         id="stop37" />
+      <stop
+         offset="0.948718"
+         stop-color="#C5D0E5"
+         id="stop38" />
+      <stop
+         offset="0.974359"
+         stop-color="#C3CEE4"
+         id="stop39" />
+      <stop
+         offset="1"
+         stop-color="#C2CDE4"
+         id="stop40" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#fill0"
+       id="linearGradient1"
+       gradientUnits="userSpaceOnUse"
+       x1="131"
+       y1="135"
+       x2="1265"
+       y2="135"
+       spreadMethod="reflect" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#fill0"
+       id="linearGradient2"
+       gradientUnits="userSpaceOnUse"
+       x1="131"
+       y1="135"
+       x2="1265"
+       y2="135"
+       spreadMethod="reflect" />
+  </defs>
+  <g
+     inkscape:label="Ebene 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(3.9687499,-29.969103)">
+    <g
+       transform="matrix(0.26458333,0,0,0.26458333,-3.9687499,5.8920197)"
+       id="g140">
+      <rect
+         x="0"
+         y="91"
+         width="1280"
+         height="522"
+         fill="#ffffff"
+         id="rect80" />
+      <path
+         d="M 131,110.2 H 1222 V 93 l 43,43 -43,43 V 161.8 H 131 Z"
+         fill="url(#fill0)"
+         fill-rule="evenodd"
+         id="path80"
+         style="fill:url(#linearGradient1)" />
+      <rect
+         x="131"
+         y="110"
+         width="896"
+         height="52"
+         fill="url(#fill1)"
+         id="rect81"
+         style="fill:url(#linearGradient2)" />
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="700"
+         font-size="16px"
+         transform="translate(1175.41,106)"
+         id="text81">Zeit</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-style="italic"
+         font-weight="700"
+         font-size="16px"
+         transform="translate(1206.56,106)"
+         id="text82">t</text>
+      <path
+         d="M 15,107.2 C 15,101.014 20.0144,96 26.2,96 h 169.6 c 6.186,0 11.2,5.014 11.2,11.2 v 89.6 c 0,6.186 -5.014,11.2 -11.2,11.2 H 26.2 C 20.0144,208 15,202.986 15,196.8 Z"
+         stroke="#ffffff"
+         stroke-width="2"
+         stroke-miterlimit="8"
+         fill="#374b93"
+         fill-rule="evenodd"
+         id="path82" />
+      <text
+         fill="#ffffff"
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="700"
+         font-size="24px"
+         transform="translate(28.3971,130)"
+         id="text83">Themen-</text>
+      <text
+         fill="#ffffff"
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="700"
+         font-size="24px"
+         transform="translate(116.357,130)"
+         id="text84" />
+      <text
+         fill="#ffffff"
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="700"
+         font-size="24px"
+         transform="translate(28.3971,156)"
+         id="text85">sammlung</text>
+      <path
+         d="m 44,191 c 0,-11.598 9.4019,-21 20.9998,-21 H 233 c 11.598,0 21,9.402 21,21 v 395 c 0,11.598 -9.402,21 -21,21 H 64.9998 C 53.4019,607 44,597.598 44,586 Z"
+         stroke="#156082"
+         stroke-width="2"
+         stroke-miterlimit="8"
+         fill="#ffffff"
+         fill-rule="evenodd"
+         fill-opacity="0.901961"
+         id="path85" />
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="400"
+         font-size="16px"
+         transform="translate(54.0559,232)"
+         id="text86">•</text>
+      <a
+         id="a2"
+         xlink:href="submit">
+        <g
+           id="g2">
+          <text
+             font-family="Aptos, Aptos_MSFontService, sans-serif"
+             font-weight="700"
+             font-size="16px"
+             transform="translate(66.0559,232)"
+             id="text87">Sitzungsthemen</text>
+          <text
+             font-family="Aptos, Aptos_MSFontService, sans-serif"
+             font-weight="700"
+             font-size="16px"
+             transform="translate(66.0559,250)"
+             id="text88">einreichen</text>
+          <text
+             font-family="Aptos, Aptos_MSFontService, sans-serif"
+             font-weight="400"
+             font-size="16px"
+             transform="translate(66.0559,267)"
+             id="text89">(Mitglieder)</text>
+        </g>
+      </a>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="400"
+         font-size="16px"
+         transform="translate(54.0559,305)"
+         id="text90">•</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="700"
+         font-size="16px"
+         transform="translate(66.0559,305)"
+         id="text91">Sitzungsthemen</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="700"
+         font-size="16px"
+         transform="translate(66.0559,323)"
+         id="text92">sammeln</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="400"
+         font-size="16px"
+         transform="translate(66.0559,340)"
+         id="text93">(Geschäftsstelle)</text>
+      <path
+         d="m 237,122.2 h 42 V 113 l 23,23 -23,23 v -9.2 h -42 z"
+         fill="#aab6c1"
+         fill-rule="evenodd"
+         id="path93" />
+      <path
+         d="m 328,107.2 c 0,-6.186 5.014,-11.2 11.2,-11.2 h 169.6 c 6.186,0 11.2,5.014 11.2,11.2 v 89.6 c 0,6.186 -5.014,11.2 -11.2,11.2 H 339.2 c -6.186,0 -11.2,-5.014 -11.2,-11.2 z"
+         stroke="#ffffff"
+         stroke-width="2"
+         stroke-miterlimit="8"
+         fill="#374b93"
+         fill-rule="evenodd"
+         id="path94" />
+      <text
+         fill="#ffffff"
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="700"
+         font-size="24px"
+         transform="translate(341.709,130)"
+         id="text94">Vorbereitung</text>
+      <path
+         d="m 346,193.2 c 0,-12.813 10.387,-23.2 23.2,-23.2 h 185.6 c 12.813,0 23.2,10.387 23.2,23.2 v 390.6 c 0,12.813 -10.387,23.2 -23.2,23.2 H 369.2 C 356.387,607 346,596.613 346,583.8 Z"
+         stroke="#156082"
+         stroke-width="2"
+         stroke-miterlimit="8"
+         fill="#ffffff"
+         fill-rule="evenodd"
+         fill-opacity="0.901961"
+         id="path95" />
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="400"
+         font-size="16px"
+         transform="translate(359.385,233)"
+         id="text95">•</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="700"
+         font-size="16px"
+         transform="translate(371.385,233)"
+         id="text96">Tagesordnungsentwurf</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="700"
+         font-size="16px"
+         transform="translate(371.385,251)"
+         id="text97">abstimmen</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="400"
+         font-size="16px"
+         transform="translate(371.385,268)"
+         id="text98">(Vorsitz)</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="400"
+         font-size="16px"
+         transform="translate(359.385,309)"
+         id="text99">•</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="700"
+         font-size="16px"
+         transform="translate(371.385,309)"
+         id="text100">Tagesordnungsentwurf</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="700"
+         font-size="16px"
+         transform="translate(371.385,327)"
+         id="text101">verteilen</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="400"
+         font-size="16px"
+         transform="translate(371.385,344)"
+         id="text102">(Geschäftsstelle)</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="400"
+         font-size="16px"
+         transform="translate(359.385,385)"
+         id="text103">•</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="700"
+         font-size="16px"
+         transform="translate(371.385,385)"
+         id="text104">Gäste einladen lassen</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="400"
+         font-size="16px"
+         transform="translate(371.385,403)"
+         id="text105">(Mitglieder u. Vertreter)</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="400"
+         font-size="16px"
+         transform="translate(359.385,444)"
+         id="text106">•</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="700"
+         font-size="16px"
+         transform="translate(371.385,444)"
+         id="text107">Sitzungsunterlagen</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="700"
+         font-size="16px"
+         transform="translate(371.385,462)"
+         id="text108">bereitstellen</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="400"
+         font-size="16px"
+         transform="translate(371.385,479)"
+         id="text109">(Referenten)</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="400"
+         font-size="16px"
+         transform="translate(359.385,520)"
+         id="text110">•</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="700"
+         font-size="16px"
+         transform="translate(371.385,520)"
+         id="text111">Finale Tagesordnung</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="700"
+         font-size="16px"
+         transform="translate(371.385,538)"
+         id="text112">verteilen</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="400"
+         font-size="16px"
+         transform="translate(371.385,555)"
+         id="text113">(Geschäftsstelle)</text>
+      <path
+         d="m 553,122.2 h 48 V 113 l 23,23 -23,23 v -9.2 h -48 z"
+         fill="#aab6c1"
+         fill-rule="evenodd"
+         id="path113" />
+      <path
+         d="m 653,107.2 c 0,-6.186 5.014,-11.2 11.2,-11.2 h 168.6 c 6.186,0 11.2,5.014 11.2,11.2 v 89.6 c 0,6.186 -5.014,11.2 -11.2,11.2 H 664.2 c -6.186,0 -11.2,-5.014 -11.2,-11.2 z"
+         stroke="#ffffff"
+         stroke-width="2"
+         stroke-miterlimit="8"
+         fill="#374b93"
+         fill-rule="evenodd"
+         id="path114" />
+      <text
+         fill="#ffffff"
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="700"
+         font-size="24px"
+         transform="translate(666.366,130)"
+         id="text114">Durchführung</text>
+      <path
+         d="m 679,191.5 c 0,-11.874 9.626,-21.5 21.5,-21.5 h 172 c 11.874,0 21.5,9.626 21.5,21.5 v 394 c 0,11.874 -9.626,21.5 -21.5,21.5 h -172 C 688.626,607 679,597.374 679,585.5 Z"
+         stroke="#156082"
+         stroke-width="2"
+         stroke-miterlimit="8"
+         fill="#ffffff"
+         fill-rule="evenodd"
+         fill-opacity="0.901961"
+         id="path115" />
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="400"
+         font-size="16px"
+         transform="translate(689.331,232)"
+         id="text115">•</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="700"
+         font-size="16px"
+         transform="translate(701.331,232)"
+         id="text116">Sitzung leiten</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="400"
+         font-size="16px"
+         transform="translate(701.331,250)"
+         id="text117">(Vorsitz)</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="400"
+         font-size="16px"
+         transform="translate(689.331,291)"
+         id="text118">•</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="700"
+         font-size="16px"
+         transform="translate(701.331,291)"
+         id="text119">Sitzungsthemen</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="700"
+         font-size="16px"
+         transform="translate(701.331,308)"
+         id="text120">besprechen</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="400"
+         font-size="16px"
+         transform="translate(701.331,326)"
+         id="text121">(Alle Teilnehmer)</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="400"
+         font-size="16px"
+         transform="translate(689.331,367)"
+         id="text122">•</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="700"
+         font-size="16px"
+         transform="translate(701.331,367)"
+         id="text123">Protokoll führen</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="400"
+         font-size="16px"
+         transform="translate(701.331,384)"
+         id="text124">(Geschäftsstelle)</text>
+      <path
+         d="m 875,122.2 h 43 V 113 l 23,23 -23,23 v -9.2 h -43 z"
+         fill="#aab6c1"
+         fill-rule="evenodd"
+         id="path124" />
+      <path
+         d="m 968,107.2 c 0,-6.186 5.014,-11.2 11.2,-11.2 h 168.6 c 6.19,0 11.2,5.014 11.2,11.2 v 89.6 c 0,6.186 -5.01,11.2 -11.2,11.2 H 979.2 c -6.186,0 -11.2,-5.014 -11.2,-11.2 z"
+         stroke="#ffffff"
+         stroke-width="2"
+         stroke-miterlimit="8"
+         fill="#374b93"
+         fill-rule="evenodd"
+         id="path125" />
+      <text
+         fill="#ffffff"
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="700"
+         font-size="24px"
+         transform="translate(981.771,130)"
+         id="text125">Nachbereitung</text>
+      <path
+         d="m 996,191.2 c 0,-11.708 9.49,-21.2 21.2,-21.2 h 169.6 c 11.71,0 21.2,9.492 21.2,21.2 v 394.6 c 0,11.708 -9.49,21.2 -21.2,21.2 h -169.6 c -11.71,0 -21.2,-9.492 -21.2,-21.2 z"
+         stroke="#156082"
+         stroke-width="2"
+         stroke-miterlimit="8"
+         fill="#ffffff"
+         fill-rule="evenodd"
+         fill-opacity="0.901961"
+         id="path126" />
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="400"
+         font-size="16px"
+         transform="translate(1005.82,232)"
+         id="text126">•</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="700"
+         font-size="16px"
+         transform="translate(1017.82,232)"
+         id="text127">Aufgaben anlegen</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="400"
+         font-size="16px"
+         transform="translate(1017.82,250)"
+         id="text128">(Geschäftsstelle)</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="400"
+         font-size="16px"
+         transform="translate(1005.82,291)"
+         id="text129">•</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="700"
+         font-size="16px"
+         transform="translate(1017.82,291)"
+         id="text130">Protokollentwurf</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="700"
+         font-size="16px"
+         transform="translate(1017.82,308)"
+         id="text131">erstellen</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="400"
+         font-size="16px"
+         transform="translate(1017.82,326)"
+         id="text132">(Geschäftsstelle)</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="400"
+         font-size="16px"
+         transform="translate(1005.82,367)"
+         id="text133">•</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="700"
+         font-size="16px"
+         transform="translate(1017.82,367)"
+         id="text134">Protokoll einsehen und</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="700"
+         font-size="16px"
+         transform="translate(1017.82,384)"
+         id="text135">Einwände einlegen</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="400"
+         font-size="16px"
+         transform="translate(1017.82,402)"
+         id="text136">(Alle Teilnehmer)</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="400"
+         font-size="16px"
+         transform="translate(1005.82,440)"
+         id="text137">•</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="700"
+         font-size="16px"
+         transform="translate(1017.82,440)"
+         id="text138">Finales Protokoll</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="700"
+         font-size="16px"
+         transform="translate(1017.82,458)"
+         id="text139">verteilen</text>
+      <text
+         font-family="Aptos, Aptos_MSFontService, sans-serif"
+         font-weight="400"
+         font-size="16px"
+         transform="translate(1017.82,475)"
+         id="text140">(Geschäftsstelle)</text>
+    </g>
+  </g>
+</svg>

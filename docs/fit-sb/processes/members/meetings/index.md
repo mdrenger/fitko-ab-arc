@@ -1,6 +1,7 @@
 ---
 title: Sitzungen aus Sicht der Mitglieder
 ---
+import MeetingTL from '/images/fit-standardisierungsboard/Besprechungen-Timeline.svg'
 
 ## Prozess-Summary
 
@@ -10,9 +11,8 @@ Diese Plattform ermöglicht es, Informationen wie die Tagesordnung, Protokolle s
 
 Die folgende Darstellung zeigt den Prozessablauf einer FIT-SB-Sitzung mit den dazugehörigen Aufgaben und Verantwortlichkeiten.
 
-
 <div className="meeting-tl light">
-![Sitzungen: Zeitliche Abfolge](/images/fit-standardisierungsboard/Besprechungen-Timeline.png)
+  <MeetingTL />
 </div>
 <div className="meeting-tl dark">
 ![Sitzungen: Zeitliche Abfolge](/images/fit-standardisierungsboard/Besprechungen-Timeline_dark-mode.png)
@@ -34,9 +34,7 @@ Im Prozessablauf sind Aufgaben mit spezifischen Fristen dargestellt. Diese finde
 |Vorbereitung|Drei Wochen vor der Sitzung soll die Abstimmung des Tagesordnungsentwurfs abgeschlossen sein.<br/> Eine Woche vor der Sitzung sollen die Sitzungsunterlagen zur Verfügung stehen.|
 |Nachbereitung|Eine Woche nach der Sitzung wird der Protokollentwurf bereitgestellt. <br/> Einwände gegen das Protokoll sind innerhalb von zwei Wochen zu erheben. Erfolgen innerhalb dieses Zeitraums keine Einwände, gilt das Protokoll als genehmigt. <br/> Zwei Wochen nach der Sitzung wird das finale Protokoll zur Verfügung gestellt.|
 
-
 ## Prozessablauf
-
 
 ### Themensammlung
 
@@ -60,7 +58,7 @@ Die FIT-SB-GS verteilt den Tagesordnungsentwurf über die FIT-SB-Mailingliste.
 
 #### Gäste einladen lassen
 
-Mitglieder und Vertreter können Gäste zur Sitzung einladen lassen, indem sie eine E-Mail an it-standards@fitko.de senden.
+Mitglieder und Vertreter können Gäste zur Sitzung einladen lassen, indem sie eine E-Mail an ```<it-standards@​fitko.de>``` senden.
 
 #### Sitzungsunterlagen bereitstellen
 
@@ -70,7 +68,7 @@ Weitere Informationen, wie Sitzungsunterlagen bereitgestellt werden können, fin
 #### Finale Tagesordnung verteilen
 
 Die FIT-SB-GS verteilt die finale Tagesordnung über die FIT-SB-Mailingliste und an Gäste.
- 
+
 ### Durchführung
 
 #### Sitzung leiten
@@ -84,7 +82,7 @@ Alle Teilnehmer behandeln die in der FIT-SB-Sitzung geplanten Sitzungsthemen und
 #### Protokoll führen
 
 Die FIT-SB-GS führt Protokoll und dokumentiert Beschlüsse.
- 
+
 ### Nachbereitung
 
 #### Aufgaben anlegen

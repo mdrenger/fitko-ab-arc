@@ -2,7 +2,7 @@
 html[class^="docs-doc-id-fit-sb"], html[class*=" docs-doc-id-fit-sb"] .theme-doc-footer {display:none;}
 
 /* Adjust svg sizes */
-.docs-doc-id-fit-sb\2Findex #informationen-zur-sitemap-grafik+p+svg {
+svg {
     width:100%;
     height: auto;
 }
