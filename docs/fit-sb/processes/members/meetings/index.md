@@ -1,5 +1,6 @@
 ---
 title: Sitzungen aus Sicht der Mitglieder
+toc_max_heading_level: 4
 ---
 import MeetingTL from '/images/fit-standardisierungsboard/Besprechungen-Timeline.svg'
 
@@ -9,7 +10,9 @@ FIT-SB-Sitzungen werden überwiegend über openDesk (OpenProject) organisiert.
 
 Diese Plattform ermöglicht es, Informationen wie die Tagesordnung, Protokolle sowie verknüpfte Aufgaben und Verantwortlichkeiten übersichtlich und leicht zugänglich für alle FIT-SB-Mitglieder bereitzustellen. Diskussionen und Beschlüsse werden transparent festgehalten und dokumentiert.
 
-Die folgende Darstellung zeigt den Prozessablauf einer FIT-SB-Sitzung mit den dazugehörigen Aufgaben und Verantwortlichkeiten.
+Die folgende Darstellung zeigt den Prozessablauf einer FIT-SB-Sitzung mit den dazugehörigen Aufgaben und Verantwortlichkeiten (in Klammer).
+
+Klicken Sie zur Navigation auf das Element in der Grafik, zu dem Sie Informationen wünschen oder verwenden Sie das Menü in der linken Seitenleiste (auf kleinen Bildschirmen öffnen Sie zunächst das Menü durch Anklicken des **☰**-Symbols).
 
 <div className="meeting-tl light">
   <MeetingTL />
@@ -18,21 +21,20 @@ Die folgende Darstellung zeigt den Prozessablauf einer FIT-SB-Sitzung mit den da
 ![Sitzungen: Zeitliche Abfolge](/images/fit-standardisierungsboard/Besprechungen-Timeline_dark-mode.png)
 </div>
 
-:::note[Hinweis]
-
-Klicken Sie zur Navigation auf das Element in der Grafik, zu dem Sie Informationen wünschen oder verwenden Sie das Menü in der linken Seitenleiste (auf kleinen Bildschirmen öffnen Sie zunächst das Menü durch Anklicken des **☰**-Symbols).
-
-:::
 
 ## Fristen
 
-Im Prozessablauf sind Aufgaben mit spezifischen Fristen dargestellt. Diese finden Sie in der folgenden Tabelle.
+Im Prozessablauf sind die verschiedenen Aufgaben dargestellt, von denen einige an spezifische Fristen gebunden sind. Diese Fristen finden Sie in der nachfolgenden Tabelle.
 
-|Phase|Fristen|
-|-|-|
-|Themensammlung|Rechtzeitig drei Wochen vor der Sitzung soll diese Phase abgeschlossen sein. Themen für die nächste FIT-SB-Sitzung können bis spätestens zehn Tage vor der Sitzung eingereicht werden.|
-|Vorbereitung|Drei Wochen vor der Sitzung soll die Abstimmung des Tagesordnungsentwurfs abgeschlossen sein.<br/> Eine Woche vor der Sitzung sollen die Sitzungsunterlagen zur Verfügung stehen.|
-|Nachbereitung|Eine Woche nach der Sitzung wird der Protokollentwurf bereitgestellt. <br/> Einwände gegen das Protokoll sind innerhalb von zwei Wochen zu erheben. Erfolgen innerhalb dieses Zeitraums keine Einwände, gilt das Protokoll als genehmigt. <br/> Zwei Wochen nach der Sitzung wird das finale Protokoll zur Verfügung gestellt.|
+|Phase|Aufgabe|Frist|
+|-|-|-|
+|Themensammlung|Sitzungsthemen einreichen|bis 10 Tage vor der nächsten Sitzung|
+|Vorbereitung|Tagesordnungsentwurf verteilen|mind. 3 Wochen vor einer regulären Sitzung|
+||Sitzungsunterlagen bereitstellen|1 Woche vor der Sitzung|
+||Finale Tagesordnung verteilen|bis 1 Woche vor der Sitzung|
+|Nachbereitung|Protokollentwurf verteilen|1 Woche nach der Sitzung|
+||Protokoll einsehen und Einwände erheben|Innerhalb von 2 Wochen <br/> (erfolgen innerhalb dieses Zeitraums keine Einwände, gilt das Protokoll als genehmigt)|
+||Finales Protokoll verteilen|2 Wochen nach der Sitzung|
 
 ## Prozessablauf
 
@@ -58,7 +60,8 @@ Die FIT-SB-GS verteilt den Tagesordnungsentwurf über die FIT-SB-Mailingliste.
 
 #### Gäste einladen lassen
 
-Mitglieder und Vertreter können Gäste zur Sitzung einladen lassen, indem sie eine E-Mail an ```<it-standards@​fitko.de>``` senden.
+Mitglieder und Vertreter können Gäste zur Sitzung einladen lassen, indem sie eine E-Mail an [it-standards@fitko.de](mailto:it-standards@​fitko.de)
+senden.
 
 #### Sitzungsunterlagen bereitstellen
 
@@ -89,11 +92,11 @@ Die FIT-SB-GS führt Protokoll und dokumentiert Beschlüsse.
 
 Die FIT-SB-GS erstellt Aufgaben, die sich aus der Sitzung ergeben, und ordnet sie den zuständigen Personen zu.
 
-#### Protokollentwurf erstellen
+#### Protokollentwurf verteilen
 
 Die FIT-SB-GS erstellt einen Protokollentwurf und stellt diesen bereit.
 
-#### Protokoll einsehen und Einwände einlegen
+#### Protokoll einsehen und Einwände erheben
 
 Sitzungsprotokolle sind im Besprechungsmodul von openDesk und als PDF-Datei in der Dateiablage (Nextcloud) einsehbar.
 Alle Teilnehmer haben die Möglichkeit, Einwände gegen das Protokoll vorzubringen.
