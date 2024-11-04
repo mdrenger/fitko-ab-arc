@@ -31,6 +31,7 @@ Aktuell steht Ihnen openDesk für folgende Zwecke zur Verfügung:
 - als **Dateiablage** (Cloudspeicher) zum Austausch mit anderen FIT-SB-Mitgliedern und der FIT-SB-Geschäftsstelle
 - zum **Erstellen und Bearbeiten von Dateien** mit Collabora Online, einem leistungsfähigen Online-Dokumentenbearbeitungsprogramm
 - für das **Sitzungs- und Aufgabenmanagement** (OpenProject)
+- für das **Einsehen von Informationen zu FIT-Standards** (OpenProject)
 
 ## Navigation in dieser Online-Anleitung
 
