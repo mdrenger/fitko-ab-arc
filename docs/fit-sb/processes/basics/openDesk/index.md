@@ -1,6 +1,15 @@
 ---
 title: openDesk
 ---
+
+:::note[Seite im Aufbau 🚧]
+
+Wir arbeiten für Sie daran, diese Seite mit aktuellen Informationen zu füllen. Bitte schauen Sie später noch einmal vorbei, um weitere Inhalte zu sehen.  
+Vielen Dank für Ihre Geduld!
+
+:::
+
+
 # Herzlich Willkommen bei openDesk für das FIT-Standardisierungsboard!
 
 Auf dieser und den folgenden Seiten finden Sie Informationen zur Nutzung von **openDesk**, die speziell auf die Aufgaben und Prozesse des FIT-Standardisierungsboards ausgerichtet sind.
