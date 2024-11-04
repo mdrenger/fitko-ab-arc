@@ -13,7 +13,9 @@ img, svg {
   border: .1rem solid #b1b1b1;
   padding: 0.15rem;
 }
-
+.admonitionIcon_node_modules-\@docusaurus-theme-classic-lib-theme-Admonition-Layout-styles-module>svg {
+  border:none;
+}
 /* Dark/light mode: switch image border to transparent */
 [data-theme="dark"] img, [data-theme="dark"] svg {
   border-color: transparent;
