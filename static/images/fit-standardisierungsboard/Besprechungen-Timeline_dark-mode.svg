@@ -25,14 +25,15 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
      inkscape:zoom="1.6774444"
-     inkscape:cx="947.27434"
-     inkscape:cy="140.39214"
+     inkscape:cx="947.27432"
+     inkscape:cy="140.69021"
      inkscape:window-width="1520"
-     inkscape:window-height="1237"
-     inkscape:window-x="2010"
-     inkscape:window-y="234"
+     inkscape:window-height="1250"
+     inkscape:window-x="283"
+     inkscape:window-y="407"
      inkscape:window-maximized="0"
-     inkscape:current-layer="layer1" />
+     inkscape:current-layer="g13"
+     showgrid="false" />
   <defs
      id="defs1">
     <linearGradient
@@ -928,21 +929,21 @@
         <text
            fill="#f2f2f2"
            font-family="Aptos, Aptos_MSFontService, sans-serif"
-           font-weight="700"
-           font-size="4.23333px"
-           id="text105"
-           x="148.90221"
-           y="96.572914"
-           style="stroke-width:0.264583">Einwände erheben</text>
-        <text
-           fill="#f2f2f2"
-           font-family="Aptos, Aptos_MSFontService, sans-serif"
            font-weight="400"
            font-size="4.23333px"
            id="text108"
            x="148.90221"
            y="101.33541"
            style="stroke-width:0.264583">(Alle Teilnehmer)</text>
+        <text
+           fill="#f2f2f2"
+           font-family="Aptos, Aptos_MSFontService, sans-serif"
+           font-weight="700"
+           font-size="4.23333px"
+           id="text105"
+           x="148.90221"
+           y="96.572914"
+           style="stroke-width:0.264583">ggf. Einwände erheben</text>
       </g>
     </a>
     <a

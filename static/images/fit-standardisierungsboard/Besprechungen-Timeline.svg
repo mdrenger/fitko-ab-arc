@@ -30,9 +30,9 @@
      inkscape:window-width="1735"
      inkscape:window-height="1268"
      inkscape:window-x="1927"
-     inkscape:window-y="232"
+     inkscape:window-y="225"
      inkscape:window-maximized="0"
-     inkscape:current-layer="g140"
+     inkscape:current-layer="g14"
      showgrid="false">
     <inkscape:page
        x="0"
@@ -40,7 +40,7 @@
        width="350"
        height="144.11301"
        id="page16"
-       margin="0 0 0 0"
+       margin="0"
        bleed="0" />
   </sodipodi:namedview>
   <defs
@@ -889,7 +889,7 @@
              font-size="16px"
              id="text135"
              x="1017.82"
-             y="396">Einwände erheben</text>
+             y="396">ggf. Einwände erheben</text>
           <text
              font-family="Aptos, Aptos_MSFontService, sans-serif"
              font-weight="400"
