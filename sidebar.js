@@ -52,7 +52,6 @@ module.exports = {
                     id: 'fit-sb/processes/basics/index',
                 },
                 items: [
-                    'fit-sb/processes/basics/index',
                     'fit-sb/processes/basics/specials',
                     'fit-sb/processes/basics/basics_sidebar',
                     {
