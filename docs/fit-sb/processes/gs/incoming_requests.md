@@ -2,9 +2,16 @@
 title: Bearbeitung eingehender Anfragen
 ---
 
+:::note[Seite im Aufbau 🚧]
+
+Wir arbeiten für Sie daran, diese Seite mit aktuellen Informationen zu füllen. Bitte schauen Sie später noch einmal vorbei, um weitere Inhalte zu sehen.  
+Vielen Dank für Ihre Geduld!
+
+:::
+
 ## Einführung
 
-Auf dieser Seite geht es um das **Standardisierungsmanagement**, konkret den  Umgang der FIT-SB-Geschäftsstelle (GS) mit eingehenden Anfragen aller Art.
+Auf dieser Seite geht es um das **Standardisierungsmanagement**, konkret den Umgang der FIT-SB-Geschäftsstelle (GS) mit eingehenden Anfragen aller Art.
 
 Die nachfolgende Abbildung vermittelt einen Überblick über den gesamten Prozess:
 

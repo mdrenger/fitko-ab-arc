@@ -2,6 +2,13 @@
 title: Eine Sitzung vorbereiten
 ---
 
+:::note[Seite im Aufbau 🚧]
+
+Wir arbeiten für Sie daran, diese Seite mit aktuellen Informationen zu füllen. Bitte schauen Sie später noch einmal vorbei, um weitere Inhalte zu sehen.  
+Vielen Dank für Ihre Geduld!
+
+:::
+
 Voraussetzung: Die Einladung zum Sitzungstermin wurde per E-Mail an die FIT-SB-Mitglieder sowie deren Vertreter verschickt.
 
 
