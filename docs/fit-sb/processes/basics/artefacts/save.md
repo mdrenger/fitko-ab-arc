@@ -16,7 +16,7 @@ In Arbeitspaketen lassen sich über den Reiter **Dateien** (rechte Seitenleiste)
 
 Navigieren Sie zum passenden Verzeichnis auf der Weboberfläche und laden Sie Ihre Datei über das **+**-Symbol hoch. 
 
-[![Plus_Symbol](/images/fit-standardisierungsboard/artefacts-save-8.png)](/images/fit-standardisierungsboard/artefacts-save-8.png)
+[![Plus_Symbol](/images/fit-standardisierungsboard/Dateiablage_Verzeichnis.png)](/images/fit-standardisierungsboard/Dateiablage_Verzeichnis.png)
 
 
 ## Wo speichere ich Artefakte unter Dateien?
