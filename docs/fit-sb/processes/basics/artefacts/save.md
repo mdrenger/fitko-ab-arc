@@ -18,11 +18,21 @@ Navigieren Sie zum passenden Verzeichnis auf der Weboberfläche und laden Sie Ih
 
 [![Plus_Symbol](/images/fit-standardisierungsboard/Dateiablage_Verzeichnis.png)](/images/fit-standardisierungsboard/Dateiablage_Verzeichnis.png)
 
+Die folgende Tabelle zeigt die übergeordneten Ordner des Verzeichnisses für das FIT-SB [itPLR-24-024_FIT-SB](https://fs.fitko.opendesk.live/index.php/apps/files/files?dir=/01_IT-PLR/01_Gremien/itPLR-24-024_FIT-SB).
+
+|Themen|Inhalt|
+|------|------|
+|[01_Organisation](https://fs.fitko.opendesk.live/index.php/apps/files/files/777?dir=/01_IT-PLR/01_Gremien/itPLR-24-024_FIT-SB/01_Organisation)|Ablageort für organisatorische Themen zum FIT-Standardisierungsboard  (z.B. Sitzungsunterlagen).|
+|[02_Arbeitsgruppen](https://fs.fitko.opendesk.live/index.php/apps/files/files/796?dir=/01_IT-PLR/01_Gremien/itPLR-24-024_FIT-SB/05_Arbeitsgruppen)|Ablageort für die Arbeitsgruppen des FIT-Standardisierungsboards (z.B. Arbeitsergebnisse aus den Arbeitsgruppen).|
+|[03_STDAG_Prozess](https://fs.fitko.opendesk.live/index.php/apps/files/files/797?dir=/01_IT-PLR/01_Gremien/itPLR-24-024_FIT-SB/06_STDAG_Prozess)|Ablageort für den Prozess der Standardisierungsagenda (z.B. Prozessbeschreibungen).|
+|[04_Themenfelder](https://fs.fitko.opendesk.live/index.php/apps/files/files/798?dir=/01_IT-PLR/01_Gremien/itPLR-24-024_FIT-SB/07_Themenfelder)|Ablageort für die Themenfelder des FIT-Standardisierungsboards (z.B. Arbeitsergebnisse aus den Sitzungsthemen).|
+|[99_Vorlagen](https://fs.fitko.opendesk.live/index.php/apps/files/files/840?dir=/01_IT-PLR/01_Gremien/itPLR-24-024_FIT-SB/99_Vorlagen)|Ablageort für Vorlagen.|
 
 ## Wo speichere ich Artefakte unter Dateien?
 
-Ihre Artefakte speichern Sie im passenden Unterordner des Verzeichnis **04_Themenfelder**.
+Ihre Artefakte speichern Sie im passenden Unterordner des Verzeichnis [**04_Themenfelder**](https://fs.fitko.opendesk.live/index.php/apps/files/files/798?dir=/01_IT-PLR/01_Gremien/itPLR-24-024_FIT-SB/04_Themenfelder).
 
 [![Plus_Symbol](/images/fit-standardisierungsboard/Verzeichnis_Artefakte_speichern.png)](/images/fit-standardisierungsboard/Verzeichnis_Artefakte_speichern.png)
 
-Weitere Informationen zu den Ordnern der Verzeichnisstrukur erhalten Sie auf der Seite „[Wo finde ich Artefakte](docs/fit-sb/processes/basics/artefacts/find.md)".
+Sollte kein passender Ordner vorhanden sein, legen Sie bitte in Abstimmung mit der FIT-SB-GS einen neuen Unterordner für das neue Themenfeld an.
+
