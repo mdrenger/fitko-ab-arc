@@ -82,7 +82,7 @@ Der FIT-SB-Vorsitz leitet die Sitzung.
 
 #### Sitzungsthemen besprechen
 
-Alle Teilnehmer behandeln die in der FIT-SB-Sitzung geplanten Sitzungsthemen und beschließen ggf. dazu.
+Alle Teilnehmer behandeln die in der FIT-SB-Sitzung geplanten Sitzungsthemen und fassen ggf. einen Beschluss.
 
 #### Protokoll führen
 
@@ -98,10 +98,10 @@ Die FIT-SB-GS erstellt Aufgaben, die sich aus der Sitzung ergeben, und ordnet si
 
 Die FIT-SB-GS erstellt einen Protokollentwurf und stellt diesen bereit.
 
-#### Protokoll einsehen und Einwände erheben
+#### Protokoll einsehen und ggf. Einwände erheben
 
-Sitzungsprotokolle sind im Besprechungsmodul von openDesk und als PDF-Datei in der Dateiablage (Nextcloud) einsehbar.
-Alle Teilnehmer haben die Möglichkeit, Einwände gegen das Protokoll vorzubringen.
+Sitzungsprotokolle sind im Besprechungsmodul von openDesk einsehbar und als PDF-Datei in der Dateiablage (Nextcloud) abgelegt.
+Alle Teilnehmer haben die Möglichkeit die Protokolle einzusehen und ggf., innerhalb der vorgegebenen Frist, Einwände zu erheben.
 
 #### Finales Protokoll verteilen
 
