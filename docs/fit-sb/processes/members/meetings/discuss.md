@@ -29,7 +29,6 @@ Sitzungsthemen befinden sich in einem der folgenden Status:
 |Aktuelle Sitzung|Das Thema ist derzeit in der Phase der Vorbereitung, Durchführung oder Nachbereitung der laufenden Sitzung.|
 |Abgeschlossen|Das Thema wurde besprochen und die Nachbereitung ist abgeschlossen.|
 
-Themen die nicht in der jeweiligen, aktuellen Sitzung abgeschlossen wurden, verbleiben im Status "Aktuelle Sitzung" bis sie abgeschlossen sind.
 
 ## Sitzungsthemen diskutieren
 
