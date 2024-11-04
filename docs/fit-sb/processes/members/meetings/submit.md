@@ -4,7 +4,7 @@ title: Sitzungsthemen einreichen
 
 ## Anmeldefrist
 
-Die Frist zur Anmeldung eines Sitzungsthemas für die nächste Sitzung können Sie [hier](index.md) entnehmen.
+Die Frist zur Anmeldung eines Sitzungsthemas für die nächste Sitzung können Sie [hier](index.md#fristen) entnehmen.
 
 ## Einreichung eines Sitzungsthemas über openDesk
 
