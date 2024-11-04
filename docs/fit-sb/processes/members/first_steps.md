@@ -10,7 +10,7 @@ Um auf Ihr openDesk-Benutzerkonto zuzugreifen, gehen Sie bitte folgendermaßen v
 
 - Klicken Sie auf [diesen Link](https://portal.fitko.opendesk.live/univention/portal/#/selfservice/passwordforgotten).
 - Geben Sie auf der angezeigten Webseite Ihren openDesk-Usernamen ein:  
-![Passwort vergessen](/images/fit-standardisierungsboard/Password-forgotten.png)
+![Passwort vergessen](/images/fit-standardisierungsboard/oD-Password-forgotten.png)
 - Ihr openDesk-Username setzt sich aus Ihrem Vor- und Zunamen in Kleinbuchstaben zusammen, getrennt durch einen Punkt. Also zum Beispiel _max.mustermann_.
 
 - Klicken Sie auf **Next** und wählen Sie im nächsten Fenster die Option **Email**.
