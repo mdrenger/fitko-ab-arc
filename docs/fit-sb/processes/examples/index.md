@@ -2,6 +2,6 @@
 title: Anwendungsszenarien
 ---
 
-Die nachfolgenden Anwendungsszenarien beschreiben beispielshaft mögliche Fragestellungen und wie die LÖsung hierzu erlangt wird. 
+Die folgenden Anwendungsszenarien veranschaulichen beispielhaft mögliche Fragestellungen und erläutern, wie die entsprechenden Lösungen gefunden werden können.
 
 
