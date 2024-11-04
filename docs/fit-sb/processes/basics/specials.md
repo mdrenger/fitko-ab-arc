@@ -2,7 +2,7 @@
 title: FIT-SB-Besonderheiten
 ---
 
-In der openDesk Arbeitsumgebung für das Föderalen IT Standardisierungsboard (FIT-SB) gibt es einige Besonderheiten, um die Prozesse des Föderalen IT Standardisierungsboards (FIT-SB) zu unterstützen.
+In der openDesk Arbeitsumgebung gibt es einige Besonderheiten, um die Prozesse des Föderalen IT Standardisierungsboards (FIT-SB) zu unterstützen.
 
 ## Arbeitspakete
 
@@ -10,7 +10,7 @@ Die Aktivitäten des FIT-SB werden in [Arbeitspaketen](https://www.openproject.o
 
 Eine Übersicht der Arbeitspakete erhalten Sie mit der Ansicht [Arbeitspakete](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages).
 
-Diese angepassten Typen von Arbeitspaketen werden verwendet: 
+Um die Besonderheiten des FIT-SB abzubilden, verwenden wir folgende angepasste Typen von Arbeitspaketen:
 
 ### Aufgabe (FIT-SB)
 
@@ -22,20 +22,20 @@ Im Arbeitspaket-Typ EPIC (FIT-SB) werden mehrere Arbeitspakete thematisch zusamm
 
 ### FIT-STD, FIT-STD-Verbund, FIT-STD-Modul
 
-Die Arbeitspaket-Typen FIT-STD, FIT-STD-Verbund, FIT-STD-Modul bilden die Förderalen IT-Standards (FIT-Standards) ab.
-Diese erweiterten Arbeitspaket-Typen enthalten Informationen zu den FIT-Standards. Nähere Informationen findenSie unter [Standards]((fit-sb/processes/members/standards/index.md)
+FIT-Standards werden in den erweiterten Arbeitspaket-Typen FIT-STD, FIT-STD-Verbund, FIT-STD-Modul abgebildet. Übersichtlich aufführt sind diese in der [Liste IT-Standards](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages?query_id=182).
+Nähere Erläuterungen finden Sie unter [Standards]((fit-sb/processes/members/standards/index.md).
 
-### Sitzungsthema
+### Sitzungsthema (FIT-SB)
 
 FIT-SB-Sitzungen werden als Besprechungen mit mehreren Sitzungsthemen abgebildet.
 
-Die einzelnen Sitzungsthemen können mit dem Arbeitspaket-Typ Sitzungsthema (FIT-SB) geplant und dokumentiert werden.
-Für einen umfassenden Überblick über alle offenen oder alle Sitzungsthemen nutzen Sie bitte die als Favoriten gespeicherten Ansichten **Alle offenen Sitzungsthemen** und **Alle Sitzungsthemen*** im Bereich **Arbeitspakete**.
+Die einzelnen Sitzungsthemen werden mit dem Arbeitspaket-Typ Sitzungsthema (FIT-SB) geplant und dokumentiert.
+Für einen umfassenden Überblick über die Sitzungsthemen nutzen Sie bitte die Ansichten **Alle offenen Sitzungsthemen** und **Alle Sitzungsthemen*** im Bereich **Arbeitspakete**.
 
 Nähere Informationen zu den FIT-SB Sitzungen finden unter [Sitzungen aus Sicht der Mitglieder](fit-sb/processes/members/meetings/index.md) und [Sitzungen aus Sicht der Geschäftsstelle](/fit-sb/processes/gs/meetings/).
 
 :::note[Hinweis]
 
-Sitzungsthemen sind auch in den standardmäßig angezeigten Arbeitspaketansichten zum Beispiel **Alle offenen** sichtbar.
+Sitzungsthemen sind auch in den standardmäßig angezeigten Arbeitspaketansichten zum Beispiel **[Alle offenen](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages)**  sichtbar.
 
 :::
