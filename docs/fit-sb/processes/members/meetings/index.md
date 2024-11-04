@@ -3,6 +3,7 @@ title: Sitzungen aus Sicht der Mitglieder
 toc_max_heading_level: 4
 ---
 import MeetingTL from '/images/fit-standardisierungsboard/Besprechungen-Timeline.svg'
+import MeetingTL_dark_mode from '/images/fit-standardisierungsboard/Besprechungen-Timeline_dark-mode.svg'
 
 ## Prozess-Summary
 
@@ -13,12 +14,12 @@ Diese Plattform ermöglicht es, Informationen wie die Tagesordnung, Protokolle s
 Die folgende Darstellung zeigt den Prozessablauf einer FIT-SB-Sitzung mit den dazugehörigen Aufgaben und Verantwortlichkeiten (in Klammer).
 
 Klicken Sie zur Navigation auf das Element in der Grafik, zu dem Sie Informationen wünschen oder verwenden Sie das Menü in der linken Seitenleiste (auf kleinen Bildschirmen öffnen Sie zunächst das Menü durch Anklicken des **☰**-Symbols).
-
 <div className="meeting-tl light">
   <MeetingTL />
 </div>
+
 <div className="meeting-tl dark">
-![Sitzungen: Zeitliche Abfolge](/images/fit-standardisierungsboard/Besprechungen-Timeline_dark-mode.png)
+  <MeetingTL_dark_mode />
 </div>
 
 
@@ -27,12 +28,12 @@ Klicken Sie zur Navigation auf das Element in der Grafik, zu dem Sie Information
 Im Prozessablauf sind die verschiedenen Aufgaben dargestellt, von denen einige an spezifische Fristen gebunden sind. Diese Fristen finden Sie in der nachfolgenden Tabelle.
 
 |Phase|Aufgabe|Frist|
-|-|-|-|
-|Themensammlung|Sitzungsthemen einreichen|bis 10 Tage vor der nächsten Sitzung|
-|Vorbereitung|Tagesordnungsentwurf verteilen|mind. 3 Wochen vor einer regulären Sitzung|
+|:-|:-|:-|
+|**Themensammlung**|Sitzungsthemen einreichen|bis 10 Tage vor der nächsten Sitzung|
+|**Vorbereitung**|Tagesordnungsentwurf verteilen|mind. 3 Wochen vor einer regulären Sitzung|
 ||Sitzungsunterlagen bereitstellen|1 Woche vor der Sitzung|
 ||Finale Tagesordnung verteilen|bis 1 Woche vor der Sitzung|
-|Nachbereitung|Protokollentwurf verteilen|1 Woche nach der Sitzung|
+|**Nachbereitung**|Protokollentwurf verteilen|1 Woche nach der Sitzung|
 ||Protokoll einsehen und Einwände erheben|Innerhalb von 2 Wochen <br/> (erfolgen innerhalb dieses Zeitraums keine Einwände, gilt das Protokoll als genehmigt)|
 ||Finales Protokoll verteilen|2 Wochen nach der Sitzung|
 
