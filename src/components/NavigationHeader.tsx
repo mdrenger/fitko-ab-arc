@@ -73,7 +73,7 @@ export default () => {
 
             {/* navbar for large screens */}
             <div className={`hidden sm:block pb-2 sm:pb-4`}>
-                <div className='fixed top-0 left-0 right-0 z-99 tracking-wide'>
+                <div className='absolute top-0 left-0 right-0 z-99 tracking-wide'>
                     <nav className='bg-gray-100 text-gray-700 px-8 gap-8 shadow shadow-gray-500/50 flex flex-row justify-between text-xs underline-offset-2 uppercase '>
                         <div className='flex gap-4 items-center'>
                             {/* home */}
