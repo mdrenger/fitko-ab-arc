@@ -4,19 +4,22 @@ title: "Sitzungsthemen einsehen, diskutieren und orientieren"
 
 ## Sitzungsthemen einsehen
 
-Einen Überblick über Sitzungsthemen erhalten Sie im Board „FIT-SB Sitzungsthemen“.
+Die Sitzungsthemen und ihre jeweiligen Status sind im Board "FIT-SB Sitzungsthemen" einsehbar. Der FIT-SB-Vorsitz und die FIT-SB-Geschäftsstelle nutzen dieses Board zur Planung der nächsten Sitzung.
+
+Das Board ist in Spalten unterteilt, wobei jede Spalte einen Status darstellt, in dem sich ein Sitzungsthema befindet. Die Themen werden entsprechend ihres aktuellen Status in den jeweiligen Spalten aufgeführt.
+
 
 [![Sitzungsthemen einsehen](/images/fit-standardisierungsboard/discuss-1-Uebersicht-Board.png)](/images/fit-standardisierungsboard/discuss-1-Uebersicht-Board.png)
 
 :::note[Hinweis]
 
-Sitzungsthemen sind auch in den Arbeitspaketansichten "Alle offenen Sitzungsthemen" und "Alle Sitzungsthemen" sowie in standardmäßig angezeigten Arbeitspaketansichten, wie z.B. „Alle offenen“, sichtbar.
+Sitzungsthemen sind auch in verschiedenen Arbeitspaketansichten zu finden, zum Beispiel in "Alle offenen Sitzungsthemen" und "Alle Sitzungsthemen". Zudem erscheinen sie in den standardmäßig angezeigten Ansichten wie "Alle offenen".
 
 :::
 
 ### Status der Sitzungsthemen
 
-Sitzungsthemen befinden sich im Board in einem der folgenden Status:
+Sitzungsthemen befinden sich in einem der folgenden Status:
 
 |Status|Bedeutung|
 |-|-|
@@ -47,9 +50,3 @@ Anleitungen zur Anpassung der Benachrichtigungseinstellungen entnehmen Sie bitte
 * Die Felder „Zugewiesen an“ und „Verantwortlich“ sind in Sitzungsthemen nicht verfügbar.
 
 :::
-
-## Aufgaben aus der Sitzung
-
-Für alle entstandenen Aufgaben aus einer Sitzung werden Arbeitspakete (Epics oder Aufgaben) angelegt.
-
-**TODO**: Wo diese zu finden sind beschreiben (Issue 606)
