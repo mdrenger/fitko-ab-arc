@@ -4,12 +4,6 @@ title: "Sitzungsthemen einsehen, diskutieren und orientieren"
 
 ## Sitzungsthemen einsehen
 
-
-
-
-
-
-
 Einen Überblick über Sitzungsthemen erhalten Sie im Board „FIT-SB Sitzungsthemen“.
 
 [![Sitzungsthemen einsehen](/images/fit-standardisierungsboard/discuss-1-Uebersicht-Board.png)](/images/fit-standardisierungsboard/discuss-1-Uebersicht-Board.png)
