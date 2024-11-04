@@ -11,12 +11,12 @@ Auf dieser Seite wird dargestellt, wie Informationen zu Sitzungen des Föderalen
 
 :::note[Hinweis]
 
-Stellen Sie sicher, dass Sie das Projekt **itPLR-24-024_FIT-SB** ausgewählt haben und sich Bereich **Besprechungen** befinden.
+Stellen Sie sicher, dass Sie das Projekt **itPLR-24-024_FIT-SB** ausgewählt haben und sich Bereich [**Besprechungen**](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/meetings) befinden.
 
 :::
 
 
-Bitte wählen Sie aus der linken Menüleiste **Vergangene Meetings** aus,
+Bitte wählen Sie aus der linken Menüleiste [**Vergangene Meetings**](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/meetings?filters=%5B%7B%22time%22%3A%7B%22operator%22%3A%22%3D%22%2C%22values%22%3A%5B%22past%22%5D%7D%7D%5D&sort=start_time%3Adesc) aus,
 
 Es werden alle vergangenen Sitzungen angezeigt. Sie können die gewünschte Sitzung anwählen. 
 
