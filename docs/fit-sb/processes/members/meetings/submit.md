@@ -4,11 +4,11 @@ title: Sitzungsthemen einreichen
 
 ## Anmeldefrist
 
-Die Frist zur Anmeldung eines Sitzungsthemas für die nächste Sitzung können Sie [hier](index.md) entnehmen.
+Die Frist zur Anmeldung eines Sitzungsthemas für die nächste Sitzung können Sie [hier](index.md#fristen) entnehmen.
 
 ## Einreichung eines Sitzungsthemas über openDesk
 
-Wenn Sie Themen zur Diskussion oder für einen Beschluss in einer der kommenden FIT-SB-Sitzungen anregen möchten, stehen Ihnen verschiedene Möglichkeiten zur Verfügung. 
+Wenn Sie Themen zur Diskussion oder für einen Beschluss in einer der kommenden FIT-SB-Sitzungen einreichen möchten, stehen Ihnen verschiedene Möglichkeiten zur Verfügung. 
 
 Für eine schnelle und einfache Möglichkeit, gehen Sie wie folgt vor:
 

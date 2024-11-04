@@ -11,7 +11,7 @@ Stellen Sie sicher, dass Sie das Projekt [**itPLR-24-024_FIT-SB**](https://proje
 
 Themenfelder werden in Projekten als Arbeitspakete abgebildet.
 
-1. Gehen Sie über die linke Menüleiste auf **Arbeitspakete**->**Alle offenen**
+1. Gehen Sie über die linke Menüleiste auf [**Arbeitspakete**->**Alle offenen**](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages)
 
 ![Arbeitspaket Auswahl](/images/fit-standardisierungsboard/Arbeitspaket-Themenfeld.png)
 

@@ -3,21 +3,17 @@ title: Navigationshinweise
 ---
 Die Hinweise auf dieser Seite sollen die Navigation in der openDesk Arbeitsumgebung für das Föderalen IT Standardisierungsboard (FIT-SB)  unterstützen.
 
-## Dateiablage auswählen
+## Dateiablage des FIT-SB
 
-In die Dateiablage gelangen sie über diesen [Link](https://fs.fitko.opendesk.live/index.php/apps/files) 
-
-## Ordner des FIT-SB öffnen
-
-Zur Ordnerstruktur des FIT-SB gelangen Sie über diesen [Link](https://fs.fitko.opendesk.live/index.php/apps/files/files/647?dir=/01_IT-PLR/01_Gremien/itPLR-24-024_FIT-SB).
+Zur Dateiablage des FIT-SB gelangen sie [direkt](https://fs.fitko.opendesk.live/index.php/apps/files/files/647?dir=/01_IT-PLR/01_Gremien/itPLR-24-024_FIT-SB) oder über die Startseite des Portals und das Modul [Dateien](https://fs.fitko.opendesk.live/index.php/apps/files) im Abschnitt Produktivität im Unterordner 01_IT-PLR/01_Gremien/itPLR-24-024_FIT-SB.
 
 ## Sitzungs- und Aufgabenmanagement öffnen
 
-In das Sitzungs- und Aufgabenmanagement des Fit-SB gelangen Sie mit diesem [Link](https://project.fitko.opendesk.live)
+In das Sitzungs- und Aufgabenmanagement des Fit-SB gelangen Sie [direkt](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/) oder über die Startseite des Portals und das Modul [Projekte](https://fs.fitko.opendesk.live/index.php/apps/files) im Abschnitt Management.
 
 ## Projekt itPLR-24-024_FIT-SB auswählen
 
-Die Aktivitäten des FIT-Standardisierungsboards sind im Sitzungs- und Aufgabenmanagement [**Projekte**](https://project.fitko.opendesk.live) unter dem [Projekt](https://www.openproject.org/de/docs/glossar/#projekt) [itPLR-24-024_FIT-SB](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/) zusammengefasst. Das Projekt wählen Sie aus, indem sie in der Auswahlbox Projekte auswählen den Eintrag  **itPLR-24-024_FIT-SB** auswählen.
+Die Aktivitäten des FIT-Standardisierungsboards sind im Sitzungs- und Aufgabenmanagement unter dem [Projekt](https://www.openproject.org/de/docs/glossar/#projekt) [itPLR-24-024_FIT-SB](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/) zusammengefasst. Das Projekt wählen Sie aus, indem sie in der Kopfzeile die Auswahlbox Projekte öffnen und den Eintrag **itPLR-24-024_FIT-SB** auswählen.
 
 ## Boards für die bessere Übersicht
 
