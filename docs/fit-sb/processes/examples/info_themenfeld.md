@@ -5,7 +5,7 @@ title: Wie kann ich Informationen zu Themenfeldern finden?
 
 :::note[Hinweis]
 
-Stellen Sie sicher, dass Sie das Projekt **itPLR-24-024_FIT-SB** ausgewählt haben.
+Stellen Sie sicher, dass Sie das Projekt [**itPLR-24-024_FIT-SB**](https://project.fitko.opendesk.live/projects/3/?jump=angular) ausgewählt haben.
 
 :::
 
