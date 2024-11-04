@@ -23,4 +23,6 @@ Navigieren Sie zum passenden Verzeichnis auf der Weboberfläche und laden Sie Ih
 
 Ihre Artefakte speichern Sie im passenden Unterordner des Verzeichnis **04_Themenfelder**.
 
+[![Plus_Symbol](/images/fit-standardisierungsboard/Verzeichnis_Artefakte_speichern.png)](/images/fit-standardisierungsboard/Verzeichnis_Artefakte_speichern.png)
+
 Weitere Informationen zu den Ordnern der Verzeichnisstrukur erhalten Sie auf der Seite „[Wo finde ich Artefakte](docs/fit-sb/processes/basics/artefacts/find.md)".
