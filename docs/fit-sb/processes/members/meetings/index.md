@@ -14,6 +14,7 @@ Diese Plattform ermöglicht es, Informationen wie die Tagesordnung, Protokolle s
 Die folgende Darstellung zeigt den Prozessablauf einer FIT-SB-Sitzung mit den dazugehörigen Aufgaben und Verantwortlichkeiten (in Klammer).
 
 Klicken Sie zur Navigation auf das Element in der Grafik, zu dem Sie Informationen wünschen oder verwenden Sie das Menü in der linken Seitenleiste (auf kleinen Bildschirmen öffnen Sie zunächst das Menü durch Anklicken des **☰**-Symbols).
+
 <div className="meeting-tl light">
   <MeetingTL />
 </div>
