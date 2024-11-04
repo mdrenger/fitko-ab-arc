@@ -38,4 +38,4 @@ Die Aktivitäten des FIT-SB werden durch Aufgaben und deren Ergebnisse beschrieb
 ### FIT-STD, FIT-STD-Verbund, FIT-STD-Modul
 
 FIT-Standards werden in den erweiterten Arbeitspaket-Typen FIT-STD, FIT-STD-Verbund, FIT-STD-Modul abgebildet. Übersichtlich aufführt sind diese in der [Liste IT-Standards](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages?query_id=182).
-Nähere Erläuterungen finden Sie unter [Standards]((fit-sb/processes/members/standards/index.md)).
+Nähere Erläuterungen finden Sie unter [Standards](/docs/fit-sb/processes/members/standards/index).
