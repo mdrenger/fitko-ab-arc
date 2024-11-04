@@ -4,7 +4,7 @@ title: Die Anwendungsgruppe „Management“
 
 :::note[Hinweis]
 
-Diese Seite befindet sich im Aufbau.
+🚧 Diese Seite befindet sich noch im Aufbau. 🚧
 
 :::
 
