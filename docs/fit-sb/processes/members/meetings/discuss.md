@@ -46,7 +46,7 @@ Standardmäßig erhalten Sie keine Benachrichtigungen für Sitzungsthemen, an de
 
 Anleitungen zur Anpassung der Benachrichtigungseinstellungen entnehmen Sie bitte dem [OpenProject-Nutzungshandbuch](https://www.openproject.org/de/docs/nutzungshandbuch/benachrichtigungen/benachrichtigungseinstellungen).
 
-:::note[Hinweise für die Anpassung der Benachrichtigungseinstellungen]
+:::note[Hilfreiche Hinweise zur Anpassung der Benachrichtigungseinstellungen]
 
 * Sitzungsthemen gehören zu den Arbeitspaketen in OpenProject.
 * Die Felder „Zugewiesen an“ und „Verantwortlich“ sind in Sitzungsthemen nicht verfügbar.
