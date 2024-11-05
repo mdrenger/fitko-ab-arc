@@ -25,14 +25,18 @@ Zum Beispiel werden unter dem Epic 03_STDAG_Process Arbeitspakete und Sitzungsth
 
 Aufgaben sind ein zentrales Werkzeug für die detaillierte Planung, Bearbeitung und Nachverfolgung von Aktivitäten innerhalb eines Projekts. Sie  bieten Flexibilität und ermöglichen es, Aktivitäten klar zu definieren, Verantwortlichkeiten festzulegen und den Fortschritt im Projekt strukturiert zu verfolgen. 
 
-[![Aufgabe (FIT-SB) im Beispiel](/images/fit-standardisierungsboard/OP-Aufgabe-Beispiel.png)](/images\fit-standardisierungsboard/OP-Aufgabe-Beispiel.png)
+[![Aufgabe (FIT-SB) im Beispiel](/images/fit-standardisierungsboard/OP-Aufgabe-Beispiel.png)](/images/fit-standardisierungsboard/OP-Aufgabe-Beispiel.png)
 
 In den [Navigationshinweisen](basics_sidebar.md) werden die unterschiedlichen Darstellungsformen erläutert.
 
 ### FIT-STD, FIT-STD-Verbund, FIT-STD-Modul
 
 FIT-Standards werden in den erweiterten Arbeitspaket-Typen FIT-STD, FIT-STD-Verbund, FIT-STD-Modul abgebildet. Übersichtlich aufführt sind diese in der [Liste IT-Standards](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages?query_id=182).
-// beschreiben
+ Verbünde von FIT-Standards wie XBau setzern sich zusammen aus dem Arbeitspaket FIT-STD-Verbund und zugehörigen Arbeitspaketen FIT-STD-Modul. Für sich stehene FIT-Standards werden mit den arbeitspaketen vom Typ FIT-STD abgebildet.
+
+ ![FIT-STDs im Verbund und solitär](/images/fit-standardisierungsboard/OP-Aufgabe-Beispiel.png)](/images/fit-standardisierungsboard/OP-Aufgabe-Beispiel.png)
+
+
 Nähere Erläuterungen finden Sie unter [Standards](/docs/fit-sb/processes/members/standards/index.md).
 
 ### Boards
