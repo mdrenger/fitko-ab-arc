@@ -34,7 +34,7 @@ In den [Navigationshinweisen](basics_sidebar.md) werden die unterschiedlichen Da
 FIT-Standards werden in den erweiterten Arbeitspaket-Typen FIT-STD, FIT-STD-Verbund, FIT-STD-Modul abgebildet. Übersichtlich aufführt sind diese in der [Liste IT-Standards](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages?query_id=182).
  Verbünde von FIT-Standards wie XBau setzern sich zusammen aus dem Arbeitspaket FIT-STD-Verbund und zugehörigen Arbeitspaketen FIT-STD-Modul. Für sich stehene FIT-Standards werden mit den arbeitspaketen vom Typ FIT-STD abgebildet.
 
- ![FIT-STDs im Verbund und solitär](/images/fit-standardisierungsboard/OP-Aufgabe-Beispiel.png)](/images/fit-standardisierungsboard/OP-Aufgabe-Beispiel.png)
+ [![FIT-STDs im Verbund und einzeln](/images/fit-standardisierungsboard/OP-Verbund-APs-Liste.png)](/images/fit-standardisierungsboard/OP-Verbund-APs-Liste.png)
 
 
 Nähere Erläuterungen finden Sie unter [Standards](/docs/fit-sb/processes/members/standards/index.md).
