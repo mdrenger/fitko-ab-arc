@@ -123,7 +123,7 @@ module.exports = {
                 id: 'fit-sb/processes/gs/index',
             },
             items: [
-                'fit-sb/processes/gs/incoming_requests',
+                // 'fit-sb/processes/gs/incoming_requests',
                 {
                     type: 'category',
                     label: 'FIT-SB-Sitzungen',
