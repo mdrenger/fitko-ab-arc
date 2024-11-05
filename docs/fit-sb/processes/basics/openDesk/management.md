@@ -9,7 +9,6 @@ Vielen Dank für Ihre Geduld!
 
 :::
 
-
 In der Anwendungsgruppe _Management_ finden Sie das Modul _Projekte_.
 
 Hinter dem Modul [_Projekte_](https://project.fitko.opendesk.live/my/page) steht [_OpenProject_](https://www.openproject.org/), eine kollaborative Projektmanagement-Software. Es enthält Werkzeuge zur Projektplanung und -steuerung inklusive Boards und Besprechungsmanagement.

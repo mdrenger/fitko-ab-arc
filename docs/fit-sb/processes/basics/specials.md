@@ -21,7 +21,7 @@ Nähere Informationen zu den FIT-SB Sitzungen finden unter [Sitzungen aus Sicht 
 
 ### EPIC (FIT-SB)
 
-Im Arbeitspaket-Typ EPIC (FIT-SB) werden mehrere Arbeitspakete thematisch zusammengefasst. In den Epics lassen sich komplexere Zusammenhänge überdauernd und übersichtlich anordnen. Auch Epics lassen sich mit Schlagwörten versehen, um über die Hierarchie hinaus einen Zugang zu inhaltlichen Themen zu gewährleisten. 
+Im Arbeitspaket-Typ EPIC (FIT-SB) werden mehrere Arbeitspakete thematisch zusammengefasst. In den Epics lassen sich komplexere Zusammenhänge überdauernd und übersichtlich anordnen. Auch Epics lassen sich mit Schlagwörten versehen, um über die Hierarchie hinaus einen Zugang zu inhaltlichen Themen zu gewährleisten.
 
 ### Aufgabe (FIT-SB)
 
