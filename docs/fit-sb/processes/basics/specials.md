@@ -40,4 +40,4 @@ FIT-Standards werden in den erweiterten Arbeitspaket-Typen FIT-STD, FIT-STD-Verb
 Nähere Erläuterungen finden Sie unter [Standards](/docs/fit-sb/processes/members/standards/index.md).
 
 ### Boards
-für das FIT-STD wurden Boards erstellt. In diesen werden die Sitzungsthemen, Aufgaben und IT-Standards visuell organisiert und verwaltet. Weitere Einzelheiten sind im Abschnitt [Boards zur besseren Übersicht](basics_sidebar.md/#boards_entry) beschrieben.
+für das FIT-STD wurden Boards erstellt. In diesen werden die Sitzungsthemen, Aufgaben und IT-Standards visuell organisiert und verwaltet. Weitere Einzelheiten sind im Abschnitt [Boards zur besseren Übersicht](basics_sidebar.md/#Boards-für-die-bessere-Übersicht) beschrieben.

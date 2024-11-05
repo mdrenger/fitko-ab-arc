@@ -7,7 +7,7 @@ Die Hinweise auf dieser Seite sollen die Navigation in der openDesk Arbeitsumgeb
 
 Die Aktivitäten des FIT-Standardisierungsboards sind im Sitzungs- und Aufgabenmanagement unter dem [Projekt itPLR-24-024_FIT-SB](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages) zusammengefasst. Das Projekt wählen Sie aus, indem sie in der Kopfzeile die Auswahlbox Projekte öffnen und den Eintrag **itPLR-24-024_FIT-SB** auswählen.
 
-## Boards für die bessere Übersicht {#boards_entry}
+## Boards für die bessere Übersicht
 
 Die Boards des FIT-SB zeigen Übersichten zu einzelnen Bereichen des FIT-SB und seiner geschäftsführenden Stelle:
 
