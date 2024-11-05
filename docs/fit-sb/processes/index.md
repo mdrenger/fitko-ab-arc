@@ -1,4 +1,4 @@
 ---
-title: Prozesse des FIT-Standardisierungsboards
+title: Leitfaden für das FIT-Standardisierungsboard
 ---
 

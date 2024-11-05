@@ -38,7 +38,7 @@ module.exports = {
     'fit-sb/index',
     {
         type: 'category',
-        label: 'FIT-SB-Prozesse',
+        label: 'FIT-SB-Leitfaden',
         link: {
             type: 'doc',
             id: 'fit-sb/processes/index',
