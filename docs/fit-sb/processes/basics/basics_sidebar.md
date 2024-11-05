@@ -10,8 +10,6 @@ Die Aktivitäten des FIT-Standardisierungsboards sind im Sitzungs- und Aufgabenm
 ## Boards für die bessere Übersicht {#boards_entry}
 
 Die Boards des FIT-SB zeigen Übersichten zu einzelnen Bereichen des FIT-SB und seiner geschäftsführenden Stelle:
-//Mehrwert und erläutern was man mit den Boards macht: Status erkennen und planen
-//was ist offen - für eigene Aufgaben auf Aufgabenliste verweisen
 
 - [FIT-SB Aktivitätsboard](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/boards/26) zeigt die Aufgaben und Epics sortiert nach ihren Status.
 - [FIT-SB Sitzungsthemen](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/boards/46) stellt alle Sitzungsthemen in ihrem Planungsstatus dar.
@@ -25,9 +23,7 @@ In das Sitzungsmanagement des FIT-SB gelangen Sie [direkt](https://project.fitko
 ## Aufgabenmanagement des FIT-SB
 
 In das Sitzungs- und Aufgabenmanagement des FIT-SB gelangen Sie [direkt](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages) oder über die Startseite des Portals und das Modul im Abschnitt Management. Nach der Auswahl des Projekts **itPLR-24-024_FIT-SB** wählen Sie in der linken Navigationsleiste **Besprechungen** aus.
-//nutzen sie die vorgefilterten Links zu ... (Übersicht und meine)
 
 ## Dateiablage des FIT-SB
 
-Zur Dateiablage des FIT-SB gelangen sie [direkt](https://fs.fitko.opendesk.live/index.php/apps/files/files/647?dir=/01_IT-PLR/01_Gremien/itPLR-24-024_FIT-SB) oder //bilder plus Verweis auf Artefakte 
-// raus über die Startseite des Portals und das Modul **Dateien** im Abschnitt Produktivität und die Anwahl des Unterordner 01_IT-PLR/01_Gremien/itPLR-24-024_FIT-SB.
+Zur Dateiablage des FIT-SB gelangen sie [direkt](https://fs.fitko.opendesk.live/index.php/apps/files/files/647?dir=/01_IT-PLR/01_Gremien/itPLR-24-024_FIT-SB) oder //bilder plus Verweis auf Artefakte
