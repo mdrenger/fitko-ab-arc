@@ -19,25 +19,25 @@ Nähere Informationen zu den FIT-SB Sitzungen finden unter [Sitzungen aus Sicht 
 
 Im Arbeitspaket-Typ Epic (FIT-SB) werden mehrere Arbeitspakete thematisch zusammengefasst. In den Epics lassen sich komplexere Zusammenhänge übersichtlich anordnen. 
 Zum Beispiel werden unter dem Epic 03_STDAG_Process Arbeitspakete und Sitzungsthemen zusammengefasst.
+
 [![Epic im Beispiel](/images/fit-standardisierungsboard/OP-Epic-Beispiel.png)](/images/fit-standardisierungsboard/OP-Epic-Beispiel.png)
 
 ### Aufgabe (FIT-SB)
 
 Aufgaben sind ein zentrales Werkzeug für die detaillierte Planung, Bearbeitung und Nachverfolgung von Aktivitäten innerhalb eines Projekts. Sie  bieten Flexibilität und ermöglichen es, Aktivitäten klar zu definieren, Verantwortlichkeiten festzulegen und den Fortschritt im Projekt strukturiert zu verfolgen. 
+In den [Navigationshinweisen](basics_sidebar.md) werden die unterschiedlichen Darstellungsformen erläutert.
 
 [![Aufgabe (FIT-SB) im Beispiel](/images/fit-standardisierungsboard/OP-Aufgabe-Beispiel.png)](/images/fit-standardisierungsboard/OP-Aufgabe-Beispiel.png)
 
-In den [Navigationshinweisen](basics_sidebar.md) werden die unterschiedlichen Darstellungsformen erläutert.
-
 ### FIT-STD, FIT-STD-Verbund, FIT-STD-Modul
 
-FIT-Standards werden in den erweiterten Arbeitspaket-Typen FIT-STD, FIT-STD-Verbund, FIT-STD-Modul abgebildet. Übersichtlich aufführt sind diese in der [Liste IT-Standards](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages?query_id=182).
- Verbünde von FIT-Standards wie XBau setzern sich zusammen aus dem Arbeitspaket FIT-STD-Verbund und zugehörigen Arbeitspaketen FIT-STD-Modul. Für sich stehene FIT-Standards werden mit den arbeitspaketen vom Typ FIT-STD abgebildet.
+FIT-Standards werden in den erweiterten Arbeitspaket-Typen FIT-STD, FIT-STD-Verbund, FIT-STD-Modul abgebildet. Übersichtlich aufführt sind diese in der [Liste IT-Standards](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages?query_id=183).
 
- [![FIT-STDs im Verbund und einzeln](/images/fit-standardisierungsboard/OP-Verbund-APs-Liste.png)](/images/fit-standardisierungsboard/OP-Verbund-APs-Liste.png)
-
+Verbünde von FIT-Standards wie XBau setzen sich zusammen aus dem Arbeitspaket FIT-STD-Verbund und zugehörigen Arbeitspaketen FIT-STD-Modul. Für sich stehende FIT-Standards werden mit Arbeitspaketen vom Typ FIT-STD abgebildet.
 
 Nähere Erläuterungen finden Sie unter [Standards](/docs/fit-sb/processes/members/standards/index.md).
 
+ [![FIT-STDs im Verbund und einzeln](/images/fit-standardisierungsboard/OP-Verbund-APs-Liste.png)](/images/fit-standardisierungsboard/OP-Verbund-APs-Liste.png)
+
 ### Boards
-für das FIT-STD wurden Boards erstellt. In diesen werden die Sitzungsthemen, Aufgaben und IT-Standards visuell organisiert und verwaltet. Weitere Einzelheiten sind im Abschnitt [Boards zur besseren Übersicht](basics_sidebar#boards-overview) beschrieben.
+Für das FIT-STD wurden Übersichtsboards erstellt. Dort werden die Sitzungsthemen, Aufgaben und IT-Standards visuell organisiert und verwaltet. Weitere Einzelheiten sind im Abschnitt [Boards zur besseren Übersicht](basics_sidebar#boards-overview) beschrieben.
