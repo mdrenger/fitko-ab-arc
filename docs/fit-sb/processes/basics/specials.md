@@ -19,13 +19,13 @@ Nähere Informationen zu den FIT-SB Sitzungen finden unter [Sitzungen aus Sicht 
 
 Im Arbeitspaket-Typ Epic (FIT-SB) werden mehrere Arbeitspakete thematisch zusammengefasst. In den Epics lassen sich komplexere Zusammenhänge übersichtlich anordnen. 
 Zum Beispiel werden unter dem Epic 03_STDAG_Process Arbeitspakete und Sitzungsthemen zusammengefasst.
-![Epic im Beispiel](static\images\fit-standardisierungsboard\OP-Epic-Beispiel.png)
+[![Epic im Beispiel](/images/fit-standardisierungsboard/OP-Epic-Beispiel.png)](/images/fit-standardisierungsboard/OP-Epic-Beispiel.png)
 
 ### Aufgabe (FIT-SB)
 
 Aufgaben sind ein zentrales Werkzeug für die detaillierte Planung, Bearbeitung und Nachverfolgung von Aktivitäten innerhalb eines Projekts. Sie  bieten Flexibilität und ermöglichen es, Aktivitäten klar zu definieren, Verantwortlichkeiten festzulegen und den Fortschritt im Projekt strukturiert zu verfolgen. 
 
-![Aufgabe (FIT-SB) im Beispiel](static\images\fit-standardisierungsboard\OP-Aufgabe-Beispiel.png)
+[![Aufgabe (FIT-SB) im Beispiel](/images/fit-standardisierungsboard/OP-Aufgabe-Beispiel.png)](/images\fit-standardisierungsboard/OP-Aufgabe-Beispiel.png)
 
 In den [Navigationshinweisen](basics_sidebar.md) werden die unterschiedlichen Darstellungsformen erläutert.
 
