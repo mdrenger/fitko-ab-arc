@@ -23,7 +23,6 @@ Klicken Sie zur Navigation auf das Element in der Grafik, zu dem Sie Information
   <MeetingTL_dark_mode />
 </div>
 
-
 ## Fristen
 
 Im Prozessablauf sind die verschiedenen Aufgaben dargestellt, von denen einige an spezifische Fristen gebunden sind. Diese Fristen finden Sie in der nachfolgenden Tabelle.
