@@ -2,9 +2,7 @@
 title: FIT-SB-Besonderheiten
 ---
 
-In der openDesk Arbeitsumgebung gibt es einige Besonderheiten, um die Prozesse des Föderalen IT Standardisierungsboards (FIT-SB) zu unterstützen.
-
-## Arbeitspakete
+In der openDesk Arbeitsumgebung gibt es einige Anpassungen, um die Prozesse des Föderalen IT Standardisierungsboards (FIT-SB) zu unterstützen.
 
 Die Aktivitäten des FIT-SB werden in Arbeitspaketen ([s.a. OpenProjekt Nutzungshandbuch](https://www.openproject.org/de/docs/glossar/#arbeitspaket)) organisiert.
 
@@ -19,9 +17,9 @@ Die einzelnen Sitzungsthemen werden mit dem Arbeitspaket-Typ Sitzungsthema (FIT-
 
 Nähere Informationen zu den FIT-SB Sitzungen finden unter [Sitzungen aus Sicht der Mitglieder](fit-sb/processes/members/meetings/index.md) und [Sitzungen aus Sicht der Geschäftsstelle](/fit-sb/processes/gs/meetings/).
 
-### EPIC (FIT-SB)
+### Epic (FIT-SB)
 
-Im Arbeitspaket-Typ EPIC (FIT-SB) werden mehrere Arbeitspakete thematisch zusammengefasst. In den Epics lassen sich komplexere Zusammenhänge überdauernd und übersichtlich anordnen. Auch Epics lassen sich mit Schlagwörten versehen, um über die Hierarchie hinaus einen Zugang zu inhaltlichen Themen zu gewährleisten.
+Im Arbeitspaket-Typ Epic (FIT-SB) werden mehrere Arbeitspakete thematisch zusammengefasst. In den Epics lassen sich komplexere Zusammenhänge überdauernd und übersichtlich anordnen. Auch Epics lassen sich mit Schlagwörten versehen, um über die Hierarchie hinaus einen Zugang zu inhaltlichen Themen zu gewährleisten. 
 
 ### Aufgabe (FIT-SB)
 
