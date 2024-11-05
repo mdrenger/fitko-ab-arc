@@ -40,4 +40,4 @@ Nähere Erläuterungen finden Sie unter [Standards](/docs/fit-sb/processes/membe
  [![FIT-STDs im Verbund und einzeln](/images/fit-standardisierungsboard/OP-Verbund-APs-Liste.png)](/images/fit-standardisierungsboard/OP-Verbund-APs-Liste.png)
 
 ### Boards
-Für das FIT-STD wurden Übersichtsboards erstellt. Dort werden die Sitzungsthemen, Aufgaben und IT-Standards visuell organisiert und verwaltet. Weitere Einzelheiten sind im Abschnitt [Boards zur besseren Übersicht](basics_sidebar#boards-overview) beschrieben.
+Für das FIT-STD wurden Übersichtsboards erstellt. Dort werden die Sitzungsthemen, Aufgaben und IT-Standards visuell organisiert und verwaltet. Weitere Einzelheiten sind im Abschnitt [Boards zur besseren Übersicht](basics_sidebar/#boards-overview) beschrieben.
