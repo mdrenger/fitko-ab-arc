@@ -1,5 +1,5 @@
 ---
-title: Artefakte in openDesk speichern
+title: Artefakte speichern
 ---
 
 Arbeitsergebnisse werden in openDesk in [**Projekte**](https://project.fitko.opendesk.live/my/page/) abgelegt, während die dazugehörigen Dateien unter [**Dateien**](https://fs.fitko.opendesk.live/index.php/apps/files) wiederzufinden sind.
