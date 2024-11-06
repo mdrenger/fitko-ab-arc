@@ -24,12 +24,12 @@ Beispiel: Sitzung vom 19.09.2024
 
 ## Teilnehmer der FIT-SB-Sitzung
 
-Eine Liste der Teilnehmer ist unter „TOP 01 - Begrüßung und Feststellung der Beschlussfähigkeit“ zu finden.
+Eine Liste der Teilnehmer ist unter **TOP 01 - Begrüßung und Feststellung der Beschlussfähigkeit** zu finden.
 ![Teilnehmer](/images/fit-standardisierungsboard/OP-Besprechungen-Teilnehmer.png)
 
-### Welche Sitzungsthemen werden bzw. wurden behandelt?
+## Welche Sitzungsthemen werden bzw. wurden behandelt?
 
-Eine Besprechung wird in Tagesordnungspunkten (TOPs) gruppiert. Ein TOP kann mit einem oder mehreren Arbeitspakten (Sitzungsthema, Aufgabe) verknüpft sein (auf dem Bild roter Kasten). 
+Eine Besprechung wird in Tagesordnungspunkten (TOPs) gruppiert. Ein TOP kann ein oder mehrere Arbeitspakete (Sitzungsthema, Aufgabe) enthalten (auf dem Bild roter Kasten). 
 
 [![Arbeitspaket IEA](/images/fit-standardisierungsboard/OP-Besprechungen-Arbeitspaket-IEA1.png)](/images/fit-standardisierungsboard/OP-Besprechungen-Arbeitspaket-IEA1.png)
 
@@ -39,16 +39,15 @@ Zu jedem TOP findet direkt eine Protokollierung statt. Zu verlinkten Arbeitspake
 
 [![Sitzungsthemen](/images/fit-standardisierungsboard/OP-Besprechungen-Sitzungsthemen.png)](/images/fit-standardisierungsboard/OP-Besprechungen-Sitzungsthemen.png)
 
-### Welche Beschlüsse wurden gefasst?
+## Welche Beschlüsse wurden gefasst?
 
-Der Beschlussvorschlag, als auch der getroffene Beschluss werden jeweils im TOP protokolliert. Zusätzlich werden diese Informationen auch im entsprechenden **Sitzungsthema (FIT-SB)** in den Feldern **Beschlussvorschlag** und **Beschluss** dokumentiert. 
+Der getroffene Beschluss wird jeweils im TOP beim Sitzungsthema protokolliert. Zusätzlich wird die Informationen zum Beschluss auch im entsprechenden **Sitzungsthema (FIT-SB)** in dem Feld **Beschluss** dokumentiert. 
 
 [![Beschluss](/images/fit-standardisierungsboard/OP-Beschluesse.png)](/images/fit-standardisierungsboard/OP-Beschluesse.png)
 
 
-### Begleitdokumente zu einem Tagesordnungspunkt
+## Begleitdokumente zu einem Tagesordnungspunkt
 
-Mit TOPs verknüpfte Arbeitspakete können Begleitdokumente enthalten. Hierzu das entsprechende Arbeitspaket öffnen und auf den Reiter **Dateien** gehen.
+Mit TOPs verknüpfte Arbeitspakete können Begleitdokumente enthalten. Um diese einzusehen öffnen Sie das entsprechende Arbeitspaket und wechseln Sie auf das Register **Dateien**.
 
 [![Sitzungsthema Anhänge](/images/fit-standardisierungsboard/OP-Besprechungen-IEA-Dateien.png)](/images/fit-standardisierungsboard/OP-Besprechungen-IEA-Dateien.png) 
-

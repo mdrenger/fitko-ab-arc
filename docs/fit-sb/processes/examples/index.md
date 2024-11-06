@@ -2,7 +2,7 @@
 title: Anwendungsszenarien
 ---
 
-Anhand von Beispielen zeigt dieser Abschnitt Lösungswege auf, wie sich Antworten auf verschiedenen Fragestellungen rund um das FIT-Standardisierungsboard finden lassen.
+Anhand von Beispielen zeigt dieser Abschnitt Lösungswege auf, wie sich Antworten auf verschiedene Fragestellungen rund um das FIT-Standardisierungsboard finden lassen.
 
 [Informationen zu einer FIT-SB-Sitzung](info_sb-sitzung) erläutert, wie man detaillierte Informationen zu einer typischen SB-Sitzung erhält.
 
