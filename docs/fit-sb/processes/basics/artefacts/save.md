@@ -6,7 +6,7 @@ Arbeitsergebnisse werden in openDesk in [**Projekte**](https://project.fitko.ope
 
 Das Speichern von Dateien kann auf unterschiedliche Weise erfolgen:
 
-## Speichern in [**Projekte**](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages)
+## Speichern in [**Projekte**](https://project.fitko.opendesk.live/projects/3/?jump=angular)
 
 In Arbeitspaketen lassen sich über den Reiter **Dateien** (rechte Seitenleiste) Dateien hochladen und mit den Arbeitspaketen verknüpfen ([Wo speichern?](#wo-speichere-ich-artefakte-unter-dateien))
 
