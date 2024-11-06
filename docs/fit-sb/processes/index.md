@@ -15,9 +15,9 @@ Hier werden wichtige Begriffe erklärt, die Navigation wird erläutert sowie das
 
 Der Bereich [Für FIT-SB-Mitglieder](members) wendet sich primär an die Mitglieder des FIT-SB. Er bietet detaillierte Informationen und Anleitungen für verschiedene Aspekte der FIT-SB-Mitgliedschaft, im Einzelnen:
 
-- **Erste Schritte**: Tipps und Anleitungen für neue Mitglieder, um sich schnell in die Strukturen und Prozesse einzuarbeiten.  
-- **FIT-SB-Sitzungen**: Informationen, die im Zusammenhang mit dem Prozess rund um die Sitzungen des Standardisierungsboards stehen. Hier finden Sie praktische Tipps zur effektiven Teilnahme an Meetings und zur Erfüllung Ihrer Verantwortlichkeiten.
-- **FIT-Standards**: Erläuterungen zum Auffinden von Informationen über Föderale IT-Standards.
+- **[Erste Schritte](members/first_steps)**: Tipps und Anleitungen für neue Mitglieder, um sich schnell in die Strukturen und Prozesse einzuarbeiten.  
+- **[FIT-SB-Sitzungen](members/meetings/index)**: Informationen, die im Zusammenhang mit dem Prozess rund um die Sitzungen des Standardisierungsboards stehen. Hier finden Sie praktische Tipps zur effektiven Teilnahme an Meetings und zur Erfüllung Ihrer Verantwortlichkeiten.
+- **[FIT-Standards](members/standards/index)**: Erläuterungen zum Auffinden von Informationen über Föderale IT-Standards.
 
 ## Für die FIT-SB-Geschäftsstelle
 
