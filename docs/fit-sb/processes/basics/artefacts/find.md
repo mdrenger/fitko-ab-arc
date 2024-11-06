@@ -3,10 +3,10 @@ title: Wo finde ich welche Artefakte?
 ---
 
 Die Artefakte für das FIT-Standardisierungsboard finden Sie unter [**Dateien**](https://fs.fitko.opendesk.live/index.php/apps/files/files/647?dir=/01_IT-PLR/01_Gremien/itPLR-24-024_FIT-SB).
+Mit der Lupe haben Sie Möglichkeit einer Volltextsuche. 
 
 [![Verzeichnisbaum2](/images/fit-standardisierungsboard/artefacts-find-1.png)](/images/fit-standardisierungsboard/artefacts-find-1.png)
 
-Mit der Lupe haben Sie Möglichkeit einer Volltextsuche. 
 
 Die folgende Tabelle zeigt die übergeordneten Ordner des Verzeichnisses für das FIT-SB (itPLR-24-024_FIT-SB).
 
