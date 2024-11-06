@@ -14,6 +14,8 @@ Die einzelnen Sitzungsthemen werden mit dem Arbeitspaket-Typ Sitzungsthema (FIT-
 
 Nähere Informationen zu den FIT-SB Sitzungen finden unter [Sitzungen aus Sicht der Mitglieder](fit-sb/processes/members/meetings/index.md).
 
+[![Epic im Beispiel](/images/fit-standardisierungsboard/OP-Sitzungsthema-Beispiel.png)](/images/fit-standardisierungsboard/OP-Sitzungsthema.png)
+
 ### Epic (FIT-SB)
 
 Im Arbeitspaket-Typ Epic (FIT-SB) werden mehrere Arbeitspakete thematisch zusammengefasst. In den Epics lassen sich komplexere Zusammenhänge übersichtlich anordnen. 
