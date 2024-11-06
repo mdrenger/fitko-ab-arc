@@ -5,7 +5,9 @@ Die Hinweise auf dieser Seite sollen die Navigation in der openDesk Arbeitsumgeb
 
 ## Projekt itPLR-24-024_FIT-SB auswählen
 
-Die Aktivitäten des FIT-Standardisierungsboards sind im Sitzungs- und Aufgabenmanagement unter dem [Projekt itPLR-24-024_FIT-SB](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages) zusammengefasst. Das Projekt wählen Sie aus, indem sie in der Kopfzeile in die Auswahlbox **Projekte** klicken und den Eintrag **itPLR-24-024_FIT-SB** auswählen. [![Projekt auswählen](/images/fit-standardisierungsboard/OP-Projektstruktur.png)](/images/fit-standardisierungsboard/OP-Projektstruktur.png)
+Die Aktivitäten des FIT-Standardisierungsboards sind im Sitzungs- und Aufgabenmanagement unter dem [Projekt itPLR-24-024_FIT-SB](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages) zusammengefasst. Sie wählen das Projekt wählen aus, indem sie in der Auswahlbox **Projekte** auf den Eintrag **itPLR-24-024_FIT-SB** klicken.
+
+[![Projekt auswählen](/images/fit-standardisierungsboard/OP-Projektstruktur.png)](/images/fit-standardisierungsboard/OP-Projektstruktur.png)
 
 ## Boards für die bessere Übersicht {#boards-overview}
 
