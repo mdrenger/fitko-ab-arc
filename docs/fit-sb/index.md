@@ -17,7 +17,7 @@ Alle hinterlegten Informationen sind prinzipiell für jede beteiligte Person gee
 ### Informationen zur Sitemap-Grafik
 
 Die Sitemap-Grafik erlaubt eine schnelle und direkte Navigation zu allen Themenbereichen dieser Webpräsenz.
-In der oberen Hälfte befinden sich prozessorientierte Beschreibungen im Umfeld des Standardisierungsboards für Föderale IT-Standards. Der linke Quadrant fokussiert dabei die Prozesse für FIT-SB-Mitglieder, der rechte entsprechend für die FIT-SB-Geschäftstelle (FIT-SB-GS).
+In der oberen Hälfte befinden sich prozessorientierte Beschreibungen im Umfeld des Standardisierungsboards für Föderale IT-Standards. Der linke Quadrant fokussiert dabei die Prozesse für FIT-SB-Mitglieder, der rechte entsprechend für die FIT-SB-Geschäftsstelle (FIT-SB-GS).
 Die untere Hälfte enthält funktionale Beschreibungen zu ausgewählten openDesk-Funktionen.
 
 <SitemapSvg />
