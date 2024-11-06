@@ -4,10 +4,7 @@ title: Glossar
 
 ## Anforderungsmanagement {#anforderungsmanagement}
 
-Im Rahmen eines Anforderungsmanagements nimmt die FITKO Bedarfe an bestehende oder umzusetzende IT-Standards auf und bewertet diese.
-Die Bedarfe können dabei proaktiv vom Standardisierungsboard identifiziert  oder von anderen Stakeholdern aus der öffentlichen Verwaltung, Wirtschaft oder Zivilgesellschaft gemeldet werden.
-Die FITKO ordnet die Anforderungen ein, detailliert und differenziert sie und leitet diese bedarfsweise an die Betriebs- und Umsetzungsorganisationen weiter.
-So verfolgt die FITKO die Anforderungen über alle Lebenszyklusphasen eines IT-Standards.
+Das Anforderungsmanagement stellt sicher, dass die Ziele der Entwicklung von IT-Standards erreicht werden.
 
 ## Aufgabenmanagement {#aufgabenmanagement}
 
@@ -19,7 +16,7 @@ Der Bedarfsmelder identifziert den Bedarf und meldet diesen an das Standardisier
 
 ## Bedarfsträger {#bedarfstraeger}
 
-Ein Bedarfsträger kontaktiert das Standardisierungsboard (STDB) mit einem konkreten Standardisierungsbedarf, der bereits wesentliche Anforderungen auf Basis der bereitgestellten Hilfsmittel in schriftlicher Form enthält. Ein Bedarf kann entweder ein Neubedarf sein, für den bisher noch kein IT-Standard existiert. Alternativ kann ein Standardisierungsbedarf auch aus einem bestehenden IT-Standard heraus entstehen, an den grundlegende, neue Anforderungen gestellt werden.
+Der Bedarfsträger identifiziert einen Standardisierungsbedarf und bearbeitet diesen verantwortlich.
 
 ### Bedarfsvertreter {#bedarfsvertreter}
 
@@ -31,7 +28,7 @@ Der Betreiber eines föderalen IT-Standards ist für dessen ordnungsgemäßen Be
 
 ## Betriebskonzept {#betriebskonzept}
 
-Der Begriff Betriebskonzept beschreibt die Strukturen und Prozesse für das Management eines föderalen IT-Standards, einschließlich der Zusammenarbeit zwischen den Stakeholdern und der Aufnahme von Änderungswünschen.
+Der Begriff Betriebskonzept beschreibt die Strukturen und Prozesse für das Management eines föderalen IT-Standards, einschließlich der Zusammenarbeit zwischen den Stakeholdern und der Aufnahme von Änderungswünschen.
 
 ## Definition of Done {#definition-of-done}
 
@@ -71,7 +68,7 @@ Die FITKO ist die zentrale Koordinierungs- und Vernetzungsstelle für Digitalisi
 
 ## Föderale IT-Standards {#foederale-it-standards}
 
-Föderale IT-Standards dienen dem einfachen Datenaustausch zwischen den Verwaltungen von Bund, Ländern und Kommunen. Die IT-Standards werden vom IT-Planungsrat beschlossen. Die FITKO unterstützen bei Entwicklung, Betrieb und Pflege der IT-Standards.
+Der IT-Planungsrat ist bei der Verwaltungsdigitalisierung im Kontext von fachunabhängigen oder fachübergreifenden Themen über den IT-Staatsvertrag angehalten, Standards verbindlich vorzugeben. Um diese Standards von anderen Bereichen abzugrenzen, wird ein solcher Standard als „Föderaler IT-Standard“ bezeichnet – kurz „FIT-Standard“.
 
 ## Föderales Entwicklungsportal {#foederales-entwicklungsportal}
 
@@ -79,7 +76,7 @@ Das Föderale Entwicklungsportal ist der zentrale Ort für technische Dokumentat
 
 ## Föderales IT Architekturboard {#foederales-it-architekturboard}
 
-Das Föderale Architekturboard unterstützt und berät den IT-Planungsrat in strategischen Fragen bei der Entwicklung und Umsetzung von Maßnahmen der IT-Architektur.
+Das föderale Architekturboard unterstützt und berät den IT-Planungsrat in strategischen Fragen bei der Entwicklung und Umsetzung von Maßnahmen der IT-Architektur.
 
 ### IT-Architekturboard {#it-architekturboard}
 
@@ -107,11 +104,11 @@ Der Lebenszyklus eines IT-Standards beschreibt die Phasen der Entstehung und Pfl
 
 ## Ready for Decommissioning {#ready-for-decommissioning}
 
-Beim RfD handelt es sich um ein Dokument, mit dem das Standardisierungsboard gegenüber dem IT-Planungsrat die Dekommissionierung eines bestimmten föderalen IT-Standards empfiehlt.
+Das RfS-Dokument zeigt allen Beteiligten an, dass der umgesetzte IT-Standard betriebs-/einsatzbereit ist.
 
 ## Ready for Service {#ready-for-service}
 
-Das RfS-Dokument zeigt allen Beteiligten an, dass der umgesetzte IT-Standard betriebs-/einsatzbereit ist.
+Beim RfD handelt es sich um ein Dokument, mit dem das Standardisierungsboard gegenüber dem IT-Planungsrat die Dekommissionierung eines bestimmten föderalen IT-Standards empfiehlt.
 
 ### RfD {#rfd}
 
@@ -131,7 +128,7 @@ Siehe [Lebenszyklus eines IT-Standards](#lebenszyklus-eines-it-standards)
 
 ## Stakeholdermanagement {#stakeholdermanagement}
 
-Beschreibt den Prozess rund um das Ermitteln der Bedürfnisse der wichtigsten Interessensgruppen und das Berücksichtigen der dabei gewonnenen Erkenntnisse im Rahmen der Projektplanung und -durchführung.
+Ermittlung der Bedürfnisse der wichtigsten Interessensgruppen im Rahmen der Projektplanung und –durchführung, Berücksichtigung der gewonnen Erkenntnisse im Projekt.
 
 ## Standardisierungsagenda {#standardisierungsagenda}
 
@@ -139,14 +136,11 @@ Die Standardisierungsagenda dient der Priorisierung und Steuerung von Aktivität
 
 ## Standardisierungsbedarf {#standardisierungsbedarf}
 
-Standardisierungsbedarfe sind Anwendungsbereiche im Bund-Länder übergreifenden Datenaustausch, für die per Beschluss des IT-Planungsrats ein einheitlicher IT-Interoperabilitätsstandard vorgegeben werden soll
+Standardisierungsbedarfe sind Anwendungsbereiche im Bund-Länder übergreifenden Datenaustausch, für die per Beschluss des IT-Planungsrats ein einheitlicher IT-Interoperabilitätsstandard vorgegeben werden soll.
 
 ## Standardisierungsboard {#standardisierungsboard}
 
-Das neu zu bildende Standardisierungsboard soll den IT-Planungsrat weitreichend bezüglich  ielfältiger Fragestellungen und Entscheidungsbedarfe zur föderalen IT-Standardisierung
-entlasten.
-Zu den zentralen Aufgabenstellungen des Standardisierungsboards gehören die Erarbeitung  nd Festlegung von Strategischen Leitlinien und Prioritäten sowie die Verantwortung für ein
-verbindliches Prozessmodell zur föderalen Standardisierung.
+Das Standardisierungsboard verwaltet Standardisierungsbedarfe und berät zum Lebenszyklus von IT-Standards.
 
 ### Taskmanagement {#taskmanagement}
 
