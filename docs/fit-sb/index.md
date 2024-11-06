@@ -2,6 +2,8 @@
 title: Anleitung FIT-Standardisierungsboard
 sidebar_label: Föderales IT-Standardisierungsboard
 slug: /fit-sb/
+hide_table_of_contents: true
+
 ---
 import SitemapSvg from '/images/fit-standardisierungsboard/FIT-SB_Dokumentation-Navigation.svg'
 
