@@ -11,4 +11,4 @@ Schließlich führt die Dokumentation Sie durch die [openDesk-Umgebung für das 
 - die Verwaltung von Dateien
 - die Auswahl von Projekten  und
 - die Nutzung von Boards zur besseren Organisation
-- das Speichern und Abrufen von Artefakten in Openproject und Nextcloud
+- das Speichern und Abrufen von Artefakten in OpenProject und Nextcloud
