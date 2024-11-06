@@ -5,7 +5,7 @@ Die Hinweise auf dieser Seite sollen die Navigation in der openDesk Arbeitsumgeb
 
 ## Projekt itPLR-24-024_FIT-SB auswählen
 
-Die Aktivitäten des FIT-Standardisierungsboards sind im Sitzungs- und Aufgabenmanagement unter dem [Projekt itPLR-24-024_FIT-SB](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages) zusammengefasst. Das Projekt wählen Sie aus, indem sie in der Kopfzeile die Auswahlbox Projekte öffnen und den Eintrag **itPLR-24-024_FIT-SB** auswählen.
+Die Aktivitäten des FIT-Standardisierungsboards sind im Sitzungs- und Aufgabenmanagement unter dem [Projekt itPLR-24-024_FIT-SB](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages) zusammengefasst. Das Projekt wählen Sie aus, indem sie in der Kopfzeile in die Auswahlbox **Projekte** klicken und den Eintrag **itPLR-24-024_FIT-SB** auswählen.
 
 ## Boards für die bessere Übersicht {#boards-overview}
 
@@ -28,12 +28,12 @@ In das Aufgabenmanagement des FIT-SB gelangen Sie [direkt](https://project.fitko
 
 Nun haben Sie die Wahl und können beispielsweise alle Arbeitspakete anzeigen lassen, die ihnen zugewiesen sind oder die letzten Änderungen recherchieren.
 
-[![Sitzungsmanagement](/images/fit-standardisierungsboard/OP-AP-Listen.png)](/images/fit-standardisierungsboard/OP-AP-Listen.png)
+[![Aufgabenmanagement](/images/fit-standardisierungsboard/OP-AP-Listen.png)](/images/fit-standardisierungsboard/OP-AP-Listen.png)
 
 ## Dateiablage des FIT-SB
 
-Zur Dateiablage des FIT-SB gelangen sie [direkt](https://fs.fitko.opendesk.live/index.php/apps/files/files/647?dir=/01_IT-PLR/01_Gremien/itPLR-24-024_FIT-SB) oder über die Startseite des Portals und das Modul im Abschnitt Produktivität. 
+Zur Dateiablage des FIT-SB gelangen sie [direkt](https://fs.fitko.opendesk.live/index.php/apps/files/files/647?dir=/01_IT-PLR/01_Gremien/itPLR-24-024_FIT-SB) oder über die Startseite des Portals und das Modul **Dateien** im Abschnitt Produktivität. 
 
 [![Sitzungsmanagement](/images/fit-standardisierungsboard/NC-Icon-Dateien.png)](/images/fit-standardisierungsboard/NC-Icon-Dateien.png)
 
-Näheres unter: [Wo finde ich welche Artefakte?](/docs/fit-sb/processes/basics/artefacts/find.md)
+Einzelheiten erläutert: [Wo finde ich welche Artefakte?](/docs/fit-sb/processes/basics/artefacts/find.md)
