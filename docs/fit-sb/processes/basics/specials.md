@@ -2,7 +2,7 @@
 title: FIT-SB-Besonderheiten
 ---
 
-In der openDesk Arbeitsumgebung wurden einige Anpassungen vorgenommen, um die Prozesse des Föderalen IT Standardisierungsboards (FIT-SB) besser zu unterstützen. Auf dieser Seite erfahren Sie, welche das sind.
+In der openDesk Arbeitsumgebung wurden einige Anpassungen vorgenommen, um die Prozesse des Föderalen IT-Standardisierungsboards (FIT-SB) besser zu unterstützen. Auf dieser Seite erfahren Sie, welche das sind.
 
 Grundsätzlich werden die Aktivitäten des FIT-SB in Arbeitspaketen ([s.a. OpenProjekt Nutzungshandbuch](https://www.openproject.org/de/docs/glossar/#arbeitspaket)) organisiert.  
 Für die Nutzung im FIT-SB werden folgende speziell angepasste Arbeitspakettypen eingesetzt:
