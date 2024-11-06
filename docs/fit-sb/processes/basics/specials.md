@@ -19,7 +19,7 @@ Nähere Informationen zu den FIT-SB Sitzungen finden unter [Sitzungen aus Sicht 
 ### Epic (FIT-SB)
 
 Im Arbeitspaket-Typ Epic (FIT-SB) werden mehrere Arbeitspakete thematisch zusammengefasst. In den Epics lassen sich komplexere Zusammenhänge übersichtlich anordnen. 
-Zum Beispiel werden unter dem Epic 03_STDAG_Process Arbeitspakete und Sitzungsthemen zusammengefasst.
+Zum Beispiel werden unter dem Epic **03_STDAG_Prozess** Arbeitspakete und Sitzungsthemen zusammengefasst.
 
 [![Epic im Beispiel](/images/fit-standardisierungsboard/OP-Epic-Beispiel.png)](/images/fit-standardisierungsboard/OP-Epic-Beispiel.png)
 
@@ -32,10 +32,10 @@ In den [Navigationshinweisen](basics_sidebar.md) werden die unterschiedlichen Da
 
 ### FIT-STD, FIT-STD-Verbund, FIT-STD-Modul
 
-FIT-Standards werden in den erweiterten Arbeitspaket-Typen FIT-STD, FIT-STD-Verbund, FIT-STD-Modul abgebildet. In der [Liste IT-Standards](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages?query_id=183) sind diese übersichtlich aufgeführt.
+FIT-Standards werden in den erweiterten Arbeitspaket-Typen **FIT-STD**, **FIT-STD-Verbund**, **FIT-STD-Modul** abgebildet. In der [Liste IT-Standards](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages?query_id=183) sind diese übersichtlich aufgeführt.
 
-Verbünde von FIT-Standards wie XStandards-Einkauf setzen sich zusammen aus dem Arbeitspaket FIT-STD-Verbund und zugehörigen Arbeitspaketen FIT-STD-Modul.  
-Für sich stehende FIT-Standards werden mit Arbeitspaketen vom Typ FIT-STD abgebildet.
+Verbünde von FIT-Standards wie **XStandards-Einkauf** setzen sich zusammen aus dem Arbeitspakettyp **FIT-STD-Verbund** und zugehörigem Arbeitspaketyp **FIT-STD-Modul**.  
+Für sich stehende FIT-Standards werden mit Arbeitspaketen vom Typ **FIT-STD** abgebildet.
 
  [![FIT-STDs im Verbund und einzeln](/images/fit-standardisierungsboard/OP-Verbund-APs-Liste.png)](/images/fit-standardisierungsboard/OP-Verbund-APs-Liste.png)
 
@@ -43,4 +43,4 @@ Weitere Erläuterungen finden Sie unter [Standards](/docs/fit-sb/processes/membe
 
 ### Boards
 
-Dem FIT-SB stehen Übersichtsboards zur Verfügung. Dort werden die Sitzungsthemen, Aufgaben und FIT-Standards visuell organisiert und verwaltet. Weitere Einzelheiten sind im Abschnitt [Boards zur besseren Übersicht](basics_sidebar/#boards-overview) beschrieben.
+Für das FIT-SB wurden Boards zur Übersicht konzipiert. Weitere Einzelheiten sind im Abschnitt [Boards zur besseren Übersicht](basics_sidebar/#boards-overview) beschrieben.
