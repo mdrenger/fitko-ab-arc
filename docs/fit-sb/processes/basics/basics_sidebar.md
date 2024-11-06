@@ -5,6 +5,10 @@ Die Hinweise auf dieser Seite sollen die Navigation in der openDesk Arbeitsumgeb
 
 ## Projekt itPLR-24-024_FIT-SB auswählen
 
+Zu den Projekten gelangen sie über die Startseite des openDesks und **Projekte**.
+
+[![Management Projekt](/images/fit-standardisierungsboard/OP-Projektstruktur2.png)](/images/fit-standardisierungsboard/OP-Projektstruktur2.png)
+
 Die Aktivitäten des FIT-Standardisierungsboards sind im Sitzungs- und Aufgabenmanagement unter dem Projekt [itPLR-24-024_FIT-SB](https://project.fitko.opendesk.live/projects/3/?jump=angular) zusammengefasst. Wählen Sie das Projekt aus, indem Sie bei der Projektauswahl auf den Eintrag **itPLR-24-024_FIT-SB** klicken.
 
 [![Projekt auswählen](/images/fit-standardisierungsboard/OP-Projektstruktur.png)](/images/fit-standardisierungsboard/OP-Projektstruktur.png)
@@ -28,7 +32,7 @@ Zu den Sitzungen des FIT-SB gelangen Sie [direkt](https://project.fitko.opendesk
 
 In das Aufgabenmanagement des FIT-SB gelangen Sie [direkt](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages) oder über die Startseite des openDesks und **Projekte**. Nach der Auswahl des Projekts **itPLR-24-024_FIT-SB** wählen Sie in der linken Navigationsleiste **Aufgabenpakete** aus.
 
-Unter Arbeitspaketen werden unterschiedliche vordefinierte Ansichten zur Auswahl angeboten. Über die Standardansicht *Mir zugewiesen** können Sie sich beispielsweise alle Arbeitspakete anzeigen lassen, die Ihnen zugewiesen sind.
+Unter Arbeitspaketen werden unterschiedliche vordefinierte Ansichten zur Auswahl angeboten. Über die Standardansicht **Mir zugewiesen** können Sie sich beispielsweise alle Arbeitspakete anzeigen lassen, die Ihnen zugewiesen sind.
 
 [![Aufgabenmanagement](/images/fit-standardisierungsboard/OP-AP-Listen.png)](/images/fit-standardisierungsboard/OP-AP-Listen.png)
 
