@@ -30,9 +30,8 @@ Die folgende Tabelle zeigt die übergeordneten Ordner des Verzeichnisses für da
 
 ## Wo speichere ich Artefakte unter Dateien?
 
-Ihre Artefakte speichern Sie im passenden Unterordner des Verzeichnis [**04_Themenfelder**](https://fs.fitko.opendesk.live/index.php/apps/files/files/798?dir=/01_IT-PLR/01_Gremien/itPLR-24-024_FIT-SB/04_Themenfelder).
+Ihre Artefakte speichern Sie im passenden Unterordner des Verzeichnisses [**04_Themenfelder**](https://fs.fitko.opendesk.live/index.php/apps/files/files/798?dir=/01_IT-PLR/01_Gremien/itPLR-24-024_FIT-SB/04_Themenfelder).
 
 [![Plus_Symbol](/images/fit-standardisierungsboard/Verzeichnis_Artefakte_speichern.png)](/images/fit-standardisierungsboard/Verzeichnis_Artefakte_speichern.png)
 
-Sollte kein passender Ordner vorhanden sein, legen Sie bitte in Abstimmung mit der FIT-SB-GS einen neuen Unterordner für das neue Themenfeld an.
-
+Sollte kein passender Ordner vorhanden sein, legen Sie bitte in Abstimmung mit der FIT-SB-Geschäftsstelle einen neuen Unterordner für das neue Themenfeld an.
