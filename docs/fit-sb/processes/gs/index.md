@@ -1,5 +1,5 @@
 ---
-title: FIT-SB-Prozesse für die Geschäftsstelle
+title: FIT-SB-Leitfaden für die Geschäftsstelle
 ---
 
 :::note[Seite im Aufbau 🚧]
