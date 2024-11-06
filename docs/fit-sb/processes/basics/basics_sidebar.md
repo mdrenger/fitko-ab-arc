@@ -12,7 +12,7 @@ Die Aktivitäten des FIT-Standardisierungsboards sind im Sitzungs- und Aufgabenm
 Die Boards des FIT-SB zeigen Übersichten zu einzelnen Bereichen des FIT-SB und seiner geschäftsführenden Stelle:
 
 - [FIT-SB Aktivitätsboard](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/boards/26) gibt einen Überblick aller Aufgaben und Epics des FIT-SB nach ihrem Status. 
-- [FIT-SB Sitzungsthemen](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/boards/46) stellt alle Sitzungsthemen in ihrem Planungsstatus dar und wird zu Sitzungsplanung verwendet.
+- [FIT-SB Sitzungsthemen](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/boards/46) stellt alle Sitzungsthemen in ihrem Planungsstatus dar und wird zur Sitzungsplanung verwendet.
 - [FIT-STD Lebenszyklusphasen](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/boards/44) listet  die FIT-Standards nach ihrer Lebenszyklusphase auf.
 - [FIT-STD Verbünde](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/boards/45) geben eine Übersicht über die Zuordnung der FIT-Standards zu Verbünden.
 
