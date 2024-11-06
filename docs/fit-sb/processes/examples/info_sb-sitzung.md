@@ -3,11 +3,10 @@ title: Wie kann ich Informationen zu einer FIT-SB-Sitzung finden?
 ---
 
 Auf dieser Seite wird dargestellt, wie Informationen zu Sitzungen des Föderalen Standardisierungsboards (FIT-SB) gefunden werden können.
-- [Wer hat teilgenommen?](#teilnehmer-der-fit-sb-sitzung)
-- [Welche Sitzungsthemen wurden behandelt?](#welche-sitzungsthemen-wurden-behandelt)
-- [Welche Beschlüsse wurden gefasst?](#welche-beschlüsse-wurden-gefasst)
-- [Wie kann ich Einzelheiten zu einem Tagesordnungspunkt erhalten?](#einzelheiten-zu-einem-tagesordnungspunkt)
-- [Wie kann ich Begleitdokumente einsehen?](#begleitdokumente-zu-einem-tagesordnungspunkt)
+- [Wer hat teilgenommen?](#teilnehmer)
+- [Welche Sitzungsthemen werden bzw. wurden behandelt?](#sitzungsthemen)
+- [Welche Beschlüsse wurden gefasst?](#beschlüsse)
+- [Wie kann ich Begleitdokumente einsehen?](#begleitdokumente)
 
 :::note[Hinweis]
 
@@ -22,12 +21,12 @@ Es werden alle vergangenen Sitzungen angezeigt. Sie können die gewünschte Sitz
 
 Beispiel: Sitzung vom 19.09.2024
 
-## Teilnehmer der FIT-SB-Sitzung
+## Teilnehmer der FIT-SB-Sitzung {#teilnehmer}
 
 Eine Liste der Teilnehmer ist unter **TOP 01 - Begrüßung und Feststellung der Beschlussfähigkeit** zu finden.
 ![Teilnehmer](/images/fit-standardisierungsboard/OP-Besprechungen-Teilnehmer.png)
 
-## Welche Sitzungsthemen werden bzw. wurden behandelt?
+## Welche Sitzungsthemen werden bzw. wurden behandelt? {#sitzungsthemen}
 
 Eine Besprechung wird in Tagesordnungspunkten (TOPs) gruppiert. Ein TOP kann ein oder mehrere Arbeitspakete (Sitzungsthema, Aufgabe) enthalten (auf dem Bild roter Kasten). 
 
@@ -35,18 +34,18 @@ Eine Besprechung wird in Tagesordnungspunkten (TOPs) gruppiert. Ein TOP kann ein
 
 Um weitere Informationen zu erhalten, öffnen Sie das Sitzungsthema indem Sie den Namen anwählen.
 
-Zu jedem TOP findet direkt eine Protokollierung statt. Zu verlinkten Arbeitspaketen wird das Protokoll zu diesen geschrieben. Neben der optischen Verknüpfung in Besprechung wird dieser Teil des Protokolls mit dem Arbeitspaket verknüpft. 
+Zu jedem TOP findet direkt eine Protokollierung statt. Zu verlinkten Arbeitspaketen wird das Protokoll zu diesen geschrieben. Hierdurch ist dieser Teil des Protokolls auch im verknüpften Arbeitspaket verfügbar.
 
 [![Sitzungsthemen](/images/fit-standardisierungsboard/OP-Besprechungen-Sitzungsthemen.png)](/images/fit-standardisierungsboard/OP-Besprechungen-Sitzungsthemen.png)
 
-## Welche Beschlüsse wurden gefasst?
+## Welche Beschlüsse wurden gefasst? {#beschlüsse}
 
 Der getroffene Beschluss wird jeweils im TOP beim Sitzungsthema protokolliert. Zusätzlich wird die Informationen zum Beschluss auch im entsprechenden **Sitzungsthema (FIT-SB)** in dem Feld **Beschluss** dokumentiert. 
 
 [![Beschluss](/images/fit-standardisierungsboard/OP-Beschluesse.png)](/images/fit-standardisierungsboard/OP-Beschluesse.png)
 
 
-## Begleitdokumente zu einem Tagesordnungspunkt
+## Begleitdokumente zu einem Tagesordnungspunkt {#begleitdokumente}
 
 Mit TOPs verknüpfte Arbeitspakete können Begleitdokumente enthalten. Um diese einzusehen öffnen Sie das entsprechende Arbeitspaket und wechseln Sie auf das Register **Dateien**.
 
