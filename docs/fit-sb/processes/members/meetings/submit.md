@@ -14,7 +14,7 @@ Für eine schnelle und einfache Möglichkeit, gehen Sie wie folgt vor:
 
 :::note[Hinweis]
 
-Stellen Sie sicher, dass Sie das Projekt **itPLR-24-024_FIT-SB** ausgewählt haben.
+Stellen Sie sicher, dass Sie das Projekt [**itPLR-24-024_FIT-SB**](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/) ausgewählt haben.
 
 :::
 
@@ -27,7 +27,7 @@ Stellen Sie sicher, dass Sie das Projekt **itPLR-24-024_FIT-SB** ausgewählt hab
 [![Maske Sitzungsthema](/images/fit-standardisierungsboard/submit-3-AP-Maske.png)](/images/fit-standardisierungsboard/submit-3-AP-Maske.png)
 
 
-Aktuell erhalten Sie Ausfüllhinweise im unteren Bereich eines Sitzungsthemas oder zu den Feldern **Titel**, **Beschreibung** und **Priorität** nachfolgend.
+Aktuell erhalten Sie Ausfüllhinweise im unteren Bereich eines Sitzungsthemas oder zu den Feldern Titel, Beschreibung und Priorität nachfolgend.
 
 
 ### Feld „Titel“
