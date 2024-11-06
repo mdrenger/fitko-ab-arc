@@ -4,7 +4,7 @@ title: "Sitzungsthemen einsehen, diskutieren und verwalten"
 
 ## Sitzungsthemen einsehen
 
-Die Sitzungsthemen und ihre jeweiligen Status sind im Board "FIT-SB Sitzungsthemen" einsehbar. Der FIT-SB-Vorsitz und die FIT-SB-Geschäftsstelle nutzen dieses Board zur Planung der nächsten Sitzung.
+Die Sitzungsthemen und ihre jeweiligen Status sind im Board **FIT-SB Sitzungsthemen** einsehbar. Der FIT-SB-Vorsitz und die FIT-SB-Geschäftsstelle nutzen dieses Board zur Planung der nächsten Sitzung.
 
 Das Board ist in Spalten unterteilt, wobei jede Spalte einen Status darstellt. Die Themen werden entsprechend ihres aktuellen Status in den jeweiligen Spalten aufgeführt.
 
@@ -13,7 +13,7 @@ Das Board ist in Spalten unterteilt, wobei jede Spalte einen Status darstellt. D
 
 :::note[Hinweis]
 
-Sitzungsthemen sind auch in verschiedenen Arbeitspaketansichten zu finden, zum Beispiel in "Alle offenen Sitzungsthemen" und "Alle Sitzungsthemen". Zudem erscheinen sie in den standardmäßig angezeigten Ansichten wie "Alle offenen".
+Sitzungsthemen sind auch in verschiedenen Arbeitspaketansichten zu finden, zum Beispiel in **Alle offenen Sitzungsthemen** und **Alle Sitzungsthemen**. Zudem erscheinen sie in den standardmäßig angezeigten Ansichten wie **Alle offenen**.
 
 :::
 
@@ -32,7 +32,7 @@ Sitzungsthemen befinden sich in einem der folgenden Status:
 
 ## Sitzungsthemen diskutieren
 
-Um ein Sitzungsthema mit anderen FIT-SB-Mitgliedern zu diskutieren, verwenden Sie das Kommentarfeld auf dem Reiter "Aktivität" ([s.a. OpenProjekt Nutzungshandbuch](https://www.openproject.org/de/docs/nutzungshandbuch/aktivitaet/#arbeitspaket-aktivit%C3%A4t)) im jeweiligen Sitzungsthema.
+Um ein Sitzungsthema mit anderen FIT-SB-Mitgliedern zu diskutieren, verwenden Sie das Kommentarfeld auf dem Reiter **Aktivität** ([s.a. OpenProjekt Nutzungshandbuch](https://www.openproject.org/de/docs/nutzungshandbuch/aktivitaet/#arbeitspaket-aktivit%C3%A4t)) im jeweiligen Sitzungsthema.
 
 [![Sitzungsthemen diskutieren](/images/fit-standardisierungsboard/discuss-3-Kommentarfeld.png)](/images/fit-standardisierungsboard/discuss-3-Kommentarfeld.png)
 
@@ -48,6 +48,6 @@ Anleitungen zur Anpassung der Benachrichtigungseinstellungen entnehmen Sie bitte
 :::note[Hilfreiche Hinweise zur Anpassung der Benachrichtigungseinstellungen]
 
 * Sitzungsthemen gehören zu den Arbeitspaketen in OpenProject.
-* Die Felder „Zugewiesen an“ und „Verantwortlich“ sind in Sitzungsthemen nicht verfügbar.
+* Die Felder **Zugewiesen an** und **Verantwortlich** sind in Sitzungsthemen nicht verfügbar.
 
 :::
