@@ -2,10 +2,9 @@
 title: FIT-SB-Besonderheiten
 ---
 
-In der openDesk Arbeitsumgebung gibt es einige Anpassungen, um die Prozesse des Föderalen IT Standardisierungsboards (FIT-SB) zu unterstützen.
+In der openDesk Arbeitsumgebung wurden einige Anpassungen vorgenommen, um die Prozesse des Föderalen IT Standardisierungsboards (FIT-SB) besser zu unterstützen. Auf dieser Seite erfahren Sie, welche das sind.
 
-Die Aktivitäten des FIT-SB werden in Arbeitspaketen ([s.a. OpenProjekt Nutzungshandbuch](https://www.openproject.org/de/docs/glossar/#arbeitspaket)) organisiert.
-
+Grundsätzlich werden die Aktivitäten des FIT-SB in Arbeitspaketen ([s.a. OpenProjekt Nutzungshandbuch](https://www.openproject.org/de/docs/glossar/#arbeitspaket)) organisiert.  
 Für die Nutzung im FIT-SB werden folgende speziell angepasste Arbeitspakettypen eingesetzt:
 
 ### Sitzungsthema (FIT-SB)
@@ -31,13 +30,15 @@ In den [Navigationshinweisen](basics_sidebar.md) werden die unterschiedlichen Da
 
 ### FIT-STD, FIT-STD-Verbund, FIT-STD-Modul
 
-FIT-Standards werden in den erweiterten Arbeitspaket-Typen FIT-STD, FIT-STD-Verbund, FIT-STD-Modul abgebildet. Übersichtlich aufführt sind diese in der [Liste IT-Standards](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages?query_id=183).
+FIT-Standards werden in den erweiterten Arbeitspaket-Typen FIT-STD, FIT-STD-Verbund, FIT-STD-Modul abgebildet. In der [Liste IT-Standards](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages?query_id=183) sind diese übersichtlich aufgeführt.
 
-Verbünde von FIT-Standards wie XStandards-Einkauf setzen sich zusammen aus dem Arbeitspaket FIT-STD-Verbund und zugehörigen Arbeitspaketen FIT-STD-Modul. Für sich stehende FIT-Standards werden mit Arbeitspaketen vom Typ FIT-STD abgebildet.
-
-Nähere Erläuterungen finden Sie unter [Standards](/docs/fit-sb/processes/members/standards/index.md).
+Verbünde von FIT-Standards wie XStandards-Einkauf setzen sich zusammen aus dem Arbeitspaket FIT-STD-Verbund und zugehörigen Arbeitspaketen FIT-STD-Modul.  
+Für sich stehende FIT-Standards werden mit Arbeitspaketen vom Typ FIT-STD abgebildet.
 
  [![FIT-STDs im Verbund und einzeln](/images/fit-standardisierungsboard/OP-Verbund-APs-Liste.png)](/images/fit-standardisierungsboard/OP-Verbund-APs-Liste.png)
 
+Weitere Erläuterungen finden Sie unter [Standards](/docs/fit-sb/processes/members/standards/index.md).
+
 ### Boards
-Für das FIT-STD wurden Übersichtsboards erstellt. Dort werden die Sitzungsthemen, Aufgaben und IT-Standards visuell organisiert und verwaltet. Weitere Einzelheiten sind im Abschnitt [Boards zur besseren Übersicht](basics_sidebar/#boards-overview) beschrieben.
+
+Dem FIT-SB stehen Übersichtsboards zur Verfügung. Dort werden die Sitzungsthemen, Aufgaben und FIT-Standards visuell organisiert und verwaltet. Weitere Einzelheiten sind im Abschnitt [Boards zur besseren Übersicht](basics_sidebar/#boards-overview) beschrieben.
