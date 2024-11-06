@@ -34,7 +34,7 @@ Im Prozessablauf sind die verschiedenen Aufgaben dargestellt, von denen einige a
 ||Sitzungsunterlagen bereitstellen|1 Woche vor der Sitzung|
 ||Finale Tagesordnung verteilen|bis 1 Woche vor der Sitzung|
 |**Nachbereitung**|Protokollentwurf verteilen|1 Woche nach der Sitzung|
-||Protokoll einsehen und Einwände erheben|Innerhalb von 2 Wochen <br/> (erfolgen innerhalb dieses Zeitraums keine Einwände, gilt das Protokoll als genehmigt)|
+||Protokoll einsehen und ggf. Einwände erheben|Innerhalb von 2 Wochen <br/> (erfolgen innerhalb dieses Zeitraums keine Einwände, gilt das Protokoll als genehmigt)|
 ||Finales Protokoll verteilen|2 Wochen nach der Sitzung|
 
 ## Prozessablauf
@@ -67,7 +67,7 @@ senden.
 #### Sitzungsunterlagen bereitstellen
 
 Referenten stellen Ihre Sitzungsunterlagen auf der Kollaborationsplattform zur Verfügung.
-Weitere Informationen, wie Sitzungsunterlagen bereitgestellt werden können, finden sich im Abschnitt [Artefakte in openDesk speichern](/docs/fit-sb/processes/basics/artefacts/save.md).
+Weitere Informationen wie Sitzungsunterlagen bereitgestellt werden können finden sich im Abschnitt [Artefakte in openDesk speichern](/docs/fit-sb/processes/basics/artefacts/save.md).
 
 #### Finale Tagesordnung verteilen
 
@@ -104,4 +104,4 @@ Alle Teilnehmer haben die Möglichkeit die Protokolle einzusehen und ggf. innerh
 
 #### Finales Protokoll verteilen
 
-Die Geschäftsstelle sendet den Link zum finalen Protokoll über die Mailingliste und an die Gäste. Des Weiteren wird das finale Protokoll auf der [Webseite des Föderalen IT-Standardisierungsboards](https://www.fitko.de/foederale-koordination/gremienarbeit/foederales-it-standardisierungsboard) veröffentlicht.
+Die FIT-SB-GS sendet den Link zum finalen Protokoll über die Mailingliste und an Gäste. Des Weiteren wird das finale Protokoll auf der [Webseite des Föderalen IT-Standardisierungsboards](https://www.fitko.de/foederale-koordination/gremienarbeit/foederales-it-standardisierungsboard) veröffentlicht.
