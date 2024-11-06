@@ -15,11 +15,11 @@ Die folgende Darstellung zeigt den Prozessablauf einer FIT-SB-Sitzung mit den da
 
 Klicken Sie zur Navigation auf das Element in der Grafik, zu dem Sie Informationen wünschen oder verwenden Sie das Menü in der linken Seitenleiste (auf kleinen Bildschirmen öffnen Sie zunächst das Menü durch Anklicken des **☰**-Symbols).
 
-<div className="meeting-tl light">
+<div className="meeting-tl light svg-border svg-width100">
   <MeetingTL />
 </div>
 
-<div className="meeting-tl dark">
+<div className="meeting-tl dark svg-border svg-width100">
   <MeetingTL_dark_mode />
 </div>
 
