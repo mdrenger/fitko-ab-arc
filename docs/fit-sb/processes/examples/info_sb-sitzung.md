@@ -37,6 +37,7 @@ Um weitere Informationen zu erhalten, öffnen Sie das Sitzungsthema indem Sie de
 Zu jedem TOP findet direkt eine Protokollierung statt. Zu verlinkten Arbeitspaketen wird das Protokoll zu diesen geschrieben. Hierdurch ist dieser Teil des Protokolls auch im verknüpften Arbeitspaket verfügbar.
 
 [![Sitzungsthemen](/images/fit-standardisierungsboard/OP-Besprechungen-Sitzungsthemen.png)](/images/fit-standardisierungsboard/OP-Besprechungen-Sitzungsthemen.png)
+[![Besprechungsprotokoll](/images/fit-standardisierungsboard/OP-Besprechungsprotokoll-in-Arbeitspaket.png)](/images/fit-standardisierungsboard/OP-Besprechungsprotokoll-in-Arbeitspaket.png)
 
 ## Welche Beschlüsse wurden gefasst? {#beschlüsse}
 
