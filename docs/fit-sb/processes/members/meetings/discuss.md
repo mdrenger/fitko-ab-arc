@@ -43,11 +43,11 @@ Standardmäßig erhalten Sie keine Benachrichtigungen für Sitzungsthemen, an de
 
 [![ALs Beobachter hinzufuegen](/images/fit-standardisierungsboard/discuss-4-Beobachter.png)](/images/fit-standardisierungsboard/discuss-4-Beobachter.png)
 
-Anleitungen zur Anpassung der Benachrichtigungseinstellungen entnehmen Sie bitte dem [OpenProject-Nutzungshandbuch](https://www.openproject.org/de/docs/nutzungshandbuch/benachrichtigungen/benachrichtigungseinstellungen).
+Anleitungen zur Anpassung der Benachrichtigungseinstellungen entnehmen Sie bitte dem [OpenProject Nutzungshandbuch](https://www.openproject.org/de/docs/nutzungshandbuch/benachrichtigungen/benachrichtigungseinstellungen).
 
 :::note[Hilfreiche Hinweise zur Anpassung der Benachrichtigungseinstellungen]
 
 * Sitzungsthemen gehören zu den Arbeitspaketen in OpenProject.
-* Die Felder **Zugewiesen an** und **Verantwortlich** sind in Sitzungsthemen nicht verfügbar.
+* Die Felder **Zugewiesen an** und **Verantwortlich** sind derzeit in Sitzungsthemen nicht verfügbar.
 
 :::
