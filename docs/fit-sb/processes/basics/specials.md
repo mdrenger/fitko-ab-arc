@@ -6,7 +6,7 @@ In der openDesk Arbeitsumgebung wurden einige Anpassungen vorgenommen, um die Pr
 
 ## Arbeitspakettypen
 
-Grundsätzlich werden die Aktivitäten des FIT-SB in Arbeitspaketen ([siehe auch OpenProjekt Nutzungshandbuch](https://www.openproject.org/de/docs/glossar/#arbeitspaket)) organisiert.  
+Grundsätzlich werden die Aktivitäten des FIT-SB in Arbeitspaketen ([siehe auch OpenProjekt Nutzungshandbuch](https://www.openproject.org/de/docs/glossar/#arbeitspaket)) organisiert. 
 Für die Nutzung im FIT-SB werden folgende speziell angepasste Arbeitspakettypen eingesetzt:
 
 ### Sitzungsthema (FIT-SB)
@@ -16,7 +16,7 @@ Die einzelnen Sitzungsthemen werden mit dem Arbeitspaket-Typ **Sitzungsthema (FI
 
 Nähere Informationen zu den FIT-SB Sitzungen finden unter [Sitzungen aus Sicht der Mitglieder](fit-sb/processes/members/meetings/index.md).
 
-[![Sitzungsthema im Beispiel](/images/fit-standardisierungsboard/OP-Sitzungsthema-Beispiel.png)](/images/fit-standardisierungsboard/OP-Sitzungsthema-Beispiel.png)
+[![Sitzungsthema im Beispiel](/images/fit-standardisierungsboard/OP-Sitzungsthema-Beispiel-blur.png)](/images/fit-standardisierungsboard/OP-Sitzungsthema-Beispiel-blur.png)
 
 ### Epic (FIT-SB)
 
