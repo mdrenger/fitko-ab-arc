@@ -30,7 +30,7 @@ Zum Beispiel werden unter dem Epic **03_STDAG_Prozess** Arbeitspakete und Sitzun
 Aufgaben sind ein zentrales Werkzeug für die detaillierte Planung, Bearbeitung und Nachverfolgung von Aktivitäten innerhalb eines Projekts. Sie  bieten Flexibilität und ermöglichen es, Aktivitäten klar zu definieren, Verantwortlichkeiten festzulegen und den Fortschritt im Projekt strukturiert zu verfolgen. 
 In den [Navigationshinweisen](basics_sidebar.md) werden die unterschiedlichen Darstellungsformen erläutert.
 
-[![Aufgabe (FIT-SB) im Beispiel](/images/fit-standardisierungsboard/OP-Aufgabe-Beispiel.png)](/images/fit-standardisierungsboard/OP-Aufgabe-Beispiel.png)
+[![Aufgabe (FIT-SB) im Beispiel](/images/fit-standardisierungsboard/OP-Aufgabe-Beispiel-blur.png)](/images/fit-standardisierungsboard/OP-Aufgabe-Beispiel-blur.png)
 
 ### FIT-STD, FIT-STD-Verbund, FIT-STD-Modul
 
