@@ -21,7 +21,7 @@ Es werden alle vergangenen Sitzungen angezeigt. Sie können die gewünschte Sitz
 
 Beispiel: Sitzung vom 19.09.2024
 
-## Teilnehmer der FIT-SB-Sitzung {#teilnehmer}
+## Wer hat teilgenommen? {#teilnehmer}
 
 Eine Liste der Teilnehmer ist unter **TOP 01 - Begrüßung und Feststellung der Beschlussfähigkeit** zu finden.
 ![Teilnehmer](/images/fit-standardisierungsboard/OP-Besprechungen-Teilnehmer.png)
@@ -30,9 +30,9 @@ Eine Liste der Teilnehmer ist unter **TOP 01 - Begrüßung und Feststellung der
 
 Eine Besprechung wird in Tagesordnungspunkten (TOPs) gruppiert. Ein TOP kann ein oder mehrere Arbeitspakete (Sitzungsthema, Aufgabe) enthalten (auf dem Bild roter Kasten). 
 
-[![Arbeitspaket IEA](/images/fit-standardisierungsboard/OP-Besprechungen-Arbeitspaket-IEA1.png)](/images/fit-standardisierungsboard/OP-Besprechungen-Arbeitspaket-IEA1.png)
-
 Um weitere Informationen zu erhalten, öffnen Sie das Sitzungsthema indem Sie den Namen anwählen.
+
+[![Arbeitspaket IEA](/images/fit-standardisierungsboard/OP-Besprechungen-Arbeitspaket-IEA1.png)](/images/fit-standardisierungsboard/OP-Besprechungen-Arbeitspaket-IEA1.png)
 
 Zu jedem TOP findet direkt eine Protokollierung statt. Zu verlinkten Arbeitspaketen wird das Protokoll zu diesen geschrieben. Hierdurch ist dieser Teil des Protokolls auch im verknüpften Arbeitspaket verfügbar.
 
@@ -45,7 +45,7 @@ Der getroffene Beschluss wird jeweils im TOP beim Sitzungsthema protokolliert. Z
 [![Beschluss](/images/fit-standardisierungsboard/OP-Beschluesse.png)](/images/fit-standardisierungsboard/OP-Beschluesse.png)
 
 
-## Begleitdokumente zu einem Tagesordnungspunkt {#begleitdokumente}
+## Wie kann ich Begleitdokumente einsehen? {#begleitdokumente}
 
 Mit TOPs verknüpfte Arbeitspakete können Begleitdokumente enthalten. Um diese einzusehen öffnen Sie das entsprechende Arbeitspaket und wechseln Sie auf das Register **Dateien**.
 
