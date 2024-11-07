@@ -22,7 +22,7 @@ Das war's! Sie können sich ab sofort über [diesen Link](https://portal.fitko.o
 
 ## Verbinden von Dateien mit Projekten
 
- Im nächsten Schritt ist die Dateiablage mit dem Aufgaben-und Sitzungsmanagement zu verbinden. Dazu vollziehen Sie die Schritte, die in der Anleitung [Verbinden Sie Ihr OpenProject-Konto mit Ihrem Nextcloud-Konto](https://www.openproject.org/de/docs/nutzungshandbuch/dateimanagement/nextcloud-integration/#verbinden-sie-ihr-openproject-konto-mit-ihrem-nextcloud-konto) beschrieben sind.
+ Im nächsten Schritt ist die Dateiablage mit dem Aufgaben-und Sitzungsmanagement zu verbinden. Dazu vollziehen Sie die Schritte, die in der Anleitung [Verbinden Sie Ihr OpenProject-Konto mit Ihrem Nextcloud-Konto](https://www.openproject.org/de/docs/nutzungshandbuch/dateimanagement/nextcloud-integration/#verbinden-sie-ihr-openproject-konto-mit-ihrem-nextcloud-konto) (OpenProject Nutzungshandbuch) beschrieben sind.
 
 ## Inhalte in openDesk
 
