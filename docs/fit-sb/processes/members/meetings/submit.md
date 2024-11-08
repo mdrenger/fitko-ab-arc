@@ -55,7 +55,7 @@ Bitte bestimmen Sie die Priorität, mit der aus Ihrer Sicht das Thema behandelt 
 Um Ihrem Sitzungsthema Unterlagen hinzuzufügen, folgen Sie den Schritten unter [Artefakte in openDesk speichern](/docs/fit-sb/processes/basics/artefacts/save.md).
 
 4. Status **Neu (Besprechung)** setzen <br/>
-Setzen Sie den Status Ihres Sitzungsthemas auf **Neu (Besprechung)**. Hierfür auf den Button "Status Neu (Besprechung) setzen" klicken. 
+Setzen Sie den Status Ihres Sitzungsthemas auf **Neu (Besprechung)**. Klicken Sie hierfür auf den Button **Status Neu (Besprechung) setzen**. 
 
 [![Status anpassen](/images/fit-standardisierungsboard/submit-4-status-button.png)](/images/fit-standardisierungsboard/submit-4-status-button.png)
 
