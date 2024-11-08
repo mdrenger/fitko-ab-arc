@@ -4,7 +4,10 @@ title: Glossar
 
 ## Anforderungsmanagement {#anforderungsmanagement}
 
-Das Anforderungsmanagement stellt sicher, dass die Ziele der Entwicklung von IT-Standards erreicht werden.
+Bedarfsträger sind Behörden, Institutionen oder Unterorganisationen (zum Beispiel Fachabteilungen) dieser Einrichtungen, die feststellen, dass sie Leistungen von Dritten benötigen. Der Bedarfsträger definiert die zu beschaffende Leistung in all ihren fachlichen und technischen Aspekten.
+Das Anforderungsmanagement bietet eine Möglichkeit, Fehler zu vermeiden, indem es Änderungen an den Anforderungen verfolgt und die Kommunikation mit den Beteiligten vom Beginn eines Projekts an über den gesamten Entwicklungszyklus hinweg fördert.
+
+Quelle: IBM, „Was ist Anforderungsmanagement?“
 
 ## Aufgabenmanagement {#aufgabenmanagement}
 
@@ -16,7 +19,7 @@ Der Bedarfsmelder identifziert den Bedarf und meldet diesen an das Standardisier
 
 ## Bedarfsträger {#bedarfstraeger}
 
-Der Bedarfsträger identifiziert einen Standardisierungsbedarf und bearbeitet diesen verantwortlich.
+Bedarfsträger sind Behörden, Institutionen oder Unterorganisationen (zum Beispiel Fachabteilungen) dieser Einrichtungen, die feststellen, dass sie Leistungen von Dritten benötigen. Der Bedarfsträger definiert die zu beschaffende Leistung in all ihren fachlichen und technischen Aspekten.
 
 ### Bedarfsvertreter {#bedarfsvertreter}
 
@@ -24,19 +27,21 @@ Siehe [Bedarfsträger](#bedarfstraeger)
 
 ## Betreiber eines Föderalen IT-Standards {#betreiber-eines-foederalen-it-standards}
 
-Der Betreiber eines föderalen IT-Standards ist für dessen ordnungsgemäßen Betrieb verantwortlich.
+In Anlehnung an die EU-Richtlinie 1999/13/EG und im Kontext der Standardisierungsagenda ist ein Betreiber die Organisationseinheit, welche einen föderalen IT-Standard betreibt oder besitzt oder der die ausschlaggebende wirtschaftliche Verfügungsmacht über den technischen Betrieb des IT-Standards übertragen worden ist.
 
 ## Betriebskonzept {#betriebskonzept}
 
-Der Begriff Betriebskonzept beschreibt die Strukturen und Prozesse für das Management eines föderalen IT-Standards, einschließlich der Zusammenarbeit zwischen den Stakeholdern und der Aufnahme von Änderungswünschen.
+In Anlehnung an die EU-Richtlinie 1999/13/EG und im Kontext der Standardisierungsagenda ist ein Betreiber die Organisationseinheit, welche einen föderalen IT-Standard betreibt oder besitzt oder der die ausschlaggebende wirtschaftliche Verfügungsmacht über den technischen Betrieb des IT-Standards übertragen worden ist.
 
 ## Definition of Done {#definition-of-done}
 
-Das DoD-Dokument beinhaltet die Abnahmekriterien für die Umsetzung eines Standardisierungsbedarfs.
+Das Dokument Definition of Done (DoD) stellt einen Meilenstein in der Standardisierungsagenda dar. Im Prozessframework folgt die DoD nach der Realisierung einer Standardisierungsbedarfs durch das Umsetzungsteam. Sie bildet in Form einer Checkliste ab, ob die gestellten Aufgaben erledigt wurden und beinhaltet die Abnahmekriterien.
+
+Es wird nach Abstimmung mit dem Umsetzungsteam vom Auftraggeber/Bedarfsträger ausgefüllt und bildet damit die Grundlage für eine Abnahme (Akzeptanz) des gelieferten Standards.
 
 ## Defintion of Ready {#defintion-of-ready}
 
-Im DoR-Dokument werden die Erwartungshaltung des Bedarfsträgers an den künftigen IT-Standard sowie die Art und Weise der Umsetzung dokumentiert.
+Ziel des Dokuments Definition of Ready (DoR) ist es, die Erwartungshaltung eines Bedarfsträgers zu einem Standardisierungsbedarf anhand von Fragen in einem Dokument zu beschreiben und zu erläutern. Dadurch wird Einvernehmen zwischen dem Bedarfsträger und dem Standardisierungsboard über die genauen Anforderungen an das beschriebene Standardisierungsprojekt hergestellt.
 
 ### DoD {#dod}
 
@@ -64,7 +69,7 @@ Siehe [Föderale IT-Kooperation](#foederale-it-kooperation)
 
 ## Föderale IT-Kooperation {#foederale-it-kooperation}
 
-Die FITKO ist die zentrale Koordinierungs- und Vernetzungsstelle für Digitalisierungsvorhaben der öffentlichen Verwaltung in Deutschland.
+Die FITKO ist die zentrale Koordinierungs- und Vernetzungsstelle für Digitalisierungsvorhaben der öffentlichen Verwaltung in Deutschland. Sie bündelt die Kompetenzen und Ressourcen, die es braucht, um die Verwaltungsdigitalisierung voranzutreiben, und sorgt als agile Organisation des IT-Planungsrates dafür, dessen Entscheidungen umzusetzen.
 
 ## Föderale IT-Standards {#foederale-it-standards}
 
@@ -76,7 +81,11 @@ Das Föderale Entwicklungsportal ist der zentrale Ort für technische Dokumentat
 
 ## Föderales IT Architekturboard {#foederales-it-architekturboard}
 
-Das föderale Architekturboard unterstützt und berät den IT-Planungsrat in strategischen Fragen bei der Entwicklung und Umsetzung von Maßnahmen der IT-Architektur.
+Das föderale IT-Architekturboard unterstützt und berät den IT-Planungsrat in strategischen Fragen bei der Entwicklung und Umsetzung von Maßnahmen der IT-Architektur.
+
+Zu den Aufgaben des Boards gehören u. a. die Beschreibung und Fortführung föderaler IT-Architekturrichtlinien, die Initiierung von Architekturvorhaben sowie die kurzfristige Bereitstellung dringend benötigter Lösungen im Rahmen der Umsetzung des Onlinezugangsgesetzes. Das Architekturboard begleitet zudem mit sog. „Projektpaten“ Infrastrukturprojekte mit Auswirkungen auf die föderale IT-Architektur.
+
+Die FITKO hat das föderale Architekturboard initiiert und den Vorsitz inne. Die Abteilungsleiterrunde und der IT-Planungsrat sollen ohne vorherige Einbindung des Boards keine Entscheidungen mit Relevanz für die föderale IT-Architektur treffen.
 
 ### IT-Architekturboard {#it-architekturboard}
 
@@ -88,11 +97,17 @@ Siehe [IT-Planungsrat](#it-planungsrat)
 
 ## IT-Planungsrat {#it-planungsrat}
 
-Der IT-Planungsrat ist das zentrale politische Steuerungsgremium bei der Digitalisierung der öffentlichen Verwaltung in Deutschland
+Der IT-Planungsrat fungiert als zentrales politisches Steuerungsgremium zwischen Bund und Ländern in Fragen der Informationstechnik und der Digitalisierung von Verwaltungsleistungen. Er fördert und entwickelt gemeinsame nutzer:innenorientierte IT-Lösungen und ebnet so den Weg für eine effiziente, sichere und gut vernetzte digitale Verwaltung in Deutschland.
+
+Durch die Beschlüsse des IT-Planungsrates erhalten Bund und Länder eine verbindliche Grundlage für die gemeinsamen föderalen Digitalisierungsaktivitäten.
+
+Quelle: Website des IT-Planungsrates
 
 ## IT-Staatsvertrag {#it-staatsvertrag}
 
-Vertrag über die Errichtung des IT-Planungsrats und über die Grundlagen der Zusammenarbeit beim Einsatz der Informationstechnologie in den Verwaltungen von Bund und Ländern.
+Vertrag über die Errichtung des IT-Planungsrats und über die Grundlagen der Zusammenarbeit beim Einsatz der Informationstechnologie in den Verwaltungen von Bund und Ländern – Vertrag zur Ausführung von Artikel 91c GG
+
+Quelle: Website des Bundesministeriums des Innern und für Heimat
 
 ## Informationsplattform {#informationsplattform}
 
@@ -104,11 +119,12 @@ Der Lebenszyklus eines IT-Standards beschreibt die Phasen der Entstehung und Pfl
 
 ## Ready for Decommissioning {#ready-for-decommissioning}
 
-Das RfS-Dokument zeigt allen Beteiligten an, dass der umgesetzte IT-Standard betriebs-/einsatzbereit ist.
+Beim Request for Decommissioning (RfD) handelt es sich um ein Dokument.
+Eine RfD wird vom STDB erstellt. Zweck des Dokuments ist die Empfehlung an den IT-PLR, einen föderalen IT-Standard zu dekommissionieren.
 
 ## Ready for Service {#ready-for-service}
 
-Beim RfD handelt es sich um ein Dokument, mit dem das Standardisierungsboard gegenüber dem IT-Planungsrat die Dekommissionierung eines bestimmten föderalen IT-Standards empfiehlt.
+Die Ready for Service Anzeige wird vom Umsetzungsteam erstellt und zeigt allen Beteiligten an, dass der umgesetzte IT-Standard betriebs-/einsatzbereit ist.
 
 ### RfD {#rfd}
 
@@ -128,7 +144,15 @@ Siehe [Lebenszyklus eines IT-Standards](#lebenszyklus-eines-it-standards)
 
 ## Stakeholdermanagement {#stakeholdermanagement}
 
-Ermittlung der Bedürfnisse der wichtigsten Interessensgruppen im Rahmen der Projektplanung und –durchführung, Berücksichtigung der gewonnen Erkenntnisse im Projekt.
+Der Begriff Stakeholder setzt sich aus zwei englischen Worten zusammen:
+
+ - dem Wort „Stake“, was so viel heißt wie „Anteil“,
+ - und „holder“, zu Deutsch „Besitzer/Anteilseigner“
+
+Mit Stakeholder sind alle Personen oder Gruppen gemeint, für welche das vorliegende Projekt relevant ist.
+Stakeholdermanagement ist eine wichtige Aufgabe im Projektmanagement. Denn die Personengruppen sind in irgendeiner Form am Projekt interessiert oder davon betroffen und können Einfluss auf Entscheidungen nehmen.
+
+Stakeholdermanagement beschreibt den Prozess rund um das Ermitteln der Bedürfnisse der wichtigsten Interessensgruppen und das Berücksichtigen der dabei gewonnenen Erkenntnisse im Rahmen der Projektplanung und -durchführung.
 
 ## Standardisierungsagenda {#standardisierungsagenda}
 
@@ -136,7 +160,8 @@ Die Standardisierungsagenda dient der Priorisierung und Steuerung von Aktivität
 
 ## Standardisierungsbedarf {#standardisierungsbedarf}
 
-Standardisierungsbedarfe sind Anwendungsbereiche im Bund-Länder übergreifenden Datenaustausch, für die per Beschluss des IT-Planungsrats ein einheitlicher IT-Interoperabilitätsstandard vorgegeben werden soll.
+Standardisierungsbedarfe sind vereinfacht ausgedrückt Anwendungsbereiche im Bund-Länder übergreifenden Datenaustausch, für die per Beschluss des IT-Planungsrates ein einheitlicher IT-Interoperabilitätsstandard vorgegeben werden soll.
+Ein Standardisierungsbedarf wird durch den sogenannten Bedarfsträger verantwortlich bearbeitet. Unterstützung erfährt er dabei in der Regel durch ein Fachgremium, das zu diesem Zwecke durch Ihn konstituiert wird.
 
 ## Standardisierungsboard {#standardisierungsboard}
 
@@ -148,7 +173,11 @@ Siehe [Aufgabenmanagement](#aufgabenmanagement)
 
 ## Transitionsplan {#transitionsplan}
 
-Der Transitionsplan beschreibt den Prozess vom Übergang des vom Umsetzungsteam implementierten IT-Standards bis zur Herstellung der Betriebsbereitschaft für den Regelbetrieb.
+Transition bezeichnet die Überführung eines föderalen IT-Standards in den Regelbetrieb. Die Transitionsphase beginnt im Anschluss an die Umsetzung, nach Zustimmung durch das Standardisierungsboard (DoD erfüllt) und Freigabe durch den IT-Planungsrat.
+
+Ein geordneter Transitionsprozess stellt dabei sicher, dass der umgesetzte IT-Standard reibungslos in einen zuverlässigen Regelbetrieb übernommen wird. Zu diesem Prozess gehören Analyse, Planung und Implementierung in den Betrieb.
+
+Der Transitionsplan beschreibt diesen Prozess, einschliesslich der durchzuführenden Aktivitäten.
 
 ## Umsetzungsteam {#umsetzungsteam}
 
