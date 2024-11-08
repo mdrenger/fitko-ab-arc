@@ -57,7 +57,8 @@ Um Ihrem Sitzungsthema Unterlagen hinzuzufügen, folgen Sie den Schritten unter 
 4. Status **Neu (Besprechung)** setzen <br/>
 Setzen Sie den Status Ihres Sitzungsthemas auf **Neu (Besprechung)**. Klicken Sie hierfür auf den Button **Status Neu (Besprechung) setzen**. 
 
-[![Status anpassen](/images/fit-standardisierungsboard/submit-4-status-button.png)](/images/fit-standardisierungsboard/submit-4-status-button.png)
+![Status anpassen](/images/fit-standardisierungsboard/submit-4-status-button.png){width=70%}
+
 
 :::note[Hinweis]
 
