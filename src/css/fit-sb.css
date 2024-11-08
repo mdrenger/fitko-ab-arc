@@ -8,7 +8,7 @@ html[class^="docs-doc-id-fit-sb"], html[class*=" docs-doc-id-fit-sb"] .theme-doc
     margin-bottom:1rem;
 }
 
-img, 
+.main-wrapper img,
 .svg-border>svg {
   border-radius: .7rem;
   border: .1rem solid #b1b1b1;
