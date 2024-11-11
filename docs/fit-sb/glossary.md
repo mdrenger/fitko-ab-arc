@@ -31,17 +31,17 @@ In Anlehnung an die EU-Richtlinie 1999/13/EG und im Kontext der Standardisierung
 
 ## Betriebskonzept {#betriebskonzept}
 
-Der Begriff „Betriebskonzept“ beschreibt die Strukturen und Prozesse für das Management eines Föderalen IT-Standards, einschließlich der Zusammenarbeit zwischen den Stakeholdern und der Aufnahme von Änderungswünschen.
+Der Begriff Betriebskonzept beschreibt die Strukturen und Prozesse für das Management eines Föderalen IT-Standards, einschließlich der Zusammenarbeit zwischen den Stakeholdern und der Aufnahme von Änderungswünschen.
 
 ## Definition of Done {#definition-of-done}
 
-Das Dokument „Definition of Done (DoD)“ stellt einen Meilenstein in der Standardisierungsagenda dar. Im Prozessframework folgt die DoD nach der Realisierung einer Standardisierungsbedarfs durch das Umsetzungsteam. Sie bildet in Form einer Checkliste ab, ob die gestellten Aufgaben erledigt wurden und beinhaltet die Abnahmekriterien.
+Das Dokument Definition of Done (DoD) stellt einen Meilenstein in der Standardisierungsagenda dar. Im Prozessframework folgt die DoD nach der Realisierung einer Standardisierungsbedarfs durch das Umsetzungsteam. Sie bildet in Form einer Checkliste ab, ob die gestellten Aufgaben erledigt wurden und beinhaltet die Abnahmekriterien.
 
 Es wird nach Abstimmung mit dem Umsetzungsteam vom Auftraggeber/Bedarfsträger ausgefüllt und bildet damit die Grundlage für eine Abnahme (Akzeptanz) des gelieferten Standards.
 
 ## Definition of Ready {#definition-of-ready}
 
-Ziel des Dokuments „Definition of Ready (DoR)" ist es, die Erwartungshaltung eines Bedarfsträgers zu einem Standardisierungsbedarf anhand von Fragen in einem Dokument zu beschreiben und zu erläutern. Dadurch wird Einvernehmen zwischen dem Bedarfsträger und dem Standardisierungsboard über die genauen Anforderungen an das beschriebene Standardisierungsprojekt hergestellt.
+Ziel des Dokuments Definition of Ready (DoR) ist es, die Erwartungshaltung eines Bedarfsträgers zu einem Standardisierungsbedarf anhand von Fragen in einem Dokument zu beschreiben und zu erläutern. Dadurch wird Einvernehmen zwischen dem Bedarfsträger und dem Standardisierungsboard über die genauen Anforderungen an das beschriebene Standardisierungsprojekt hergestellt.
 
 ### DoD {#dod}
 
@@ -73,7 +73,7 @@ Die FITKO ist die zentrale Koordinierungs- und Vernetzungsstelle für Digitalisi
 
 ## Föderale IT-Standards {#foederale-it-standards}
 
-Der IT-Planungsrat ist bei der Verwaltungsdigitalisierung im Kontext von fachunabhängigen oder fachübergreifenden Themen über den IT-Staatsvertrag angehalten, Standards verbindlich vorzugeben. Um diese Standards von anderen Bereichen abzugrenzen, wird ein solcher Standard als „Föderaler IT-Standard“ bezeichnet – kurz „FIT-Standard“.
+Der IT-Planungsrat ist bei der Verwaltungsdigitalisierung im Kontext von fachunabhängigen oder fachübergreifenden Themen über den IT-Staatsvertrag angehalten, Standards verbindlich vorzugeben. Um diese Standards von anderen Bereichen abzugrenzen, wird ein solcher Standard als Föderaler IT-Standard bezeichnet – kurz FIT-Standard.
 
 ## Föderales Entwicklungsportal {#foederales-entwicklungsportal}
 
