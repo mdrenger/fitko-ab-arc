@@ -6,6 +6,8 @@ Das Dokument erläutert, wie die verschiedenen Aktivitäten des FIT-SB in Arbeit
 
 Die [Navigationshinweise](basics_sidebar) unterstützen Sie bei der Navigation in der openDesk Arbeitsumgebung.
 
+Im Bereich [Artefakte](artefacts) erhalten Sie umfassende Informationen zur Verwaltung von Artefakten in openDesk, insbesondere hinsichtlich des [Speicherns](artefacts/save) und [Wiederauffindens](artefacts/find) dieser Artefakte.
+
 Schließlich führt die Dokumentation Sie durch die [openDesk-Umgebung für das FIT-Standardisierungsboard](openDesk). Dazu gehört
 
 - die Verwaltung von Dateien
