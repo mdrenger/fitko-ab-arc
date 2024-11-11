@@ -27,7 +27,7 @@ Stellen Sie sicher, dass Sie das Projekt [**itPLR-24-024_FIT-SB**](https://proje
 [![Maske Sitzungsthema](/images/fit-standardisierungsboard/submit-3-AP-Maske.png)](/images/fit-standardisierungsboard/submit-3-AP-Maske.png)
 
 
-Aktuell erhalten Sie Ausfüllhinweise im unteren Bereich eines Sitzungsthemas oder zu den Feldern Titel, Beschreibung und Priorität nachfolgend.
+Hinweise zum Ausfüllen der FIT-SB-spezifischen Felder finden Sie jeweils über das **?** hinter der jeweiligen Feldbezeichnung im Sitzungsthema. Die Ausfüllhinweise zu den Feldern **Titel**, **Beschreibung** und **Priorität** entnehmen Sie bitte den folgenden Feldbeschreibungen.
 
 
 ### Feld „Titel“
@@ -53,9 +53,3 @@ Bitte bestimmen Sie die Priorität, mit der aus Ihrer Sicht das Thema behandelt 
 
 3. Sitzungsunterlagen hinzufügen <br/>
 Um Ihrem Sitzungsthema Unterlagen hinzuzufügen, folgen Sie den Schritten unter [Artefakte in openDesk speichern](/docs/fit-sb/processes/basics/artefacts/save.md).
-
-:::note[Hinweis]
-
-Sitzungsthemen werden zunächst mit dem Status **Neu** angelegt. Für die [Sitzungsplanung im Board](discuss#sitzungsthemen-einsehen) ist es erforderlich, dass sich das Sitzungsthema im Status **Neu (Besprechung)** befindet. Bitte beachten Sie, dass dieser Status zurzeit manuell umgestellt werden muss.
-
-:::
