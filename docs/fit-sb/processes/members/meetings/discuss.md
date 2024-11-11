@@ -23,7 +23,7 @@ Sitzungsthemen befinden sich in einem der folgenden Status:
 
 |Status|Bedeutung|
 |-|-|
-|Neu (Besprechung)|Ein neu eingereichtes oder von der FIT-SB-Geschäftsstelle angelegtes Thema.|
+|Neu|Ein neu eingereichtes oder von der FIT-SB-Geschäftsstelle angelegtes Thema.|
 |Themenspeicher|Das Thema wurde bereits vorqualifiziert und kann in zukünftigen Sitzungen eingeplant werden.|
 |Nächste Sitzung|Das Thema ist für die kommende Sitzung vorgesehen.|
 |Aktuelle Sitzung|Das Thema ist derzeit in der Phase der Vorbereitung, Durchführung oder Nachbereitung der laufenden Sitzung.|
