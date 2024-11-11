@@ -32,7 +32,7 @@ Aktuell erhalten Sie Ausfüllhinweise im unteren Bereich eines Sitzungsthemas od
 
 ### Feld „Titel“
 
-Verwenden Sie einen aussagekräftigen Titel.
+Verwenden Sie einen aussagekräftigen Titel für das Thema, das in der Sitzung behandelt wird.
 
 ### Feld „Beschreibung“
 
