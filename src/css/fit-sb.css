@@ -31,7 +31,10 @@ html[class^="docs-doc-id-fit-sb"], html[class*=" docs-doc-id-fit-sb"] .theme-doc
 }
 
 /* Text über Sitemap-Grafik */
-.sitemap-description {font-size: smaller;}
+.sitemap-description {
+  font-size: smaller;
+  margin-top: -12px;
+}
 
 
 
