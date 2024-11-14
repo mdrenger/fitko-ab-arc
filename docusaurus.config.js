@@ -7,7 +7,7 @@ const gitlabProjectPath = process.env.GITLAB_PROJECT_PATH
 
 
 module.exports = {
-  title: 'Dokumentation zur Föderalen IT-Architektur',
+  title: 'Dokumentation zur Föderalen IT',
   url: 'https://docs.fitko.de',
   baseUrl,
   onBrokenLinks: 'throw',
@@ -45,7 +45,7 @@ module.exports = {
       disableSwitch: false,
     },
     navbar: {
-      title: 'Dokumentation zur Föderalen IT-Architektur',
+      title: 'Dokumentation zur Föderalen IT',
       items: [
         {
           type: 'html',
@@ -53,6 +53,9 @@ module.exports = {
           position: 'left',
           className: 'fitko-navbar-icon--back',
         },
+        {to: 'policies/', label: 'Vorgaben/Richtlinien', position: 'left'},
+        {to: 'fit-ab/', label: 'FIT-Architekturboard', position: 'left'},
+        {to: 'fit-sb/', label: 'FIT-Standardisierungsboard', position: 'left'},
       ],
     },
     footer: {
@@ -68,6 +71,7 @@ module.exports = {
       '@docusaurus/preset-classic',
       {
         docs: {
+          // id: 'arc', // omitted => default instance
           sidebarPath: require.resolve('./sidebar.js'),
           editUrl: ({ version, versionDocsDirPath, docPath }) =>
             `${gitlabUrl}/-/ide/project/${gitlabProjectPath}/edit/${gitBranch}/-/${versionDocsDirPath}/${docPath}`,
@@ -75,7 +79,10 @@ module.exports = {
           breadcrumbs: false,
         },
         theme: {
-          customCss: require.resolve('./src/css/custom.css'),
+          customCss: [
+            require.resolve('./src/css/custom.css'),
+            require.resolve('./src/css/fit-sb.css'),
+          ],
         },
       },
     ],
