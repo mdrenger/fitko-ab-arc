@@ -14,4 +14,4 @@ Hier werden vor allem die Abläufe betrachtet, für welche die FIT-SB-GS verantw
 
 Der Bereich [FIT-SB-Sitzungen](meetings/) deckt dabei die Vorbereitung, Durchführung und Nachbereitung von Sitzungen ab.
 
-Weitere Bereiche sind in Vorbereitung.
+Darüber hinaus steht hier noch nix.
