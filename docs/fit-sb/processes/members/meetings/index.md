@@ -29,13 +29,13 @@ Im Prozessablauf sind die verschiedenen Aufgaben dargestellt, von denen einige a
 
 |Phase|Aufgabe|Frist|
 |:-|:-|:-|
-|**Themensammlung**|Sitzungsthemen einreichen|bis 10 Tage vor der nächsten Sitzung|
+|**Themensammlung**|Sitzungsthemen einreichen|bis 3-4 Wochen vor der nächsten Sitzung|
 |**Vorbereitung**|Tagesordnungsentwurf verteilen|mind. 3 Wochen vor einer regulären Sitzung|
 ||Sitzungsunterlagen bereitstellen|1 Woche vor der Sitzung|
 ||Finale Tagesordnung verteilen|bis 1 Woche vor der Sitzung|
 |**Nachbereitung**|Protokollentwurf verteilen|1 Woche nach der Sitzung|
 ||Protokoll einsehen und ggf. Einwände erheben|Innerhalb von 2 Wochen <br/> (erfolgen innerhalb dieses Zeitraums keine Einwände, gilt das Protokoll als genehmigt)|
-||Finales Protokoll verteilen|2 Wochen nach der Sitzung|
+||Finales Protokoll verteilen|Veröffentlichung frühestens 3 Wochen nach der Sitzung|
 
 ## Prozessablauf
 
