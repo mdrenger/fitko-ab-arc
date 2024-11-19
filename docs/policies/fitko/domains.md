@@ -17,6 +17,7 @@ Im Folgenden sollen die Umgebungen gegenübergestellt werden.
 | Testumgebung      | `test`  | **Zweck**: Eine Testumgebung dient der Durchführung von frühen Anbindungstests und der Erprobung neuer Features. Testumgebungen sollten daher nach Möglichkeit allen Interessierten ohne Freigabe-Prozess zur freien Nutzung zur Verfügung stehen. Testumgebungen unterliegen keinerlei Verfügbarkeitsgarantien und dürfen nicht für produktive Zwecke genutzt werden. Zudem dürfen keine personenbezogenen Echtdaten in eine Testumgebung eingespielt werden.<br/>**Synonyme**: Testing-Umgebung (nicht empfohlen: ~~`testing`~~), Demo-Umgebung (nicht empfohlen: ~~`demo`~~) |
 | Entwicklungsumgebung | `dev` | **Zweck**: Eine Entwicklungsumgebung dient der Durchführung von Entwicklungsarbeiten und der internen Erprobung neuer Funktionalitäten. Entwicklungsumgebungen sollten nur nicht-öffentlich erreichbar sein. Entwicklungsumgebungen unterliegen keinerlei Verfügbarkeitsgarantien und dürfen nicht für produktive Zwecke genutzt werden. Zudem dürfen keine personenbezogenen Echtdaten in eine Entwicklungsumgebung eingespielt werden.<br/>**Synonyme**: Dev-Umgebung, interne Entwicklungsumgebung (nicht empfohlen: ~~`devintern`~~, ~~`intern`~~) |
 
+### Unterscheidung der Domains fitko.net und fitko.dev {#fitko-net-dev}
 Per Konvention werden **Produktiv- und Stage-Umgebungen** von FITKO-Produkten immer unter der Domain `fitko.net` betrieben.
 **Test- und Entwicklungsumgebungen** werden stattdessen immer unter der Domain `fitko.dev` betrieben.
 
