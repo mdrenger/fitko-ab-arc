@@ -57,7 +57,7 @@ module.exports = {
     },
   },
   plugins: [
-    require.resolve("@cmfcmf/docusaurus-search-local"),
+    '@cmfcmf/docusaurus-search-local',
     'docusaurus-plugin-sass',
     async function myPlugin(context, options) {
       return {
