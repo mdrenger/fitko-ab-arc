@@ -62,5 +62,6 @@ Das Feld **Verantwortlich** benennt die Person, die für die Erstellung und Bere
 Das Feld **Zugewiesen an** benennt die Person, die mit der Erstellung und Bereitstellung der Sitzungsunterlage beauftragt ist.
 
 
+
 3. Sitzungsunterlagen hinzufügen <br/>
 Um Ihrem Sitzungsthema Unterlagen hinzuzufügen, folgen Sie den Schritten unter [Artefakte in openDesk speichern](/docs/fit-sb/processes/basics/artefacts/save.md).
