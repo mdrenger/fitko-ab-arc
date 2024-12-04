@@ -27,7 +27,7 @@ Stellen Sie sicher, dass Sie das Projekt [**itPLR-24-024_FIT-SB**](https://proje
 [![Maske Sitzungsthema](/images/fit-standardisierungsboard/submit-3-AP-Maske.png)](/images/fit-standardisierungsboard/submit-3-AP-Maske.png)
 
 
-Hinweise zum Ausfüllen der FIT-SB-spezifischen Felder finden Sie jeweils über das **?** hinter der jeweiligen Feldbezeichnung im Sitzungsthema. Die Ausfüllhinweise zu den Feldern **Titel**, **Beschreibung** und **Priorität** entnehmen Sie bitte den folgenden Feldbeschreibungen.
+Hinweise zum Ausfüllen der FIT-SB-spezifischen Felder finden Sie jeweils über das **?** hinter der jeweiligen Feldbezeichnung im Sitzungsthema. Die Ausfüllhinweise zu den Feldern **Titel**, **Beschreibung**, **Priorität**, **Datum**, **Verantwortlich** und **Zugewiesen an** entnehmen Sie bitte den folgenden Feldbeschreibungen.
 
 
 ### Feld „Titel“
@@ -48,6 +48,18 @@ Bitte bestimmen Sie die Priorität, mit der aus Ihrer Sicht das Thema behandelt 
 |Normal|Standardwert. Das Thema sollte, wenn möglich, in der nächsten Sitzung besprochen werden.|
 |Hoch|Das Thema ist dringend und sollte unbedingt in der nächsten Sitzung behandelt werden.|
 |Sofort|Das Thema ist sehr dringend und erfordert eine Sondersitzung.|
+
+### Feld „Datum“
+
+Das Datum gibt an, bis wann die Sitzungsunterlage erstellt und bereitgestellt sein sollte.
+
+### Feld „Verantwortlich“
+
+Das Feld **Verantwortlich** benennt die Person, die für die Erstellung und Bereitstellung der Sitzungsunterlage verantwortlich ist.
+
+### Feld „Zugewiesen an“
+
+Das Feld **Zugewiesen an** benennt die Person, die mit der Erstellung und Bereitstellung der Sitzungsunterlage beauftragt ist.
 
 
 
