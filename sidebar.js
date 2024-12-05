@@ -49,7 +49,6 @@ module.exports = {
             ]
         },
         'fit-ab/beschluesse',
-        'fit-ab/xyz',
         'fit-ab/architectural-relevance',
         'fit-ab/top',
         'fit-ab/undertakings',
