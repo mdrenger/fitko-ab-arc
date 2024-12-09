@@ -13,7 +13,7 @@ Das Board ist in Spalten unterteilt, wobei jede Spalte einen Status darstellt. D
 
 :::note[Hinweis]
 
-Sitzungsthemen sind auch in verschiedenen Arbeitspaketansichten zu finden, zum Beispiel in **Alle offenen Sitzungsthemen** und **Alle Sitzungsthemen**. Zudem erscheinen sie in den standardmäßig angezeigten Ansichten wie **Alle offenen**.
+Sitzungsthemen sind auch in verschiedenen Arbeitspaketansichten zu finden, zum Beispiel in [**Aktuelle FIT-SB-Sitzung**](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages?query_id=240), [**Alle offenen FIT-SB-Sitzungsthemen**](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages?query_id=241) und [**Alle FIT-SB-Sitzungsthemen**](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages?query_id=85). Zudem erscheinen sie in den standardmäßig angezeigten Ansichten wie **Alle offenen**.
 
 :::
 
