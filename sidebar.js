@@ -66,18 +66,7 @@ module.exports = {
                             'fit-sb/processes/basics/artefacts/find',
                         ]
                     },
-                    {
-                        type: 'category',
-                        label: 'openDesk',
-                        link: {
-                            type: 'doc',
-                            id: 'fit-sb/processes/basics/openDesk/index',
-                        },
-                        items: [
-                            'fit-sb/processes/basics/openDesk/management', 
-                            'fit-sb/processes/basics/openDesk/productivity', 
-                        ]
-                    },
+                    'fit-sb/processes/basics/openDesk/index',
                 ]
             },        
             {
