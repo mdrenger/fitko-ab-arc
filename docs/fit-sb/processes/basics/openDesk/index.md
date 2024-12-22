@@ -31,7 +31,7 @@ Vor allem finden sie hier Beschreibungen der jeweiligen Vorgehensweise, um folg
 * [Besprechungsthema einreichen](docs/fit-sb/processes/members/meetings/submit.md)
 * [Besprechungsthemen einsehen und diskutieren](docs/fit-sb/processes/members/meetings/discuss.md)
 * [Organisation der FIT-SB-Sitzungen](../../members/meetings/)
-* Eine FIT-SB-Sitzung organisieren (Zielgruppe Geschäftsstelle)
+* [Eine FIT-SB-Sitzung organisieren (Zielgruppe Geschäftsstelle)](../../gs/meetings/)
 * Bearbeitung eingehender Anfragen (Zielgruppe Geschäftsstelle)
 
 ## Sonstige Hinweise
