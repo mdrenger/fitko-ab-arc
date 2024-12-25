@@ -2,16 +2,32 @@
 title: FIT-Standards
 ---
 
-:::note[Seite im Aufbau 🚧]
+Auf dieser Seite dreht sich alles um Föderale IT-Standards (FIT-Standards).
 
-Wir arbeiten für Sie daran, diese Seite mit aktuellen Informationen zu füllen. Bitte schauen Sie später noch einmal vorbei, um weitere Inhalte zu sehen.  
-Vielen Dank für Ihre Geduld!
+## Projekt 05_FIT-Standards auswählen
 
-:::
+Informationen zu allen FIT-Standards können Sie im Projekt [05_FIT-Standards](https://project.fitko.opendesk.live/projects/12/?jump=angular) einsehen. Wählen Sie das Projekt aus, indem Sie bei der Projektauswahl auf den Eintrag **05_FIT-Standards** klicken.
 
-Hier dreht sich alles um Föderale IT-Standards (FIT-Standards).
+[![Projekt auswählen](/images/fit-standardisierungsboard/OP-Projektstruktur_05_FIT-Standards.png)](https://project.fitko.opendesk.live/projects/12/?jump=angular)
 
-Die [Informationsplattform für Föderale IT-Standards](https://docs.fitko.de/fit-standards/?sortby=lifecycle-asc) enthält eine Auflistung dieser Standards sowie weiterführende Informationen zu jedem dieser Standards.
+### Boards im Projekt 05_FIT-Standards {#boards-fit-std}
+
+Die beiden Boards in diesem Projekt vermitteln einen Überblick über die FIT-Standards:
+
+- [FIT-STD Lebenszyklusphasen](https://project.fitko.opendesk.live/projects/05-fit-standards/boards/61) listet die FIT-Standards nach ihrer Lebenszyklusphase auf.
+- [FIT-STD Verbünde](https://project.fitko.opendesk.live/projects/05-fit-standards/boards/62) bietet einen Überblick über die Zuordnung der FIT-Standards zu Verbünden.
+
+### Arbeitspaketliste im Projekt 05_FIT-Standards
+
+In der [Liste IT-Standards](https://project.fitko.opendesk.live/projects/05-fit-standards/work_packages?query_id=263) sind diese übersichtlich aufgeführt.
+
+Verbünde von FIT-Standards wie **XStandards-Einkauf** setzen sich zusammen aus dem Arbeitspakettyp **FIT-STD-Verbund** und zugehörigen Arbeitspaketypen **FIT-STD-Modul**.  
+Für sich stehende FIT-Standards werden mit Arbeitspaketen vom Typ **FIT-STD** abgebildet.
+
+ [![FIT-STDs im Verbund und einzeln](/images/fit-standardisierungsboard/OP-Verbund-APs-Liste.png)](/images/fit-standardisierungsboard/OP-Verbund-APs-Liste.png)
+
+## Informationsplattform für Föderale IT-Standards
+
+Die [Informationsplattform für Föderale IT-Standards](https://docs.fitko.de/fit-standards/?sortby=lifecycle-asc) enthält eine öffentlich eineshbare Auflistung dieser Standards sowie weiterführende Informationen zu jedem dieser Standards.
 
 In der [Bedienungshilfe der Seite](https://docs.fitko.de/fit-standards/hilfe/#stdag) erfahren Sie mehr über FIT-Standards, insbesondere über das Lebenszyklusmodell, relevante Rollen die Gültigkeit von FIT-Standards, usw.
-

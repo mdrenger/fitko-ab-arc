@@ -20,7 +20,7 @@ Die Aktivitäten des FIT-Standardisierungsboards sind im Sitzungs- und Aufgabenm
 
 Die Boards in diesem Projekt zeigen Übersichten zu einzelnen Themenbereichen:
 
-- [FIT-SB Aktivitätsboard](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/boards/26) gibt einen Überblick aller Aufgaben und Epics des FIT-SB nach ihrem Status. 
+- [FIT-SB Aktivitätsboard](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/boards/26) gibt einen Überblick aller Aufgaben und Epics des FIT-SB nach ihrem Status.
 - [FIT-SB Sitzungsthemen](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/boards/46) stellt alle Sitzungsthemen in ihrem Planungsstatus dar und wird zur Sitzungsplanung verwendet.
 
 #### Sitzungen des FIT-SB
@@ -37,22 +37,9 @@ Unter Arbeitspaketen werden unterschiedliche vordefinierte Ansichten zur Auswahl
 
 [![Aufgabenmanagement](/images/fit-standardisierungsboard/OP-AP-Listen.png)](/images/fit-standardisierungsboard/OP-AP-Listen.png)
 
-### Projekt 05_FIT-Standards auswählen
-
-Informationen zu allen FIT-Standards können Sie im Projekt [05_FIT-Standards](https://project.fitko.opendesk.live/projects/12/?jump=angular) einsehen. Wählen Sie das Projekt aus, indem Sie bei der Projektauswahl auf den Eintrag **05_FIT-Standards** klicken.
-
-[![Projekt auswählen](/images/fit-standardisierungsboard/OP-Projektstruktur_05_FIT-Standards.png)](https://project.fitko.opendesk.live/projects/12/?jump=angular)
-
-#### Boards im Projekt 05_FIT-Standards {#boards-fit-std}
-
-Die beiden Boards in diesem Projekt vermitteln einen Überblick über die FIT-Standards:
-
-- [FIT-STD Lebenszyklusphasen](https://project.fitko.opendesk.live/projects/05-fit-standards/boards/61) listet die FIT-Standards nach ihrer Lebenszyklusphase auf.
-- [FIT-STD Verbünde](https://project.fitko.opendesk.live/projects/05-fit-standards/boards/62) bietet einen Überblick über die Zuordnung der FIT-Standards zu Verbünden.
-
 ## Dateiablage des FIT-SB
 
-Zur Dateiablage des FIT-SB gelangen sie [direkt](https://fs.fitko.opendesk.live/index.php/apps/files/files/647?dir=/01_IT-PLR/01_Gremien/itPLR-24-024_FIT-SB) oder über die Startseite des openDesks und **Dateien**. 
+Zur Dateiablage des FIT-SB gelangen sie [direkt](https://fs.fitko.opendesk.live/index.php/apps/files/files/647?dir=/01_IT-PLR/01_Gremien/itPLR-24-024_FIT-SB) oder über die Startseite des openDesks und **Dateien**.
 
 [![Sitzungsmanagement](/images/fit-standardisierungsboard/NC-Icon-Dateien.png)](/images/fit-standardisierungsboard/NC-Icon-Dateien.png)
 
