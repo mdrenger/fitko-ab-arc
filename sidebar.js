@@ -128,7 +128,9 @@ module.exports = {
                         'fit-sb/processes/gs/meetings/conduct', 
                         'fit-sb/processes/gs/meetings/follow-up_work'
                     ]
-                }
+                },
+                'fit-sb/processes/gs/fit-standards',
+
             ]
         },
         {

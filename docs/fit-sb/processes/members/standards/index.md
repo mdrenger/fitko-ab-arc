@@ -28,6 +28,12 @@ Für sich stehende FIT-Standards werden mit Arbeitspaketen vom Typ **FIT-STD** a
 
 ## Informationsplattform für Föderale IT-Standards
 
-Die [Informationsplattform für Föderale IT-Standards](https://docs.fitko.de/fit-standards/?sortby=lifecycle-asc) enthält eine öffentlich eineshbare Auflistung dieser Standards sowie weiterführende Informationen zu jedem dieser Standards.
+Die [Informationsplattform für Föderale IT-Standards](https://docs.fitko.de/fit-standards/?sortby=lifecycle-asc) enthält eine öffentlich einsehbare Auflistung dieser Standards sowie weiterführende Informationen zu jedem dieser Standards.
 
-In der [Bedienungshilfe der Seite](https://docs.fitko.de/fit-standards/hilfe/#stdag) erfahren Sie mehr über FIT-Standards, insbesondere über das Lebenszyklusmodell, relevante Rollen die Gültigkeit von FIT-Standards, usw.
+:::note[Hinweis]
+
+Beachten Sie, dass die öffentlich einsehbare Darstellung perspektivisch nicht so umfassend sein wird wie die im Projekt dargestellten Inhalte.
+
+:::
+
+In der [Bedienungshilfe der Seite](https://docs.fitko.de/fit-standards/hilfe/#stdag) erfahren Sie mehr über FIT-Standards, insbesondere über das Lebenszyklusmodell, relevante Rollen, die Gültigkeit von FIT-Standards, usw.
