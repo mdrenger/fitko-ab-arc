@@ -1,1 +1,1 @@
-# 
+# Handlungsrahmen 
