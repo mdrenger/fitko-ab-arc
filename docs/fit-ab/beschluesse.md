@@ -1,1 +1,5 @@
+---
+titel: "Beschlüsse"
+---
+
 # Beschlüsse

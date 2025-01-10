@@ -1,5 +1,5 @@
 ---
-title: Sitzungsmanagement
+title: "Sitzungsmanagement"
 ---
 
 # Anmeldung von Tagesordnungspunkten für Sitzungen des Architekturboards
