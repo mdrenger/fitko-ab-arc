@@ -19,22 +19,21 @@ module.exports = {
                 'fit-ab/rahmenbedingungen/handlungsrahmen', 
                 'fit-ab/rahmenbedingungen/sitzungsformate',
                 'fit-ab/rahmenbedingungen/zusammensetzung',
-                'fit-ab/rahmenbedingungen/aufgaben_und_arbeitsformate'
+                {
+                    type: 'category',
+                    label: 'Aufgaben und Arbeitsformate',
+                    link: {
+                        type: 'doc',
+                        id: 'fit-ab/rahmenbedingungen/aufgaben_und_arbeitsformate/index',
+                    },
+                    items: [
+                        'fit-ab/rahmenbedingungen/aufgaben_und_arbeitsformate/aufgaben_fit-am',
+                        'fit-ab/rahmenbedingungen/aufgaben_und_arbeitsformate/arbeitsformate_fit-am',
+                        'fit-ab/rahmenbedingungen/aufgaben_und_arbeitsformate/fit-ags'
+                    ]
+                }
             ]
         },
-          {
-              type: 'category',
-              label: 'Aufgaben und Arbeitsformate',
-              link: {
-                  type: 'doc',
-                  id: 'fit-ab/rahmenbedingungen/aufgaben_und_arbeitsformate/index',
-              },
-              items: [
-                  'fit-ab/rahmenbedingungen/aufgaben_und_arbeitsformate/aufgaben_fit-am',
-                  'fit-ab/rahmenbedingungen/aufgaben_und_arbeitsformate/arbeitsformate_fit-am',
-                  'fit-ab/rahmenbedingungen/aufgaben_und_arbeitsformate/fit-ags'
-              ]
-          },
         {
             type: 'category',
             label: 'Sitzungen',
