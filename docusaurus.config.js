@@ -72,7 +72,7 @@ module.exports = {
       {
         docs: {
           // id: 'arc', // omitted => default instance
-          sidebarPath: require.resolve('./sidebar.js'),
+          sidebarPath: require.resolve('./src/sidebars.js'),
           editUrl: ({ version, versionDocsDirPath, docPath }) =>
             `${gitlabUrl}/-/ide/project/${gitlabProjectPath}/edit/${gitBranch}/-/${versionDocsDirPath}/${docPath}`,
           routeBasePath: '/',
