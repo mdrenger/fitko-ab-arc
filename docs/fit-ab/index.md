@@ -6,6 +6,7 @@
 
 :::info 🏗️
 Die Inhalte der folgenden Seiten befinden sich noch im Aufbau.
+:::
 
 Das Föderale IT-Architekturboard (FIT-AB) ist ein mit Vertreter:innen aus Bund, Ländern und der Föderalen IT-Kooperation (FITKO) besetztes Gremium des IT-Planungsrates (IT-PLR). Es unterstützt und berät den IT-Planungsrat in strategischen Fragen bei der Entwicklung und Umsetzung von Maßnahmen der föderalen IT-Architektur.
 
@@ -13,3 +14,4 @@ Die folgenden Seiten beinhalten Informationen zur Struktur, Organisation und zu 
 
 :::info 🏗️ 
 Weitere Informationen finden sich auf der [Webseite des Föderalen IT-Architekturboards](https://www.fitko.de/foederale-koordination/gremienarbeit/foederales-it-architekturboard).
+:::
