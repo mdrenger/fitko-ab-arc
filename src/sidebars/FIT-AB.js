@@ -19,6 +19,7 @@ module.exports = {
                 'fit-ab/rahmenbedingungen/handlungsrahmen', 
                 'fit-ab/rahmenbedingungen/sitzungsformate',
                 'fit-ab/rahmenbedingungen/zusammensetzung',
+                'fit-ab/rahmenbedingungen/aufgabe_und_arbeitsformate'
             ]
         },
           {
