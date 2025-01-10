@@ -26,7 +26,7 @@ module.exports = {
               label: 'Aufgaben und Arbeitsformate',
               link: {
                   type: 'doc',
-                  id: '/fit-ab/rahmenbedingungen/aufgaben_und_arbeitsformate/index.',
+                  id: '/fit-ab/rahmenbedingungen/aufgaben_und_arbeitsformate/index',
               },
               items: [
                   'fit-ab/rahmenbedingungen/aufgaben_und_arbeitsformate/aufgaben_fit-am',
@@ -48,11 +48,11 @@ module.exports = {
         },
         'fit-ab/beschluesse',
         'fit-ab/arbeitsergebnisse',
-        'fit-ab/fit-ags',
+        'fit-ab/ueberblick_fit-ags',
         'fit-ab/architectural-relevance', 
         'fit-ab/top',
         'fit-ab/undertakings',
-        'fit-ab/kontakt.'
+        'fit-ab/kontakt'
       ]
     }
   ]
