@@ -36,10 +36,10 @@ module.exports = {
               id: 'fit-ab/rahmenbedingungen/index',
             },
             items: [
-                'fit-ab/rahmenbedingungen/handlungsrahmen.md', 
-                'fit-ab/rahmenbedingungen/aufgabenundarbeitsformate.md',
-                'fit-ab/rahmenbedingungen/sitzungsformate.md',
-                'fit-ab/rahmenbedingungen/zusammensetzung.md'
+                'fit-ab/rahmenbedingungen/handlungsrahmen', 
+                'fit-ab/rahmenbedingungen/aufgabenundarbeitsformate',
+                'fit-ab/rahmenbedingungen/sitzungsformate',
+                'fit-ab/rahmenbedingungen/zusammensetzung'
             ]
         },
         {
