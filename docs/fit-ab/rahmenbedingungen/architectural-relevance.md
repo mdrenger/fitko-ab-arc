@@ -1,5 +1,6 @@
 ---
 title: "Definition: „Architekturrelevanz“"
+slug: /fit-ab/architectural-relevance
 ---
 
 # Definition des Begriffs „Architekturrelevanz“

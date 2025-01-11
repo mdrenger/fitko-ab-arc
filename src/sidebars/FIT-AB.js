@@ -16,7 +16,8 @@ module.exports = {
               id: 'fit-ab/rahmenbedingungen/index',
             },
             items: [
-                'fit-ab/rahmenbedingungen/handlungsrahmen', 
+              'fit-ab/rahmenbedingungen/architectural-relevance', 
+              'fit-ab/rahmenbedingungen/handlungsrahmen', 
                 'fit-ab/rahmenbedingungen/sitzungsformate',
                 'fit-ab/rahmenbedingungen/zusammensetzung',
                 {
@@ -49,7 +50,6 @@ module.exports = {
         'fit-ab/beschluesse',
         'fit-ab/arbeitsergebnisse',
         'fit-ab/ueberblick_fit-ags',
-        'fit-ab/architectural-relevance', 
         'fit-ab/top',
         'fit-ab/undertakings',
         'fit-ab/kontakt'
