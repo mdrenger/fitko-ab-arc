@@ -9,6 +9,8 @@ Die EfA-Mindestanforderungen Betrieb sind ein Nachnutzungsstandard im Sinne des 
 
 Gemäß [Beschluss 2023/07](https://www.it-planungsrat.de/beschluss/beschluss-2023-07) des IT-Planungsrates vom 29.03.2023 werden die EfA-Mindestanforderungen durch die Arbeitsgruppe „Rahmenbedingungen für den Betrieb von EfA-Services“ (AG RaBe) evaluiert und Best Practices für die Umsetzung entwickelt.
 Die Beschlussfassung über Fortschreibungen erfolgt durch die [Abteilungsleiterrunde](https://www.it-planungsrat.de/foederale-zusammenarbeit/gremien).
+
+Feedback und Anregungen nimmt die AG RaBe gerne unter unter der Mail-Adresse `ag-rabe@sk.hamburg.de` entgegen.
 :::
 
 <!-- Feedback und Anregungen nehmen wir gerne auch über den [Issue-Tracker zur Föderalen IT-Infrastruktur](https://gitlab.opencode.de/fitko/feedback/-/issues?label_name%5B%5D=EfA-Mindestanforderungen-Betrieb) entgegen. -->
