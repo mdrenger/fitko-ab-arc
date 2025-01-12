@@ -8,7 +8,7 @@ module.exports = {
         id: 'policies/index',
       },
       items: [
-        'policies/barrierefreie-informationstechnikverordnung.md',
+        'policies/barrierefreie-informationstechnikverordnung',
         'policies/eckpunkte-umsetzung-ozg',
         'policies/efa-mindestanforderungen',
         'policies/efa-mindestanforderungen-betrieb',
