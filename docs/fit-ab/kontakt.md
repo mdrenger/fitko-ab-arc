@@ -3,7 +3,7 @@ titel: "In Kontakt treten"
 ---
 
 # Kontakt
-lorem ipsum dolor
+*** Die Seite befindet sich derzeit im Aufbau ***
 
 ## FIT-AB-Office
 lorem ipsum dolor

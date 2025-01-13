@@ -3,4 +3,5 @@ titel: "Arbeitsergebnisse des FIT-AB"
 ---
 
 # Arbeitsergebnisse FIT-AB
-lorem ipsum dolor
+
+*** Die Seite bedindet sich derzeit im Aufbau ***

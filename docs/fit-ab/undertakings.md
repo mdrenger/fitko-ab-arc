@@ -1,8 +1,9 @@
 ---
-title: Vorhaben
+title: "Überblick über die FIT-ABs"
+slug: /fit-ab/unterdakings
 ---
 
-# Vorhaben des Architekturboards
+# Überblick über die FIT-AGs
 
 Eine Übersicht der Vorhaben des Architekturboards findet sich [auf der OpenCoDE-Plattform](https://gitlab.opencode.de/it-planungsrat/fit-ab/vorhaben/-/boards/) in Form eines Kanban-Boards.
 
