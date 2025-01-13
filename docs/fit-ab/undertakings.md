@@ -1,5 +1,5 @@
 ---
-title: "Überblick über die FIT-ABs"
+title: "Überblick über die FIT-AGs"
 slug: /fit-ab/unterdakings
 ---
 
