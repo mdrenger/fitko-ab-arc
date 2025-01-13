@@ -30,7 +30,18 @@ module.exports = {
                     items: [
                         'fit-ab/rahmenbedingungen/aufgaben_und_arbeitsformate/aufgaben_fit-am',
                         'fit-ab/rahmenbedingungen/aufgaben_und_arbeitsformate/arbeitsformate_fit-am',
-                        'fit-ab/rahmenbedingungen/aufgaben_und_arbeitsformate/fit-ags'
+                        {
+                            type: 'category',
+                            label: 'FIT-AGs',
+                            link: {
+                                type: 'doc',
+                                id: 'fit-ab/rahmenbedingungen/aufgaben_und_arbeitsformate/fit-ags/index',
+                            },
+                            items: [
+                                'fit-ab/rahmenbedingungen/aufgaben_und_arbeitsformate/fit-ags/prozess_planung',
+                                'fit-ab/rahmenbedingungen/aufgaben_und_arbeitsformate/fit-ags/prozess_steuerung'
+                            ]
+                        }
                     ]
                 }
             ]
@@ -56,3 +67,4 @@ module.exports = {
     }
   ]
 }
+
