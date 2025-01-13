@@ -1,6 +1,6 @@
 ---
-titel: "Handlungsrahmen"
+titel: "Gründung und Handlungsrahmen"
 ---
 
-# Handlungsrahmen 
+# Gründung und Handlungsrahmen 
 lorem ipsum dolor

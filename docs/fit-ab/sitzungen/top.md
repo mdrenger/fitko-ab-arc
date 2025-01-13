@@ -1,5 +1,7 @@
 ---
 title: "Sitzungsmanagement"
+
+slug: "fit-ab/top"
 ---
 
 # Anmeldung von Tagesordnungspunkten für Sitzungen des Architekturboards

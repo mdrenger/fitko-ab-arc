@@ -16,8 +16,8 @@ module.exports = {
               id: 'fit-ab/rahmenbedingungen/index',
             },
             items: [
-              'fit-ab/rahmenbedingungen/architectural-relevance', 
               'fit-ab/rahmenbedingungen/handlungsrahmen', 
+              'fit-ab/rahmenbedingungen/architectural-relevance', 
                 'fit-ab/rahmenbedingungen/sitzungsformate',
                 'fit-ab/rahmenbedingungen/zusammensetzung',
                 {
@@ -35,6 +35,7 @@ module.exports = {
                 }
             ]
         },
+        'fit-ab/arbeitsergebnisse',
         {
             type: 'category',
             label: 'Sitzungen',
@@ -43,14 +44,12 @@ module.exports = {
               id: 'fit-ab/sitzungen/index',
             },
             items: [
-              'fit-ab/sitzungen/anmeldung_tops',
+              'fit-ab/top',,
               'fit-ab/sitzungen/sitzungstermine'
             ]
         },
         'fit-ab/beschluesse',
-        'fit-ab/arbeitsergebnisse',
         'fit-ab/ueberblick_fit-ags',
-        'fit-ab/top',
         'fit-ab/undertakings',
         'fit-ab/kontakt'
       ]
