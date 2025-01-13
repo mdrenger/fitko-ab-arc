@@ -3,4 +3,7 @@ titel: "Sitzungsüberblick"
 ---
 
 # Überblick Sitzungen
-lorem ipsum dolor
+
+:::info
+*** Die Seite befindet sich derzeit im Aufbau ***
+:::
