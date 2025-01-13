@@ -44,7 +44,7 @@ module.exports = {
               id: 'fit-ab/sitzungen/index',
             },
             items: [
-              'fit-ab/top',,
+              'fit-ab/sitzungen/top',
               'fit-ab/sitzungen/sitzungstermine'
             ]
         },
