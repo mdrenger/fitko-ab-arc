@@ -60,7 +60,6 @@ module.exports = {
             ]
         },
         'fit-ab/beschluesse',
-        'fit-ab/ueberblick_fit-ags',
         'fit-ab/undertakings',
         'fit-ab/kontakt'
       ]
