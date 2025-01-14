@@ -11,6 +11,7 @@ Das Format dieser Datei basiert auf [Keep a Changelog](https://keepachangelog.co
 
 ### Hinzugefügt
 
+- Beschreibung „Projektübersichtsseite“ ergänzt
 - Ergänzungen wegen Auslagerung FIT-Standards in separates Projekt
 
 ### Geändert
