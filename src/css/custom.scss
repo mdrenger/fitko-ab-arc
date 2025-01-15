@@ -71,12 +71,10 @@
     @apply font-bold;
   }
 
-  ul {
-    @apply list-disc ml-6;
-  }
-  
-  ol {
-    @apply list-decimal ml-6;
+  ul, ol {
+    margin: 0 0 var(--ifm-list-margin);
+    padding-left: var(--ifm-list-left-padding);
+    list-style: revert;
   }
   
   a {
