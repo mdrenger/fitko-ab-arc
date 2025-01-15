@@ -1,6 +1,5 @@
 module.exports = {
-  defaultSidebar: [
-    'intro',
+  policiesSidebar: [
     {
       type: 'category',
       label: 'Vorgaben / Richtlinien',

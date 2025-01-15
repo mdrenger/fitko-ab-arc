@@ -7,7 +7,7 @@ const gitlabProjectPath = process.env.GITLAB_PROJECT_PATH
 
 
 module.exports = {
-  title: 'Dokumentation zur Föderalen IT-Architektur',
+  title: 'Dokumentation zur Föderalen IT',
   url: 'https://docs.fitko.de',
   baseUrl,
   onBrokenLinks: 'throw',
@@ -17,17 +17,35 @@ module.exports = {
     defaultLocale: 'de',
     locales: ['de'],
   },
+  themes: ['@docusaurus/theme-mermaid'],
+  markdown: {
+    mermaid: true,
+  },
   themeConfig: {
     docs: {
       sidebar: {
         hideable: true,
       },
     },
+    mermaid: {
+      options: {
+        startOnLoad: true,
+        sequence: { showSequenceNumbers: true },
+        theme: 'base',
+        themeVariables: {
+          textColor: 'rgb(0,0,0)',
+          primaryBorderColor: 'rgb(87,87,87)',
+          lineColor: 'rgb(87,87,87)',
+          mainBkg: 'rgb(255,200,25)',
+          sequenceNumberColor: 'rgb(255,255,255)',
+        },
+      },
+    },
     colorMode: {
       disableSwitch: false,
     },
     navbar: {
-      title: 'Dokumentation zur Föderalen IT-Architektur',
+      title: 'Dokumentation zur Föderalen IT',
       items: [
         {
           type: 'html',
@@ -35,6 +53,9 @@ module.exports = {
           position: 'left',
           className: 'fitko-navbar-icon--back',
         },
+        {to: 'policies/', label: 'Vorgaben/Richtlinien', position: 'left'},
+        {to: 'fit-ab/', label: 'FIT-Architekturboard', position: 'left'},
+        {to: 'fit-sb/', label: 'FIT-Standardisierungsboard', position: 'left'},
       ],
     },
     footer: {
@@ -50,21 +71,20 @@ module.exports = {
       '@docusaurus/preset-classic',
       {
         docs: {
-          sidebarPath: require.resolve('./sidebar.js'),
+          // id: 'arc', // omitted => default instance
+          sidebarPath: require.resolve('./src/sidebars.js'),
           editUrl: ({ version, versionDocsDirPath, docPath }) =>
             `${gitlabUrl}/-/ide/project/${gitlabProjectPath}/edit/${gitBranch}/-/${versionDocsDirPath}/${docPath}`,
           routeBasePath: '/',
           breadcrumbs: false,
         },
         theme: {
-          customCss: require.resolve('./src/css/custom.css'),
+          customCss: [
+            require.resolve('./src/css/custom.css'),
+            require.resolve('./src/css/fit-sb.css'),
+          ],
         },
       },
     ],
-  ],
-  scripts: [ {
-      src: `${baseUrl}js/custom.js`,
-      async: false,
-    },
   ],
 }
