@@ -16,13 +16,13 @@ Die Aktivitäten des FIT-Standardisierungsboards sind im Sitzungs- und Aufgabenm
 
 [![Projekt auswählen](/images/fit-standardisierungsboard/OP-Projektstruktur.png)](https://project.fitko.opendesk.live/projects/3/?jump=angular)
 
-#### Projektübersichtsseite
+#### Projektübersicht
 
-Nachdem Sie das Projekt ausgewählt haben, sehen Sie die Projektübersichtsseite:
+Nachdem Sie das Projekt ausgewählt haben, sehen Sie die Projektübersicht:
 
-[![Projektübersichtsseite](/images/fit-standardisierungsboard/Übersichtsseite-itPLR-24-024_FIT-SB.png)](/images/fit-standardisierungsboard/Übersichtsseite-itPLR-24-024_FIT-SB.png)
+[![Projektübersicht](/images/fit-standardisierungsboard/Übersichtsseite-itPLR-24-024_FIT-SB.png)](/images/fit-standardisierungsboard/Übersichtsseite-itPLR-24-024_FIT-SB.png)
 
-Die Projektübersichtsseite enthält folgende Informationen:
+Die Projektübersicht enthält folgende Informationen:
 
 - Begrüssungstext mit Link zu diesem Online-Leitfaden
 - Eine Auflistung Ihrer offenen Aufgaben nach Fälligkeit

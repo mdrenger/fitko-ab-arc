@@ -10,6 +10,21 @@ Informationen zu allen FIT-Standards können Sie im Projekt [05_FIT-Standards](h
 
 [![Projekt auswählen](/images/fit-standardisierungsboard/OP-Projektstruktur_05_FIT-Standards.png)](https://project.fitko.opendesk.live/projects/12/?jump=angular)
 
+### Projektübersicht
+
+Nachdem Sie das Projekt ausgewählt haben, sehen Sie die Projektübersichtsseite:
+
+[![Projektübersicht](/images/fit-standardisierungsboard/Übersichtsseite-05_FIT-Standards.png)](/images/fit-standardisierungsboard/Übersichtsseite-05_FIT-Standards.png)
+
+Die Projektübersicht enthält folgende Informationen:
+
+- Begrüssungstext mit Links zu verschiedenen Ansichten
+- Verschiedene statistische Darstellungen, im Einzelnen:
+  - Anzahl FIT-Standards je Lebenszyklusphase
+  - Anzahl FIT-Standards je Typ
+  - Anzahl FIT-Standards je Veröffentlichungsstatus auf der Informationsplattform
+  - Anzahl FIT-Standards entsprechend ihrer Verbindlichkeit
+
 ### Boards im Projekt 05_FIT-Standards {#boards-fit-std}
 
 Die beiden Boards in diesem Projekt vermitteln einen Überblick über die FIT-Standards:
