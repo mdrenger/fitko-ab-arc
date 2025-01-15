@@ -67,16 +67,5 @@ module.exports = {
         'fit-ab/top',
       ]
     },
-    {
-      type: 'category',
-      label: 'Föderales IT-Architekturboard',
-      link: {
-        type: 'doc',
-        id: 'fit-ab/index',
-      },
-      items: [
-        'fit-ab/top',
-      ]
-    },
   ]
 }
