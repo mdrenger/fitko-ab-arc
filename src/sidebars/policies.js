@@ -1,6 +1,5 @@
 module.exports = {
-  defaultSidebar: [
-    'intro',
+  policiesSidebar: [
     {
       type: 'category',
       label: 'Vorgaben / Richtlinien',
@@ -56,6 +55,17 @@ module.exports = {
           ],
         },
       ],
+    },
+    {
+      type: 'category',
+      label: 'Föderales IT-Architekturboard',
+      link: {
+        type: 'doc',
+        id: 'fit-ab/index',
+      },
+      items: [
+        'fit-ab/top',
+      ]
     },
     {
       type: 'category',
