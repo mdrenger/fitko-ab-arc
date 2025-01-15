@@ -16,6 +16,8 @@ html[class*=" docs-doc-id-fit-sb"] h4 {font-size: 1.15rem;}
 }
 .svg-max-width-900>svg {
   max-width: 900px;
+  height: auto;
+  margin-bottom:1rem;
 }
 
 .main-wrapper img,
