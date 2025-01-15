@@ -1,6 +1,10 @@
 /* Hide edit link on FIT-SB pages */
 html[class^="docs-doc-id-fit-sb"], html[class*=" docs-doc-id-fit-sb"] .theme-doc-footer {display:none;}
 
+/* Adjust font size on FIT-SB pages */
+html[class^="docs-doc-id-fit-sb"] h4, 
+html[class*=" docs-doc-id-fit-sb"] h4 {font-size: 1.15rem;}
+
 /* Adjust svg sizes */
 .svg-width100>svg {
     width:100%;
