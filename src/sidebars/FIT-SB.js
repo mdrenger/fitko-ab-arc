@@ -1,7 +1,6 @@
 module.exports = {
     sbSidebar: [
         'fit-sb/index',
-        'fit-sb/index_fit_standards',
         {
             type: 'category',
             label: 'FIT-SB-Leitfaden',
@@ -113,6 +112,7 @@ module.exports = {
             },
             ]
         },
+        'fit-sb/index_fit_standards',
         {
             type: 'category',
             label: 'Glossar',
