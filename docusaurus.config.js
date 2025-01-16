@@ -53,7 +53,7 @@ module.exports = {
           position: 'left',
           className: 'fitko-navbar-icon--back',
         },
-        {to: 'policies/', label: 'Vorgaben/Richtlinien', position: 'left'},
+        {to: 'policies/', label: 'Ressourcen/Richtlinien', position: 'left'},
         {to: 'fit-ab/', label: 'FIT-Architekturboard', position: 'left'},
         {to: 'fit-sb/', label: 'FIT-Standardisierungsboard', position: 'left'},
       ],
