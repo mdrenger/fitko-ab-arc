@@ -8,8 +8,8 @@ module.exports = {
         id: 'fit-ab/index',
       },
       items: [
-        // 'fit-ab/architectural-relevance',
-        // 'fit-ab/top',
+        'fit-ab/architectural-relevance',
+        'fit-ab/top',
         // 'fit-ab/undertakings',
       ]
     },
