@@ -3,7 +3,7 @@ const abSidebar = require('./sidebars/FIT-AB');
 const sbSidebar = require('./sidebars/FIT-SB');
 
 module.exports = {
-  // ...policiesSidebar,
+  ...policiesSidebar,
   // ...abSidebar,
-  // ...sbSidebar,
+  ...sbSidebar,
 };
