@@ -27,7 +27,7 @@ build:
     - echo "GITLAB_PROJECT_PATH=$GITLAB_PROJECT_PATH"
     # - yarn docusaurus parse
     # - yarn docusaurus glossary
-    - yarn build
+    - yarn build --verbose
   artifacts:
     expose_as: 'Built Documentation'
     paths:
