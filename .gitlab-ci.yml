@@ -15,8 +15,9 @@ build:
   variables:
     GIT_BRANCH: $CI_COMMIT_REF_NAME
   before_script:
-    - yarn clear
+    - yarn cache clean
     - yarn
+    - yarn clear
   script:
     - export DOCUSAURUS_BASE_URL="/$PROJECT_SLUG/" && [[ "$CI_COMMIT_REF_NAME" != "main" ]] && export DOCUSAURUS_BASE_URL="/$PROJECT_SLUG/!$CI_MERGE_REQUEST_IID/"
     - export GITLAB_SERVER_URL=$CI_SERVER_URL # used by docusaurus (see docusaurus.config.js)
