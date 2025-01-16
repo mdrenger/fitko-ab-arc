@@ -34,7 +34,7 @@ In den [Navigationshinweisen](basics_sidebar.md) werden die unterschiedlichen Da
 
 ### FIT-STD, FIT-STD-Verbund, FIT-STD-Modul
 
-FIT-Standards werden in den erweiterten Arbeitspaket-Typen **FIT-STD**, **FIT-STD-Verbund**, **FIT-STD-Modul** abgebildet. Einzelheiten dazu finden Sie im Abschnitt [FIT-Standards](../members/standards).
+FIT-Standards werden in den erweiterten Arbeitspaket-Typen **FIT-STD**, **FIT-STD-Verbund**, **FIT-STD-Modul** abgebildet. Einzelheiten dazu finden Sie im Abschnitt [FIT-Standards](../../index_fit_standards).
 
 ## Boards
 
