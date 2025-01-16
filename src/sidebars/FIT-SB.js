@@ -112,6 +112,7 @@ module.exports = {
             },
             ]
         },
+        'fit-sb/processes/members/standards/index_fit_standards',
         {
             type: 'category',
             label: 'Glossar',
