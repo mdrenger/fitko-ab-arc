@@ -4,6 +4,6 @@ const sbSidebar = require('./sidebars/FIT-SB');
 
 module.exports = {
   ...policiesSidebar,
-  // ...abSidebar,
+  ...abSidebar,
   ...sbSidebar,
 };

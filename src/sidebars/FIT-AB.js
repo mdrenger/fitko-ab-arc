@@ -8,9 +8,9 @@ module.exports = {
         id: 'fit-ab/index',
       },
       items: [
-        'fit-ab/architectural-relevance',
-        'fit-ab/top',
-        'fit-ab/undertakings',
+        // 'fit-ab/architectural-relevance',
+        // 'fit-ab/top',
+        // 'fit-ab/undertakings',
       ]
     },
   ],
