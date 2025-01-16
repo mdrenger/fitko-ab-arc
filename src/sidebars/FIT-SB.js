@@ -57,7 +57,7 @@ module.exports = {
                             'fit-sb/processes/members/meetings/working-packages', 
                         ]
                     },
-                    'fit-sb/processes/members/standards/index',
+    /*                'fit-sb/processes/members/standards/index',
     /*
                     {
                         type: 'category',
