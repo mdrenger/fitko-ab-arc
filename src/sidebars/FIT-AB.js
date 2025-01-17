@@ -10,7 +10,7 @@ module.exports = {
       items: [
         'fit-ab/architectural-relevance',
         'fit-ab/top',
-        // 'fit-ab/undertakings',
+        'fit-ab/undertakings',
       ]
     },
   ],
