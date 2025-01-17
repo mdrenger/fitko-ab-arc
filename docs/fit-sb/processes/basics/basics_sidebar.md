@@ -29,7 +29,7 @@ Die Projektübersicht enthält folgende Informationen:
 - Eine Auflistung aller offenen Arbeitspakete mit Fälligkeit
 - Linkverzeichnis mit
   - internen Links (Links innerhalb von OpenProject)
-  - weiteren hilfreichen Links im Zusammenhang mit dem FIT-Standardisiserungsboard
+  - weiteren hilfreichen Links im Zusammenhang mit dem FIT-Standardisierungsboard
 
 #### Boards im Projekt itPLR-24-024_FIT-SB für eine bessere Übersicht {#boards-overview}
 
