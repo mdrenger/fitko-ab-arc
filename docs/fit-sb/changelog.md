@@ -7,7 +7,7 @@ Alle wesentlichen Änderungen an dieser Online-Dokumentation werden auf dieser S
 
 Das Format dieser Datei basiert auf [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
-## 2025-mm-tt
+## 2025-01-20
 
 ### Hinzugefügt
 
