@@ -4,6 +4,11 @@ title: FIT-Standards
 
 Auf dieser Seite dreht sich alles um Föderale IT-Standards (FIT-Standards).
 
+Für FIT-Standards werden drei verschiedene Arbeitspakettypen verwendet:
+
+- Verbünde von FIT-Standards wie beispielsweise **XStandards-Einkauf** setzen sich zusammen aus dem Arbeitspakettyp **FIT-STD-Verbund** und zugehörigen Arbeitspaketypen **FIT-STD-Modul**.
+- Einzelne (also für sich stehende) FIT-Standards werden mit Arbeitspaketen vom Typ **FIT-STD** abgebildet.
+
 ## Projekt 05_FIT-Standards auswählen
 
 Informationen zu allen FIT-Standards können Sie im Projekt [05_FIT-Standards](https://project.fitko.opendesk.live/projects/12/?jump=angular) einsehen. Wählen Sie das Projekt aus, indem Sie bei der Projektauswahl auf den Eintrag **05_FIT-Standards** klicken.
@@ -12,7 +17,7 @@ Informationen zu allen FIT-Standards können Sie im Projekt [05_FIT-Standards](h
 
 ### Projektübersicht
 
-Nachdem Sie das Projekt ausgewählt haben, sehen Sie die Projektübersichtsseite:
+Nachdem Sie das Projekt ausgewählt haben, sehen Sie die Projektübersicht:
 
 [![Projektübersicht](/images/fit-standardisierungsboard/Übersichtsseite-05_FIT-Standards.png)](https://project.fitko.opendesk.live/projects/05-fit-standards/)
 
