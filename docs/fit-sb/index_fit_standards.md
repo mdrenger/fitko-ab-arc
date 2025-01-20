@@ -14,16 +14,18 @@ Informationen zu allen FIT-Standards können Sie im Projekt [05_FIT-Standards](h
 
 Nachdem Sie das Projekt ausgewählt haben, sehen Sie die Projektübersichtsseite:
 
-[![Projektübersicht](/images/fit-standardisierungsboard/Übersichtsseite-05_FIT-Standards.png)](/images/fit-standardisierungsboard/Übersichtsseite-05_FIT-Standards.png)
+[![Projektübersicht](/images/fit-standardisierungsboard/Übersichtsseite-05_FIT-Standards.png)](https://project.fitko.opendesk.live/projects/05-fit-standards/)
 
 Die Projektübersicht enthält folgende Informationen:
 
 - Begrüssungstext mit Links zu verschiedenen Ansichten
 - Verschiedene statistische Darstellungen, im Einzelnen:
   - Anzahl FIT-Standards je Lebenszyklusphase
-  - Anzahl FIT-Standards je Typ
+  - Anzahl FIT-Standards je Arbeitspakettyp
   - Anzahl FIT-Standards je Veröffentlichungsstatus auf der Informationsplattform
   - Anzahl FIT-Standards entsprechend ihrer Verbindlichkeit
+  - Anzahl FIT-Standards entsprechend der jeweiligen Art des Standards
+  - Anzahl FIT-Standards entsprechend dem jeweils verwendeten Framework
 
 ### Boards im Projekt 05_FIT-Standards {#boards-fit-std}
 
@@ -34,12 +36,16 @@ Die beiden Boards in diesem Projekt vermitteln einen Überblick über die FIT-St
 
 ### Arbeitspaketliste im Projekt 05_FIT-Standards
 
-In der [Liste IT-Standards](https://project.fitko.opendesk.live/projects/05-fit-standards/work_packages?query_id=263) sind diese übersichtlich aufgeführt.
+In der [Liste FIT-Standards](https://project.fitko.opendesk.live/projects/05-fit-standards/work_packages?query_id=263) sind diese entsprechend ihrer Lebenszyklusphase übersichtlich aufgeführt.
+
+#### FIT-Standards im Verbund und einzeln
 
 Verbünde von FIT-Standards wie **XStandards-Einkauf** setzen sich zusammen aus dem Arbeitspakettyp **FIT-STD-Verbund** und zugehörigen Arbeitspaketypen **FIT-STD-Modul**.  
 Für sich stehende FIT-Standards werden mit Arbeitspaketen vom Typ **FIT-STD** abgebildet.
 
- [![FIT-STDs im Verbund und einzeln](/images/fit-standardisierungsboard/OP-Verbund-APs-Liste.png)](/images/fit-standardisierungsboard/OP-Verbund-APs-Liste.png)
+Eine entsprechende hierarchische Darstellung der Arbeitspakete sehen Sie, wenn Sie sich [alle offenen Arbeitspakete](https://project.fitko.opendesk.live/projects/05-fit-standards/work_packages) anzeigen lassen:
+
+ [![FIT-STDs im Verbund und einzeln](/images/fit-standardisierungsboard/OP-Verbund-APs-Liste.png)](https://project.fitko.opendesk.live/projects/05-fit-standards/work_packages)
 
 ## Informationsplattform für Föderale IT-Standards
 
