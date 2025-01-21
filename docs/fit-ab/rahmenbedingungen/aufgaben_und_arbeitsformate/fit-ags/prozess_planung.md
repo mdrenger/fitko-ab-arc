@@ -11,19 +11,16 @@ In der zweiten Phase wird von der Federführung der FIT-AG eine Umsetzungsplanun
 
 Während des Planungsprozesses durchlaufen die FIT-AGs je nach Planungsstand/ Reifegrad drei Status: „In Abstimmung“ (Entwurf), „Abgestimmt“ (Umsetzungsplanung läuft), „Ready“. Mit der aktiven Umsetzung eines Vorhabens können FIT-AGs erst beginnen, wenn der gesamte Planungsprozess durchlaufen ist (Status „Ready“). Die aktuellen Vorhaben des FIT-AB finden sich unter Überblick über die FIT-AGs ([hier](../../../undertakings.md)).  
 
-Das FIT-AB-Office steuert und koordiniert den Planungsprozess in Abstimmung mit den Initiatoren von FIT-AGs. 
+Das FIT-AB-Office steuert und koordiniert den Planungsprozess in Abstimmung mit den Initiatoren von FIT-AGs.
 
 Die unten stehende Abbildung ist eine High-Level-Sicht auf den Planungsprozess. Sie gibt eine vereinfachte/ reduzierte Darstellung der Prozessschritte wieder.
 
-<a href="/images/abbildungen-fit-ab/hlp.png" target="_blank">
-    <img static="/images/abbildungen-fit-ab/hlp.png" alt="Abbildung 2: High Level Prozess" width="300"/>
-</a>
-
+[![Abbildung 2: High Level Prozess](/images/abbildungen-fit-ab/hlp.png)](/images/abbildungen-fit-ab/hlp.png)
 
 Der detaillierte Prozessablauf mit visualisierten und verschriftlichten Prozessschritten kann hier heruntergeladen werden:
 
-**[Link zum Detailprozess]** 
+**[Link zum Detailprozess]**
 
 :::info
-In beiden Darstellungen sind Links eingebettet, auf die nur FIT-AB-Mitglieder Zugriff haben. 
+In beiden Darstellungen sind Links eingebettet, auf die nur FIT-AB-Mitglieder Zugriff haben.
 :::
