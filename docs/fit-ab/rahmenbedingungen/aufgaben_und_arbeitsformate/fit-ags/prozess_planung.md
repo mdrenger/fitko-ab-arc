@@ -9,7 +9,13 @@ In der ersten Phase wird die inhaltliche Planung des Vorhabens erarbeitet. Hier 
 
 In der zweiten Phase wird von der Federführung der FIT-AG eine Umsetzungsplanung erstellt und mit den Mitarbeitenden der FIT-AG abgestimmt. Hier werden in einem entsprechenden Steckbrief projektmanagementspezifische Eckdaten des Vorhabens definiert (wie z.B. Dauer der Bearbeitung und Meilensteine).
 
-Während des Planungsprozesses durchlaufen die FIT-AGs je nach Planungsstand/ Reifegrad drei Statu: „In Abstimmung“ (Entwurf), „Abgestimmt“ (Umsetzungsplanung läuft), „Ready“. Mit der aktiven Umsetzung eines Vorhabens können FIT-AGs erst beginnen, wenn der gesamte Planungsprozess durchlaufen ist (Status „Ready“). Die aktuellen Vorhaben des FIT-AB finden sich unter Überblick über die FIT-AGs ([hier](../../../undertakings.md)).  
+Während des Planungsprozesses durchlaufen die FIT-AGs je nach Planungsstand/ Reifegrad drei Status:
+
+- „In Abstimmung“ (Entwurf)
+- „Abgestimmt“ (Umsetzungsplanung läuft)
+- „Ready“
+
+Mit der aktiven Umsetzung eines Vorhabens können FIT-AGs erst beginnen, wenn der gesamte Planungsprozess durchlaufen ist (Status „Ready“). Die aktuellen Vorhaben des FIT-AB finden sich unter Überblick über die FIT-AGs ([hier](../../../undertakings.md)).  
 
 Das FIT-AB-Office steuert und koordiniert den Planungsprozess in Abstimmung mit den Initiatoren von FIT-AGs.
 
