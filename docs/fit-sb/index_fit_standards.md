@@ -39,16 +39,11 @@ Die beiden Boards in diesem Projekt vermitteln einen Überblick über die FIT-St
 - [FIT-STD Lebenszyklusphasen](https://project.fitko.opendesk.live/projects/05-fit-standards/boards/61) listet die FIT-Standards nach ihrer Lebenszyklusphase auf.
 - [FIT-STD Verbünde](https://project.fitko.opendesk.live/projects/05-fit-standards/boards/62) bietet einen Überblick über die Zuordnung der FIT-Standards zu Verbünden.
 
-### Arbeitspaketliste im Projekt 05_FIT-Standards
+### Arbeitspaketlisten im Projekt 05_FIT-Standards
 
-In der [Liste FIT-Standards](https://project.fitko.opendesk.live/projects/05-fit-standards/work_packages?query_id=263) sind diese entsprechend ihrer Lebenszyklusphase übersichtlich aufgeführt.
+In der [Liste FIT-Standards](https://project.fitko.opendesk.live/projects/05-fit-standards/work_packages?query_id=263) sind die FIT-Standards entsprechend ihrer Lebenszyklusphase übersichtlich aufgeführt.
 
-#### FIT-Standards im Verbund und einzeln
-
-Verbünde von FIT-Standards wie **XStandards-Einkauf** setzen sich zusammen aus dem Arbeitspakettyp **FIT-STD-Verbund** und zugehörigen Arbeitspaketypen **FIT-STD-Modul**.  
-Für sich stehende FIT-Standards werden mit Arbeitspaketen vom Typ **FIT-STD** abgebildet.
-
-Eine entsprechende hierarchische Darstellung der Arbeitspakete sehen Sie, wenn Sie sich [alle offenen Arbeitspakete](https://project.fitko.opendesk.live/projects/05-fit-standards/work_packages) anzeigen lassen:
+Eine hierarchische Darstellung der Arbeitspakete sehen Sie, wenn Sie sich [alle offenen Arbeitspakete](https://project.fitko.opendesk.live/projects/05-fit-standards/work_packages) anzeigen lassen:
 
  [![FIT-STDs im Verbund und einzeln](/images/fit-standardisierungsboard/OP-Verbund-APs-Liste.png)](https://project.fitko.opendesk.live/projects/05-fit-standards/work_packages)
 
