@@ -7,7 +7,19 @@ Alle wesentlichen Änderungen an dieser Online-Dokumentation werden auf dieser S
 
 Das Format dieser Datei basiert auf [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
-## jjjj-mm-tt
+## 2025-01-20
+
+### Hinzugefügt
+
+- Beschreibungen „Projektübersicht“ ergänzt
+- Ergänzungen wegen Auslagerung FIT-Standards in separates Projekt
+
+### Geändert
+
+- Anpassungen wegen openDesk V1.0 (z. B. Screenshots)
+- Textanpassungen „FIT-SB-Sitzungen“
+
+## 2024-11-14
 
 ### Initiale Version veröffentlicht
 
