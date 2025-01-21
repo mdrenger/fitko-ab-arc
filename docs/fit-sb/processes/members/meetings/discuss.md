@@ -13,7 +13,7 @@ Das Board ist in Spalten unterteilt, wobei jede Spalte einen Status darstellt. D
 
 :::note[Hinweis]
 
-Sitzungsthemen sind auch in verschiedenen Arbeitspaketansichten zu finden, zum Beispiel in **Alle offenen Sitzungsthemen** und **Alle Sitzungsthemen**. Zudem erscheinen sie in den standardmäßig angezeigten Ansichten wie **Alle offenen**.
+Sitzungsthemen sind auch in verschiedenen Arbeitspaketansichten zu finden, zum Beispiel in [**01-Aktuelle FIT-SB-Sitzung**](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages?query_id=240), [**02-Alle offenen FIT-SB-Sitzungsthemen**](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages?query_id=241) und [**03-Alle FIT-SB-Sitzungsthemen**](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages?query_id=85). Zudem erscheinen sie in den standardmäßig angezeigten Ansichten wie **Alle offenen**.
 
 :::
 
@@ -47,7 +47,6 @@ Anleitungen zur Anpassung der Benachrichtigungseinstellungen entnehmen Sie bitte
 
 :::note[Hilfreiche Hinweise zur Anpassung der Benachrichtigungseinstellungen]
 
-* Sitzungsthemen gehören zu den Arbeitspaketen in OpenProject.
-* Die Felder **Zugewiesen an** und **Verantwortlich** sind derzeit in Sitzungsthemen nicht verfügbar.
+Sitzungsthemen gehören zu den Arbeitspaketen in OpenProject.
 
 :::

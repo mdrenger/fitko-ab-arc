@@ -16,14 +16,10 @@ Alle hinterlegten Informationen sind prinzipiell für jede beteiligte Person gee
 
 ### Informationen zur Sitemap-Grafik
 
-<div className='sitemap-description'>
-
 Die Sitemap-Grafik erlaubt eine schnelle und direkte Navigation zu allen Themenbereichen dieser Webpräsenz.  
 In der oberen Hälfte befinden sich prozessorientierte Beschreibungen im Umfeld des Standardisierungsboards für Föderale IT-Standards. Der linke Quadrant fokussiert dabei die Prozesse für FIT-SB-Mitglieder, der rechte entsprechend für die FIT-SB-Geschäftsstelle (FIT-SB-GS).  
 Die untere Hälfte enthält allgemeine Grundlagen zu FIT-SB-spezifischen Anpassungen im Umfeld von openDesk, OpenProject und Nextcloud sowie zwei konkrete, praktische Beispiele für die Erledigung FIT-SB-typischer Aufgaben.
 
-</div>
-
-<div className="svg-border svg-width100">
+<div className="svg-border svg-max-width-900">
   <SitemapSvg />
 </div>
