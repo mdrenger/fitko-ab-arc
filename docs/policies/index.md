@@ -44,3 +44,9 @@ Bund und Länder streben die kooperative, einheitliche, zukunftsweisende und eff
 Um die Chancen zu nutzen, die sich aus einer stärkeren Vernetzung der IT-Systeme von Bund und Ländern ergeben können, ist es notwendig alle beteiligten Partner auf ein angemessenes Sicherheitsniveau zu bringen. In dieser Fortschreibung der Leitlinie aus dem Jahr 2013 soll sich nun verstärkt auf die Wirkung von Sicherheitsmaßnahmen, insbesondere auf die Frage einer lückenlosen Umsetzung von Sicherheitskonzepten, und deren Messbarkeit fokussiert werden.
 
 - [Leitlinie für die Informationssicherheit in der öffentlichen Verwaltung](./informationssicherheitsleitlinie.md)
+
+### Barrierefreie-Informationstechnik-Verordnung
+Die [BITV 2.0](http://www.gesetze-im-internet.de/bitv_2_0/BJNR184300011.html) als Umsetzung des [§12 b des Behindertengleichstellungsgesetzes](https://www.gesetze-im-internet.de/bgg/BJNR146800002.html) beschreibt Anforderungen an die barrierefreie Gestaltung von Websites, Webanwendungen, mobilen Anwendungen, elektronisch unterstützten Verwaltungsabläufen und grafischen Programmoberflächen – also jegliche IT-Lösungen. 
+Sie gilt für die öffentliche Verwaltung des Bundes.
+
+- [Barrierefreie-Informationstechnik-Verordnung](./barrierefreie-informationstechnikverordnung.md)
