@@ -64,7 +64,7 @@ Das Feld **Zugewiesen an** benennt die Person, die mit der Erstellung und Bereit
 
 ## Sitzungsunterlagen hinzufügen
 
-Um Unterlagen einem Sitzungsthema hinzuzufügen, empfehlen wir Ihnen, die folgenden Schritte in der Nextcloud auszuführen:
+Um Unterlagen einem Sitzungsthema hinzuzufügen, empfehlen wir Ihnen, wie folgt vorzugehen:
 
 :::note[Hinweis]
 
@@ -92,4 +92,4 @@ Nutzen Sie anschließend die Suchzeile, um Ihr Sitzungsthema zu finden (z. B. du
 
 [![Ordner 03_Sitzungen Nextcloud Sitzungungsordner Details Suche](/images/fit-standardisierungsboard/submit-8-Sitzungsordner_Details_OP.png)](/images/fit-standardisierungsboard/submit-8-Sitzungsordner_Details_OP.png)
 
-Zusätzliche Informationen zum allgemeinen Speichern von Artefakten in openDesk finden Sie unter [hier](/docs/fit-sb/processes/basics/artefacts/save.md).
+Zusätzliche Informationen zum allgemeinen Speichern von Artefakten in openDesk finden Sie [hier](/docs/fit-sb/processes/basics/artefacts/save.md).
