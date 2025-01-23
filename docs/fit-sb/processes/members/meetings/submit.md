@@ -68,7 +68,7 @@ Um Unterlagen einem Sitzungsthema hinzuzufügen, empfehlen wir Ihnen, wie folgt 
 
 :::note[Hinweis]
 
-Wir empfehlen Ihnen, Ihre Sitzungsunterlagen im PDF-Format abzulegen. Zusätzlich können Sie gerne auch das Rohdokument bereitstellen.
+Wir empfehlen Ihnen, Ihre Sitzungsunterlagen im PDF-Format abzulegen. Zusätzlich können Sie gerne auch das Rohdokument bereitstellen. 
 
 :::
 
