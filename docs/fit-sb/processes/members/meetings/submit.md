@@ -62,9 +62,8 @@ Das Feld **Verantwortlich** benennt die Person, die für die Erstellung und Bere
 Das Feld **Zugewiesen an** benennt die Person, die mit der Erstellung und Bereitstellung der Sitzungsunterlage beauftragt ist.
 
 
-
-## Sitzungsunterlagen hinzufügen <br/>
-Um Ihrem Sitzungsthema Unterlagen hinzuzufügen, folgen Sie den nachfolgenden Schritten (empfohlene Vorgehensweise):
+## Sitzungsunterlagen hinzufügen
+Um Ihrem Sitzungsthema Unterlagen hinzuzufügen, folgen Sie den nachfolgenden Schritten in der Nextcloud (empfohlene Vorgehensweise):
 
 :::note[Hinweis]
 
@@ -72,23 +71,23 @@ Es wird empohlen Ihre Sitzungsunterlagen im PDF-Format abzulegen. Gerne können 
 
 :::
 
-
 1. Navigieren Sie zum Ordner **03_Sitzungen** in der Nextcloud ([Direktlink](https://fs.fitko.opendesk.live/apps/files/files?dir=/01_IT-PLR/01_Gremien/itPLR-24-024_FIT-SB/01_Organisation/03_Sitzungen)).
 
 [![Ordner 03_Sitzungen Nextcloud](/images/fit-standardisierungsboard/submit-5-Ordner_03_Sitzungen.png)](/images/fit-standardisierungsboard/submit-5-Ordner_03_Sitzungen.png)
 
-2. Wählen Sie den Ordner mit dem passenden Sitzungsdatum aus. <br/> 
-Benennen Sie Ihre Datei nach dem folgenden Schema "JJJJMMTT (Datum des Sitzungstages)_FIT-SB_TOP-XX (Nummer des TOPs)_(eigentlicher Titel des Themas)" und legen diese hier ab. <br/>
-Bsp.: <br/>
+2. Öffnen Sie den Ordner mit dem passenden Sitzungsdatum. <br/> 
+Benennen Sie Ihre Datei nach dem folgenden Schema **JJJJMMTT (Datum des Sitzungstages)__FIT-SB_TOP-XX (Nummer des TOPs in der Besprechung)_(eigentlicher Titel des Themas)** und legen diese hier ab. <br/>
+Bspw.: <br/>
 
 [![Ordner 03_Sitzungen Nextcloud Sitzungungsordner](/images/fit-standardisierungsboard/submit-6-Sitzungsordner.png)](/images/fit-standardisierungsboard/submit-6-Sitzungsordner.png)
 
-3. Verknüpfen Sie Ihre Unterlage mit Ihrem Sitzungsthema. <br/>
-Dazu öffnen Sie die Details Ihrer Datei
+3. Verknüpfen Sie die Unterlage mit Ihrem Sitzungsthema. <br/>
+Dazu öffnen Sie die Details Ihrer Datei...
 
 [![Ordner 03_Sitzungen Nextcloud Sitzungungsordner Details](/images/fit-standardisierungsboard/submit-7-Sitzungsordner_Details.png)](/images/fit-standardisierungsboard/submit-7-Sitzungsordner_Details.png)
 
-und wechseln zum Eintrag **OpenProject**. Suchen Sie dann über die Suchzeile Ihr Sitzungsthema (bspw. über die Eingabe der ID) und wählen dieses aus.
+...und wechseln zum Eintrag **OpenProject**. <br/> 
+Suchen Sie dann über die Suchzeile Ihr Sitzungsthema (bspw. über die Eingabe der ID) und wählen dieses aus.
 
 [![Ordner 03_Sitzungen Nextcloud Sitzungungsordner Details Suche](/images/fit-standardisierungsboard/submit-8-Sitzungsordner_Details_OP.png)](/images/fit-standardisierungsboard/submit-8-Sitzungsordner_Details_OP.png)
 
