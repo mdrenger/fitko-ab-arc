@@ -10,7 +10,7 @@ Die Frist zur Anmeldung eines Sitzungsthemas für die nächste Sitzung können S
 
 Wenn Sie Themen zur Diskussion oder für einen Beschluss in einer der kommenden FIT-SB-Sitzungen einreichen möchten, stehen Ihnen verschiedene Möglichkeiten zur Verfügung. 
 
-Für eine schnelle und einfache Möglichkeit, gehen Sie wie folgt vor:
+Für eine schnelle und einfache Möglichkeit, gehen Sie wie folgt vor: 
 
 :::note[Hinweis]
 
