@@ -88,8 +88,9 @@ Dazu öffnen Sie die Details Ihrer Datei
 
 [![Ordner 03_Sitzungen Nextcloud Sitzungungsordner Details](/images/fit-standardisierungsboard/submit-7-Sitzungsordner_Details.png)](/images/fit-standardisierungsboard/submit-7-Sitzungsordner_Details.png)
 
-und wechseln Sie auf das Register **OpenProject**
+und wechseln zum Eintrag **OpenProject**. Suchen Sie dann über die Suchzeile Ihr Sitzungsthema (bspw. über die Eingabe der ID) und wählen dieses aus.
 
+[![Ordner 03_Sitzungen Nextcloud Sitzungungsordner Details Suche](/images/fit-standardisierungsboard/submit-8-Sitzungsordner_Details_OP.png)](/images/fit-standardisierungsboard/submit-8-Sitzungsordner_Details_OP.png)
 
 
 Weitere Informationen zum generellen Speichern von Artefakten in openDesk erhalten Sie ausserdem unter [Artefakte in openDesk speichern](/docs/fit-sb/processes/basics/artefacts/save.md).
