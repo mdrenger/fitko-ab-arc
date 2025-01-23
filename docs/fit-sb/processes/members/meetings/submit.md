@@ -63,6 +63,7 @@ Das Feld **Zugewiesen an** benennt die Person, die mit der Erstellung und Bereit
 
 
 ## Sitzungsunterlagen hinzufügen
+
 Um Unterlagen einem Sitzungsthema hinzuzufügen, empfehlen wir Ihnen, die folgenden Schritte in der Nextcloud auszuführen:
 
 :::note[Hinweis]
@@ -76,24 +77,19 @@ Wir empfehlen Ihnen, Ihre Sitzungsunterlagen im PDF-Format abzulegen. Zusätzlic
 [![Ordner 03_Sitzungen Nextcloud](/images/fit-standardisierungsboard/submit-5-Ordner_03_Sitzungen.png)](/images/fit-standardisierungsboard/submit-5-Ordner_03_Sitzungen.png)
 
 2. Öffnen Sie den Ordner mit dem entsprechenden Sitzungsdatum. <br/>
-Speichern Sie Ihre Datei nach folgendem Schema ab: **JJJJMMTT (Datum der Sitzung)__SAG-DG_TOP-XX (Nummer des Tagesordnungspunkts in der Besprechung)_(Titel des Themas)** und legen Sie sie dort ab.  
+Speichern Sie Ihre Datei nach folgendem Schema ab: **JJJJMMTT (Datum der Sitzung)__FIT-SB_TOP-XX (Nummer des Tagesordnungspunkts in der Besprechung)_(Titel des Themas)** und legen Sie sie dort ab.  
 Zum Beispiel:
-
-Öffnen Sie den Ordner mit dem passenden Sitzungsdatum. <br/> 
-Benennen Sie Ihre Datei nach dem folgenden Schema **JJJJMMTT (Datum des Sitzungstages)__FIT-SB_TOP-XX (Nummer des TOPs in der Besprechung)_(eigentlicher Titel des Themas)** und legen diese hier ab. <br/>
-Bspw.: <br/>
 
 [![Ordner 03_Sitzungen Nextcloud Sitzungungsordner](/images/fit-standardisierungsboard/submit-6-Sitzungsordner.png)](/images/fit-standardisierungsboard/submit-6-Sitzungsordner.png)
 
-3. Verknüpfen Sie die Unterlage mit Ihrem Sitzungsthema. <br/>
-Dazu öffnen Sie die Details Ihrer Datei...
+3. Verknüpfen Sie die Unterlage mit Ihrem Sitzungsthema.  
+Öffnen Sie dazu die Details der Datei...
 
 [![Ordner 03_Sitzungen Nextcloud Sitzungungsordner Details](/images/fit-standardisierungsboard/submit-7-Sitzungsordner_Details.png)](/images/fit-standardisierungsboard/submit-7-Sitzungsordner_Details.png)
 
-...und wechseln zum Eintrag **OpenProject**. <br/> 
-Suchen Sie dann über die Suchzeile Ihr Sitzungsthema (bspw. über die Eingabe der ID) und wählen dieses aus.
+...und navigieren Sie zum Eintrag **OpenProject**. <br/>
+Nutzen Sie anschließend die Suchzeile, um Ihr Sitzungsthema zu finden (z. B. durch Eingabe der ID), und wählen Sie es aus.
 
 [![Ordner 03_Sitzungen Nextcloud Sitzungungsordner Details Suche](/images/fit-standardisierungsboard/submit-8-Sitzungsordner_Details_OP.png)](/images/fit-standardisierungsboard/submit-8-Sitzungsordner_Details_OP.png)
 
-
-Weitere Informationen zum generellen Speichern von Artefakten in openDesk erhalten Sie ausserdem unter [Artefakte in openDesk speichern](/docs/fit-sb/processes/basics/artefacts/save.md).
+Zusätzliche Informationen zum allgemeinen Speichern von Artefakten in openDesk finden Sie unter [hier](/docs/fit-sb/processes/basics/artefacts/save.md).
