@@ -10,7 +10,7 @@ Die Frist zur Anmeldung eines Sitzungsthemas für die nächste Sitzung können S
 
 Wenn Sie Themen zur Diskussion oder für einen Beschluss in einer der kommenden FIT-SB-Sitzungen einreichen möchten, stehen Ihnen verschiedene Möglichkeiten zur Verfügung. 
 
-Für eine schnelle und einfache Möglichkeit, gehen Sie wie folgt vor: 
+Für eine schnelle und einfache Möglichkeit, gehen Sie wie folgt vor:
 
 :::note[Hinweis]
 
@@ -63,5 +63,29 @@ Das Feld **Zugewiesen an** benennt die Person, die mit der Erstellung und Bereit
 
 
 
-3. Sitzungsunterlagen hinzufügen <br/>
-Um Ihrem Sitzungsthema Unterlagen hinzuzufügen, folgen Sie den Schritten unter [Artefakte in openDesk speichern](/docs/fit-sb/processes/basics/artefacts/save.md).
+## Sitzungsunterlagen hinzufügen <br/>
+Um Ihrem Sitzungsthema Unterlagen hinzuzufügen, folgen Sie den nachfolgenden Schritten (empfohlene Vorgehensweise):
+
+:::note[Hinweis]
+
+Legen Sie Ihre Sitzungsunterlagen bitte im PDF-Format ab. Gerne können Sie zusätzlich die Rohdatei bereitstellen.
+
+:::
+
+### Legen Sie die Sitzungsunterlage in der Nextcloud ab <br/>
+
+1. Navigieren Sie zum Ordner **03_Sitzungen** in der Nextcloud ([Direktlink](https://fs.fitko.opendesk.live/apps/files/files?dir=/01_IT-PLR/01_Gremien/itPLR-24-024_FIT-SB/01_Organisation/03_Sitzungen)).
+
+[![Ordner 03_Sitzungen Nextcloud](/images/fit-standardisierungsboard/submit-5-Ordner_03_Sitzungen.png)](/images/fit-standardisierungsboard/submit-5-Ordner_03_Sitzungen.png)
+
+2. Wählen Sie den Ordner mit dem passenden Sitzungsdatum aus. <br/> 
+Benennen Sie Ihre Datei nach dem folgenden Schema "Datum des Sitzungstags"_FIT-SB_TOP-"Nummer des TOPs"_Titel des Themas" und legen diese hier ab. <br/>
+Bsp.: <br/>
+
+[![Ordner 03_Sitzungen Nextcloud Sitzungungsordner](/images/fit-standardisierungsboard/submit-6-Sitzungsordner.png)](/images/fit-standardisierungsboard/submit-6-Sitzungsordner.png)
+
+
+2. Verknüpfen Sie 
+
+
+Weitere Informationen zum generellen Speichern von Artefakten in openDesk erhalten Sie ausserdem unter [Artefakte in openDesk speichern](/docs/fit-sb/processes/basics/artefacts/save.md).
