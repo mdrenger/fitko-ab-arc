@@ -68,24 +68,28 @@ Um Ihrem Sitzungsthema Unterlagen hinzuzufügen, folgen Sie den nachfolgenden Sc
 
 :::note[Hinweis]
 
-Legen Sie Ihre Sitzungsunterlagen bitte im PDF-Format ab. Gerne können Sie zusätzlich die Rohdatei bereitstellen.
+Es wird empohlen Ihre Sitzungsunterlagen im PDF-Format abzulegen. Gerne können Sie zusätzlich das Rohdokument bereitstellen.
 
 :::
 
-### Legen Sie die Sitzungsunterlage in der Nextcloud ab <br/>
 
 1. Navigieren Sie zum Ordner **03_Sitzungen** in der Nextcloud ([Direktlink](https://fs.fitko.opendesk.live/apps/files/files?dir=/01_IT-PLR/01_Gremien/itPLR-24-024_FIT-SB/01_Organisation/03_Sitzungen)).
 
 [![Ordner 03_Sitzungen Nextcloud](/images/fit-standardisierungsboard/submit-5-Ordner_03_Sitzungen.png)](/images/fit-standardisierungsboard/submit-5-Ordner_03_Sitzungen.png)
 
 2. Wählen Sie den Ordner mit dem passenden Sitzungsdatum aus. <br/> 
-Benennen Sie Ihre Datei nach dem folgenden Schema "Datum des Sitzungstags"_FIT-SB_TOP-"Nummer des TOPs"_Titel des Themas" und legen diese hier ab. <br/>
+Benennen Sie Ihre Datei nach dem folgenden Schema "JJJJMMTT (Datum des Sitzungstages)_FIT-SB_TOP-XX (Nummer des TOPs)_(eigentlicher Titel des Themas)" und legen diese hier ab. <br/>
 Bsp.: <br/>
 
 [![Ordner 03_Sitzungen Nextcloud Sitzungungsordner](/images/fit-standardisierungsboard/submit-6-Sitzungsordner.png)](/images/fit-standardisierungsboard/submit-6-Sitzungsordner.png)
 
+3. Verknüpfen Sie Ihre Unterlage mit Ihrem Sitzungsthema. <br/>
+Dazu öffnen Sie die Details Ihrer Datei
 
-2. Verknüpfen Sie 
+[![Ordner 03_Sitzungen Nextcloud Sitzungungsordner Details](/images/fit-standardisierungsboard/submit-7-Sitzungsordner_Details.png)](/images/fit-standardisierungsboard/submit-7-Sitzungsordner_Details.png)
+
+und wechseln Sie auf das Register **OpenProject**
+
 
 
 Weitere Informationen zum generellen Speichern von Artefakten in openDesk erhalten Sie ausserdem unter [Artefakte in openDesk speichern](/docs/fit-sb/processes/basics/artefacts/save.md).
