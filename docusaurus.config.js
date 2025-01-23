@@ -14,7 +14,7 @@ module.exports = {
   onBrokenMarkdownLinks: 'throw',
   favicon: 'favicon.png',
   customFields: {
-    feedbackUrl: 'https://docs.fitko.de/feedback',
+    feedbackUrl: `${gitlabUrl}/${gitlabProjectPath}/-/issues`,
     sourceCodeUrl: `${gitlabUrl}/${gitlabProjectPath}`,
   },
   i18n: {
