@@ -63,19 +63,23 @@ Das Feld **Zugewiesen an** benennt die Person, die mit der Erstellung und Bereit
 
 
 ## Sitzungsunterlagen hinzufügen
-Um Ihrem Sitzungsthema Unterlagen hinzuzufügen, folgen Sie den nachfolgenden Schritten in der Nextcloud (empfohlene Vorgehensweise):
+Um Unterlagen einem Sitzungsthema hinzuzufügen, empfehlen wir Ihnen, die folgenden Schritte in der Nextcloud auszuführen:
 
 :::note[Hinweis]
 
-Es wird empohlen Ihre Sitzungsunterlagen im PDF-Format abzulegen. Gerne können Sie zusätzlich das Rohdokument bereitstellen.
+Wir empfehlen Ihnen, Ihre Sitzungsunterlagen im PDF-Format abzulegen. Zusätzlich können Sie gerne auch das Rohdokument bereitstellen.
 
 :::
 
-1. Navigieren Sie zum Ordner **03_Sitzungen** in der Nextcloud ([Direktlink](https://fs.fitko.opendesk.live/apps/files/files?dir=/01_IT-PLR/01_Gremien/itPLR-24-024_FIT-SB/01_Organisation/03_Sitzungen)).
+1. Öffnen Sie in der Nextcloud den Ordner **03_Sitzungen**. ([Direktlink](https://fs.fitko.opendesk.live/apps/files/files?dir=/01_IT-PLR/01_Gremien/itPLR-24-024_FIT-SB/01_Organisation/03_Sitzungen)).
 
 [![Ordner 03_Sitzungen Nextcloud](/images/fit-standardisierungsboard/submit-5-Ordner_03_Sitzungen.png)](/images/fit-standardisierungsboard/submit-5-Ordner_03_Sitzungen.png)
 
-2. Öffnen Sie den Ordner mit dem passenden Sitzungsdatum. <br/> 
+2. Öffnen Sie den Ordner mit dem entsprechenden Sitzungsdatum. <br/>
+Speichern Sie Ihre Datei nach folgendem Schema ab: **JJJJMMTT (Datum der Sitzung)__SAG-DG_TOP-XX (Nummer des Tagesordnungspunkts in der Besprechung)_(Titel des Themas)** und legen Sie sie dort ab.  
+Zum Beispiel:
+
+Öffnen Sie den Ordner mit dem passenden Sitzungsdatum. <br/> 
 Benennen Sie Ihre Datei nach dem folgenden Schema **JJJJMMTT (Datum des Sitzungstages)__FIT-SB_TOP-XX (Nummer des TOPs in der Besprechung)_(eigentlicher Titel des Themas)** und legen diese hier ab. <br/>
 Bspw.: <br/>
 
