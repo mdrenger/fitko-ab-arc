@@ -60,36 +60,3 @@ Das Feld **Verantwortlich** benennt die Person, die für die Erstellung und Bere
 ### Feld „Zugewiesen an“
 
 Das Feld **Zugewiesen an** benennt die Person, die mit der Erstellung und Bereitstellung der Sitzungsunterlage beauftragt ist.
-
-
-## Sitzungsunterlagen hinzufügen
-
-Um Unterlagen einem Sitzungsthema hinzuzufügen, empfehlen wir Ihnen, wie folgt vorzugehen:
-
-:::note[Hinweis]
-
-Wir empfehlen Ihnen, Ihre Sitzungsunterlagen im PDF-Format abzulegen. Zusätzlich können Sie gerne auch das Rohdokument bereitstellen. 
-
-:::
-
-1. Öffnen Sie in der Nextcloud den Ordner **03_Sitzungen**. ([Direktlink](https://fs.fitko.opendesk.live/apps/files/files?dir=/01_IT-PLR/01_Gremien/itPLR-24-024_FIT-SB/01_Organisation/03_Sitzungen)).
-
-[![Ordner 03_Sitzungen Nextcloud](/images/fit-standardisierungsboard/submit-5-Ordner_03_Sitzungen.png)](/images/fit-standardisierungsboard/submit-5-Ordner_03_Sitzungen.png)
-
-2. Öffnen Sie den Ordner mit dem entsprechenden Sitzungsdatum. <br/>
-Speichern Sie Ihre Datei nach folgendem Schema ab: **JJJJMMTT (Datum der Sitzung)__FIT-SB_TOP-XX (Nummer des Tagesordnungspunkts in der Besprechung)_(Titel des Themas)** und legen Sie sie dort ab.  
-Zum Beispiel:
-
-[![Ordner 03_Sitzungen Nextcloud Sitzungungsordner](/images/fit-standardisierungsboard/submit-6-Sitzungsordner.png)](/images/fit-standardisierungsboard/submit-6-Sitzungsordner.png)
-
-3. Verknüpfen Sie die Unterlage mit Ihrem Sitzungsthema.  
-Öffnen Sie dazu die Details der Datei...
-
-[![Ordner 03_Sitzungen Nextcloud Sitzungungsordner Details](/images/fit-standardisierungsboard/submit-7-Sitzungsordner_Details.png)](/images/fit-standardisierungsboard/submit-7-Sitzungsordner_Details.png)
-
-...und navigieren Sie zum Eintrag **OpenProject**. <br/>
-Nutzen Sie anschließend die Suchzeile, um Ihr Sitzungsthema zu finden (z. B. durch Eingabe der ID), und wählen Sie es aus.
-
-[![Ordner 03_Sitzungen Nextcloud Sitzungungsordner Details Suche](/images/fit-standardisierungsboard/submit-8-Sitzungsordner_Details_OP.png)](/images/fit-standardisierungsboard/submit-8-Sitzungsordner_Details_OP.png)
-
-Zusätzliche Informationen zum allgemeinen Speichern von Artefakten in openDesk finden Sie [hier](/docs/fit-sb/processes/basics/artefacts/save.md).
