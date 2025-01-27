@@ -2,10 +2,9 @@
 title: Sitzungsunterlagen hinzufügen
 ---
 
-Es kann hilfreich sein, zu einem Sitzungsthema relevante Unterlagen bereitzustellen. <br/>
+Es kann sinnvoll sein, zu einem Sitzungsthema passende Unterlagen hinzuzufügen. <br/>
 
-Die empfohlene Vorgehensweise zum Hinzufügen von Unterlagen finden Sie hier:
-
+Die empfohlene Vorgehensweise dafür finden Sie hier:
 
 :::note[Hinweis]
 
@@ -35,7 +34,6 @@ Nutzen Sie anschließend die Suchzeile, um Ihr Sitzungsthema zu finden (z. B. du
 4. Aktualisieren Sie die Felder im Sitzungsthema in OpenProject für Sitzungsunterlagen<br/>
 Der Abschnitt **Bereitstellung der Sitzungsunterlagen** dient dazu, zu dokumentieren, ob und von wem Sitzungsunterlagen bereitgestellt wurden. <br/>
 Bitte aktualisieren Sie die entsprechenden Felder, sobald Sie eine Unterlage bereitgestellt haben. <br/>
-Zum Beispiel:
 
 [![Abschnitt Bereitstellung der Sitzungsunterlagen](/images/fit-standardisierungsboard/add-5-Bereitstellung-der-Sitzungsunterlagen.png)](/images/fit-standardisierungsboard/add-5-Bereitstellung-der-Sitzungsunterlagen.png)
 
