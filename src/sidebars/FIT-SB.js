@@ -51,7 +51,8 @@ module.exports = {
                             id: 'fit-sb/processes/members/meetings/index',
                         },
                         items: [
-                            'fit-sb/processes/members/meetings/submit', 
+                            'fit-sb/processes/members/meetings/submit',
+                            'fit-sb/processes/members/meetings/add', 
                             'fit-sb/processes/members/meetings/discuss',
                             'fit-sb/processes/members/meetings/working-packages', 
                         ]
