@@ -21,6 +21,6 @@ Voraussetzung: Die Einladung zum Sitzungstermin wurde per E-Mail an die FIT-SB-M
 |Im Anschluss wird der Vorentwurf mit dem FIT-SB-Vorsitz abgestimmt|Browser -> Drucken als PDF + E-Mail|
 |Nach Abstimmung des Vorentwurfs mit dem FIT-SB-Vorsitz wird der Entwurf den FIT-SB-Mitgliedern zugesandt|Termineinladung wird aktualisiert mit Tagesordnung als PDF-Druck, Besprechung -> Checkbox "Eingeladen" pflegen|
 |Weitere Stakeholder können über die Agenda informiert werden|E-Mail mit PDF-Druck der Tagesordnung (bzw. Auszug)|
-|Gäste können per Termineinladung hinzugefügt werden|-|
+|Gäste können per Termineinladung hinzugefügt werden|-| 
 |Die FIT-SB-GS prüft und fordert ggf. Unterlagen zu den Tagesordnungspunkten ein|Ablage in der Nextcloud, Reminder per E-Mail an FIT-SB-Mitglieder|
 |Nachdem die Unterlagen vorbereitet sind, versendet die FIT-SB-GS die finale Agenda mit den Unterlagen|Termineinladung wird aktualisiert mit Tagesordnung als PDF-Druck, ggfs. Link zur Nextcloud zu Unterlagen|
