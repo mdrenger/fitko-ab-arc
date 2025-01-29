@@ -11,7 +11,7 @@ Vielen Dank für Ihre Geduld!
 
 Voraussetzung: Die Einladung zum Sitzungstermin wurde per E-Mail an die FIT-SB-Mitglieder sowie deren Vertreter verschickt. <br/> Des Weiteren wurden bereits Sitzungsthemen von FIT-SB-Mitgliedern eingereicht oder von der FIT-SB-GS erstellt (s.a. [Einreichung bzw. Erstellung von Sitzungsthemen](/docs/fit-sb/processes/members/meetings/submit.md)).
 
-Wenn dies in der Spalte **Wie** nicht anders beschrieben ist, befinden wir uns in OpenProject im Projekt "itPLR-24-024_FIT-SB".
+Wenn dies in der Spalte **Wie** nicht anders beschrieben ist, befinden wir uns in OpenProject im Projekt **itPLR-24-024_FIT-SB**.
 
 
 |Was|Wie|
