@@ -6,7 +6,7 @@ Auf dieser Seite erfahren Sie, welche Schritte die FIT-SB-Geschäftsstelle zur V
 
 :::note[Hinweis]
 
-Wenn in der Spalte **Ausführung** keine abweichende Angabe steht, befinden wir uns beim Ausführen der Schritte in OpenProject im Projekt **itPLR-24-024_FIT-SB**.
+Wenn in der Spalte **Ausführung** keine abweichende Angabe steht, befinden wir uns beim Ausführen der Schritte in OpenProject im [Projekt **itPLR-24-024_FIT-SB**](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/).
 
 :::
 
@@ -29,6 +29,6 @@ Wenn in der Spalte **Ausführung** keine abweichende Angabe steht, befinden wir 
 
 :::note[Hinweis]
 
-Weitere Informationen zur Bearbeitung von Sitzungsthemen und zum Hinzufügen von Sitzungsunterlagen finden Sie auf den Seiten [Sitzungsthemen einreichen](https://docs.fitko.de/fit/fit-sb/processes/members/meetings/submit) und [Sitzungsunterlagen hinzufügen](https://docs.fitko.de/fit/fit-sb/processes/members/meetings/add).
+Weitere Informationen zur Bearbeitung von Sitzungsthemen und zum Hinzufügen von Sitzungsunterlagen finden Sie auf den Seiten [Sitzungsthemen einreichen](/docs/fit-sb/processes/members/meetings/submit.md) und [Sitzungsunterlagen hinzufügen](/docs/fit-sb/processes/members/meetings/add.md).
 
 :::

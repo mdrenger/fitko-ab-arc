@@ -6,7 +6,7 @@ Auf dieser Seite erfahren Sie, welche Schritte die FIT-SB-Geschäftsstelle zur D
 
 :::note[Hinweis]
 
-Wenn in der Spalte **Ausführung** keine abweichende Angabe steht, befinden wir uns beim Ausführen der Schritte in OpenProject im Projekt **itPLR-24-024_FIT-SB**.
+Wenn in der Spalte **Ausführung** keine abweichende Angabe steht, befinden wir uns beim Ausführen der Schritte in OpenProject im [Projekt **itPLR-24-024_FIT-SB**](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/).
 
 :::
 
