@@ -2,14 +2,13 @@
 title: Eine Sitzung durchführen
 ---
 
-:::note[Seite im Aufbau 🚧]
+Auf dieser Seite erfahren Sie, welche Schritte die FIT-SB-Geschäftsstelle zur Durchführung einer FIT-SB-Sitzung unternimmt und wie diese im Detail umgesetzt werden.
 
-Wir arbeiten für Sie daran, diese Seite mit aktuellen Informationen zu füllen. Bitte schauen Sie später noch einmal vorbei, um weitere Inhalte zu sehen.  
-Vielen Dank für Ihre Geduld!
-
-:::
+:::note[Hinweis]
 
 Wenn in der Spalte **Ausführung** keine abweichende Angabe steht, befinden wir uns beim Ausführen der Schritte in OpenProject im Projekt **itPLR-24-024_FIT-SB**.
+
+:::
 
 |Schritte|Ausführung|
 |-|-|
