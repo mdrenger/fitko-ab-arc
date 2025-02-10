@@ -12,17 +12,15 @@ Wenn in der Spalte **Ausführung** keine abweichende Angabe steht, befinden wir 
 
 |Schritte|Ausführung|
 |-|-|
-|Formulieren Sie die während der Sitzung in den TOPs eingetragenen Notizen aus.|Um das Notizfeld eines mit der Besprechung verknüpften Elements zu bearbeiten, klicken Sie auf die drei Punkte rechts neben dem Benutzerfeld und wählen Sie **Bearbeiten**. Formulieren Sie dort Ihre Notizen (Bemerkungen, entstehende Aufgaben, Beschlüsse,...) aus.|
-|Erstellen Sie ein versendbares Protokoll.|Übertragen Sie die ausformulierten Notizen nochmals manuell in eine Word-Vorlage (Protokollvorlage).|
-|Senden Sie den Protokollentwurf mit Sitzungsunterlagen und Anlagen an die Sitzungsteilnehmer.|Exportieren Sie die Word-Datei in eine PDF-Datei. Versenden Sie den Protokollentwurf über die Mailingliste. Fügen Sie in die E-Mail den Protokollentwurf, die Sitzungsunterlagen und ggfs. weitere Anlagen bei.|
-|Finalisierungen Sie das Protokoll.|Sollten die Sitzungsteilnehmer Einwände melden, passen Sie den Protokollentwurf an indem Sie die Notizen in der Besprechung aktualisieren wie auch die übertragenen Einträge in die Word-Datei.|
-|Senden Sie das finale Protokoll an die Sitzungsteilnehmer.|Exportieren Sie die Word-Datei erneut in eine PDF-Datei. Versenden Sie das finale Protokoll über die Mailingliste.|
-|Räumen Sie die Sitzungsthemen auf.|Setzen Sie Sitzungsthemen, die abgeschlossen sind, auf den Status **Abgeschlossen**, Sitzungsthemen, die erneut besprochen werden auf **nächste Sitzung** und alle Sitzungsthemen, die später erneut aufkommen könnten auf **Themenspeicher**.|
-|Räumen Sie die Sitzungsthemen auf.|Setzen Sie Sitzungsthemen, die abgeschlossen sind, auf den Status **Abgeschlossen**, Sitzungsthemen, die erneut besprochen werden auf **nächste Sitzung** und alle Sitzungsthemen, die später erneut aufkommen könnten auf **Themenspeicher**.|
-|Für alle entstandenen Aufgaben werden Arbeitspakete angelegt|(Typ = Epic oder Aufgabe)|
-|Spätestens **zwei** Wochen nach der Sitzung: <br/> Das Protokoll wird finalisiert und bereitgestellt|Besprechung -> Aktualisierung der Notizfelder der Tagesordnungspunkte oder Aufgabenpakete (inkl. Sitzungsthemen) <br/> Word-Vorlage -> Übertragen der Informationen in eine Word-Vorlage <br/> Druck als PDF + E-Mail|
-|In der Besprechung/Sitzung wurden gegebenenfalls Beschlüsse in den Notizfeldern der Sitzungsthemen festgehalten.|Diese werden zusätzlich im Feld „Beschluss“ der Sitzungsthemen eingepflegt.|
-|Das Protokoll wird veröffentlicht|https://www.fitko.de/foederale-koordination/gremienarbeit/foederales-it-standardisierungsboard|
+|Formulieren Sie die während der Sitzung in den TOPs festgehaltenen Notizen detailliert aus.|Um das Notizfeld eines mit der Besprechung verknüpften Elements zu bearbeiten, klicken Sie auf die drei Punkte rechts neben dem Benutzerfeld und wählen Sie **Bearbeiten**. Erfassen Sie dort Ihre Notizen (Bemerkungen, anfallende Aufgaben, getroffene Beschlüsse,...).|
+|Dokumentieren Sie Beschlüsse in den jeweiligen Sitzungsthemen.|Beschlüsse werden zusätzlich im jeweiligen Sitzungsthema festgehalten. Öffnen Sie dazu das Sitzungsthema direkt aus der Besprechung, wechseln Sie im rechten Bildschirmbereich zum Register **Besprechungen** und dort auf das Register **Vergangen**. Kopieren Sie den relevanten Textabschnitt zum Beschluss in das Feld **Beschluss** oder passen Sie die Formulierung entsprechend an.|
+|Erstellen Sie einen Protokollentwurf zur Weitergabe.|Übertragen Sie die in der Besprechung hinterlegten Notizen manuell in die Word-Protokollvorlage.|
+|Senden Sie den Protokollentwurf mit Sitzungsunterlagen und Anlagen an die Sitzungsteilnehmer.|Exportieren Sie die Word-Datei als PDF und versenden Sie den Protokollentwurf über die Mailingliste. Fügen Sie der E-Mail den Protokollentwurf, die Sitzungsunterlagen und gegebenenfalls weitere Anlagen bei.|
+|Finalisieren Sie das Protokoll.|Falls die Sitzungsteilnehmer Einwände äußern, passen Sie den Protokollentwurf an, indem Sie sowohl die Notizen der Tagesordnungspunkte/Sitzungsthemen in der Besprechung als auch die übertragenen Einträge in der Word-Datei aktualisieren.|
+|Senden Sie das finale Protokoll an die Sitzungsteilnehmer.|Exportieren Sie die Word-Datei erneut als PDF und versenden Sie das finale Protokoll über die Mailingliste.|
+|Bereinigen Sie die Sitzungsthemen.|Setzen Sie abgeschlossene Sitzungsthemen auf den Status **Abgeschlossen**, solche, die in der nächsten Besprechung erneut behandelt werden, auf **nächste Sitzung**, und Themen, die später wieder aufgegriffen werden könnten, auf **Themenspeicher**.|
+|Ordnen Sie die Sitzungsunterlagen.|Nextcloud: Erstellen Sie im Sitzungsordner einen neuen Unterordner namens **Einzeldateien** und verschieben Sie alle einzelnen Sitzungsunterlagen dorthin.|
+|Lassen Sie die Sitzungsunterlage und das Protokoll veröffentlichen.|Leiten Sie die Sitzungsunterlage und das Protokoll zur Veröffentlichung [auf der FITKO-Webseite](https://www.fitko.de/foederale-koordination/gremienarbeit/foederales-it-standardisierungsboard) an die Marketing-Abteilung weiter.|
 
 :::note[Hinweis]
 
