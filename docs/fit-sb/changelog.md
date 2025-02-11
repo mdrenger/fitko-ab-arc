@@ -7,6 +7,12 @@ Alle wesentlichen Änderungen an dieser Online-Dokumentation werden auf dieser S
 
 Das Format dieser Datei basiert auf [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## 2025-11-02
+
+### Geändert
+
+- Checklisten „FIT-SB-Sitzungen“ für FIT-SB-GS aktualisiert (Vorbereitung, Durchführung, Nachbereitung).  
+
 ## 2025-01-28
 
 ### Hinzugefügt

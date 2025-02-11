@@ -27,7 +27,7 @@ Stellen Sie sicher, dass Sie das Projekt [**itPLR-24-024_FIT-SB**](https://proje
 [![Maske Sitzungsthema](/images/fit-standardisierungsboard/submit-3-AP-Maske.png)](/images/fit-standardisierungsboard/submit-3-AP-Maske.png)
 
 
-Hinweise zum Ausfüllen der FIT-SB-spezifischen Felder finden Sie jeweils über das **?** hinter der jeweiligen Feldbezeichnung im Sitzungsthema. Die Ausfüllhinweise zu den Feldern **Titel**, **Beschreibung**, **Priorität**, **Datum**, **Verantwortlich** und **Zugewiesen an** entnehmen Sie bitte den folgenden Feldbeschreibungen.
+Hinweise zum Ausfüllen der FIT-SB-spezifischen Felder finden Sie jeweils über Anklicken des **?** hinter der jeweiligen Feldbezeichnung im Sitzungsthema. Die Ausfüllhinweise zu den Feldern **Titel**, **Beschreibung**, **Priorität**, **Datum**, **Verantwortlich** und **Zugewiesen an** entnehmen Sie bitte den folgenden Feldbeschreibungen.
 
 
 ### Feld „Titel“

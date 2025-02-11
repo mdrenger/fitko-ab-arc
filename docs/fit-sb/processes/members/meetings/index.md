@@ -67,7 +67,7 @@ senden.
 #### Sitzungsunterlagen bereitstellen
 
 Referenten stellen Ihre Sitzungsunterlagen auf der Kollaborationsplattform zur Verfügung.
-Weitere Informationen, wie Sitzungsunterlagen bereitgestellt werden können, finden sich im Abschnitt [Artefakte in openDesk speichern](/docs/fit-sb/processes/basics/artefacts/save.md).
+Weitere Informationen, wie Sitzungsunterlagen bereitgestellt werden können, finden sich unter [Sitzungsunterlagen hinzufügen](/docs/fit-sb/processes/members/meetings/add.md).
 
 #### Finale Tagesordnung verteilen
 
