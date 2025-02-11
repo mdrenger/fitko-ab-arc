@@ -39,7 +39,7 @@ Bitte aktualisieren Sie die entsprechenden Felder, sobald Sie eine Unterlage ber
 
 :::note[Hinweis]
 
-Hinweise zum Ausfüllen der Felder im Abschnitt **Bereitstellung der Sitzungsunterlagen** finden Sie jeweils über das **?** hinter der jeweiligen Feldbezeichnung oder unter den Feldbeschreibungen [hier](/docs/fit-sb/processes/members/meetings/submit.md). 
+Hinweise zum Ausfüllen der Felder im Abschnitt **Bereitstellung der Sitzungsunterlagen** finden Sie jeweils über Anklicken des **?** hinter der jeweiligen Feldbezeichnung oder unter den Feldbeschreibungen [hier](/docs/fit-sb/processes/members/meetings/submit.md). 
 
 :::
 
