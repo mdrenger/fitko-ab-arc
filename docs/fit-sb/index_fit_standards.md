@@ -48,11 +48,9 @@ Eine hierarchische Darstellung der Arbeitspakete sehen Sie, wenn Sie sich [alle 
  [![FIT-STDs im Verbund und einzeln](/images/fit-standardisierungsboard/OP-Verbund-APs-Liste.png)](https://project.fitko.opendesk.live/projects/05-fit-standards/work_packages)
 
 ### Unterlagen zu den FIT-Standards {#artefacts-fit-std}
-Im Order **05_Standards** [(Direktlink)](https://fs.fitko.opendesk.live/apps/files/files?dir=/01_IT-PLR/05_Standards))in der Nextcloud finden Sie die Unterlagen zu den FIT-Standards.
+Im Order **05_Standards** [(Direktlink)](https://fs.fitko.opendesk.live/apps/files/files?dir=/01_IT-PLR/05_Standards)) in der Nextcloud finden Sie die Unterlagen zu den FIT-Standards.
 
-Dort werden Dateien zu einem FIT-Standards in je einem Ordner zusammengefasst.
-
-Dieser Ordner enthält ein Verzeichnis für jede Lebenszyklusphase mit allen  Dateien, die in dieser Phase angefallen sind.
+Pro FIT-Standard gibt es ein Verzeichnis, dass alle Unterlagen zu diesem FIT-Standard nach Lebenszyklusphasen geordnet enthält.
 
 **Verbundene FIT-Standards** sind in Ordnern zusammengefasst (bspw.:  XBau, Xbildung, XStandard Einkauf). Die **unverbundenen FIT-Standards** finden Sie im Ordner "Ohne Verbund".
 
