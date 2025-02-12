@@ -47,7 +47,7 @@ Eine hierarchische Darstellung der Arbeitspakete sehen Sie, wenn Sie sich [alle 
 
  [![FIT-STDs im Verbund und einzeln](/images/fit-standardisierungsboard/OP-Verbund-APs-Liste.png)](https://project.fitko.opendesk.live/projects/05-fit-standards/work_packages)
 
-### Unterlagen zu den FIT-Standards{#artefacts-fit-std}
+### Unterlagen zu den FIT-Standards {#artefacts-fit-std}
 Im Order **05_Standards** [(Direktlink)](https://fs.fitko.opendesk.live/apps/files/files?dir=/01_IT-PLR/05_Standards))in der Nextcloud finden Sie die Unterlagen zu den FIT-Standards.
 
 Dort werden Dateien zu einem FIT-Standards in je einem Ordner zusammengefasst.
