@@ -28,13 +28,13 @@ Für die FIT-SB-Sitzungen stehen drei Arbeitspaketansichten zur Verfügung: [**0
 
 In dieser Ansicht finden Sie alle für die kommende Sitzung geplanten Sitzungsthemen (Sitzungsthemen im Status **Aktuelle Sitzung**). Der FIT-SB-Vorsitz und die FIT-SB-Geschäftsstelle nutzen diese Ansicht zur Vorbereitung auf die kommende Sitzung. Die verschiedenen Spalten bieten Ihnen einen umfassenden Überblick über relevante Informationen zu den Sitzungsthemen – beispielsweise den Status der Sitzungsunterlagen und die zuständigen Verantwortlichen für deren Bereitstellung. 
 
+[![Ansicht 01-Aktuelle FIT-SB-Sitzung](/images/fit-standardisierungsboard/discuss-0-01-Aktuelle-FIT-SB-Sitzung.png)](/images/fit-standardisierungsboard/discuss-0-01-Aktuelle-FIT-SB-Sitzung.png)
+
 :::note[Hinweis]
 
 Weitere Informationen zu den einzelnen Feldern und ihrer Bedeutung finden Sie auf der Seite [Sitzungsthemen einreichen](/docs/fit-sb/processes/members/meetings/submit.md).
 
 :::
-
-[![Ansicht 01-Aktuelle FIT-SB-Sitzung](/images/fit-standardisierungsboard/discuss-0-01-Aktuelle-FIT-SB-Sitzung.png)](/images/fit-standardisierungsboard/discuss-0-01-Aktuelle-FIT-SB-Sitzung.png)
 
 #### Ansicht **02-Alle offenen FIT-SB-Sitzungsthemen** {#02ansicht}
 
@@ -52,7 +52,7 @@ In dieser Ansicht finden Sie alle Sitzungsthemen (gruppiert nach Ihrem Status un
 
 :::note[Hinweise]
 
-- Sitzungsthemen sind auch in den standardmäßig angezeigten Arbeitspaketansichten wie **Alle offenen** zu sehen. 
+- Sitzungsthemen sind auch in den standardmäßig angezeigten Arbeitspaketansichten wie [**Alle offenen**](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages) zu sehen. 
 
 - Welche Sitzungsthemen in einer FIT-SB-Sitzung tatsächlich behandelt wurden, kann ausschließlich nach der FIT-SB-Sitzung in der Besprechung in OpenProject eingesehen werden. Das Board und die Arbeitspaketansichten sind Momentaufnahmen und ändern sich je nach Phase des Sitzungslaufs.
 
