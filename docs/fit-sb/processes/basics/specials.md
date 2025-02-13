@@ -42,4 +42,4 @@ Für das FIT-SB wurden Boards zur Übersicht konzipiert. Weitere Einzelheiten si
 
 ## Arbeitspaketansichten
 
-Für das FIT-SB wurden Arbeitspaketansichten zur Übersicht konzipiert. Weitere Einzelheiten sind im Abschnitt [Arbeitspaketansichten zur besseren Übersicht](basics_sidebar/##arbeitspaketansichten-overview) beschrieben.
+Für das FIT-SB wurden Arbeitspaketansichten zur Übersicht konzipiert. Weitere Einzelheiten sind im Abschnitt [Arbeitspaketansichten zur besseren Übersicht](basics_sidebar/#arbeitspaketansichten-overview) beschrieben.
