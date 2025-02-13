@@ -46,6 +46,18 @@
   <defs
      id="defs1">
     <linearGradient
+       id="linearGradient86"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#e4f5fc;stop-opacity:1;"
+         offset="0"
+         id="stop87" />
+      <stop
+         style="stop-color:#abdbf3;stop-opacity:1;"
+         offset="1"
+         id="stop86" />
+    </linearGradient>
+    <linearGradient
        x1="131"
        y1="135"
        x2="1265"
@@ -392,26 +404,13 @@
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
-       xlink:href="#linearGradient80"
-       id="linearGradient1"
-       gradientUnits="userSpaceOnUse"
-       x1="131"
-       y1="135"
-       x2="1265"
-       y2="135"
-       spreadMethod="reflect"
-       gradientTransform="matrix(1.0332042,0,0,1,1.6502504,12)" />
-    <linearGradient
-       inkscape:collect="always"
-       xlink:href="#fill0"
-       id="linearGradient2"
-       gradientUnits="userSpaceOnUse"
-       x1="131"
-       y1="135"
-       x2="1265"
-       y2="135"
-       spreadMethod="reflect"
-       gradientTransform="translate(6,12)" />
+       xlink:href="#linearGradient86"
+       id="linearGradient87"
+       x1="137"
+       y1="148"
+       x2="1308.6536"
+       y2="148"
+       gradientUnits="userSpaceOnUse" />
   </defs>
   <g
      inkscape:label="Ebene 1"
@@ -434,15 +433,7 @@
          fill="url(#fill0)"
          fill-rule="evenodd"
          id="path80"
-         style="fill:url(#linearGradient1);stroke-width:1" />
-      <rect
-         x="137"
-         y="122"
-         width="896"
-         height="52"
-         fill="url(#fill1)"
-         id="rect81"
-         style="fill:url(#linearGradient2)" />
+         style="fill:url(#linearGradient87);stroke-width:1;fill-opacity:0.99215686" />
       <text
          font-family="Aptos, Aptos_MSFontService, sans-serif"
          font-weight="700"
@@ -1073,6 +1064,13 @@
              y="414">(Alle Teilnehmer)</text>
         </g>
       </a>
+      <rect
+         style="opacity:0.99;fill:#e3e3e3;fill-opacity:1;stroke-width:3.77953;stroke-linecap:round"
+         id="rect86"
+         width="198.00642"
+         height="89.550644"
+         x="-222.88159"
+         y="-257.2525" />
     </g>
   </g>
 </svg>
