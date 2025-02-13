@@ -39,3 +39,7 @@ FIT-Standards werden in den erweiterten Arbeitspaket-Typen **FIT-STD**, **FIT-ST
 ## Boards
 
 Für das FIT-SB wurden Boards zur Übersicht konzipiert. Weitere Einzelheiten sind im Abschnitt [Boards zur besseren Übersicht](basics_sidebar/#boards-overview) beschrieben.
+
+## Arbeitspaketansichten
+
+Für das FIT-SB wurden Arbeitspaketansichten zur Übersicht konzipiert. Weitere Einzelheiten sind im Abschnitt [Arbeitspaketansichten zur besseren Übersicht](basics_sidebar/##arbeitspaketansichten-overview) beschrieben.

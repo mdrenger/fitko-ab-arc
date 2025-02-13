@@ -38,6 +38,16 @@ Die Boards in diesem Projekt zeigen Übersichten zu einzelnen Themenbereichen:
 - [FIT-SB Aktivitätsboard](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/boards/26) gibt einen Überblick aller Aufgaben und Epics des FIT-SB nach ihrem Status.
 - [FIT-SB Sitzungsthemen](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/boards/46) stellt alle Sitzungsthemen in ihrem Planungsstatus dar und wird zur Sitzungsplanung verwendet.
 
+#### Arbeitspaketansichten im Projekt itPLR-24-024_FIT-SB für eine bessere Übersicht {#arbeitspaketansichten-overview}
+
+Die Arbeitspaketansichten in diesem Projekt zeigen Übersichten zu einzelnen Themenbereichen:
+
+- [01-Aktuelle FIT-SB-Sitzung](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages?query_id=240) gibt einen Überblick über alle zum aktuellen Zeitpunkt für die kommende Sitzung geplanten Sitzungsthemen. <br/> Für weitere Informationen: [Ansicht **01-Aktuelle FIT-SB-Sitzung**](/docs/fit-sb/processes/members/meetings/discuss/#01-ansicht)  
+
+- [02-Alle offenen FIT-SB-Sitzungsthemen](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages?query_id=241) gibt einen Überblick über alle zum aktuellen Zeitpunkt offenen Sitzungsthemen. <br/> Für weitere Informationen: [Ansicht **02-Alle offenen FIT-SB-Sitzungsthemen**](/docs/fit-sb/processes/members/meetings/discuss/#02-ansicht)
+
+- [03-Alle FIT-SB-Sitzungsthemen](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages?query_id=85) gibt einen Überblick über alle Sitzungsthemen. <br/> Für weitere Informationen: [Ansicht **03-Alle FIT-SB-Sitzungsthemen**](/docs/fit-sb/processes/members/meetings/discuss/#03-ansicht)
+
 #### Sitzungen des FIT-SB
 
 Zu den Sitzungen des FIT-SB gelangen Sie [direkt](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/meetings?filters=%5B%7B%22time%22%3A%7B%22operator%22%3A%22%3D%22%2C%22values%22%3A%5B%22future%22%5D%7D%7D%5D&sort=start_time/) oder über die Startseite des openDesks und **Projekte**. Nach der Auswahl des Projekts **itPLR-24-024_FIT-SB** klicken Sie in der linken Navigationsleiste auf **Besprechungen**.
