@@ -19,7 +19,7 @@ Die Prozesse sind dabei so gestaltet, dass sie sowohl für Präsenz- als auch f�
 
 Ein weiterer wichtiger Aufgabenbereich der Geschäftsstelle ist die [Pflege der FIT-Standards](fit-standards). Dies umfasst:
 
-- Die Verwaltung der Informationen zu den FIT-Standards im Projekt **05_FIT-Standards**
-- Die Übertragung der Informationen an die Informationsplattform
+- Die Verwaltung der Informationen zu den FIT-Standards im Projekt [**05_FIT-Standards**](https://project.fitko.opendesk.live/projects/12/)
+- Die Übertragung der Informationen an die [Informationsplattform](https://docs.fitko.de/fit-standards/)
 
 Beide Aufgabenbereiche sind eng miteinander verzahnt und werden durch etablierte Werkzeuge (insbesondere **OpenProject**) und Prozesse unterstützt.
