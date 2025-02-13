@@ -24,7 +24,7 @@ Das Board ist in Spalten unterteilt, wobei jede Spalte einen Status darstellt. D
 
 Für die FIT-SB-Sitzungen stehen drei Arbeitspaketansichten zur Verfügung: [**01-Aktuelle FIT-SB-Sitzung**](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages?query_id=240), [**02-Alle offenen FIT-SB-Sitzungsthemen**](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages?query_id=241) und [**03-Alle FIT-SB-Sitzungsthemen**](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages?query_id=85).
 
-#### Ansicht **01-Aktuelle FIT-SB-Sitzung** {#01-ansicht}
+#### Ansicht **01-Aktuelle FIT-SB-Sitzung** {#01ansicht}
 
 In dieser Ansicht finden Sie alle für die kommende Sitzung geplanten Sitzungsthemen (Sitzungsthemen im Status **Aktuelle Sitzung**). Der FIT-SB-Vorsitz und die FIT-SB-Geschäftsstelle nutzen diese Ansicht zur Vorbereitung auf die kommende Sitzung. Die verschiedenen Spalten bieten Ihnen einen umfassenden Überblick über relevante Informationen zu den Sitzungsthemen – beispielsweise den Status der Sitzungsunterlagen und die zuständigen Verantwortlichen für deren Bereitstellung. 
 
@@ -36,13 +36,13 @@ Weitere Informationen zu den einzelnen Feldern und ihrer Bedeutung finden Sie au
 
 [![Ansicht 01-Aktuelle FIT-SB-Sitzung](/images/fit-standardisierungsboard/discuss-0-01-Aktuelle-FIT-SB-Sitzung.png)](/images/fit-standardisierungsboard/discuss-0-01-Aktuelle-FIT-SB-Sitzung.png)
 
-#### Ansicht **02-Alle offenen FIT-SB-Sitzungsthemen** {#02-ansicht}
+#### Ansicht **02-Alle offenen FIT-SB-Sitzungsthemen** {#02ansicht}
 
 In dieser Ansicht finden Sie alle offenen Sitzungsthemen (gruppiert nach Ihrem Status). Der FIT-SB-Vorsitz und die FIT-SB-Geschäftsstelle nutzen diese Ansicht zur effizienten Planung der kommenden Sitzung. Auch in dieser Ansicht bieten Ihnen die verschiedenen Spalten einen umfassenden Überblick über relevante Informationen zu den Sitzungsthemen für die anstehende Sitzung.
 
 [![Ansicht 02-Alle offenen FIT-SB-Sitzungsthemen](/images/fit-standardisierungsboard/discuss-0-02-Alle-offenen-FIT-SB-Sitzungsthemen.png)](/images/fit-standardisierungsboard/discuss-0-02-Alle-offenen-FIT-SB-Sitzungsthemen.png)
 
-#### Ansicht **03-Alle FIT-SB-Sitzungsthemen** {#03-ansicht}
+#### Ansicht **03-Alle FIT-SB-Sitzungsthemen** {#03ansicht}
 
 In dieser Ansicht finden Sie alle Sitzungsthemen (gruppiert nach Ihrem Status und automatisch sortiert nach Ihrer ID).
 
