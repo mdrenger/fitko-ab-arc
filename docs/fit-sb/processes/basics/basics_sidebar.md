@@ -31,12 +31,6 @@ Die Projektübersicht enthält folgende Informationen:
   - internen Links (Links innerhalb von OpenProject)
   - weiteren hilfreichen Links im Zusammenhang mit dem FIT-Standardisierungsboard
 
-#### Boards im Projekt itPLR-24-024_FIT-SB für eine bessere Übersicht {#boards-overview}
-
-Die Boards in diesem Projekt zeigen Übersichten zu einzelnen Themenbereichen:
-
-- [FIT-SB Aktivitätsboard](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/boards/26) gibt einen Überblick aller Aufgaben und Epics des FIT-SB nach ihrem Status.
-- [FIT-SB Sitzungsthemen](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/boards/46) stellt alle Sitzungsthemen in ihrem Planungsstatus dar und wird zur Sitzungsplanung verwendet.
 
 #### Arbeitspaketansichten im Projekt itPLR-24-024_FIT-SB {#arbeitspaketansichten-overview}
 
@@ -47,6 +41,13 @@ Die Arbeitspaketansichten in diesem Projekt zeigen Übersichten über Sitzungsth
 - [02-Alle offenen FIT-SB-Sitzungsthemen](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages?query_id=241) gibt einen Überblick über alle zum aktuellen Zeitpunkt offenen Sitzungsthemen. <br/> Für weitere Informationen: [Ansicht **02-Alle offenen FIT-SB-Sitzungsthemen**](/docs/fit-sb/processes/members/meetings/discuss.md#02ansicht)
 
 - [03-Alle FIT-SB-Sitzungsthemen](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages?query_id=85) gibt einen Überblick über alle Sitzungsthemen. <br/> Für weitere Informationen: [Ansicht **03-Alle FIT-SB-Sitzungsthemen**](/docs/fit-sb/processes/members/meetings/discuss.md#03ansicht)
+
+#### Boards im Projekt itPLR-24-024_FIT-SB für eine bessere Übersicht {#boards-overview}
+
+Die Boards in diesem Projekt zeigen Übersichten zu einzelnen Themenbereichen:
+
+- [FIT-SB Aktivitätsboard](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/boards/26) gibt einen Überblick aller Aufgaben und Epics des FIT-SB nach ihrem Status.
+- [FIT-SB Sitzungsthemen](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/boards/46) stellt alle Sitzungsthemen in ihrem Planungsstatus dar und wird zur Sitzungsplanung verwendet.
 
 #### Sitzungen des FIT-SB
 
