@@ -4,6 +4,10 @@
 .idea/
 dist/
 
+# VSCode
+.vscode/
+*.code-workspace
+
 # Dependencies
 node_modules/
 

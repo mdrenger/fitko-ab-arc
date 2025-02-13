@@ -9,7 +9,7 @@ Die FIT-SB-Geschäftsstelle ist für die erfolgreiche Organisation und Durchfüh
 In der [Vorbereitungsphase](prepare) werden alle notwendigen Schritte unternommen, um eine strukturierte und effiziente Sitzung zu gewährleisten. Dies beinhaltet unter anderem:
 
 - Terminierung und Einladungsmanagement
-- Erstellung und Abstimmung der Agenda 
+- Erstellung und Abstimmung der Agenda
 - Koordination der Sitzungsunterlagen
 - Technische und organisatorische Vorbereitung
 
@@ -25,6 +25,7 @@ Während der [Durchführung der Sitzung](conduct) liegt der Fokus auf:
 ## Sitzungsnachbereitung
 
 Die [Nachbereitung](follow-up_work) umfasst wichtige administrative und dokumentarische Aufgaben:
+
 - Erstellung und Abstimmung des Protokolls
 - Nachverfolgung von Beschlüssen und Aufgaben  
 - Verwaltung und Archivierung der Unterlagen
