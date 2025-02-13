@@ -6,6 +6,12 @@ title: "Sitzungsthemen einsehen, diskutieren und verwalten"
 
 Sitzungsthemen sind zum einen im Board **FIT-SB Sitzungsthemen** und zum anderen in unterschiedlichen Arbeitspaketansichten einsehbar. Je nach Arbeitsweise können Sie die für Sie optimale Darstellung (Board oder Arbeitspaketansichten) wählen. <br/> Im folgenden werden die unterschiedlichen Ansichten näher beschrieben.
 
+:::note[Achtung!]
+
+Bitte beachten Sie, dass die Reihenfolge der Sitzungsthemen in den Ansichten (Board und Arbeitspaketansichten) nicht zwingend der tatsächlichen Behandlungsreihenfolge in der FIT-SB-Sitzung entspricht.
+
+:::
+
 ### Board **FIT-SB Sitzungsthemen**
 
 Im Board [**FIT-SB Sitzungsthemen**](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/boards/46) sind die Sitzungsthemen und ihre jeweiligen Status einsehbar.
@@ -44,21 +50,11 @@ In dieser Ansicht finden Sie alle Sitzungsthemen (gruppiert nach Ihrem Status un
 
 
 
-:::note[Hinweis]
+:::note[Hinweise]
 
-Sitzungsthemen sind auch in den standardmäßig angezeigten Arbeitspaketansichten wie **Alle offenen** zu sehen. 
+- Sitzungsthemen sind auch in den standardmäßig angezeigten Arbeitspaketansichten wie **Alle offenen** zu sehen. 
 
-:::
-
-:::note[Achtung!]
-
-Bitte beachten Sie, dass die Reihenfolge der Sitzungsthemen in den Ansichten (Board und Arbeitspaketansichten) nicht zwingend der tatsächlichen Behandlungsreihenfolge in der FIT-SB-Sitzung entspricht.
-
-:::
-
-:::note[Hinweis]
-
-Welche Sitzungsthemen in einer FIT-SB-Sitzung tatsächlich behandelt wurden, kann ausschließlich in der Besprechung in OpenProject eingesehen werden. Die Ansichten (Board und Arbeitspaketansichten) sind Momentaufnahmen und ändern sich je nach Phase des Sitzungslaufs.
+- Welche Sitzungsthemen in einer FIT-SB-Sitzung tatsächlich behandelt wurden, kann ausschließlich in der Besprechung in OpenProject eingesehen werden. Die Ansichten (Board und Arbeitspaketansichten) sind Momentaufnahmen und ändern sich je nach Phase des Sitzungslaufs.
 
 :::
 
