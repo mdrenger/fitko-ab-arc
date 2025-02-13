@@ -42,11 +42,11 @@ Die Boards in diesem Projekt zeigen Übersichten zu einzelnen Themenbereichen:
 
 Die Arbeitspaketansichten in diesem Projekt zeigen Übersichten zu einzelnen Themenbereichen:
 
-- [01-Aktuelle FIT-SB-Sitzung](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages?query_id=240) gibt einen Überblick über alle zum aktuellen Zeitpunkt für die kommende Sitzung geplanten Sitzungsthemen. <br/> Für weitere Informationen: [Ansicht **01-Aktuelle FIT-SB-Sitzung**](/docs/fit-sb/processes/members/meetings/discuss)  
+- [01-Aktuelle FIT-SB-Sitzung](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages?query_id=240) gibt einen Überblick über alle zum aktuellen Zeitpunkt für die kommende Sitzung geplanten Sitzungsthemen. <br/> Für weitere Informationen: [Ansicht **01-Aktuelle FIT-SB-Sitzung**](/docs/fit-sb/processes/members/meetings/discuss.md#01ansicht)  
 
-- [02-Alle offenen FIT-SB-Sitzungsthemen](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages?query_id=241) gibt einen Überblick über alle zum aktuellen Zeitpunkt offenen Sitzungsthemen. <br/> Für weitere Informationen: [Ansicht **02-Alle offenen FIT-SB-Sitzungsthemen**](/docs/fit-sb/processes/members/meetings/discuss)
+- [02-Alle offenen FIT-SB-Sitzungsthemen](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages?query_id=241) gibt einen Überblick über alle zum aktuellen Zeitpunkt offenen Sitzungsthemen. <br/> Für weitere Informationen: [Ansicht **02-Alle offenen FIT-SB-Sitzungsthemen**](/docs/fit-sb/processes/members/meetings/discuss.md#02ansicht)
 
-- [03-Alle FIT-SB-Sitzungsthemen](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages?query_id=85) gibt einen Überblick über alle Sitzungsthemen. <br/> Für weitere Informationen: [Ansicht **03-Alle FIT-SB-Sitzungsthemen**](/docs/fit-sb/processes/members/meetings/discuss)
+- [03-Alle FIT-SB-Sitzungsthemen](https://project.fitko.opendesk.live/projects/itplr-24-024_fit-sb/work_packages?query_id=85) gibt einen Überblick über alle Sitzungsthemen. <br/> Für weitere Informationen: [Ansicht **03-Alle FIT-SB-Sitzungsthemen**](/docs/fit-sb/processes/members/meetings/discuss.md#03ansicht)
 
 #### Sitzungen des FIT-SB
 
