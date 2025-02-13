@@ -48,15 +48,15 @@ Eine hierarchische Darstellung der Arbeitspakete sehen Sie, wenn Sie sich [alle 
  [![FIT-STDs im Verbund und einzeln](/images/fit-standardisierungsboard/OP-Verbund-APs-Liste.png)](https://project.fitko.opendesk.live/projects/05-fit-standards/work_packages)
 
 ### Unterlagen zu den FIT-Standards {#artefacts-fit-std}
-Im Order **05_Standards** [(Direktlink)](https://fs.fitko.opendesk.live/apps/files/files?dir=/01_IT-PLR/05_Standards)) in der Nextcloud finden Sie die Unterlagen zu den FIT-Standards.
+Im Order **05_Standards** [(Direktlink)](https://fs.fitko.opendesk.live/apps/files/files?dir=/01_IT-PLR/05_Standards) in der Nextcloud finden Sie die Unterlagen zu den FIT-Standards.
 
 Pro FIT-Standard gibt es ein Verzeichnis, das alle Unterlagen zu diesem FIT-Standard nach Lebenszyklusphasen geordnet enthält.
 
-**Verbundene FIT-Standards** sind in Ordnern zusammengefasst (bspw.:  XBau, Xbildung, XStandard Einkauf). 
+Verbundene FIT-Standards sind in Ordnern zusammengefasst (bspw.:  XBau, XBildung, XStandards Einkauf). 
 
-Die **unverbundenen FIT-Standards** finden Sie im Ordner "Ohne Verbund".
+Die unverbundenen FIT-Standards finden Sie im Ordner **Ohne Verbund**.
 
-Wie Sie beim Hinzufügen von Unterlagen vorgehen, ist im Abschnitt [Sitzungsunterlagen hinzufügen](https://docs.fitko.de/fit/fit-sb/processes/members/meetings/add) beschrieben.
+Wie Sie beim Hinzufügen von Unterlagen vorgehen, ist im Abschnitt [Artefakte speichern](artefacts/save) beschrieben.
 
 ## Informationsplattform für Föderale IT-Standards
 
