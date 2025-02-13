@@ -56,7 +56,7 @@ Verbundene FIT-Standards sind in Ordnern zusammengefasst (bspw.:  XBau, XBildung
 
 Die unverbundenen FIT-Standards finden Sie im Ordner **Ohne Verbund**.
 
-Wie Sie beim Hinzufügen von Unterlagen vorgehen, ist im Abschnitt [Artefakte speichern](basics/artefacts/save) beschrieben.
+Wie Sie beim Hinzufügen von Unterlagen vorgehen, ist im Abschnitt [Artefakte speichern](https://preview.docs.fitko.dev/fit/!57/fit-sb/processes/basics/artefacts/save) beschrieben.
 
 ## Informationsplattform für Föderale IT-Standards
 
