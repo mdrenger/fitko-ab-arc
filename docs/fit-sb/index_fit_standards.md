@@ -50,25 +50,33 @@ Eine hierarchische Darstellung der Arbeitspakete sehen Sie, wenn Sie sich [alle 
 ### Unterlagen zu den FIT-Standards {#artefacts-fit-std}
 Im Order **05_Standards** [(Direktlink)](https://fs.fitko.opendesk.live/apps/files/files?dir=/01_IT-PLR/05_Standards) in der Nextcloud finden Sie die Unterlagen zu den FIT-Standards.
 
-Für jeden FIT-Standard gibt es ein Verzeichnis, das alle Unterlagen zu diesem FIT-Standard nach Lebenszyklusphasen geordnet enthält. 
-Dieses Verzeichnis enthält zu jeder **Lebenszyklusphase** des FIT-Standards einen Ordner, sobald dazu Artefakte angefallen sind oder erwartet werden. 
-
-| Ordner eines FIT-Standards|
-|--------|
-| 01_ldentifizierung und Bedarfsmeldung |
-| 02_Prüfung und Bewertung |
-| 03_Umsetzung |
-| 04_Genehmigung |
-| 05_Überführung in Regelbetrieb |
-| 06_Regelbetrieb und Monitoring |
-| 07_Dekommissionierung |
-| 08_Dekommissioniert |
-| 09_Zurückgestellt |
-| 10_Gestoppt-Zurückgezogen |
-
-Näheres zum Lebenszyklusmodell der FIT-Standards finden im [Lebenszyklus-Modell eines IT-Standards](https://docs.fitko.de/standardisierungsagenda/docs/einfuehrung/#lebenszyklus). 
-Verbundene FIT-Standards sind in Ordnern zusammengefasst (bspw.:  XBau, XBildung, XStandards Einkauf). 
+Für jeden FIT-Standard gibt es ein Verzeichnis, das alle Unterlagen zu diesem FIT-Standard nach Lebenszyklusphasen geordnet enthält.
+Alle verbundenen FIT-Standards sind in Ordnern zusammengefasst (bspw.:  XBau, XBildung, XStandards Einkauf). 
 Die unverbundenen FIT-Standards finden Sie im Ordner **Ohne Verbund**. 
+
+**Ordnerstruktur** (Beispiele)
+| Verbünde | FIT-Standards | Lebenszyklusphasen |
+| - | - | -| 
+| Xbau | XPlanung | 06_Regelbetrieb und Monitoring |
+| | XBreitband/Xtrasse | 06_Regelbetrieb und Monitoring |
+| XBildung | XSchule |  03_Umsetzung |
+|  | XBerufsbildung |  03_Umsetzung |
+| XStandards Einkauf | XRechnung | 06_Regelbetrieb und Monitoring |
+|  | eForms | 03_Umsetzung |
+| Ohne Verbund | DCAT-AP.de | 06_Regelbetrieb und Monitoring |
+| | Xfall | Dekommissionierung |
+|  Beispiel aller Lebenszyklusphasen || 01_ldentifizierung und Bedarfsmeldung |
+| || 02_Prüfung und Bewertung |
+| ||03_Umsetzung |
+| ||04_Genehmigung |
+| ||05_Überführung in Regelbetrieb |
+| ||06_Regelbetrieb und Monitoring |
+| ||07_Dekommissionierung |
+| ||08_Dekommissioniert |
+| ||09_Zurückgestellt |
+| ||10_Gestoppt-Zurückgezogen |
+
+Näheres zum Lebenszyklusmodell der FIT-Standards finden Sie im [Lebenszyklus-Modell eines IT-Standards](https://docs.fitko.de/standardisierungsagenda/docs/einfuehrung/#lebenszyklus). 
 
 ## Informationsplattform für Föderale IT-Standards
 
