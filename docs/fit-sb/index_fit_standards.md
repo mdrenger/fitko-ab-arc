@@ -50,13 +50,25 @@ Eine hierarchische Darstellung der Arbeitspakete sehen Sie, wenn Sie sich [alle 
 ### Unterlagen zu den FIT-Standards {#artefacts-fit-std}
 Im Order **05_Standards** [(Direktlink)](https://fs.fitko.opendesk.live/apps/files/files?dir=/01_IT-PLR/05_Standards) in der Nextcloud finden Sie die Unterlagen zu den FIT-Standards.
 
-Pro FIT-Standard gibt es ein Verzeichnis, das alle Unterlagen zu diesem FIT-Standard nach Lebenszyklusphasen geordnet enthält.
+Für jeden FIT-Standard gibt es ein Verzeichnis, das alle Unterlagen zu diesem FIT-Standard nach Lebenszyklusphasen geordnet enthält. 
+Dort wird für jede **Lebenszyklusphase** des FIT-Standards ein Ordner angelegt, sobald dazu Artefakte angefallen sind oder erwartet werden. 
 
+| Ordner für eine FIT-Standard|
+|--------|
+| 01 \_ldentifizierung und Bedarfsmeldung |
+| 02_Prüfung und Bewertung |
+| 03_Umsetzung |
+| 04_Genehmigung |
+| 05\_Überführung in Regelbetrieb |
+| 06_Regelbetrieb und Monitoring |
+| 07_Dekommissionierung |
+| 08_Dekommissioniert |
+| 09_Zurückgestellt |
+| 10_Gestoppt-Zurückgezogen |
+
+Näheres zum Lebenszyklusmodell der FIT-Standards finden im [Lebenszyklus-Modell eines IT-Standards](https://docs.fitko.de/standardisierungsagenda/docs/einfuehrung/#lebenszyklus). 
 Verbundene FIT-Standards sind in Ordnern zusammengefasst (bspw.:  XBau, XBildung, XStandards Einkauf). 
-
-Die unverbundenen FIT-Standards finden Sie im Ordner **Ohne Verbund**.
-
-Wie Sie beim Hinzufügen von Unterlagen vorgehen, ist im Abschnitt [Artefakte speichern](https://preview.docs.fitko.dev/fit/!57/fit-sb/processes/basics/artefacts/save) beschrieben.
+Die unverbundenen FIT-Standards finden Sie im Ordner **Ohne Verbund**. 
 
 ## Informationsplattform für Föderale IT-Standards
 
