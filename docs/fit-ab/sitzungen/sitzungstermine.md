@@ -1,8 +1,8 @@
 ---
-titel: "Termine der Regelsitzungen des FIT-AB"
+titel: "Sitzungstermine und -unterlagen"
 --- 
 
-# Termine der Regelsitzungen des FIT-AB
+# Sitzungstermine und -unterlagen
 
 :::info
 **Die Seite befindet sich derzeit im Aufbau**
