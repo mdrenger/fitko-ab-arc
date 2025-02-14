@@ -51,15 +51,15 @@ Eine hierarchische Darstellung der Arbeitspakete sehen Sie, wenn Sie sich [alle 
 Im Order **05_Standards** [(Direktlink)](https://fs.fitko.opendesk.live/apps/files/files?dir=/01_IT-PLR/05_Standards) in der Nextcloud finden Sie die Unterlagen zu den FIT-Standards.
 
 Für jeden FIT-Standard gibt es ein Verzeichnis, das alle Unterlagen zu diesem FIT-Standard nach Lebenszyklusphasen geordnet enthält. 
-Dort wird für jede **Lebenszyklusphase** des FIT-Standards ein Ordner angelegt, sobald dazu Artefakte angefallen sind oder erwartet werden. 
+Dieses Verzeichnis enthält zu jeder **Lebenszyklusphase** des FIT-Standards einen Ordner, sobald dazu Artefakte angefallen sind oder erwartet werden. 
 
-| Ordner für eine FIT-Standard|
+| Ordner eines FIT-Standard|
 |--------|
-| 01 \_ldentifizierung und Bedarfsmeldung |
+| 01_ldentifizierung und Bedarfsmeldung |
 | 02_Prüfung und Bewertung |
 | 03_Umsetzung |
 | 04_Genehmigung |
-| 05\_Überführung in Regelbetrieb |
+| 05_Überführung in Regelbetrieb |
 | 06_Regelbetrieb und Monitoring |
 | 07_Dekommissionierung |
 | 08_Dekommissioniert |
