@@ -1,0 +1,92 @@
+<svg width="500" height="900" xmlns="http://www.w3.org/2000/svg">
+  <!-- Überschrift -->
+  <text x="250" y="20" font-size="14" font-family="Arial" text-anchor="middle" fill="black">
+    High-Level-Sicht des Prozesses zur Planung von Vorhaben (FIT-AGs)
+  </text>
+
+  <!-- Schritt 1 -->
+  <rect x="50" y="50" width="400" height="100" fill="lightblue" stroke="black" stroke-width="2"/>
+  <text x="250" y="70" font-size="12" font-family="Arial" text-anchor="middle" fill="black">
+    <tspan x="250" dy="0">Ein FIT-AB-Mitglied möchte eine Aufgabenstellung</tspan>
+    <tspan x="250" dy="15">im Rahmen eines Vorhabens bearbeiten. Er/Sie</tspan>
+    <tspan x="250" dy="15">erstellt eine inhaltliche Planung und</tspan>
+    <tspan x="250" dy="15">sendet sie an das FIT-AB-Office.</tspan>
+  </text>
+  <text x="250" y="135" font-size="12" font-family="Arial" text-anchor="middle" fill="black">
+    Link zur Vorlage:
+  </text>
+  <a xlink:href="https://nextcloud.fitko.de/apps/files/files/1916742?dir=/01_IT-PLR/01_Gremien/itPLR-21-017_FIT-AB/01_Organisation/06%20Prozesse/Planung%20von%20Vorhaben/Vorlagen&openfile=true" target="_blank">
+    <text x="250" y="150" font-size="12" font-family="Arial" text-anchor="middle" fill="blue" text-decoration="underline">
+      Vorlage anzeigen
+    </text>
+  </a>
+
+  <!-- Pfeil -->
+  <line x1="250" y1="160" x2="250" y2="190" stroke="black" stroke-width="2"/>
+  <polygon points="245,190 250,200 255,190" fill="black"/>
+
+  <!-- Schritt 2 -->
+  <rect x="50" y="200" width="400" height="60" fill="lightgreen" stroke="black" stroke-width="2"/>
+  <text x="250" y="220" font-size="12" font-family="Arial" text-anchor="middle" fill="black">
+    <tspan x="250" dy="0">Alle FIT-AB-Mitglieder erhalten die</tspan>
+    <tspan x="250" dy="15">Gelegenheit, den Entwurf zu kommentieren.</tspan>
+  </text>
+
+  <!-- Pfeil -->
+  <line x1="250" y1="260" x2="250" y2="290" stroke="black" stroke-width="2"/>
+  <polygon points="245,290 250,300 255,290" fill="black"/>
+
+  <!-- Schritt 3 -->
+  <rect x="50" y="300" width="400" height="60" fill="lightcoral" stroke="black" stroke-width="2"/>
+  <text x="250" y="320" font-size="12" font-family="Arial" text-anchor="middle" fill="black">
+    <tspan x="250" dy="0">Der Ersteller/die Erstellerin überarbeitet</tspan>
+    <tspan x="250" dy="15">die Kommentare und gibt eine</tspan>
+    <tspan x="250" dy="15">finale Version ab.</tspan>
+  </text>
+
+  <!-- Pfeil -->
+  <line x1="250" y1="350" x2="250" y2="380" stroke="black" stroke-width="2"/>
+  <polygon points="245,380 250,390 255,380" fill="black"/>
+
+  <!-- Schritt 4 -->
+  <rect x="50" y="390" width="400" height="80" fill="lightyellow" stroke="black" stroke-width="2"/>
+  <text x="250" y="410" font-size="12" font-family="Arial" text-anchor="middle" fill="black">
+    <tspan x="250" dy="0">Das FIT-AB entscheidet über die Umsetzung.</tspan>
+    <tspan x="250" dy="15">Bei Ablehnung kann die Planung</tspan>
+    <tspan x="250" dy="15">überarbeitet werden, sonst endet der Prozess.</tspan>
+  </text>
+
+  <!-- Pfeil -->
+  <line x1="250" y1="470" x2="250" y2="500" stroke="black" stroke-width="2"/>
+  <polygon points="245,500 250,510 255,500" fill="black"/>
+
+  <!-- Schritt 5 -->
+  <rect x="50" y="510" width="400" height="100" fill="lightpink" stroke="black" stroke-width="2"/>
+  <text x="250" y="530" font-size="12" font-family="Arial" text-anchor="middle" fill="black">
+    <tspan x="250" dy="0">Die Federführung (FF) erarbeitet eine</tspan>
+    <tspan x="250" dy="15">Umsetzungsplanung und stimmt sich</tspan>
+    <tspan x="250" dy="15">mit interessierten FIT-AB-Mitgliedern ab.</tspan>
+  </text>
+  <text x="250" y="595" font-size="12" font-family="Arial" text-anchor="middle" fill="black">
+    Link zur Vorlage:
+  </text>
+  <a xlink:href="https://nextcloud.fitko.de/apps/files/files/1916743?dir=/01_IT-PLR/01_Gremien/itPLR-21-017_FIT-AB/01_Organisation/06%20Prozesse/Planung%20von%20Vorhaben/Vorlagen&openfile=true" target="_blank">
+    <text x="250" y="610" font-size="12" font-family="Arial" text-anchor="middle" fill="blue" text-decoration="underline">
+      Vorlage anzeigen
+    </text>
+  </a>
+
+  <!-- Pfeil -->
+  <line x1="250" y1="620" x2="250" y2="650" stroke="black" stroke-width="2"/>
+  <polygon points="245,650 250,660 255,650" fill="black"/>
+
+  <!-- Endkreis -->
+  <circle cx="250" cy="690" r="30" fill="black" stroke="black" stroke-width="2"/>
+  <text x="250" y="685" font-size="10" font-family="Arial" text-anchor="middle" fill="white">
+    <tspan x="250" dy="0">Das Vorhaben</tspan>
+    <tspan x="250" dy="12">ist "ready".</tspan>
+    <tspan x="250" dy="12">Mit der Umsetzung</tspan>
+    <tspan x="250" dy="12">kann begonnen werden.</tspan>
+  </text>
+</svg>
+

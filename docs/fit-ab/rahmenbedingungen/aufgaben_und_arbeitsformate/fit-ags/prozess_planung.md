@@ -21,7 +21,7 @@ Das FIT-AB-Office steuert und koordiniert den Planungsprozess in Abstimmung mit 
 
 Die unten stehende Abbildung ist eine High-Level-Sicht auf den Planungsprozess. Sie gibt eine vereinfachte/ reduzierte Darstellung der Prozessschritte wieder.
 
-[![Abbildung 2: High Level Prozess](/images/abbildungen-fit-ab/hlp.png)](/images/abbildungen-fit-ab/hlp.png)
+[![Abbildung 2: High-Level-Prozess](\arc\static\images\abbildungen-fit-ab\High-Level-Process__1.svg)
 
 Der detaillierte Prozessablauf mit visualisierten und verschriftlichten Prozessschritten kann hier heruntergeladen werden:
 
