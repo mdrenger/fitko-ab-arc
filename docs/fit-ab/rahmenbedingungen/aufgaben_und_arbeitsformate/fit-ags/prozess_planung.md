@@ -1,6 +1,10 @@
 ---
 titel: "Prozess zur Planung von FIT-AGs"
+
 ---
+
+import SitemapSvg from '/images/abbildungen-fit-ab/hlp1.svg'
+
 # Prozess zur Planung von FIT-AGs
 
 FIT-AGs durchlaufen vor dem Start der Umsetzung eines Vorhabens einen Planungsprozess. Der Planungsprozess lässt sich grob in zwei Phasen unterteilen. 
@@ -21,7 +25,7 @@ Das FIT-AB-Office steuert und koordiniert den Planungsprozess in Abstimmung mit 
 
 Die unten stehende Abbildung ist eine High-Level-Sicht auf den Planungsprozess. Sie gibt eine vereinfachte/ reduzierte Darstellung der Prozessschritte wieder.
 
-[![Abbildung 2: High-Level-Prozess](static\images\abbildungen-fit-ab\high-level-process_1.svg)]
+[![Abbildung 2: High-Level-Prozess](static\images\abbildungen-fit-ab\hlp1.svg)]
 
 Der detaillierte Prozessablauf mit visualisierten und verschriftlichten Prozessschritten kann hier heruntergeladen werden:
 
