@@ -53,7 +53,7 @@ Im Order **05_Standards** [(Direktlink)](https://fs.fitko.opendesk.live/apps/fil
 Für jeden FIT-Standard gibt es ein Verzeichnis, das alle Unterlagen zu diesem FIT-Standard nach Lebenszyklusphasen geordnet enthält. 
 Dieses Verzeichnis enthält zu jeder **Lebenszyklusphase** des FIT-Standards einen Ordner, sobald dazu Artefakte angefallen sind oder erwartet werden. 
 
-| Ordner eines FIT-Standard|
+| Ordner eines FIT-Standards|
 |--------|
 | 01_ldentifizierung und Bedarfsmeldung |
 | 02_Prüfung und Bewertung |
