@@ -65,7 +65,7 @@ Die unverbundenen FIT-Standards finden Sie im Ordner **Ohne Verbund**.
 |  | eForms | 03_Umsetzung |
 | Ohne Verbund | DCAT-AP.de | 06_Regelbetrieb und Monitoring |
 | | Xfall | 07_Dekommissionierung |
-|  Beispiel aller Lebenszyklusphasen || 01_ldentifizierung und Bedarfsmeldung |
+|  Vorlage für die Unterordner **Lebenszyklusphasen** || 01_ldentifizierung und Bedarfsmeldung |
 | || 02_Prüfung und Bewertung |
 | ||03_Umsetzung |
 | ||04_Genehmigung |
