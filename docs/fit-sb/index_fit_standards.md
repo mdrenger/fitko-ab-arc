@@ -41,11 +41,11 @@ Die beiden Boards in diesem Projekt vermitteln einen Überblick über die FIT-St
 
 ### Arbeitspaketlisten im Projekt 05_FIT-Standards
 
-In der [Liste FIT-Standards](https://project.fitko.opendesk.live/projects/05-fit-standards/work_packages?query_id=263) sind die FIT-Standards entsprechend ihrer Lebenszyklusphase übersichtlich aufgeführt.
+In der [Liste FIT-Standards](https://project.fitko.opendesk.live/projects/05-fit-standards/work_packages?query_id=263) sind die FIT-Standards entsprechend ihrer **Lebenszyklusphase** übersichtlich aufgeführt.
 
 [![FIT-Standards nach Lebenszyklusphase](/images/fit-standardisierungsboard/OP-Standards-AP-Liste-hierarchisch.png)](/images/fit-standardisierungsboard/OP-Standards-AP-Liste-hierarchisch.png)
 
-In ihrer Verbundstruktur sehen sie FIT-Standards in der Ansicht [alle offenen Arbeitspakete](https://project.fitko.opendesk.live/projects/05-fit-standards/work_packages):
+In ihrer **Verbundstruktur** sehen sie FIT-Standards in der Ansicht [alle offenen Arbeitspakete](https://project.fitko.opendesk.live/projects/05-fit-standards/work_packages):
 
  [![FIT-STDs im Verbund und einzeln](/images/fit-standardisierungsboard/OP-Verbund-APs-Liste.png)](https://project.fitko.opendesk.live/projects/05-fit-standards/work_packages)
 
@@ -88,4 +88,4 @@ Beachten Sie, dass die öffentlich einsehbare Darstellung perspektivisch nicht s
 
 :::
 
-Mehr Informationen zu FIT-Standards finden Sie in der [Bedienungshilfe der Seite](https://docs.fitko.de/fit-standards/hilfe/#stdag) zur Seite.Dort erfahren Sie mehr über FIT-Standards, insbesondere über das Lebenszyklusmodell, relevante Rollen, die Gültigkeit von FIT-Standards, und vieles mehr.
+Weitere Informationen zu FIT-Standards finden Sie in der [Bedienungshilfe der Seite](https://docs.fitko.de/fit-standards/hilfe/#stdag). Dort erfahren Sie mehr über FIT-Standards, insbesondere über das Lebenszyklusmodell, relevante Rollen, die Gültigkeit von FIT-Standards und vieles mehr.
