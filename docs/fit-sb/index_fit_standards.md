@@ -6,8 +6,8 @@ Auf dieser Seite dreht sich alles um Föderale IT-Standards (FIT-Standards).
 
 Für FIT-Standards werden drei verschiedene Arbeitspakettypen verwendet:
 
-- Verbünde von FIT-Standards wie beispielsweise **XStandards-Einkauf** setzen sich zusammen aus dem Arbeitspakettyp **FIT-STD-Verbund** und zugehörigen Arbeitspaketypen **FIT-STD-Modul**.
-- Einzelne (also für sich stehende) FIT-Standards werden mit Arbeitspaketen vom Typ **FIT-STD** abgebildet.
+- Verbünde von FIT-Standards wie beispielsweise **XStandards-Einkauf** setzen sich zusammen aus dem Arbeitspakettyp **FIT-STD-Verbund** und zugehörigen Arbeitspaketypen **FIT-STD-Modul** (im Beispiel Xbreitband/XTrasse und XPlanung)
+- Unveerbundene FIT-Standards werden mit Arbeitspaketen vom Typ **FIT-STD** (beispielsweise DCAT-AP.de oder xdomea) abgebildet.
 
 ## Projekt 05_FIT-Standards auswählen
 
@@ -89,4 +89,4 @@ Beachten Sie, dass die öffentlich einsehbare Darstellung perspektivisch nicht s
 
 :::
 
-In der [Bedienungshilfe der Seite](https://docs.fitko.de/fit-standards/hilfe/#stdag) erfahren Sie mehr über FIT-Standards, insbesondere über das Lebenszyklusmodell, relevante Rollen, die Gültigkeit von FIT-Standards, usw.
+Mehr Informationen zu FIT-Standards finden Sie in der [Bedienungshilfe der Seite](https://docs.fitko.de/fit-standards/hilfe/#stdag) zur Seite.Dort erfahren Sie mehr über FIT-Standards, insbesondere über das Lebenszyklusmodell, relevante Rollen, die Gültigkeit von FIT-Standards, und vieles mehr.
