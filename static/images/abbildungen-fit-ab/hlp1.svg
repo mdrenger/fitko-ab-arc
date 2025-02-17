@@ -49,6 +49,8 @@
      fill="lightblue"
      stroke="black"
      stroke-width="2"
+     rx="15"
+     ry="15"
      id="rect1" />
   <text
      x="250"
@@ -150,9 +152,11 @@
      y="300"
      width="400"
      height="60"
-     fill="lightcoral"
+     fill="lightblue"
      stroke="black"
      stroke-width="2"
+     rx="15"
+     ry="15"
      id="rect7" />
   <text
      x="250"
@@ -190,9 +194,11 @@
      y="390"
      width="400"
      height="80"
-     fill="lightyellow"
+     fill="lightblue"
      stroke="black"
      stroke-width="2"
+     rx="15"
+     ry="15"
      id="rect10" />
   <text
      x="250"
@@ -230,9 +236,11 @@
      y="510"
      width="400"
      height="100"
-     fill="lightpink"
+     fill="lightblue"
      stroke="black"
      stroke-width="2"
+     rx="15"
+     ry="15"
      id="rect13" />
   <text
      x="250"
@@ -269,7 +277,7 @@
        font-size="12"
        font-family="Arial"
        text-anchor="middle"
-       fill="blue"
+       fill="lightblue"
        text-decoration="underline"
        id="text18">&#10;      Vorlage anzeigen&#10;    </text>
   </a>
@@ -290,8 +298,8 @@
   <circle
      cx="250"
      cy="690"
-     r="60"
-     fill="black"
+     r="80"
+     fill="lightblue"
      stroke="black"
      stroke-width="2"
      id="circle18" />
