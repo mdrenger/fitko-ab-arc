@@ -50,12 +50,13 @@ Eine hierarchische Darstellung der Arbeitspakete sehen Sie, wenn Sie sich [alle 
 ### Unterlagen zu den FIT-Standards {#artefacts-fit-std}
 Im Order **05_Standards** [(Direktlink)](https://fs.fitko.opendesk.live/apps/files/files?dir=/01_IT-PLR/05_Standards) in der Nextcloud finden Sie die Unterlagen zu den FIT-Standards.
 
-Für jeden FIT-Standard gibt es ein Verzeichnis, das alle Unterlagen zu diesem FIT-Standard nach Lebenszyklusphasen geordnet enthält.
+**Ordnerstruktur:** Für jeden FIT-Standard gibt es ein Verzeichnis, das alle Unterlagen zu diesem FIT-Standard nach Lebenszyklusphasen geordnet enthält.
 Alle verbundenen FIT-Standards sind in Ordnern zusammengefasst (bspw.:  XBau, XBildung, XStandards Einkauf). 
 Die unverbundenen FIT-Standards finden Sie im Ordner **Ohne Verbund**. 
 
-**Ordnerstruktur** (Beispiele)
+**Aufbau der Ordner** (Beispiele)
 | Verbünde | FIT-Standards | Lebenszyklusphasen |
+| 1. Ebene | 2. Ebene | 3. Ebene | 
 | - | - | -| 
 | Xbau | XPlanung | 06_Regelbetrieb und Monitoring |
 | | XBreitband/Xtrasse | 06_Regelbetrieb und Monitoring |
@@ -64,7 +65,7 @@ Die unverbundenen FIT-Standards finden Sie im Ordner **Ohne Verbund**.
 | XStandards Einkauf | XRechnung | 06_Regelbetrieb und Monitoring |
 |  | eForms | 03_Umsetzung |
 | Ohne Verbund | DCAT-AP.de | 06_Regelbetrieb und Monitoring |
-| | Xfall | Dekommissionierung |
+| | Xfall | 07_Dekommissionierung |
 |  Beispiel aller Lebenszyklusphasen || 01_ldentifizierung und Bedarfsmeldung |
 | || 02_Prüfung und Bewertung |
 | ||03_Umsetzung |
