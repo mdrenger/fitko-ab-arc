@@ -55,10 +55,9 @@ Alle verbundenen FIT-Standards sind in Ordnern zusammengefasst (bspw.:  XBau, XB
 Die unverbundenen FIT-Standards finden Sie im Ordner **Ohne Verbund**. 
 
 **Aufbau der Ordner** (Beispiele)
-| Verbünde | FIT-Standards | Lebenszyklusphasen |
-| 1. Ebene | 2. Ebene | 3. Ebene | 
+| Verbünde (1. Ebene) | FIT-Standards (2. Ebene) | Lebenszyklusphasen (3. Ebene) |
 | - | - | -| 
-| Xbau | XPlanung | 06_Regelbetrieb und Monitoring |
+| XBau | XPlanung | 06_Regelbetrieb und Monitoring |
 | | XBreitband/Xtrasse | 06_Regelbetrieb und Monitoring |
 | XBildung | XSchule |  03_Umsetzung |
 |  | XBerufsbildung |  03_Umsetzung |
