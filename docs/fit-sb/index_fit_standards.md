@@ -43,7 +43,7 @@ Die beiden Boards in diesem Projekt vermitteln einen Überblick über die FIT-St
 
 In der [Liste FIT-Standards](https://project.fitko.opendesk.live/projects/05-fit-standards/work_packages?query_id=263) sind die FIT-Standards entsprechend ihrer Lebenszyklusphase übersichtlich aufgeführt.
 
-[FIT-Standards nach Lebenszyklusphase](/images/fit-standardisierungsboard/OP-Standards-AP-Liste-hierarchisch.png)
+[![FIT-Standards nach Lebenszyklusphase](/images/fit-standardisierungsboard/OP-Standards-AP-Liste-hierarchisch.png)[(/images/fit-standardisierungsboard/OP-Standards-AP-Liste-hierarchisch.png)]
 
 In ihrer Verbundstruktur sehen sie FIT-Standards in der Ansicht [alle offenen Arbeitspakete](https://project.fitko.opendesk.live/projects/05-fit-standards/work_packages):
 
@@ -53,8 +53,7 @@ In ihrer Verbundstruktur sehen sie FIT-Standards in der Ansicht [alle offenen Ar
 Im Order **05_Standards** [(Direktlink)](https://fs.fitko.opendesk.live/apps/files/files?dir=/01_IT-PLR/05_Standards) in der Nextcloud finden Sie die Unterlagen zu den FIT-Standards.
 
 **Ordnerstruktur:** Für jeden FIT-Standard gibt es ein Verzeichnis, das alle Unterlagen zu diesem FIT-Standard nach Lebenszyklusphasen geordnet enthält.
-Alle verbundenen FIT-Standards sind in Ordnern zusammengefasst (bspw.:  XBau, XBildung, XStandards Einkauf). 
-Die unverbundenen FIT-Standards finden Sie im Ordner **Ohne Verbund**. 
+ Alle verbundenen FIT-Standards sind in Ordnern zusammengefasst. Zum Beispiel der Verbund **XBau** mit seinen Modulen Xbreitband/XTrasse und XPlanung  oder der Verbund **XBildung** mit den Modulen XSchule und XBerufsbildung. Die unverbundenen FIT-Standards finden Sie im Ordner **Ohne Verbund**.
 
 **Aufbau der Ordner** (Beispiele)
 | Verbünde (1. Ebene) | FIT-Standards (2. Ebene) | Lebenszyklusphasen (3. Ebene) |
