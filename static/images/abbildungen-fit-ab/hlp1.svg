@@ -37,6 +37,7 @@
      y="20"
      font-size="14"
      font-family="Arial"
+     front-weight="bold"
      text-anchor="middle"
      fill="black"
      id="text1">&#10;    High-Level-Sicht des Prozesses zur Planung von Vorhaben (FIT-AGs)&#10;  </text>
@@ -298,7 +299,7 @@
   <circle
      cx="250"
      cy="690"
-     r="80"
+     r="70"
      fill="lightblue"
      stroke="black"
      stroke-width="2"
@@ -309,7 +310,7 @@
      font-size="10"
      font-family="Arial"
      text-anchor="middle"
-     fill="white"
+     fill="black"
      id="text21"><tspan
        x="250"
        dy="0"
