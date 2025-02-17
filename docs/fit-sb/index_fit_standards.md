@@ -43,7 +43,9 @@ Die beiden Boards in diesem Projekt vermitteln einen Überblick über die FIT-St
 
 In der [Liste FIT-Standards](https://project.fitko.opendesk.live/projects/05-fit-standards/work_packages?query_id=263) sind die FIT-Standards entsprechend ihrer Lebenszyklusphase übersichtlich aufgeführt.
 
-Eine hierarchische Darstellung der Arbeitspakete sehen Sie, wenn Sie sich [alle offenen Arbeitspakete](https://project.fitko.opendesk.live/projects/05-fit-standards/work_packages) anzeigen lassen:
+[FIT-Standards nach Lebenszyklusphase](/images/fit-standardisierungsboard/OP-Standards-AP-Liste-hierarchisch.png)
+
+In ihrer Verbundstruktur sehen sie FIT-Standards in der Ansicht [alle offenen Arbeitspakete](https://project.fitko.opendesk.live/projects/05-fit-standards/work_packages):
 
  [![FIT-STDs im Verbund und einzeln](/images/fit-standardisierungsboard/OP-Verbund-APs-Liste.png)](https://project.fitko.opendesk.live/projects/05-fit-standards/work_packages)
 
