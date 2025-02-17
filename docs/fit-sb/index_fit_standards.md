@@ -7,7 +7,7 @@ Auf dieser Seite dreht sich alles um Föderale IT-Standards (FIT-Standards).
 Für FIT-Standards werden drei verschiedene Arbeitspakettypen verwendet:
 
 - Verbünde von FIT-Standards wie beispielsweise **XStandards-Einkauf** setzen sich zusammen aus dem Arbeitspakettyp **FIT-STD-Verbund** und zugehörigen Arbeitspaketypen **FIT-STD-Modul** (im Beispiel Xbreitband/XTrasse und XPlanung)
-- Unveerbundene FIT-Standards werden mit Arbeitspaketen vom Typ **FIT-STD** (beispielsweise DCAT-AP.de oder xdomea) abgebildet.
+- Unverbundene FIT-Standards werden mit Arbeitspaketen vom Typ **FIT-STD** (beispielsweise DCAT-AP.de oder xdomea) abgebildet.
 
 ## Projekt 05_FIT-Standards auswählen
 
@@ -55,7 +55,6 @@ Im Order **05_Standards** [(Direktlink)](https://fs.fitko.opendesk.live/apps/fil
 **Ordnerstruktur:** Für jeden FIT-Standard gibt es ein Verzeichnis, das alle Unterlagen zu diesem FIT-Standard nach Lebenszyklusphasen geordnet enthält.
  Alle verbundenen FIT-Standards sind in Ordnern zusammengefasst. Die unverbundenen FIT-Standards finden Sie im Ordner **Ohne Verbund**.
 
-**Aufbau der Ordner** (Beispiele)
 | Verbünde (1. Ebene) | FIT-Standards (2. Ebene) | Lebenszyklusphasen (3. Ebene) |
 | - | - | -| 
 | XBau | XPlanung | 06_Regelbetrieb und Monitoring |
