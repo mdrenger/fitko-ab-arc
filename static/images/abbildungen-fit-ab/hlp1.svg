@@ -36,7 +36,7 @@
    x="250" 
    y="20" 
    font-size="14" 
-   font-family="Arial" 
+   font-family="Aptos, Aptos_MSFontService, sans-serif" 
    font-weight="bold" 
    text-anchor="middle" 
    fill="black"
@@ -67,14 +67,14 @@
       x="70"
       y="75" 
       font-size="14" 
-      font-family="Arial" 
+      font-family="Aptos, Aptos_MSFontService, sans-serif" 
       text-anchor="middle" 
       fill="black">1</text>
   <text 
       x="250" 
       y="75" 
       font-size="12" 
-      font-family="Arial" 
+      font-family="Aptos, Aptos_MSFontService, sans-serif" 
       text-anchor="middle" 
       fill="black">
     <tspan x="250" dy="0">Ein FIT-AB-Mitglied möchte eine Aufgabenstellung</tspan>
@@ -91,7 +91,7 @@
        x="250"
        y="170"
        font-size="12"
-       font-family="Arial"
+       font-family="Aptos, Aptos_MSFontService, sans-serif"
        text-anchor="middle"
        fill="blue"
        text-decoration="underline"
@@ -134,14 +134,14 @@
       x="70" 
       y="245" 
       font-size="14" 
-      font-family="Arial" 
+      font-family="Aptos, Aptos_MSFontService, sans-serif" 
       text-anchor="middle" 
       fill="black">2</text>
   <text 
       x="250" 
       y="245" 
       font-size="12" 
-      font-family="Arial" 
+      font-family="Aptos, Aptos_MSFontService, sans-serif" 
       text-anchor="middle" 
       fill="black">
     <tspan x="250" dy="0">Alle FIT-AB-Mitglieder erhalten die</tspan>
@@ -185,14 +185,14 @@
       x="70" 
       y="340" 
       font-size="14" 
-      font-family="Arial" 
+      font-family="Aptos, Aptos_MSFontService, sans-serif" 
       text-anchor="middle" 
       fill="black">3</text>
   <text 
       x="250" 
       y="340" 
       font-size="12" 
-      font-family="Arial" 
+      font-family="Aptos, Aptos_MSFontService, sans-serif" 
       text-anchor="middle" 
       fill="black">
     <tspan x="250" dy="0">Der Ersteller/die Erstellerin überarbeitet</tspan>
@@ -237,14 +237,14 @@
       x="70" 
       y="455" 
       font-size="14" 
-      font-family="Arial" 
+      font-family="Aptos, Aptos_MSFontService, sans-serif" 
       text-anchor="middle" 
       fill="black">4</text>
   <text
       x="250" 
       y="455" 
       font-size="12" 
-      font-family="Arial" 
+      font-family="Aptos, Aptos_MSFontService, sans-serif" 
       text-anchor="middle" 
       fill="black">
     <tspan x="250" dy="0">Das FIT-AB entscheidet über die Umsetzung.</tspan>
@@ -288,14 +288,14 @@
       x="70" 
       y="575" 
       font-size="14" 
-      font-family="Arial" 
+      font-family="Aptos, Aptos_MSFontService, sans-serif" 
       text-anchor="middle" 
       fill="black">5</text>
   <text 
       x="250" 
       y="575" 
       font-size="12" 
-      font-family="Arial" 
+      font-family="Aptos, Aptos_MSFontService, sans-serif" 
       text-anchor="middle" 
       fill="black">
     <tspan x="250" dy="0">Die Federführung (FF) erarbeitet eine</tspan>
@@ -308,7 +308,7 @@
     x="250"
     y="650"
     font-size="12"
-    font-family="Arial"
+    font-family="Aptos, Aptos_MSFontService, sans-serif"
     text-anchor="middle"
     fill="blue"
     text-decoration="underline"
@@ -342,7 +342,7 @@
       x="250" 
       y="765" 
       font-size="12" 
-      font-family="Arial" 
+      font-family="Aptos, Aptos_MSFontService, sans-serif"
       text-anchor="middle" 
       fill="black"
       id="text21">
