@@ -39,7 +39,7 @@
    font-family="Aptos, Aptos_MSFontService, sans-serif" 
    font-weight="bold" 
    text-anchor="middle" 
-   fill="black"
+   fill="#000000"
    id="text1">
    High-Level-Sicht des Prozesses zur Planung von Vorhaben (FIT-AGs)
 </text>
@@ -51,8 +51,8 @@
       y="50" 
       width="400" 
       height="130" 
-      fill="lightblue" 
-      stroke="black" 
+      fill="#F8D200" 
+      stroke="#000000" 
       stroke-width="2" 
       rx="15" 
       ry="15" />
@@ -60,8 +60,8 @@
       cx="170" 
       cy="70" 
       r="15" 
-      fill="white" 
-      stroke="black" 
+      fill="#E30613" 
+      stroke="#000000" 
       stroke-width="2"/>
    <text 
       x="170"
@@ -69,14 +69,14 @@
       font-size="16" 
       font-family="Aptos, Aptos_MSFontService, sans-serif" 
       text-anchor="middle" 
-      fill="black">1</text>
+      fill="#000000">1</text>
   <text 
       x="350" 
       y="75" 
       font-size="14" 
       font-family="Aptos, Aptos_MSFontService, sans-serif" 
       text-anchor="middle" 
-      fill="black">
+      fill="#000000">
     <tspan x="350" dy="0">Ein FIT-AB-Mitglied möchte eine Aufgabenstellung</tspan>
     <tspan x="350" dy="18">im Rahmen eines Vorhabens bearbeiten. Er/Sie</tspan>
     <tspan x="350" dy="18">erstellt eine inhaltliche Planung und</tspan>
@@ -104,11 +104,11 @@
       y1="180" 
       x2="350" 
       y2="220" 
-      stroke="black" 
+      stroke="#000000" 
       stroke-width="2" />
   <polygon 
       points="345,210 350,220 355,210" 
-      fill="black"
+      fill="#000000"
       id="polygon6" />
 
   <!-- Schritt 2 -->
@@ -117,8 +117,8 @@
       y="220" 
       width="400" 
       height="55" 
-      fill="lightblue" 
-      stroke="black" 
+      fill="#F8D200" 
+      stroke="#000000" 
       stroke-width="2" 
       rx="15" 
       ry="15"
@@ -127,8 +127,8 @@
       cx="170" 
       cy="240" 
       r="15" 
-      fill="white" 
-      stroke="black" 
+      fill="#E30613" 
+      stroke="#000000" 
       stroke-width="2"/>
    <text 
       x="170" 
@@ -136,14 +136,14 @@
       font-size="16" 
       font-family="Aptos, Aptos_MSFontService, sans-serif" 
       text-anchor="middle" 
-      fill="black">2</text>
+      fill="#000000">2</text>
   <text 
       x="350" 
       y="245" 
       font-size="14" 
       font-family="Aptos, Aptos_MSFontService, sans-serif" 
       text-anchor="middle" 
-      fill="black">
+      fill="#000000">
     <tspan x="350" dy="0">Alle FIT-AB-Mitglieder erhalten die</tspan>
     <tspan x="350" dy="18">Gelegenheit, den Entwurf zu kommentieren.</tspan>
   </text>
@@ -154,12 +154,12 @@
       y1="275" 
       x2="350" 
       y2="315" 
-      stroke="black" 
+      stroke="#000000" 
       stroke-width="2"
       id="line7" />
   <polygon 
       points="345,305 350,315 355,305" 
-      fill="black"
+      fill="#000000"
       id="polygon7" />
   
   <!-- Schritt 3 -->
@@ -168,8 +168,8 @@
       y="315" 
       width="400" 
       height="75" 
-      fill="lightblue" 
-      stroke="black" 
+      fill="#F8D200" 
+      stroke="#000000" 
       stroke-width="2" 
       rx="15" 
       ry="15"
@@ -178,8 +178,8 @@
       cx="170" 
       cy="335" 
       r="15" 
-      fill="white" 
-      stroke="black" 
+      fill="#E30613" 
+      stroke="#000000" 
       stroke-width="2"/>
    <text 
       x="170" 
@@ -187,14 +187,14 @@
       font-size="16" 
       font-family="Aptos, Aptos_MSFontService, sans-serif" 
       text-anchor="middle" 
-      fill="black">3</text>
+      fill="#000000">3</text>
   <text 
       x="350" 
       y="340" 
       font-size="14" 
       font-family="Aptos, Aptos_MSFontService, sans-serif" 
       text-anchor="middle" 
-      fill="black">
+      fill="#000000">
     <tspan x="350" dy="0">Der Ersteller/die Erstellerin überarbeitet</tspan>
     <tspan x="350" dy="18">die Kommentare und gibt eine</tspan>
     <tspan x="350" dy="18">finale Version ab.</tspan>
@@ -206,12 +206,12 @@
       y1="390" 
       x2="350" 
       y2="430" 
-      stroke="black" 
+      stroke="#000000" 
       stroke-width="2"
       id="line10" />
   <polygon 
       points="345,420 350,430 355,420" 
-      fill="black"
+      fill="#000000"
       id="polygon10" />
 
    <!-- Schritt 4 -->
@@ -220,8 +220,8 @@
      y="430"
      width="400"
      height="80"
-     fill="lightblue"
-     stroke="black"
+     fill="#F8D200"
+     stroke="#000000"
      stroke-width="2"
      rx="15"
      ry="15"
@@ -230,8 +230,8 @@
       cx="170" 
       cy="450" 
       r="15" 
-      fill="white" 
-      stroke="black" 
+      fill="#E30613" 
+      stroke="#000000" 
       stroke-width="2"/>
   <text 
       x="170" 
@@ -239,14 +239,14 @@
       font-size="16" 
       font-family="Aptos, Aptos_MSFontService, sans-serif" 
       text-anchor="middle" 
-      fill="black">4</text>
+      fill="#000000">4</text>
   <text
       x="350" 
       y="455" 
       font-size="14" 
       font-family="Aptos, Aptos_MSFontService, sans-serif" 
       text-anchor="middle" 
-      fill="black">
+      fill="#000000">
     <tspan x="350" dy="0">Das FIT-AB entscheidet über die Umsetzung.</tspan>
     <tspan x="350" dy="18">Bei Ablehnung kann die Planung</tspan>
     <tspan x="350" dy="18">überarbeitet werden, sonst endet der Prozess.</tspan>
@@ -258,12 +258,12 @@
      y1="510"
      x2="350"
      y2="550"
-     stroke="black"
+     stroke="#000000"
      stroke-width="2"
      id="line13" />
   <polygon
      points="345,540 350,550 355,540"
-     fill="black"
+     fill="#000000"
      id="polygon13" />
 
   <!-- Schritt 5 -->
@@ -272,8 +272,8 @@
       y="550" 
       width="400" 
       height="120" 
-      fill="lightblue" 
-      stroke="black" 
+      fill="#F8D200" 
+      stroke="#000000" 
       stroke-width="2" 
       rx="15" 
       ry="15" />
@@ -281,8 +281,8 @@
       cx="170" 
       cy="570" 
       r="15" 
-      fill="white" 
-      stroke="black" 
+      fill="#E30613" 
+      stroke="#000000" 
       stroke-width="2"/>
    <text 
       x="170" 
@@ -290,14 +290,14 @@
       font-size="16" 
       font-family="Aptos, Aptos_MSFontService, sans-serif" 
       text-anchor="middle" 
-      fill="black">5</text>
+      fill="#000000">5</text>
   <text 
       x="350" 
       y="575" 
       font-size="14" 
       font-family="Aptos, Aptos_MSFontService, sans-serif" 
       text-anchor="middle" 
-      fill="black">
+      fill="#000000">
     <tspan x="350" dy="0">Die Federführung (FF) erarbeitet eine</tspan>
     <tspan x="350" dy="18">Umsetzungsplanung und stimmt sich</tspan>
     <tspan x="350" dy="18">mit interessierten FIT-AB-Mitgliedern ab.</tspan>
@@ -323,20 +323,20 @@
       y1="670" 
       x2="350" 
       y2="710" 
-      stroke="black" 
+      stroke="#000000" 
       stroke-width="2" 
       id="line18" />
   <polygon 
       points="345,700 350,710 355,700" 
-      fill="black" />
+      fill="#000000" />
   
   <!-- Endkreis -->
   <circle 
       cx="350" 
       cy="790" 
       r="80" 
-      fill="lightblue" 
-      stroke="black" 
+      fill="#F8D200" 
+      stroke="#000000" 
       stroke-width="2" />
   <text 
       x="350" 
@@ -344,7 +344,7 @@
       font-size="14" 
       font-family="Aptos, Aptos_MSFontService, sans-serif"
       text-anchor="middle" 
-      fill="black"
+      fill="#000000"
       id="text21">
     <tspan x="350" dy="0">Das Vorhaben</tspan>
     <tspan x="350" dy="12">ist "ready".</tspan>
