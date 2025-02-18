@@ -333,8 +333,8 @@
   <!-- Endkreis -->
   <circle 
       cx="250" 
-      cy="780" 
-      r="70" 
+      cy="790" 
+      r="80" 
       fill="lightblue" 
       stroke="black" 
       stroke-width="2" />
