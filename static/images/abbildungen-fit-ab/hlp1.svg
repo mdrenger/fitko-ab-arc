@@ -33,15 +33,17 @@
      inkscape:current-layer="svg21" />
   <!-- Überschrift -->
   <text 
-      x="250" 
-      y="20" 
-      font-size="14" 
-      font-family="Arial" 
-      font-weight="bold" 
-      text-anchor="middle" 
-      fill="black"
-      id="text1">&#10;    High-Level-Sicht des Prozesses zur Planung von Vorhaben (FIT-AGs)
-  </text>
+   x="250" 
+   y="20" 
+   font-size="14" 
+   font-family="Arial" 
+   font-weight="bold" 
+   text-anchor="middle" 
+   fill="black"
+   id="text1">
+   High-Level-Sicht des Prozesses zur Planung von Vorhaben (FIT-AGs)
+</text>
+
   
   <!-- Schritt 1 -->
   <rect 
@@ -66,20 +68,21 @@
     <tspan x="250" dy="18">erstellt eine inhaltliche Planung und</tspan>
     <tspan x="250" dy="18">sendet sie an das FIT-AB-Office.</tspan>
     <tspan x="250" dy="25">Vorlage:</tspan>
-  <a
-     xlink:href="https://nextcloud.fitko.de/f/1916742"
-     target="_blank"
-     id="a6">
-    <text 
-      x="250" 
-      y="135" 
-      font-size="12" 
-      font-family="Arial" 
-      text-anchor="middle" 
-      fill="blue" 
-      text-decoration="underline">
-     Vorlage anzeigen&#10;    </text>
-  </a>
+
+ <a xlink:href="https://nextcloud.fitko.de/f/1916742" 
+      target="_blank" 
+      id="a6">
+  <text 
+    x="250" 
+    y="135" 
+    font-size="12" 
+    font-family="Arial" 
+    text-anchor="middle" 
+    fill="blue" 
+    text-decoration="underline">
+    Vorlage anzeigen
+  </text>
+</a>
   
   <!-- Pfeil -->
   <line 
@@ -183,7 +186,7 @@
      id="rect10" />
   <text
       x="250" 
-      y="300" 
+      y="400" 
       font-size="12" 
       font-family="Arial" 
       text-anchor="middle" 
