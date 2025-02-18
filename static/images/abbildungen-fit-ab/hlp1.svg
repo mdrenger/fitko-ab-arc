@@ -344,7 +344,7 @@
       font-size="14" 
       font-family="Aptos, Aptos_MSFontService, sans-serif"
       text-anchor="middle" 
-      fill="#000000"
+      fill="#FFFFFF"
       id="text21">
     <tspan x="350" dy="0">Das Vorhaben</tspan>
     <tspan x="350" dy="12">ist "ready".</tspan>

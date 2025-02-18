@@ -25,9 +25,8 @@ Die unten stehende Abbildung ist eine High-Level-Sicht auf den Planungsprozess. 
 <ProzessSvg />
 [Abbildung 2: High-Level-Prozess]
 
-Der detaillierte Prozessablauf mit visualisierten und verschriftlichten Prozessschritten kann hier heruntergeladen werden:
+Der detaillierte Prozessablauf mit visualisierten und verschriftlichten Prozessschritten kann [hier](https://nextcloud.fitko.de/f/1921349) heruntergeladen werden.
 
-**[Link zum Detailprozess]**
 
 :::info
 In beiden Darstellungen sind Links eingebettet, auf die nur FIT-AB-Mitglieder Zugriff haben.
