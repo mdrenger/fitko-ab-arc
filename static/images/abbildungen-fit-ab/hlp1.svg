@@ -56,6 +56,20 @@
       stroke-width="2" 
       rx="15" 
       ry="15" />
+   <circle 
+      cx="70" 
+      cy="70" 
+      r="15" 
+      fill="white" 
+      stroke="black" 
+      stroke-width="2"/>
+   <text 
+      x="70"
+      y="75" 
+      font-size="14" 
+      font-family="Arial" 
+      text-anchor="middle" 
+      fill="black">1</text>
   <text 
       x="250" 
       y="75" 
@@ -109,6 +123,20 @@
       rx="15" 
       ry="15"
       id="rect6" />
+   <circle 
+      cx="70" 
+      cy="240" 
+      r="15" 
+      fill="white" 
+      stroke="black" 
+      stroke-width="2"/>
+   <text 
+      x="70" 
+      y="245" 
+      font-size="14" 
+      font-family="Arial" 
+      text-anchor="middle" 
+      fill="black">2</text>
   <text 
       x="250" 
       y="245" 
@@ -146,6 +174,20 @@
       rx="15" 
       ry="15"
       id="rect7" />
+   <circle 
+      cx="70" 
+      cy="335" 
+      r="15" 
+      fill="white" 
+      stroke="black" 
+      stroke-width="2"/>
+   <text 
+      x="70" 
+      y="340" 
+      font-size="14" 
+      font-family="Arial" 
+      text-anchor="middle" 
+      fill="black">3</text>
   <text 
       x="250" 
       y="340" 
@@ -184,6 +226,20 @@
      rx="15"
      ry="15"
      id="rect10" />
+   <circle 
+      cx="70" 
+      cy="450" 
+      r="15" 
+      fill="white" 
+      stroke="black" 
+      stroke-width="2"/>
+  <text 
+      x="70" 
+      y="455" 
+      font-size="14" 
+      font-family="Arial" 
+      text-anchor="middle" 
+      fill="black">4</text>
   <text
       x="250" 
       y="455" 
@@ -221,6 +277,20 @@
       stroke-width="2" 
       rx="15" 
       ry="15" />
+   <circle 
+      cx="70" 
+      cy="570" 
+      r="15" 
+      fill="white" 
+      stroke="black" 
+      stroke-width="2"/>
+   <text 
+      x="70" 
+      y="575" 
+      font-size="14" 
+      font-family="Arial" 
+      text-anchor="middle" 
+      fill="black">5</text>
   <text 
       x="250" 
       y="575" 
