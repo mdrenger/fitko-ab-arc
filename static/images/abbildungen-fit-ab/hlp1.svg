@@ -50,7 +50,7 @@
       x="50" 
       y="50" 
       width="400" 
-      height="120" 
+      height="130" 
       fill="lightblue" 
       stroke="black" 
       stroke-width="2" 
@@ -68,39 +68,39 @@
     <tspan x="250" dy="18">erstellt eine inhaltliche Planung und</tspan>
     <tspan x="250" dy="18">sendet sie an das FIT-AB-Office.</tspan>
     <tspan x="250" dy="25">Vorlage:</tspan>
-
- <a xlink:href="https://nextcloud.fitko.de/f/1916742" 
-      target="_blank" 
-      id="a6">
-  <text 
-    x="250" 
-    y="135" 
-    font-size="12" 
-    font-family="Arial" 
-    text-anchor="middle" 
-    fill="blue" 
-    text-decoration="underline">
-    Vorlage anzeigen:
-  </text>
-</a>
+</text>
+ <a 
+     xlink:href="https://nextcloud.fitko.de/f/1916742"
+     target="_blank"
+     id="a6">
+    <text
+       x="250"
+       y="170"
+       font-size="12"
+       font-family="Arial"
+       text-anchor="middle"
+       fill="blue"
+       text-decoration="underline"
+       id="text6">&#10;      Vorlage anzeigen&#10;    </text>
+  </a>
   
-  <!-- Pfeil -->
+  <!-- Pfeil1 -->
   <line 
       x1="250" 
-      y1="160" 
+      y1="180" 
       x2="250" 
-      y2="180" 
+      y2="220" 
       stroke="black" 
       stroke-width="2" />
   <polygon 
-      points="245,180 250,190 255,180" 
+      points="245,210 250,220 255,210" 
       fill="black"
       id="polygon6" />
 
   <!-- Schritt 2 -->
   <rect 
       x="50" 
-      y="190" 
+      y="220" 
       width="400" 
       height="55" 
       fill="lightblue" 
@@ -111,7 +111,7 @@
       id="rect6" />
   <text 
       x="250" 
-      y="215" 
+      y="245" 
       font-size="12" 
       font-family="Arial" 
       text-anchor="middle" 
@@ -120,24 +120,24 @@
     <tspan x="250" dy="18">Gelegenheit, den Entwurf zu kommentieren.</tspan>
   </text>
   
-  <!-- Pfeil -->
+  <!-- Pfeil2 -->
   <line 
       x1="250" 
-      y1="245" 
+      y1="275" 
       x2="250" 
-      y2="265" 
+      y2="315" 
       stroke="black" 
       stroke-width="2"
       id="line7" />
   <polygon 
-      points="245,265 250,275 255,265" 
+      points="245,305 250,315 255,305" 
       fill="black"
       id="polygon7" />
   
   <!-- Schritt 3 -->
   <rect 
       x="50" 
-      y="275" 
+      y="315" 
       width="400" 
       height="75" 
       fill="lightblue" 
@@ -148,7 +148,7 @@
       id="rect7" />
   <text 
       x="250" 
-      y="300" 
+      y="340" 
       font-size="12" 
       font-family="Arial" 
       text-anchor="middle" 
@@ -158,24 +158,24 @@
     <tspan x="250" dy="18">finale Version ab.</tspan>
   </text>
   
-  <!-- Pfeil -->
+  <!-- Pfeil3 -->
   <line 
       x1="250" 
-      y1="350" 
+      y1="390" 
       x2="250" 
-      y2="370" 
+      y2="430" 
       stroke="black" 
       stroke-width="2"
       id="line10" />
   <polygon 
-      points="245,370 250,380 255,370" 
+      points="245,420 250,430 255,420" 
       fill="black"
       id="polygon10" />
 
    <!-- Schritt 4 -->
   <rect
      x="50"
-     y="390"
+     y="430"
      width="400"
      height="80"
      fill="lightblue"
@@ -186,7 +186,7 @@
      id="rect10" />
   <text
       x="250" 
-      y="415" 
+      y="455" 
       font-size="12" 
       font-family="Arial" 
       text-anchor="middle" 
@@ -196,24 +196,24 @@
     <tspan x="250" dy="18">überarbeitet werden, sonst endet der Prozess.</tspan>
   </text>
 
-  <!-- Pfeil -->
+  <!-- Pfeil4 -->
   <line
      x1="250"
-     y1="470"
+     y1="510"
      x2="250"
-     y2="500"
+     y2="550"
      stroke="black"
      stroke-width="2"
      id="line13" />
   <polygon
-     points="245,500 250,510 255,500"
+     points="245,540 250,550 255,540"
      fill="black"
      id="polygon13" />
 
   <!-- Schritt 5 -->
   <rect 
       x="50" 
-      y="390" 
+      y="550" 
       width="400" 
       height="120" 
       fill="lightblue" 
@@ -223,7 +223,7 @@
       ry="15" />
   <text 
       x="250" 
-      y="415" 
+      y="575" 
       font-size="12" 
       font-family="Arial" 
       text-anchor="middle" 
@@ -232,47 +232,46 @@
     <tspan x="250" dy="18">Umsetzungsplanung und stimmt sich</tspan>
     <tspan x="250" dy="18">mit interessierten FIT-AB-Mitgliedern ab.</tspan>
     <tspan x="250" dy="25">Vorlage:</tspan>
-   <text>
-  <a
-  xlink:href="https://nextcloud.fitko.de/f/1916743"
-     target="_blank"
-     id="a18">
-    <text
-       x="250"
-       y="610"
-       font-size="12"
-       font-family="Arial"
-       text-anchor="middle"
-       fill="lightblue"
-       text-decoration="underline"
-       id="text18">&#10;      Vorlage anzeigen&#10;   
-       </text>
-   </a>
-  <!-- Pfeil -->
+   </text>
+  <a xlink:href="https://nextcloud.fitko.de/f/1916743" target="_blank" id="a18">
+  <text
+    x="250"
+    y="650"
+    font-size="12"
+    font-family="Arial"
+    text-anchor="middle"
+    fill="blue"
+    text-decoration="underline"
+    id="text18">
+    Vorlage anzeigen
+  </text>
+</a>
+
+  <!-- Pfeil5 -->
   <line 
       x1="250" 
-      y1="500" 
+      y1="670" 
       x2="250" 
-      y2="520" 
+      y2="710" 
       stroke="black" 
       stroke-width="2" 
       id="line18" />
   <polygon 
-      points="245,520 250,530 255,520" 
+      points="245,700 250,710 255,700" 
       fill="black" />
   
   <!-- Endkreis -->
   <circle 
       cx="250" 
-      cy="570" 
-      r="40" 
+      cy="780" 
+      r="70" 
       fill="lightblue" 
       stroke="black" 
       stroke-width="2" />
   <text 
       x="250" 
-      y="560" 
-      font-size="10" 
+      y="765" 
+      font-size="12" 
       font-family="Arial" 
       text-anchor="middle" 
       fill="black"
