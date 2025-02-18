@@ -51,7 +51,7 @@
       y="50" 
       width="400" 
       height="130" 
-      fill="#F8D200" 
+      fill="#003B5C" 
       stroke="#000000" 
       stroke-width="2" 
       rx="15" 
@@ -60,7 +60,7 @@
       cx="170" 
       cy="70" 
       r="15" 
-      fill="#E30613" 
+      fill="#D5EDF9" 
       stroke="#000000" 
       stroke-width="2"/>
    <text 
@@ -76,7 +76,7 @@
       font-size="14" 
       font-family="Aptos, Aptos_MSFontService, sans-serif" 
       text-anchor="middle" 
-      fill="#000000">
+      fill="#FFFFFF">
     <tspan x="350" dy="0">Ein FIT-AB-Mitglied möchte eine Aufgabenstellung</tspan>
     <tspan x="350" dy="18">im Rahmen eines Vorhabens bearbeiten. Er/Sie</tspan>
     <tspan x="350" dy="18">erstellt eine inhaltliche Planung und</tspan>
@@ -93,7 +93,7 @@
        font-size="14"
        font-family="Aptos, Aptos_MSFontService, sans-serif"
        text-anchor="middle"
-       fill="blue"
+       fill="#56B7E6"
        text-decoration="underline"
        id="text6">&#10;      Vorlage anzeigen&#10;    </text>
   </a>
@@ -117,7 +117,7 @@
       y="220" 
       width="400" 
       height="55" 
-      fill="#F8D200" 
+      fill="#003B5C" 
       stroke="#000000" 
       stroke-width="2" 
       rx="15" 
@@ -127,7 +127,7 @@
       cx="170" 
       cy="240" 
       r="15" 
-      fill="#E30613" 
+      fill="#D5EDF9" 
       stroke="#000000" 
       stroke-width="2"/>
    <text 
@@ -143,7 +143,7 @@
       font-size="14" 
       font-family="Aptos, Aptos_MSFontService, sans-serif" 
       text-anchor="middle" 
-      fill="#000000">
+      fill="#FFFFFF">
     <tspan x="350" dy="0">Alle FIT-AB-Mitglieder erhalten die</tspan>
     <tspan x="350" dy="18">Gelegenheit, den Entwurf zu kommentieren.</tspan>
   </text>
@@ -168,7 +168,7 @@
       y="315" 
       width="400" 
       height="75" 
-      fill="#F8D200" 
+      fill="#003B5C" 
       stroke="#000000" 
       stroke-width="2" 
       rx="15" 
@@ -178,7 +178,7 @@
       cx="170" 
       cy="335" 
       r="15" 
-      fill="#E30613" 
+      fill="#D5EDF9" 
       stroke="#000000" 
       stroke-width="2"/>
    <text 
@@ -194,7 +194,7 @@
       font-size="14" 
       font-family="Aptos, Aptos_MSFontService, sans-serif" 
       text-anchor="middle" 
-      fill="#000000">
+      fill="#FFFFFF">
     <tspan x="350" dy="0">Der Ersteller/die Erstellerin überarbeitet</tspan>
     <tspan x="350" dy="18">die Kommentare und gibt eine</tspan>
     <tspan x="350" dy="18">finale Version ab.</tspan>
@@ -220,7 +220,7 @@
      y="430"
      width="400"
      height="80"
-     fill="#F8D200"
+     fill="#003B5C"
      stroke="#000000"
      stroke-width="2"
      rx="15"
@@ -230,7 +230,7 @@
       cx="170" 
       cy="450" 
       r="15" 
-      fill="#E30613" 
+      fill="#D5EDF9" 
       stroke="#000000" 
       stroke-width="2"/>
   <text 
@@ -246,7 +246,7 @@
       font-size="14" 
       font-family="Aptos, Aptos_MSFontService, sans-serif" 
       text-anchor="middle" 
-      fill="#000000">
+      fill="#FFFFFF">
     <tspan x="350" dy="0">Das FIT-AB entscheidet über die Umsetzung.</tspan>
     <tspan x="350" dy="18">Bei Ablehnung kann die Planung</tspan>
     <tspan x="350" dy="18">überarbeitet werden, sonst endet der Prozess.</tspan>
@@ -272,7 +272,7 @@
       y="550" 
       width="400" 
       height="120" 
-      fill="#F8D200" 
+      fill="#003B5C" 
       stroke="#000000" 
       stroke-width="2" 
       rx="15" 
@@ -281,7 +281,7 @@
       cx="170" 
       cy="570" 
       r="15" 
-      fill="#E30613" 
+      fill="#D5EDF9" 
       stroke="#000000" 
       stroke-width="2"/>
    <text 
@@ -297,7 +297,7 @@
       font-size="14" 
       font-family="Aptos, Aptos_MSFontService, sans-serif" 
       text-anchor="middle" 
-      fill="#000000">
+      fill="#FFFFFF">
     <tspan x="350" dy="0">Die Federführung (FF) erarbeitet eine</tspan>
     <tspan x="350" dy="18">Umsetzungsplanung und stimmt sich</tspan>
     <tspan x="350" dy="18">mit interessierten FIT-AB-Mitgliedern ab.</tspan>
@@ -310,7 +310,7 @@
     font-size="14"
     font-family="Aptos, Aptos_MSFontService, sans-serif"
     text-anchor="middle"
-    fill="blue"
+    fill="#56B7E6"
     text-decoration="underline"
     id="text18">
     Vorlage anzeigen
@@ -335,7 +335,7 @@
       cx="350" 
       cy="790" 
       r="80" 
-      fill="#F8D200" 
+      fill="#003B5C" 
       stroke="#000000" 
       stroke-width="2" />
   <text 
