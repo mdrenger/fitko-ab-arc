@@ -80,7 +80,7 @@
     text-anchor="middle" 
     fill="blue" 
     text-decoration="underline">
-    Vorlage anzeigen
+    Vorlage anzeigen:
   </text>
 </a>
   
@@ -186,7 +186,7 @@
      id="rect10" />
   <text
       x="250" 
-      y="400" 
+      y="415" 
       font-size="12" 
       font-family="Arial" 
       text-anchor="middle" 
@@ -195,6 +195,7 @@
     <tspan x="250" dy="18">Bei Ablehnung kann die Planung</tspan>
     <tspan x="250" dy="18">überarbeitet werden, sonst endet der Prozess.</tspan>
   </text>
+
   <!-- Pfeil -->
   <line
      x1="250"
@@ -231,6 +232,7 @@
     <tspan x="250" dy="18">Umsetzungsplanung und stimmt sich</tspan>
     <tspan x="250" dy="18">mit interessierten FIT-AB-Mitgliedern ab.</tspan>
     <tspan x="250" dy="25">Vorlage:</tspan>
+   <text>
   <a
   xlink:href="https://nextcloud.fitko.de/f/1916743"
      target="_blank"
@@ -243,7 +245,8 @@
        text-anchor="middle"
        fill="lightblue"
        text-decoration="underline"
-       id="text18">&#10;      Vorlage anzeigen&#10;    </text>
+       id="text18">&#10;      Vorlage anzeigen&#10;   
+       </text>
    </a>
   <!-- Pfeil -->
   <line 
