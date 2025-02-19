@@ -66,7 +66,8 @@
    <text 
       x="170"
       y="75" 
-      font-size="16" 
+      font-size="16"
+      font-weight="bold" 
       font-family="Aptos, Aptos_MSFontService, sans-serif" 
       text-anchor="middle" 
       fill="#000000">1</text>
@@ -133,7 +134,8 @@
    <text 
       x="170" 
       y="245" 
-      font-size="16" 
+      font-size="16"
+      font-weight="bold" 
       font-family="Aptos, Aptos_MSFontService, sans-serif" 
       text-anchor="middle" 
       fill="#000000">2</text>
@@ -184,7 +186,8 @@
    <text 
       x="170" 
       y="340" 
-      font-size="16" 
+      font-size="16"
+      font-weight="bold" 
       font-family="Aptos, Aptos_MSFontService, sans-serif" 
       text-anchor="middle" 
       fill="#000000">3</text>
@@ -236,7 +239,8 @@
   <text 
       x="170" 
       y="455" 
-      font-size="16" 
+      font-size="16"
+      font-weight="bold" 
       font-family="Aptos, Aptos_MSFontService, sans-serif" 
       text-anchor="middle" 
       fill="#000000">4</text>
@@ -287,7 +291,8 @@
    <text 
       x="170" 
       y="575" 
-      font-size="16" 
+      font-size="16"
+      font-weight="bold" 
       font-family="Aptos, Aptos_MSFontService, sans-serif" 
       text-anchor="middle" 
       fill="#000000">5</text>
