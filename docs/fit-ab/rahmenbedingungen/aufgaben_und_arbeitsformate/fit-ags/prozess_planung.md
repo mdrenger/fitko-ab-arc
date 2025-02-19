@@ -4,6 +4,8 @@ title: "Prozess zur Planung von FIT-AGs"
 
 import ProzessSvg from '/images/abbildungen-fit-ab/hlp1.svg'
 
+# Prozess zur Planung von FIT-AGs
+
 FIT-AGs durchlaufen vor dem Start der Umsetzung eines Vorhabens einen Planungsprozess. Der Planungsprozess lässt sich grob in zwei Phasen unterteilen.
 
 In der ersten Phase wird die inhaltliche Planung des Vorhabens erarbeitet. Hier geht es im Wesentlichen um die Definition der Problemstellung, der zu erarbeitenden Ergebnisse und zu erzielenden Mehrwerte. Der entsprechende Steckbrief wird von den Initiatoren der FIT-AG erstellt, im FIT-AB abgestimmt und von diesem per Beschluss abgenommen.

@@ -10,7 +10,7 @@ Die Arbeit von FIT-AGs, die sich in der aktiven Umsetzung eines Vorhabens befind
 Die unten stehende Abbildung ist eine High-Level-Sicht auf den Prozess für Status-Updates. Sie gibt eine vereinfachte/ reduzierte Darstellung der Prozessschritte wieder. 
 
 <ProzessSvg2 />
-[Abbildung 2: High-Level-Prozess]
+[Abbildung 3: High-Level-Prozess Status-Updates]
 
 
 Der detaillierte Prozessablauf mit visualisierten und verschriftlichten Prozessschritten kann [hier](https://nextcloud.fitko.de/f/1921431) heruntergeladen werden.
