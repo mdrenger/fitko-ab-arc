@@ -2,6 +2,9 @@
 title: "Definition: „Architekturrelevanz“"
 slug: /fit-ab/architectural-relevance
 ---
+# Vorbemerkung
+
+Um das vom IT-Planungsrat erteilte Mandat zur Dokumentation, Analyse, Planung und Umsetzung der föderalen IT-Architektur zu erfüllen, ist eine enge Zusammenarbeit zwischen dem FIT-AB und allen Prozessen und Stakeholdern erforderlich, deren Wirken die föderale IT-Architektur beeinflusst. 
 
 # Definition des Begriffs „Architekturrelevanz“
 
