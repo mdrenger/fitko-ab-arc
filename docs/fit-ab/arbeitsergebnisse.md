@@ -30,12 +30,15 @@ Die regelmäßig veröffentlichten Arbeitsergebnisse umfassen sowohl Liefergegen
 Alle Arbeits- und Zwischenergebnisse aus dem Vorhaben werden fortlaufend über ein [öffentlich zugängliches openCode-Repository](https://gitlab.opencode.de/it-planungsrat/fit-ab/zapuk) veröffentlicht.
 Auf der openCode-Plattform erfolgt im März und April 2025 zudem ein öffentlicher Kommentierungs- und Konsultationsprozess zu den Arbeitsständen.
 
+- [Zielarchitektur Postfach- und Kommunikationslösungen auf openCode](https://gitlab.opencode.de/it-planungsrat/fit-ab/zapuk)
+
 ### Pilotierung Messenger-Kommunikationskanal für die G2C-Kommunikation {#g2c-kommunikation}
 
 Alle Arbeits- und Zwischenergebnisse aus dem Vorhaben werden fortlaufend über ein [öffentlich zugängliches openCode-Repository](https://gitlab.opencode.de/fitko/g2x-matrix-pilot) veröffentlicht.
 Dies soll einen offenen Beteiligungsprozess im Sinne eines Open Development Process schon vor Projektstart ermöglichen.
+Das Vorhaben freut sich über weiteres Feedback und Anregungen über den Issue-Tracker des Projekts auf der openCode-Plattform!
 
-Das Vorhaben freut sich über weiteres Feedback und Anregungen über den Issue-Tracker des Projekts [auf der openCode-Plattform](https://gitlab.opencode.de/fitko/g2x-matrix-pilot)!
+- [Pilotierung Messenger-Kommunikationskanal für die G2C-Kommunikation auf openCode](https://gitlab.opencode.de/fitko/g2x-matrix-pilot)
 
 ### EfA-Mindestanforderungen
 
