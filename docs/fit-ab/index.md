@@ -1,5 +1,5 @@
 ---
-
+title: Föderales IT-Architekturboard
 ---
 
 # Informationen zum Föderalen IT-Architekturboard
