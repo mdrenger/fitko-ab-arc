@@ -22,12 +22,14 @@ Eine Übersicht über die FIT-AGs befindet sich [hier](./undertakings.md).
     - [Orientierung für die Parametrisierung](#orientierung-für-die-parametrisierung)
     - [Fähigkeitenlandkarte](#fähigkeitenlandkarte)
 
+  - [Projekte, die durch das föderale Architekturboard begleitet werden](#projekte-die-durch-das-föderale-architekturboard-begleitet-werden)
+
 
 ### Zielarchitektur Postfach- und Kommunikationslösungen
 
 Das Vorhaben Zielarchitektur Postfach- und Kommunikationslösungen wird einem öffentlich zugänglichen OpenCoDE-Repository dokumentiert. Dort werden auch Arbeits- und Zwischenergebnisse aus dem Vorhaben veröffentlicht.
 
-::: note Weiter zum OpenCoDE-Repository
+:::note Weiter zum OpenCoDE-Repository
 Das OpenCoDE-Repository befindet sich [hier](https://gitlab.opencode.de/it-planungsrat/fit-ab/zapuk)
 :::
 
@@ -35,7 +37,7 @@ Das OpenCoDE-Repository befindet sich [hier](https://gitlab.opencode.de/it-planu
 
 Das Vorhaben wird einem öffentlich zugänglichen OpenCoDE Repository dokumentiert. Dies soll  einen offenen Beteiligungsprozess im Sinne eines Open Development Process schon vor Projektstart ermöglichen.
 
-::: note Weiter zum Issue-Tracker
+:::note Weiter zum Issue-Tracker
 Das Vorhaben freut sich über weiteres Feedback und Anregungen über den [Issue-Tracker](https://gitlab.opencode.de/fitko/g2x-matrix-pilot) des Projekts in OpenCoDE!
 
 :::
@@ -83,6 +85,27 @@ Die föderale IT-Fähigkeitenlandkarte ist eine strukturierte Zusammenstellung v
 <a href={useBaseUrl("/assets/pdf/fit-ab_dokumente/Fähigkeitenlandkarte_v1.0.pdf")} target="_blank" rel="noopener noreferrer">
 Fähigkeitenlandkarte zur Entwicklung und planvollen Umsetzung einer föderalen IT-Strategie Deutschlands (Version 1.0) (1 MB, pdf)
 </a>
+
+## Projekte, die durch das föderale Architekturboard begleitet werden
+
+### OZG-Hub
+
+Der OZG-Hub ist ein integratives System, das ermöglichen soll, Online-Dienste (Antragsverfahren) schnell und standardisiert zu erstellen und online verfügbar zu machen. Der OZG-Hub bietet dafür alle erforderlichen Werkzeuge in einer Umgebung.
+Die Anbindung an alle relevanten Schnittstellen ist möglich und erfolgt über eine zentrale Komponente.
+
+### Bezahldienstschnittstelle
+
+Wenn Bürger:innen online einen Antrag an die Verwaltung stellen, können Gebühren anfallen. Diese Gebühren könnten idealerweise direkt online bezahlt werden, wie es im Internet üblich ist. Damit sich nicht jeder Online-Dienst um Schnittstellen zu Bezahldiensten (z. B. Paypal) kümmern muss, soll eine zentrale Schnittstelle entwickelt werden, die von allen anderen nachgenutzt werden kann.
+
+### Deutsche Verwaltungscloud Strategie (DVS)
+
+Der IT-Planungsrat hat in seiner 32. Sitzung die Arbeitsgruppe „Cloud Computing und Digitale Souveränität“ beschlossen. In seiner 33. Sitzung hat er das Konzept der „Deutschen Verwaltungscloud Strategie (DVS)“ verabschiedet. Das Vorhaben erarbeitet u. a. offene Standards und Schnittstellen, um kritische Abhängigkeiten aufzulösen als Beitrag zur Stärkung der digitalen Souveränität.
+
+### FIT-Connect
+
+Ein Baustein der föderalen IT-Architektur ist FIT-Connect. Im Auftrag des IT-Planungsrats erarbeitet die FITKO mit diesem Projekt eine Plattform zur Vernetzung der beteiligten Akteur:innen. Das umfasst den Aufbau einer einheitlichen Infrastruktur, Möglichkeiten für unkomplizierten Datenaustausch und die Bereitstellung einer Entwicklungsumgebung.
+
+[Zu FIT-Connect](https://www.fitko.de/produktmanagement/fit-connect)
 
 :::info
 Weitere Vorhaben werden ergänzt
