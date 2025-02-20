@@ -42,6 +42,10 @@ Das Vorhaben wird einem öffentlich zugänglichen OpenCoDE-Repository dokumentie
 
 **Das Vorhaben freut sich über weiteres Feedback und Anregungen über den [Issue-Tracker](https://gitlab.opencode.de/fitko/g2x-matrix-pilot) des Projekts in OpenCoDE!**
 
+:::info
+Weitere Vorhaben werden ergänzt
+:::
+
 ## Sonstige Arbeitsergebnisse
 
 ### EfA-Mindestanforderungen
@@ -107,7 +111,5 @@ Ein Baustein der föderalen IT-Architektur ist FIT-Connect. Im Auftrag des IT-Pl
 
 [Zu FIT-Connect](https://www.fitko.de/produktmanagement/fit-connect)
 
-:::info
-Weitere Vorhaben werden ergänzt
-:::
+
 
