@@ -1,6 +1,7 @@
 ---
 titel: "Arbeitsergebnisse des FIT-AB"
 ---
+import useBaseUrl from '@docusaurus/useBaseUrl';
 
 # Arbeitsergebnisse des FIT-AB
 
@@ -51,11 +52,11 @@ Aufbauend auf den föderalen IT-Architekturrichtlinien hat das föderale IT-Arch
 
 Die Dokumentation der IT-Landschaft ist, neben den Architekturrichtlinien, ein weiterer wichtiger Baustein auf dem Weg zur Etablierung eines föderalen IT-Architekturmanagements.
 
-<a href="/assets/pdf/fit-ab_dokumente/Dokumentation_IT-Landschaft_1.0.pdf" target="_blank" rel="noopener noreferrer">
+<a href={useBaseUrl("/assets/pdf/fit-ab_dokumente/Dokumentation_IT-Landschaft_1.0.pdf")} target="_blank" rel="noopener noreferrer">
   Dokumentation der föderalen IT-Landschaft herunterladen (Version 1.0) (2 MB, pdf)
 </a>
 
-<a href="/assets/pdf/fit-ab_dokumente/20220610_Foederale_IT-Landschaft_Poster_v1.01.pdf" target="_blank" rel="noopener noreferrer">
+<a href={useBaseUrl("/assets/pdf/fit-ab_dokumente/20220610_Foederale_IT-Landschaft_Poster_v1.01.pdf")} target="_blank" rel="noopener noreferrer">
 Poster der föderalen IT-Landschaft herunterladen (Version 1.01) (1 MB, pdf)
 </a>
 
