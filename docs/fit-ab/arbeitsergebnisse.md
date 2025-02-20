@@ -15,8 +15,6 @@ Eine Übersicht über die FIT-AGs befindet sich [hier](./undertakings.md).
   - [Arbeitsergebnisse aus den Vorhaben des FIT-AB](#arbeitsergebnisse-aus-den-vorhaben-des-fit-ab)
     - [Zielarchitektur Postfach- und Kommunikationslösungen](#zielarchitektur-postfach--und-kommunikationslösungen)
     - [Pilotierung Messenger-Kommunikationskanal für die G2C-Kommunikation (FIT-Neo)](#pilotierung-messenger-kommunikationskanal-für-die-g2c-kommunikation-fit-neo)
-
-  - [Sonstige Arbeitsergebnisse](#sonstige-arbeitsergebnisse)
     - [EfA-Mindestanforderungen](#efa-mindestanforderungen)
     - [Dokumentation der föderalen IT-Landschaft](#dokumentation-der-föderalen-it-landschaft)
     - [Orientierung für die Parametrisierung](#orientierung-für-die-parametrisierung)
@@ -42,11 +40,6 @@ Das Vorhaben wird einem öffentlich zugänglichen OpenCoDE-Repository dokumentie
 
 **Das Vorhaben freut sich über weiteres Feedback und Anregungen über den [Issue-Tracker](https://gitlab.opencode.de/fitko/g2x-matrix-pilot) des Projekts in OpenCoDE!**
 
-:::info
-Weitere Vorhaben werden ergänzt
-:::
-
-## Sonstige Arbeitsergebnisse
 
 ### EfA-Mindestanforderungen
 
@@ -89,6 +82,11 @@ Die föderale IT-Fähigkeitenlandkarte ist eine strukturierte Zusammenstellung v
 <a href={useBaseUrl("/assets/pdf/fit-ab_dokumente/Fähigkeitenlandkarte_v1.0.pdf")} target="_blank" rel="noopener noreferrer">
 Fähigkeitenlandkarte zur Entwicklung und planvollen Umsetzung einer föderalen IT-Strategie Deutschlands (Version 1.0) (1 MB, pdf)
 </a>
+
+:::info
+Weitere Vorhaben werden ergänzt
+:::
+
 
 ## Projekte, die durch das föderale Architekturboard begleitet werden
 
