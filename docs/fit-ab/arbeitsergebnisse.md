@@ -33,7 +33,7 @@ Eine Übersicht über die FIT-AGs befindet sich [hier](./undertakings.md).
 
 Das Vorhaben Zielarchitektur Postfach- und Kommunikationslösungen wird einem öffentlich zugänglichen OpenCoDE-Repository dokumentiert. Dort werden auch Arbeits- und Zwischenergebnisse aus dem Vorhaben veröffentlicht.
 
-**Das OpenCoDE-Repository befindet sich [hier](https://gitlab.opencode.de/it-planungsrat/fit-ab/zapuk)**.
+**Das OpenCoDE-Repository befindet sich [hier.](https://gitlab.opencode.de/it-planungsrat/fit-ab/zapuk)**
 
 
 ### Pilotierung Messenger-Kommunikationskanal für die G2C-Kommunikation (FIT-Neo)
