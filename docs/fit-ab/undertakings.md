@@ -5,7 +5,7 @@ slug: /fit-ab/unterdakings
 
 # Überblick über die FIT-AGs
 
-Vorhaben, die in Form von Arbeitsgruppen des Föderalen IT-Architekturmanagements (FIT-AGs) bearbeitet werden, durchlaufen von der initialen Idee bis zur Umsetzung verschiedene Phasen eines definierten Planungs- und Abstimmungsprozesses. Auf einem Kanban-Board der openCode-Plattform wird eine Übersicht darüber geführt, welche Vorhaben sich in welchem Status befinden.
+Vorhaben, die in Form von Arbeitsgruppen des Föderalen IT-Architekturmanagements (FIT-AGs) bearbeitet werden, durchlaufen von der initialen Idee bis zur Umsetzung verschiedene Phasen eines definierten Planungs- und Abstimmungsprozesses. Auf einem Kanban-Board der OpenCoDE-Plattform wird eine Übersicht darüber geführt, welche Vorhaben sich in welchem Status befinden.
 
 | [Zur Übersicht der Vorhaben auf der OpenCoDE-Plattform](https://gitlab.opencode.de/it-planungsrat/fit-ab/vorhaben/-/boards/) |
 | ----- |
