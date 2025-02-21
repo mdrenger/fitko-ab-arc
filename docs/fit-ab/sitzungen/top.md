@@ -33,4 +33,4 @@ Neue Tagesordnungspunkte können im [Sitzungsmanagement-Tracker des Föderalen A
 ## Priorisierung von Tagesordnungspunkten
 
 1. Sollten mehr Themen angemeldet werden, als in der verfügbaren Sitzungszeit behandelt werden können, entscheidet der Vorsitz über die Aufnahme von TOPs.
-2. Der Vorsitz priorisiert bei der Zusammenstellung der Agenda TOPs, die einen Beschluss des FIT-AB erwirken sollen sowie TOPs, die durch den IT-PLR oder die AL-Runde initiiert wurden.
+2. Der Vorsitz priorisiert bei der Zusammenstellung der Agenda TOPs, die einen Beschluss des FIT-AB erwirken sollen sowie TOPs,die durch den IT-PLR oder die AL-Runde initiiert wurden.
