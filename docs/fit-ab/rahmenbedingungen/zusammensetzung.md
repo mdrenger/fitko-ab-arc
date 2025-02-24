@@ -24,4 +24,4 @@ Dem Föderalen IT-Architekturboard gehören aktuell folgende Mitglieder an:
   - Sachsen-Anhalt
   - Thüringen
 
-Die FITKO stellt den Vorsitz des Föderalen IT-Architekturboards. Das FIT-AB wird durch eine Geschäftsstelle (FIT-AB-Office) bei der Planung und Koordination der Gremienarbeit unterstützt (siehe „In Kontakt treten“). Das FIT-AB-Office ist beim Vorsitz (FITKO) angesiedelt.
+Die FITKO stellt den Vorsitz des Föderalen IT-Architekturboards. Das FIT-AB wird durch eine Geschäftsstelle (FIT-AB-Office) bei der Planung und Koordination der Gremienarbeit unterstützt (siehe [Kontakt](../kontakt.md)). Das FIT-AB-Office ist beim Vorsitz (FITKO) angesiedelt.
