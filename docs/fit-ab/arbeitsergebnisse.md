@@ -11,6 +11,7 @@ Die regelmäßig veröffentlichten Arbeitsergebnisse umfassen sowohl Liefergegen
 **Übersicht**
 
 - [Arbeitsergebnisse aus den Vorhaben des FIT-AB](#vorhaben)
+  - [Föderale IT-Architekturrichtlinien](#föderale-it-architekturrichtlinien-architekturrichtlinien)
   - [Zielarchitektur Postfach- und Kommunikationslösungen](#zapuk)
   - [Pilotierung Messenger-Kommunikationskanal für die G2C-Kommunikation](#g2c-kommunikation)
   - [EfA-Mindestanforderungen](#efa-mindestanforderungen)
@@ -24,6 +25,13 @@ Die regelmäßig veröffentlichten Arbeitsergebnisse umfassen sowohl Liefergegen
   - [FIT-Connect](#fit-connect)
 
 ## Arbeitsergebnisse aus den Vorhaben des FIT-AB {#vorhaben}
+
+### Föderale IT-Architekturrichtlinien {#architekturrichtlinien}
+Das Architekturboard definiert die föderalen IT-Architekturrichtlinien und entwickelt diese weiter. Die Richtlinien gelten für alle laufenden und neuen Projekte und Vorhaben, die Einfluss auf die föderale IT-Landschaft haben.
+
+Darüber hinaus richten sie sich an private und öffentliche IT-Dienstleister:innen sowie Verantwortliche in Bund und Ländern. Ferner sollen die Richtlinien den IT-Planungsrat dabei unterstützen, die IT-Architektur von Bund und Ländern aktiv zu steuern. Sie dienen als Basis für weitere, domänenspezifische Richtlinien, die sukzessive erarbeitet werden.
+
+- [Zu den föderalen IT-Architekturrichtlinien](https://docs.fitko.de/fit/policies/foederale-it-architekturrichtlinien/)
 
 ### Zielarchitektur Postfach- und Kommunikationslösungen {#zapuk}
 
