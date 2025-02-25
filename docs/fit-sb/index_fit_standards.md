@@ -55,19 +55,19 @@ Im Order **05_Standards** [(Direktlink)](https://fs.fitko.opendesk.live/apps/fil
 **Ordnerstruktur:** Für jeden FIT-Standard gibt es ein Verzeichnis, das alle Unterlagen zu diesem FIT-Standard nach Lebenszyklusphasen geordnet enthält.
  Alle verbundenen FIT-Standards sind in Ordnern zusammengefasst. Die unverbundenen FIT-Standards finden Sie im Ordner **Ohne Verbund**.
  
- Die Tabelle zeigt ein Beispiel für den Ordneraufbau
+ Die Tabelle zeigt ein Beispiel für den Ordneraufbau:
 
 | Verbünde (1. Ebene) | FIT-Standards (2. Ebene) | Lebenszyklusphasen (3. Ebene) |
-| - | - | -| 
+| - | - | - | 
 | XStandards Einkauf | XRechnung | 06_Regelbetrieb und Monitoring |
 |  | eForms | 03_Umsetzung |
 | Ohne Verbund | DCAT-AP.de | 06_Regelbetrieb und Monitoring |
 | | Interoperabler Support-Datenaustausch | 01_ldentifizierung und Bedarfsmeldung
 | | Xfall | 07_Dekommissionierung |
 
-Die Unterordner für die verschiedenen Lebenszyklusphasen erhalten die Namen aus der Tabelle unten.
+Die Unterordner für die verschiedenen Lebenszyklusphasen erhalten die Namen aus der Tabelle. {#template-artefacts-fit-std}
 
-|  Vorlage für die Unterordner **Lebenszyklusphasen** {#template-artefacts-fit-std} |
+|  Vorlage für die Unterordner **Lebenszyklusphasen** | 
 | - |
 | 01_ldentifizierung und Bedarfsmeldung |
 | 02_Prüfung und Bewertung |
