@@ -65,7 +65,7 @@ Im Order **05_Standards** [(Direktlink)](https://fs.fitko.opendesk.live/apps/fil
 | | Interoperabler Support-Datenaustausch | 01_ldentifizierung und Bedarfsmeldung
 | | Xfall | 07_Dekommissionierung |
 
-Die Unterordner für die verschiedenen Lebenszyklusphasen erhalten die Namen aus der Tabelle. {#template-artefacts-fit-std}
+Die Unterordner für die verschiedenen Lebenszyklusphasen erhalten die Namen aus der Tabelle.
 
 |  Vorlage für die Unterordner **Lebenszyklusphasen** | 
 | - |
