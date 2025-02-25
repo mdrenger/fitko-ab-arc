@@ -1,6 +1,7 @@
 ---
 title: FIT-Standards
 ---
+import useBaseUrl from '@docusaurus/useBaseUrl'
 
 Auf dieser Seite dreht sich alles um Föderale IT-Standards (FIT-Standards).
 
@@ -13,7 +14,14 @@ Für FIT-Standards werden drei verschiedene Arbeitspakettypen verwendet:
 
 Informationen zu allen FIT-Standards können Sie im Projekt [05_FIT-Standards](https://project.fitko.opendesk.live/projects/12/?jump=angular) einsehen. Wählen Sie das Projekt aus, indem Sie bei der Projektauswahl auf den Eintrag **05_FIT-Standards** klicken.
 
-[![Projekt auswählen](/images/fit-standardisierungsboard/OP-Projektstruktur_05_FIT-Standards.png)](https://project.fitko.opendesk.live/projects/12/?jump=angular)
+<a href="https://project.fitko.opendesk.live/projects/12/?jump=angular" target="_blank" rel="noopener noreferrer">
+  <img
+    decoding="async"
+    alt="Projekt auswählen"
+    src={useBaseUrl('/images/fit-standardisierungsboard/OP-Projektstruktur_05_FIT-Standards.png')}
+    style={{ maxWidth: 400 }}
+  />
+</a>
 
 ### Projektübersicht
 
