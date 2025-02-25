@@ -67,7 +67,7 @@ Im Order **05_Standards** [(Direktlink)](https://fs.fitko.opendesk.live/apps/fil
 
 Die Unterordner für die verschiedenen Lebenszyklusphasen erhalten die Namen aus der Tabelle.
 
-|  Vorlage für die Unterordner **Lebenszyklusphasen** | 
+|  Unterordner Lebenszyklusphasen | 
 | - |
 | 01_ldentifizierung und Bedarfsmeldung |
 | 02_Prüfung und Bewertung |
