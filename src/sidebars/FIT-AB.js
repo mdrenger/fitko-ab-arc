@@ -47,7 +47,6 @@ module.exports = {
           id: 'fit-ab/sitzungen/index',
         },
         items: [
-          'fit-ab/rahmenbedingungen/sitzungsformate',
           'fit-ab/sitzungen/top',
           'fit-ab/sitzungen/sitzungstermine'
         ]
