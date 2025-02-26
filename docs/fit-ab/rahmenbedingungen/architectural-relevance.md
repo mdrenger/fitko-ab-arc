@@ -7,10 +7,14 @@ slug: /fit-ab/architectural-relevance
 
 Um das vom IT-Planungsrat erteilte Mandat zur Dokumentation, Analyse, Planung und Umsetzung der föderalen IT-Architektur zu erfüllen, ist eine enge Zusammenarbeit zwischen dem FIT-AB und allen Prozessen und Stakeholdern erforderlich, deren Wirken die föderale IT-Architektur beeinflusst. 
 
+:::warning Frühzeitige Einbindung des Föderalen IT-Architekturboards
+
 Entscheidungsvorlagen des IT-Planungsrates mit Auswirkungen auf die föderale IT-Architektur erfordern eine Einbindung des Föderalen IT-Architkturboards **bis eine Woche vor Sitzung der AL-Vorbesprechung**.
 Um bewerten zu können, ob Entscheidungsvorlagen diese Architekturrelevanz aufweisen, dient die folgende Definition des Begriffs „Architekturrelevanz“.
 
-Bei architekturrelevanten Beschlussvorlagen wird eine Abstimmung mit dem Föderalen Architekturboard bereits vor Einreichung des Beschluss-Steckbriefs in den IT-Planungsrat **dringend empfohlen**.
+Bei architekturrelevanten Beschlussvorlagen wird eine **Abstimmung mit dem Föderalen Architekturboard bereits vor Einreichung des Beschluss-Steckbriefs** in den IT-Planungsrat **dringend empfohlen**.
+
+:::
 
 ## Architekturrelevanz von Entscheidungsvorlagen des IT-Planungsrates
 Entscheidungsvorlagen für den IT-Planungsrat besitzen Architekturrelevanz für die föderale IT-Architektur und erfordern eine Einbindung des föderalen IT-Architekturboards, wenn durch die angestrebte Entscheidung eine oder mehrere der folgenden Kriterien erfüllt werden.
