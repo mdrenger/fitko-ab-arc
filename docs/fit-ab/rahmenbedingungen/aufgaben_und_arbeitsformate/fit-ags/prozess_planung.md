@@ -25,7 +25,7 @@ Das FIT-AB-Office steuert und koordiniert den Planungsprozess in Abstimmung mit 
 Die unten stehende Abbildung ist eine High-Level-Sicht auf den Planungsprozess. Sie gibt eine vereinfachte/ reduzierte Darstellung der Prozessschritte wieder.
 
 <ProzessSvg />
-[Abbildung 2: High-Level-Prozess]
+[Abbildung 2: High-Level-Prozess Planung von FIT-AGs]
 
 Der detaillierte Prozessablauf mit visualisierten und verschriftlichten Prozessschritten kann [hier](https://nextcloud.fitko.de/f/1921349) heruntergeladen werden.
 

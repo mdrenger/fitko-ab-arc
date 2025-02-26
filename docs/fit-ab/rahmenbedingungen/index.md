@@ -14,7 +14,6 @@ In [**Zusammensetzung**](./zusammensetzung.md) wird die aktuelle Struktur (Vorsi
 
 Es folgt eine Übersicht über die [**Aufgaben des FIT-AB**](./aufgaben_und_arbeitsformate/aufgaben_fit-am.md) im Kontext der Disziplin des Föderalen IT-Architekturmanagements (FIT-AM), den [**Arbeitsformaten**](./aufgaben_und_arbeitsformate/arbeitsformate_fit-am.md), mit denen diese Aufgaben bearbeitet werden sowie der Aufgabenteilung zwischen dem FIT-AB und dem Architekturmanagement der FITKO (FITKO-AM). In diesem Zusammenhang werden die Arbeitsgruppen des [**Föderalen IT-Architekturmanagements**](./aufgaben_und_arbeitsformate/fit-ags/index.md) (FIT-AGs) als wesentliches Arbeitsformat im Föderalen IT-Architekturmanagement beschrieben, die Prozesse zur [**Planung**](./aufgaben_und_arbeitsformate/fit-ags/prozess_planung.md) und [**Steuerung**](./aufgaben_und_arbeitsformate/fit-ags/prozess_steuerung.md) von FIT-AGs werden im Detail dargestellt. 
 
-Abschließend werden Regelsitzungen, Status-Updates und Sondersitzungen als [**Sitzungsformate**](./sitzungsformate.md) des FIT-AB vorgestellt.
 
 :::info 
 An einigen Stellen führen Links zu den Arbeitswerkzeugen des FIT-AB (z.B. Nextcloud), auf die nur FIT-AB-Mitglieder Zugriff haben. Diese Links sind entsprechend gekennzeichnet.
