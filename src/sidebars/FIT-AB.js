@@ -11,7 +11,6 @@ module.exports = {
         items: [
           'fit-ab/rahmenbedingungen/handlungsrahmen', 
           'fit-ab/rahmenbedingungen/architectural-relevance', 
-          'fit-ab/rahmenbedingungen/sitzungsformate',
           'fit-ab/rahmenbedingungen/zusammensetzung',
             {
                 type: 'category',

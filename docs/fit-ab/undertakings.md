@@ -11,4 +11,4 @@ Vorhaben, die in Form von Arbeitsgruppen des Föderalen IT-Architekturmanagement
 | ----- |
 
 Auf dem Board befinden sich nicht nur Vorhaben, die aktuell in der Umsetzung sind, sondern auch Vorhaben, die sich noch im Abstimmungsprozess befinden. Die einzelnen Tickets zu den jeweiligen Vorhaben beinhalten die wesentlichen inhaltlichen und organisatorischen Eckdaten in Form eines Steckbriefes. 
-Darüber hinaus sind in den Tickets die Unterlagen aus den Status-Updates verlinkt (siehe [„Sitzungsformate“](./rahmenbedingungen/sitzungsformate.md) bzw. [„Prozess zur Steuerung von FIT-AGs“](./rahmenbedingungen/aufgaben_und_arbeitsformate/fit-ags/prozess_steuerung.md), sodass zu jedem Vorhaben der aktuelle Arbeitsstand nachvollzogen werden kann.
+Darüber hinaus sind in den Tickets die Unterlagen aus den Status-Updates verlinkt (siehe [„Sitzungsformate“](./sitzungen/index.md) bzw. [„Prozess zur Steuerung von FIT-AGs“](./rahmenbedingungen/aufgaben_und_arbeitsformate/fit-ags/prozess_steuerung.md), sodass zu jedem Vorhaben der aktuelle Arbeitsstand nachvollzogen werden kann.
