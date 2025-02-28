@@ -71,7 +71,7 @@ Im Order **05_Standards** [(Direktlink)](https://fs.fitko.opendesk.live/apps/fil
 |  | eForms | 03_Umsetzung |
 | Ohne Verbund | DCAT-AP.de | 06_Regelbetrieb und Monitoring |
 | | Interoperabler Support-Datenaustausch | 01_ldentifizierung und Bedarfsmeldung
-| | Xfall | 07_Dekommissionierung |
+| | XFall | 07_Dekommissionierung |
 
 Die Unterordner für die verschiedenen Lebenszyklusphasen erhalten die Namen aus der Tabelle.
 
