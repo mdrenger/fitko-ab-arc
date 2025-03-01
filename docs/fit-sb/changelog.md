@@ -23,7 +23,7 @@ Das Format dieser Datei basiert auf [Keep a Changelog](https://keepachangelog.co
 - Anpassungen der Timeline-SVG-Grafiken für verbesserte Darstellung in Dark-Mode-Umgebungen.
 - Textliche Präzisierungen und Formatierungsanpassungen in mehreren Prozessbeschreibungen.
 
-## 2025-11-02
+## 2025-02-11
 
 ### Geändert
 
