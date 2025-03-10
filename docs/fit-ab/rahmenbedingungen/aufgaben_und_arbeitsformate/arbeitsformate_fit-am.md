@@ -14,7 +14,7 @@ In diesem Arbeitsformat werden Aufgaben mit Projektcharakter und/oder hohem Bete
 #### Arbeitsformat 3 (AF-3): Bearbeitung als Teil der Linientätigkeiten des FITKO AM
 Dieses Arbeitsformat ist für Aufgaben mit ständigen und/oder reaktiven Handlungsbedarfen sowie für Aufgaben mit starkem fachlich-technischen und/oder explorativem Charakter zu wählen. Die durch das FITKO AM als Teil seiner Linientätigkeiten wahrzunehmenden Aufgaben des FIT-AM (vgl. [Regelzuständigkeiten ](#Regelzuständigkeiten)) werden durch das FITKO AM und das FIT-AB in beidseitigem Einvernehmen  definiert und abgegrenzt.
 
-#### Regelzuständigkeiten
+### Regelzuständigkeiten
 Die Arbeitsteilung des FIT-AB und des FITKO AM im Föderalen IT-Architekturmanagement wird über die Zuordnung von Aufgaben zu Arbeitsformaten definiert: Jede wesentliche und mittelfristig stabile Aufgabe im Föderalen IT-Architekturmanagement wird im Regelfall in einem dem Aufgabentyp standardmäßig zugewiesenen Arbeitsformat bearbeitet. 
 
 |Aufgaben|AF1: Gremienarbeit des FIT-AB|AF 2: Arbeitsgruppe des Föderalen IT-Architekturmanagements|AF3: Bearbeitung in Linientätigkeit des FITKO AM|

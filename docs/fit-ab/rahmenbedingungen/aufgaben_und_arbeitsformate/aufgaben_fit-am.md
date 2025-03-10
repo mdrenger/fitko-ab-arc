@@ -18,7 +18,7 @@ Nachfolgend wird das Tätigkeitsfeld des Föderalen IT-Architekturmanagements in
 - [Aufgabenbereich 6 (A-6): Beratungsleistungen](#aufgabenbereich-6-beratungsleistungen)
 - [Aufgabenbereich 7 (A-7): Methodik](#aufgabenbereich-7-methodik)
 
-### Aufgabenbereich 1 (A-1): Anforderungsmanagement
+### Aufgabenbereich 1: Anforderungsmanagement
 Der Aufgabenbereich "Anforderungsmanagement" umfasst die folgenden Aufgaben: 
 - **A-1-I**: Analyse der geltenden strategischen Ziele, Beschlüsse, Initiativen und Vorhaben, insbesondere jener des IT-Planungsrates - und Ableitung der        
 resultierenden strategischen Anforderungen an die föderale IT-Architektur. Dies schafft Klarheit zu den Rahmenbedingungen des Föderalen IT-Architekturmanagements und ermöglicht zielgerichtetes Enterprise-Architekturmanagement.

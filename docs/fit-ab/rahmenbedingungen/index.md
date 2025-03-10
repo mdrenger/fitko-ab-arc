@@ -8,7 +8,7 @@ Auf den folgenden Unterseiten werden die wesentlichen fachlichen, organisatorisc
 
 In [**Gründung und Handlungsrahmen**](./handlungsrahmen.md)  finden Sie einen Überblick über organisatorische Eckdaten und fachlich-konzeptuelle Grundlagen zum Gegenstands- und Zuständigkeitsbereich des FIT-AB und eine Einordnung des FIT-AB in die Domäne des Föderalen IT-Architekturmanagements (FIT-AM).
 
-Die Unterseite [Architekturrelevanz](./architectural-relevance.md) definiert den Begriff „Architekturrelevanz“, wie er im Kontext der Sitzungsvorbereitung von architekturrelevanten Beschlüssen des IT-Planungsrates verwendet wird.
+Die Unterseite [**Architekturrelevanz**](./architectural-relevance.md) definiert den Begriff „Architekturrelevanz“, wie er im Kontext der Sitzungsvorbereitung von architekturrelevanten Beschlüssen des IT-Planungsrates verwendet wird.
 
 In [**Zusammensetzung**](./zusammensetzung.md) wird die aktuelle Struktur (Vorsitz, Mitglieder, Geschäftsstelle) dargestellt.
 
