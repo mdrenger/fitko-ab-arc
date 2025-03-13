@@ -43,7 +43,7 @@ function capitalizeFirstLetter(str) {
 }
 
 function generateMarkdown(concepts) {
-  let markdownContent = '# Glossary\n\n';
+  let markdownContent = '# Glossar\n\n';
 
   const sortedConcepts = concepts.sort((a, b) => {
     const labelA = a.label.toLowerCase();

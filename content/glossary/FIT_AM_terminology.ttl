@@ -6,7 +6,7 @@
 @prefix fitam: <http://example.org/ns/fit-am> .
 
 fitam:000001 rdf:type skos:ConceptScheme;
-  skos:prefLabel "Terminologie des Föderalen yarIT-Architekturmanagements"@de;
+  skos:prefLabel "Terminologie des Föderalen IT-Architekturmanagements"@de;
   skos:prefLabel "Terminology of the Federal IT-Architecture Management"@en;
   skos:definition "Terminologie für architekturrelevante und informationstechnische Themen"@de;
   skos:definition "Terminology for information technology and architecture management"@en;
