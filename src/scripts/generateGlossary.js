@@ -2,7 +2,7 @@ const fs = require('fs');
 const path = require('path');
 const { Parser } = require('n3');
 
-function loadAndPrepareTurtle(turtleFileName = 'FIT_AM_terminology_v1.ttl', directoryName = 'glossary') {
+function loadAndPrepareTurtle(turtleFileName = 'FIT_AM_terminology.ttl', directoryName = 'glossary') {
   const turtleFilePath = path.join(process.cwd(), 'content', directoryName, turtleFileName);
   const turtleContent = fs.readFileSync(turtleFilePath, 'utf8');
   const parser = new Parser();
@@ -43,8 +43,11 @@ function capitalizeFirstLetter(str) {
 }
 
 function generateMarkdown(concepts) {
-  let markdownContent = '# Glossar\n\n';
-
+  let markdownContent = '# Terminologie des Föderalen IT-Architekturmanagements\n\n' +
+    ':::info Pflege und Redaktionsprozess\n' +
+    'Informationen zur Pflege und zum Redaktionsprozess der Terminologie finden sich [im zugehörigen openCode-Repository](https://gitlab.opencode.de/it-planungsrat/fit-ab/terminology/).\n' +
+    ':::\n\n';
+    
   const sortedConcepts = concepts.sort((a, b) => {
     const labelA = a.label.toLowerCase();
     const labelB = b.label.toLowerCase();
