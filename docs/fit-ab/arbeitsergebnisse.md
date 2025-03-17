@@ -18,6 +18,8 @@ Die regelmäßig veröffentlichten Arbeitsergebnisse umfassen sowohl Liefergegen
   - [Dokumentation der föderalen IT-Landschaft](#föderale-it-landschaft)
   - [Orientierung für die Parametrisierung](#efa-parametrisierung)
   - [Fähigkeitenlandkarte](#fähigkeitenlandkarte)
+  - [Statusmonitor](#statusmonitor-statusmonitor)
+  - [Glossar](#glossar)
 - [Projekte, die durch das föderale Architekturboard begleitet werden](#projekte)
   - [OZG-Hub](#ozg-hub)
   - [Bezahldienstschnittstelle](#bezahldienstschnittstelle)
@@ -27,6 +29,7 @@ Die regelmäßig veröffentlichten Arbeitsergebnisse umfassen sowohl Liefergegen
 ## Arbeitsergebnisse aus den Vorhaben des FIT-AB {#vorhaben}
 
 ### Föderale IT-Architekturrichtlinien {#architekturrichtlinien}
+
 Das Architekturboard definiert die föderalen IT-Architekturrichtlinien und entwickelt diese weiter. Die Richtlinien gelten für alle laufenden und neuen Projekte und Vorhaben, die Einfluss auf die föderale IT-Landschaft haben.
 
 Darüber hinaus richten sie sich an private und öffentliche IT-Dienstleister:innen sowie Verantwortliche in Bund und Ländern. Ferner sollen die Richtlinien den IT-Planungsrat dabei unterstützen, die IT-Architektur von Bund und Ländern aktiv zu steuern. Sie dienen als Basis für weitere, domänenspezifische Richtlinien, die sukzessive erarbeitet werden.
@@ -68,7 +71,7 @@ Die Dokumentation der IT-Landschaft ist, neben den Architekturrichtlinien, ein w
 
 ### Orientierung für die Parametrisierung {#efa-parametrisierung}
 
-Um die bundesweite Nachnutzung von Online-Diensten zu ermöglichen, die nach dem "Einer für Alle"-Prinzip (EfA) erstellt wurden, gibt das Architekturboard eine Orientierung für deren Parametrisierung.
+Um die bundesweite Nachnutzung von Online-Diensten zu ermöglichen, die nach dem "Einer für Alle"-Prinzip (EfA) erstellt wurden, gibt das Föderale IT-Architekturboard eine Orientierung für deren Parametrisierung.
 Durch die Verwendung von Variablen (Parametern) soll die Flexibilität der EfA-Online-Dienste sichergestellt werden.
 
 Dies soll standardisiert und gleichartig für möglichst viele Dienste der öffentlichen Verwaltung erfolgen.
@@ -87,9 +90,23 @@ Die föderale IT-Fähigkeitenlandkarte ist eine strukturierte Zusammenstellung v
 
 - <a href={useBaseUrl("/assets/pdf/fit-ab_dokumente/Fähigkeitenlandkarte_v1.0.pdf")} target="_blank" rel="noopener noreferrer">Fähigkeitenlandkarte zur Entwicklung und planvollen Umsetzung einer föderalen IT-Strategie Deutschlands (Version 1.0) (1 MB, pdf)</a>
 
+### Statusmonitor {#statusmonitor}
+
+1) Fachliche Definition der Inhalte der Statusnachrichten und nachnutzbare technische Definition der Statusnachrichten: 
+Im Rahmen des PoC Statusmonitor wurde gemeinsam mit der FITKO der fachliche Inhalt der Statusnachrichten erarbeitet. Darauf basierend wurde eine nachnutzbare technische Definition für Statusmeldungen in Form eines JSON Schemas entwickelt. Diese Datenschema liegt auch der Umsetzung des Statusmonitors in BundID/ZBP zu Grunde, ist aber unabhängig von der konkreten Implementierung. 
+Ablage des Datenschemas: http://schema.fitko.de/statusmonitor/status-schema/0.9.0/status-update.schema.json
+ 
+2)  Testbarer PoC in einer geeigneten Testumgebung:
+Im Rahmen des PoC Statusmonitor wurden der Statusmonitor in der BundID implementiert und steht auf der BundID Integrationstest-Umgebung für Tests zur Verfügung. Weitere Informationen zur Anbindung an den Statusmonitor findet man in der Dokumentation zu BundID/ZBP unter https://ssp.id.bund.de/ip?id=downloads.
+
+### Glossar
+Im Rahmen der Auarbeitung unterschiedlicher Vorhaben wurde deutlich, dass (Fach-)Begriffe bislang nicht eindeutig definiert sind und Raum für verschiedene Interpretationen zusallen. Das Föderale IT-Architekturboard hat aufgrund dieser Erkenntnis das Vorhaben "Glossar" ins Leben gerufen. 
+Den aktuellen Stand des Glossars finden Sie [hier](https://docs.fitko.de/fit/glossary/) und auf [openCode](https://gitlab.opencode.de/it-planungsrat/fit-ab/terminology/).
+
 :::info In Arbeit
 Arbeitsergebnisse aus weiteren Vorhaben werden an dieser Stelle noch ergänzt.
 :::
+
 
 ## Projekte, die durch das föderale Architekturboard begleitet werden {#projekte}
 
@@ -119,3 +136,4 @@ Aus dem Projekt FIT-Connect gingen mit [Beschluss 2022/32](https://www.it-planun
 
 - [Produkt FIT-Connect](https://www.fitko.de/produktmanagement/fit-connect)
 - [Produkt Föderales Entwicklungsportal](https://www.fitko.de/produktmanagement/foederales-entwicklungsportal)
+
