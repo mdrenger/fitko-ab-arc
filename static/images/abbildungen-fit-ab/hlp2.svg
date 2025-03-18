@@ -1,0 +1,449 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1000"
+   height="900"
+   version="1.1"
+   id="svg21"
+   sodipodi:docname="hlp1.svg"
+   inkscape:version="1.3 (0e150ed6c4, 2023-07-21)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs21" />
+  <sodipodi:namedview
+     id="namedview21"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="1.4077778"
+     inkscape:cx="250.03946"
+     inkscape:cy="450"
+     inkscape:window-width="3840"
+     inkscape:window-height="1481"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg21" />
+  <!-- Überschrift -->
+  <text 
+   x="500" 
+   y="20" 
+   font-size="18" 
+   font-family="Aptos, Aptos_MSFontService, sans-serif" 
+   font-weight="bold" 
+   text-anchor="middle" 
+   fill="#000000"
+   id="text1">
+   High-Level-Sicht des Prozesses für Status-Updates
+</text>
+  
+  <!-- Schritt 1 (zentriert) -->
+  <rect 
+      x="300" 
+      y="50" 
+      width="400" 
+      height="160" 
+      fill="#003B5C" 
+      stroke="#000000" 
+      stroke-width="2" 
+      rx="15" 
+      ry="15" />
+
+  <circle 
+      cx="320" 
+      cy="70" 
+      r="15" 
+      fill="#D5EDF9" 
+      stroke="#000000" 
+      stroke-width="2"/>
+
+  <text 
+      x="320"
+      y="75" 
+      font-size="16" 
+      font-family="Aptos, sans-serif"
+      font-weight="bold"
+      text-anchor="middle" 
+      fill="#000000">1</text>
+
+  <!-- Beschreibung -->
+  <text 
+      x="500"
+      y="75" 
+      font-size="14" 
+      font-family="Aptos, sans-serif" 
+      text-anchor="middle" 
+      fill="#FFFFFF">
+    <tspan x="500" dy="0">Federführung (FF) von Vorhaben füllt die</tspan>
+    <tspan x="500" dy="18">Status-Update-Vorlage aus, legt sie spätestens </tspan>
+    <tspan x="500" dy="18">3 Tage vor dem Status-Update-Termin</tspan>
+    <tspan x="500" dy="18">in der Nextcloud ab und berichtet beim Termin </tspan>
+    <tspan x="500" dy="18">dem FIT-AB zum Bearbeitungsstand.</tspan>
+    <tspan x="500" dy="25"></tspan>
+ 
+  </text>
+
+  <!-- Link 1-->
+  <a xlink:href="https://nextcloud.fitko.de/f/1916751" target="_blank" id="a6">
+    <text x="500" 
+          y="175" 
+          font-size="14" 
+          font-family="Aptos, sans-serif" 
+          text-anchor="middle" 
+          fill="#56B7E6" 
+          text-decoration="underline">
+      Vorlage Status-Update
+    </text>
+  </a>
+    <!-- Link 2-->
+  <a xlink:href="https://nextcloud.fitko.de/f/1916821" target="_blank" id="a6">
+    <text x="500" 
+          y="195" 
+          font-size="14" 
+          font-family="Aptos, sans-serif" 
+          text-anchor="middle" 
+          fill="#56B7E6" 
+          text-decoration="underline">
+      Ablage Status-Update
+    </text>
+  </a>
+
+  <!-- Pfeil 1 (zentriert) -->
+  <line 
+      x1="500" 
+      y1="210" 
+      x2="500" 
+      y2="250" 
+      stroke="#000000" 
+      stroke-width="2" />
+  <polygon 
+      points="495,250 500,260 505,250" 
+      fill="#000000"
+      id="polygon1" />
+
+  <!-- Linien nach links -->
+  <line 
+      x1="500" 
+      y1="260" 
+      x2="250" 
+      y2="260" 
+      stroke="#000000" 
+      stroke-width="2" />
+  
+    <!-- Definiere das gestrickelte Muster links -->
+  <defs>
+    <pattern 
+      id="dashed-pattern" 
+      patternUnits="userSpaceOnUse" 
+      width="10" 
+      height="10">
+      <line x1="0" 
+            y1="0" 
+            x2="10"
+            y2="10"
+            stroke="black" 
+            stroke-width="2" 
+            stroke-dasharray="2,2" />
+    </pattern>
+  </defs>
+
+  <!-- Rechteck mit gestrickter Umrandung links -->
+  <rect 
+    x="10" 
+    y="210" 
+    width="280" 
+    height="40" 
+    fill="none" 
+    stroke="url(#dashed-pattern)" 
+    stroke-width="2" />
+
+  <!-- Text innerhalb des Rechtecks links -->
+  <text 
+    x="20" 
+    y="235" 
+    font-family="Aptos, sans-serif" 
+    font-size="12" 
+    fill="black">Vorhaben weicht von der Umsetzungsplanung ab.</text>
+  
+  <!-- Linie rechts -->
+  <line 
+      x1="500" 
+      y1="260" 
+      x2="750" 
+      y2="260" 
+      stroke="#000000" 
+      stroke-width="2" />
+      <!-- Definiere das gestrickelte Muster rechts -->
+  <defs>
+    <pattern 
+      id="dashed-pattern" 
+      patternUnits="userSpaceOnUse" 
+      width="10" 
+      height="10">
+      <line x1="0" 
+            y1="0" 
+            x2="10"
+            y2="10"
+            stroke="black" 
+            stroke-width="2" 
+            stroke-dasharray="2,2" />
+    </pattern>
+  </defs>
+
+  <!-- Rechteck mit gestrickter Umrandung rechts -->
+  <rect 
+    x="710" 
+    y="210" 
+    width="280" 
+    height="40" 
+    fill="none" 
+    stroke="url(#dashed-pattern)" 
+    stroke-width="2" />
+
+  <!-- Text innerhalb des Rechtecks rechts -->
+  <text 
+    x="720" 
+    y="235" 
+    font-family="Aptos, sans-serif" 
+    font-size="12" 
+    fill="black">Vorhaben weicht von der inhaltlichen Planung ab.</text>
+
+  <!-- Pfeile nach unten links -->
+  <line 
+      x1="250" 
+      y1="260" 
+      x2="250" 
+      y2="300" 
+      stroke="#000000" 
+      stroke-width="2" />
+  <polygon    
+      points="245,300 250,310 255,300" 
+      fill="#000000"
+      id="polygonLeft" />
+<!-- Pfeile nach unten rechts -->
+  <line 
+      x1="750" 
+      y1="260" 
+      x2="750" 
+      y2="300" 
+      stroke="#000000" 
+      stroke-width="2" />
+  <polygon    
+      points="745,300 750,310 755,300" 
+      fill="#000000"
+      id="polygonRight" />
+
+  <!-- Schritt 2 (links) -->
+  <rect 
+      x="60" 
+      y="310" 
+      width="380" 
+      height="100" 
+      fill="#003B5C" 
+      stroke="#000000" 
+      stroke-width="2" 
+      rx="15" 
+      ry="15" />
+
+  <circle 
+      cx="80" 
+      cy="330" 
+      r="15" 
+      fill="#D5EDF9" 
+      stroke="#000000" 
+      stroke-width="2"/>
+  <text 
+      x="80"
+      y="335" 
+      font-size="16"
+      font-weight="bold" 
+      font-family="Aptos, sans-serif" 
+      text-anchor="middle" 
+      fill="#000000">2</text>
+
+  <text 
+      x="250" 
+      y="335" 
+      font-size="14" 
+      font-family="Aptos, sans-serif" 
+      text-anchor="middle" 
+      fill="#FFFFFF">
+    <tspan x="250" dy="0">FF aktualisieren die Umsetzungsplanung</tspan>
+    <tspan x="250" dy="18">entsprechend der eingetretenen Änderungen.</tspan>
+    <tspan x="250" dy="18">Vorhaben wird auf Grundlage der aktualisierten</tspan>
+    <tspan x="250" dy="18">Umsetzungsplanung fortgeführt.</tspan>
+  </text>
+
+  <!-- Schritt 2 (rechts) -->
+  <rect 
+      x="560" 
+      y="310" 
+      width="380" 
+      height="100" 
+      fill="#003B5C" 
+      stroke="#000000" 
+      stroke-width="2" 
+      rx="15" 
+      ry="15" />
+
+  <circle 
+      cx="915" 
+      cy="330" 
+      r="15" 
+      fill="#D5EDF9" 
+      stroke="#000000" 
+      stroke-width="2"/>
+  <text 
+      x="915"
+      y="335" 
+      font-size="16"
+      font-weight="bold" 
+      font-family="Aptos, sans-serif" 
+      text-anchor="middle" 
+      fill="#000000">2</text>
+
+  <text 
+      x="560" 
+      y="335" 
+      font-size="14"
+      font-family="Aptos, sans-serif" 
+      text-anchor="middle" 
+      fill="#FFFFFF">
+    <tspan x="750" dy="0">Die Bearbeitung des Vorhabens wird pausiert.</tspan>
+    <tspan x="750" dy="18">FF aktualisiert die vom FIT-AB beschlossene</tspan>
+    <tspan x="750" dy="18">inhaltliche Planung entsprechend der</tspan>
+    <tspan x="750" dy="18">eingetretenen Änderungen.</tspan>
+  </text>
+  
+  <!-- Linie Schritt 3 -->
+   <line 
+      x1="750" 
+      y1="410" 
+      x2="750" 
+      y2="440" 
+      stroke="#000000" 
+      stroke-width="2" />
+  <polygon    
+      points="745,440 750,450 755,440" 
+      fill="#000000"
+      id="polygonRight" />
+  
+  <!-- Schritt 3 -->
+    <rect 
+      x="560" 
+      y="450" 
+      width="380" 
+      height="180" 
+      fill="#003B5C" 
+      stroke="#000000" 
+      stroke-width="2" 
+      rx="15" 
+      ry="15" />
+
+  <circle 
+      cx="915" 
+      cy="470" 
+      r="15" 
+      fill="#D5EDF9" 
+      stroke="#000000" 
+      stroke-width="2"/>
+
+  <text 
+      x="915"
+      y="475" 
+      font-size="16"
+      font-weight="bold" 
+      font-family="Aptos, sans-serif" 
+      text-anchor="middle" 
+      fill="#000000">3</text>
+
+  <text 
+      x="560" 
+      y="475" 
+      font-size="14" 
+      font-family="Aptos, sans-serif" 
+      text-anchor="middle" 
+      fill="#FFFFFF">
+    <tspan x="750" dy="0">Das FIT-AB beschließt, ob das Vorhaben auf</tspan>
+    <tspan x="750" dy="18">Grundlage der aktualisierten inhaltlichen</tspan>
+    <tspan x="750" dy="18">Planung fortgeführt werden soll.</tspan>
+    <tspan x="750" dy="18">Bei Zustimmung wird das Vorhaben mit der</tspan>
+    <tspan x="750" dy="18">neu beschlossenen Planung fortgeführt.</tspan>
+    <tspan x="750" dy="18">Bei Ablehnung kann die FIT-AG entscheiden,</tspan>
+    <tspan x="750" dy="18">ob sie das Vorhaben auf Grundlage der ursprünglich</tspan>
+    <tspan x="750" dy="18">beschlossenen Planung fortführen will.</tspan>
+  </text>
+
+<!-- Linie Schritt 3 zu Endkreis -->
+     <line 
+      x1="750" 
+      y1="630" 
+      x2="750" 
+      y2="790" 
+      stroke="#000000" 
+      stroke-width="2" />
+<!-- Pfeil Schritt 3 zu Endkreis -->
+       <line 
+      x1="750" 
+      y1="790" 
+      x2="600" 
+      y2="790" 
+      stroke="#000000" 
+      stroke-width="2" />
+<polygon 
+  points="600,790 610,795 610,785" 
+  fill="black"
+  id="polygonfin" />
+
+<!-- Linie Schritt 2 zu Endkreis -->
+   <line 
+      x1="250" 
+      y1="410" 
+      x2="250" 
+      y2="790" 
+      stroke="#000000" 
+      stroke-width="2" />
+  <!-- Pfeil Schritt 2 zu Endkreis -->
+       <line 
+      x1="250" 
+      y1="790" 
+      x2="400" 
+      y2="790" 
+      stroke="#000000" 
+      stroke-width="2" />
+<polygon 
+  points="400,790 390,795 390,785" 
+  fill="black"
+  id="polygonfin" />
+
+<!-- Endkreis -->
+  <circle 
+      cx="500" 
+      cy="790" 
+      r="100" 
+      fill="#003B5C" 
+      stroke="#000000" 
+      stroke-width="2" />
+  <text 
+      x="500" 
+      y="765" 
+      font-size="14" 
+      font-family="Aptos, Aptos_MSFontService, sans-serif"
+      text-anchor="middle" 
+      fill="#FFFFFF"
+      id="text21">
+    <tspan x="500" dy="8">Das Vorhaben wird entweder:</tspan>
+    <tspan x="500" dy="18">1. auf Grundlage</tspan>
+    <tspan x="500" dy="18">der aktualisierten</tspan>
+    <tspan x="500" dy="18">Planung fortgeführt.</tspan>
+    <tspan x="500" dy="18">2. beendet.</tspan>
+  </text>
+
+</svg>

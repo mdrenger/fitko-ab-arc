@@ -13,6 +13,10 @@ module.exports = {
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'throw',
   favicon: 'favicon.png',
+  customFields: {
+    feedbackUrl: `${gitlabUrl}/${gitlabProjectPath}/-/issues`,
+    sourceCodeUrl: `${gitlabUrl}/${gitlabProjectPath}`,
+  },
   i18n: {
     defaultLocale: 'de',
     locales: ['de'],
@@ -47,15 +51,10 @@ module.exports = {
     navbar: {
       title: 'Dokumentation zur Föderalen IT',
       items: [
-        {
-          type: 'html',
-          value: `<a href="/"><img src="${baseUrl}assets/icons/chevron-left.svg" alt="Zurück" /></a>`,
-          position: 'left',
-          className: 'fitko-navbar-icon--back',
-        },
-        {to: 'policies/', label: 'Ressourcen/Richtlinien', position: 'left'},
+        {to: 'policies/', label: 'Vorgaben/Richtlinien', position: 'left'},
         {to: 'fit-ab/', label: 'FIT-Architekturboard', position: 'left'},
         {to: 'fit-sb/', label: 'FIT-Standardisierungsboard', position: 'left'},
+        {to: 'glossary/', label: 'Glossar', position: 'left'},
       ],
     },
     footer: {
@@ -64,7 +63,19 @@ module.exports = {
     },
   },
   plugins: [
-    require.resolve("@cmfcmf/docusaurus-search-local"),
+    '@cmfcmf/docusaurus-search-local',
+    'docusaurus-plugin-sass',
+    async function myPlugin(context, options) {
+      return {
+        name: "docusaurus-tailwindcss",
+        configurePostCss(postcssOptions) {
+          // Appends TailwindCSS and AutoPrefixer.
+          postcssOptions.plugins.push(require("tailwindcss"));
+          postcssOptions.plugins.push(require("autoprefixer"));
+          return postcssOptions;
+        },
+      };
+    },
   ],
   presets: [
     [
@@ -80,7 +91,7 @@ module.exports = {
         },
         theme: {
           customCss: [
-            require.resolve('./src/css/custom.css'),
+            require.resolve('./src/css/custom.scss'),
             require.resolve('./src/css/fit-sb.css'),
           ],
         },
