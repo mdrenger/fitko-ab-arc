@@ -19,5 +19,11 @@ module.exports = {
         'policies/verwaltungsabkommen-ozg'
       ]
     },
+    {
+      type: 'link',
+      label: 'Referenzarchitekturen 1',
+      href: 'pathname:///referenzarchitekturen/index.html'
+    },
+    'policies/referenzarchitekturen'
   ]
 }

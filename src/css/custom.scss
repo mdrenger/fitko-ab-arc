@@ -162,3 +162,11 @@ main .hidden {
   text-align: right;
 }
 /* subscribe form END */
+
+/* Referenzarchitekturen Special */
+@media (min-width: 997px) {
+  .docs-doc-id-policies\/referenzarchitekturen div.container[class*="docItemWrapperEnhanced"] {
+    max-width: unset !important;
+  }
+}
+.theme-doc-markdown header{display: none;}
