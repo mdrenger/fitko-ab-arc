@@ -21,9 +21,8 @@ module.exports = {
     },
     {
       type: 'link',
-      label: 'Referenzarchitekturen 1',
+      label: 'Referenzarchitekturen',
       href: 'pathname:///referenzarchitekturen/index.html'
     },
-    'policies/referenzarchitekturen'
   ]
 }
