@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<!-- saved from url=(0014)about:internet -->
+<!-- 
+The MIT License (MIT)
+
+Copyright (c) 2013 BiZZdesign B.V.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<html lang="en" style="overflow-y: scroll;"><!-- Ensure the scrollbar is always visisble on the views page, so that we won't experience shifting widths of the page when data is filtered and the scrollbar would no longer appear -->
+	<head>
+		<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+		<meta charset="utf-8">
+		<title>InSite</title>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="description" content="">
+		<meta name="author" content="">
+		<meta http-equiv="x-ua-compatible" content="IE=Edge">
+
+		<!-- CSS styles -->
+		<link href="css/insite.css" rel="stylesheet">
+
+		<!-- Fav and touch icons -->
+		<link rel="apple-touch-icon-precomposed" sizes="144x144" href="img/insite-icon-144.png">
+		<link rel="apple-touch-icon-precomposed" sizes="114x114" href="img/insite-icon-114.png">
+		<link rel="apple-touch-icon-precomposed" sizes="72x72" href="img/insite-icon-72.png">
+		<link rel="apple-touch-icon-precomposed" href="img/insite-icon-57.png">
+		<link rel="shortcut icon" href="img/insite-icon.png">
+	</head>
+
+	<body>
+		<div id="navbarId" class="navbar navbar-default navbar-fixed-top">
+            <div class="navbar-header">
+                <span id="header"></span>
+            </div>
+			<form id="myForm" class="navbar-form navbar-right" role="search" onsubmit="return searchForm()">
+				<div class="form-group">
+				  <input id="searchPage" name="SearchField" type="text" class="form-control" placeholder="Search"> </div>
+			</form>
+			<script>
+				function searchForm() {
+					window.location.href = 'search.html?' + document.forms["myForm"]["SearchField"].value;
+					
+					return false;
+				}
+			</script>
+        </div>
+
+		<div class="col-md-3 col-lg-2 affix sidebar-responsive-margin">
+			<div class="sidebar-nav">
+				<div class="div-search-index-sidebar">
+					<input class="search-inputfield-sidebar" id="search" name="name" type="text"><i class="fa fa-times disabled search-remove-icon-sidebar" onclick="clearSearch()"></i>
+				</div>
+				<ul id="sidebar-contents-target" class="nav nav-index-sidebar nav-list" >
+					<!-- replaced with handlebar template results -->
+				</ul>
+			</div>
+		</div>
+
+		<div id="section-contents-target" class="col-xs-12 col-md-9 col-md-offset-3 col-lg-10 col-lg-offset-2 all-models add-bottom-margin sidebar-responsive-contents-margin sidebar-whiteout-main-div">
+			<!-- replaced with handlebar template results -->
+		</div>
+
+		<!-- Javascript
+		================================================== -->
+		<!-- Placed at the end of the document so the pages load faster -->
+
+		<!-- If Handlebars templates are precompiled, only the handlebars runtime is needed. -->
+		<!--script src="lib/handlebars.runtime.js"></script-->
+		<script src="lib/handlebars.js"></script>
+
+		<script src="lib/underscore.js"></script>
+		<script src="lib/jquery.js"></script>
+		<script src="lib/i18next.js"></script>
+		<script src="lib/bootstrap.js"></script>
+		<script src="lib/backbone.js"></script>
+		<script src="lib/backbone.marionette.js"></script>
+		<script src="lib/persist.js"></script>
+        <script src="lib/fastclick.js"></script>
+
+		<!-- Precompiled templates -->
+		<script src="js/templates/header-template.js"></script>
+		
+
+		<script src="data/config_data.js"></script>
+		<script src="data/models_data.js"></script>
+
+		<script src="js/insite-translations.js"></script>
+		<script src="js/insite.js"></script>
+		<script src="js/header.js"></script>
+		<script src="js/insite-index-filtering.js"></script>
+		
+		<script id="sidebar-contents" type="text/x-handlebars-template">
+			{{#each data}}
+				<li><a href="#section{{@index}}">{{name}}</a></li>
+			{{/each}}
+		</script>
+
+		<!-- takes param data (containing the models var) and root_url (must refer to the root of the insite report) -->
+		<script id="section-contents" type="text/x-handlebars-template">
+			{{#each data}}
+				<div class="section model-searchable">
+					<div class="page-header">
+						<h2 id="section{{@index}}" style=" display:inline;">{{name}} <small></small>
+							<a href="#" class="section-a-icon" style="text-decoration:none;">
+								<i class="fa fa-chevron-up"></i>
+							</a>
+						</h2>
+					</div>
+					<div class="row">					
+						{{#each views}}
+						<div class="col-xs-12 col-sm-6 col-md-4 col-lg-3 diagram-preview view-searchable">
+							<a href="{{../../root_url}}views/view_{{id}}.html" class="thumb">
+								<div class="diagram">
+									<img src="{{../../root_url}}png/view_{{id}}.png"/>
+								</div>
+								<div class="diagram-title cutofftext" style="width:100%;">
+									{{title}}
+								</div>
+							</a>
+						</div>
+						{{/each}}
+					</div>
+				</div>
+			{{/each}}
+		</script>
+
+		<script>
+		    InSite.start(new InSiteState());
+
+		    $(document).ready(function()
+			{
+				/* init various attributes with proper text in the current language */
+				$('.search-inputfield-sidebar').attr('placeholder', i18n.t('filter_inputfield_text'));
+				$('.search-remove-icon-sidebar').attr('title', i18n.t('filter_clear_text'));	
+				$('#search').attr("placeholder", i18n.t('help_search'));				
+
+				/* the data needed for the templates */
+				var templateParams = {data: insite_models, root_url: ''};
+
+				/* First execute the template for the sidebar contents */
+				var sidebarContentsTemplateScript = $("#sidebar-contents").html();
+				var sidebarContentsTemplate = Handlebars.compile (sidebarContentsTemplateScript);
+				$('#sidebar-contents-target').append (sidebarContentsTemplate (templateParams));
+
+				/* Now execute the template for the model section contents */
+				var sectionContentsTemplateScript = $("#section-contents").html();
+				var sectionContentsTemplate = Handlebars.compile (sectionContentsTemplateScript);
+				$('#section-contents-target').append (sectionContentsTemplate (templateParams));
+				$('.section-a-icon').attr('title', i18n.t('index-page-section-up'));
+
+				/* when the page loads ensure filtering is applied, this is needed when you go back to this page via the browser back or forward buttons */
+				var filterString = $("#search").val();
+				filterViews(filterString);
+				/* do not reset scroll positions here, so that the scroll position is maintained when coming to this page from the back and forward buttons */
+
+				/* sort the sidebar alphabetical */
+				var list = $('#sidebar-contents-target');
+				var listItems = list.find('li').sort(function(a,b)
+				{
+					/* Alphabetical sorting based on model name as nothing was filtered away */
+					return $(a).find("a").text().toUpperCase().localeCompare($(b).find("a").text().toUpperCase());
+				});
+				list.find('li').remove();
+				list.append(listItems);
+				
+				//sort the diagrams within the models
+				sortDiagrams();
+			});
+
+			$("body").on("click", "a", function() 
+			{
+				fromTop = 72;
+				href = $(this).attr("href");
+
+				// If href is set, points to an Anchor, and the Anchor is not simply #
+				if(href && href.indexOf("#") != -1 && href.indexOf("#") != href.length - 1) 
+				{
+					href = href.substring(href.indexOf("#"));
+					if($(href).length > 0) // If element exists
+					{ 
+						$('html, body').animate({scrollTop: $(href).offset().top - fromTop}, 0);
+						/* IRE-1337: Have to ensure the 'a' element losses focus, so that the focus CSS attributes are deactivated. This is a problem
+						 * especially in firefox
+						 */
+						$(this).blur();
+						return false;
+					}
+				}
+			});
+
+			/* IRE-1343: Ensure the sidebar is hidden when the x position is scrolled beyond the width of the sidebar. This, in combination with the white background
+			 * of the main div of the page, prevents the sidebar from being seen through the view when scrolling to the right while the view is actually overflowing the normal 
+			 * div width. This should only be done if the sidebar is affixed to the left of the screen.
+			 */
+			var lastScrollLeft = 0;
+			var hideSidebar = false;
+			var showSidebar = true;
+			
+			function determineSidebarVisibility()
+			{
+				if($('#sidebar').css('position') != 'static')/* only if the sidebar is affixed to the side */
+				{
+					var documentScrollLeft = $(document).scrollLeft();
+					if (lastScrollLeft != documentScrollLeft) 
+					{
+						lastScrollLeft = documentScrollLeft;
+						if(lastScrollLeft > $('#sidebar').width() && !hideSidebar)
+						{
+							$('#sidebar').css("display", "none");
+							hideSidebar = true;
+							showSidebar = false;
+						}
+						if(lastScrollLeft <= $('#sidebar').width() && !showSidebar)
+						{
+							$('#sidebar').css("display", "block");
+							hideSidebar = false;
+							showSidebar = true;
+						}
+					}
+				} else
+				{
+					$('#sidebar').css("display", "block");
+					hideSidebar = false;
+					showSidebar = true;
+				}
+			}
+
+			$(window).scroll(function() 
+			{
+				determineSidebarVisibility();
+			});
+
+			$(window).resize(function() 
+			{
+				determineSidebarVisibility();
+			});
+		</script>
+	</body>
+</html>
+
