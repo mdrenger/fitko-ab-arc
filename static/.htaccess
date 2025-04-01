@@ -1,4 +1,7 @@
 <IfModule mod_headers.c>
+    <FilesMatch "\.(html|css|js)$">
+        Header set Content-Security-Policy "default-src 'self'; img-src 'self' data:; script-src 'self' 'sha256-O8zYuOjyuzUZDv3fub7DKfAs5TEd1dG+fz+hCSCFmQA=' 'sha256-i73kd7kOyvsO1swfYOEO6BJ7iubFkFtQbUP+VpZPx34=' 'sha256-rbL1FS1QyKs7DuiTfaNIZuaoeW4c1vrW0bZFVGcIJtw=' 'sha256-pBkmluod9Ko4GzDfbWgKM/wxzujFXUdGVOePkwOQT+c='; style-src 'self' 'unsafe-hashes' 'unsafe-inline'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+    </FilesMatch>
     Header always set Strict-Transport-Security "max-age=15768000; includeSubDomains; preload"
     Header always set Referrer-Policy "no-referrer"
     # Set a restrictive Permissions-Policy header
