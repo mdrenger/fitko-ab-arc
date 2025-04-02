@@ -21,7 +21,7 @@ Neue Tagesordnungspunkte können im [Sitzungsmanagement-Tracker des Föderalen A
 
 ### Clickanleitung zur Anmeldung von TOPs
 
-**Schritt 1**: Wenn Sie einen [Tagesordnungspunkt für eine Regelsitzung](https://gitlab.opencode.de/it-planungsrat/fit-ab/sitzungsmanagement/-/issues/new) oder eine [Sondersitzung anmelden](https://gitlab.opencode.de/it-planungsrat/fit-ab/sitzungsmanagement/-/issues/new?issuable_template=sondersitzung) clicken Sie bitte unter [Verfahren zur Anmeldung von TOPs](#verfahren-zur-anmeldung-von-tops) den entsprechenden Button. Der Link führt Sie direkt zur jeweiligen Seite auf open Code:
+**Schritt 1**: Wenn Sie einen [Tagesordnungspunkt für eine Regelsitzung](https://gitlab.opencode.de/it-planungsrat/fit-ab/sitzungsmanagement/-/issues/new) oder eine [Sondersitzung anmelden](https://gitlab.opencode.de/it-planungsrat/fit-ab/sitzungsmanagement/-/issues/new?issuable_template=sondersitzung) möchten, clicken Sie bitte unter [Verfahren zur Anmeldung von TOPs](#verfahren-zur-anmeldung-von-tops) den entsprechenden Button. Der Link führt Sie direkt zur jeweiligen Seite auf open Code:
 
 ![Neuen Tagesordnungspunkt für eine Regelsitzung anmelden/ Anmeldung einer Sondersitzung](/images/abbildungen-fit-ab/01_Clickanleitung.png)
 
@@ -40,6 +40,7 @@ Neue Tagesordnungspunkte können im [Sitzungsmanagement-Tracker des Föderalen A
 **Schritt 5**: Sie können in openCode das Issue-Board mit allen eingereichten TOPs bzw. angemeldeten Sondersitzung über "Plan" und "Issueboard" einsehen:
 
 ![Einsehen aller TOPs und Sondersitzungen 1](/images/abbildungen-fit-ab/05_Clickanleitung.png)
+
 ![Einsehen aller TOPs und Sondersitzungen 2](/images/abbildungen-fit-ab/06_Clickanleitung.png)
 
 Sie finden eine detailliertere Anleitung zur initialen Registrierung auf openCode und zur Nutzung des Sitzungsmanagement-Trackers auch [hier](https://nextcloud.fitko.de/f/1916748) (*nur für FIT-AB-Mitglieder*).

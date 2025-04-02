@@ -6,6 +6,12 @@ titel: "Beschlüsse"
 
 **Das FIT-AB veröffentlicht an dieser Stelle alle seine Beschlüsse, die nicht lediglich FIT-AB-interne prozessuale oder organisatorische Themen betreffen.**
 
+## Beschlüsse 2025
+|Datum des Beschlusses|Beschluss ID|Thema|Beschlusstext|Beschlussergebnis|
+|-|-|-|-|-|
+|25.02.2025|FIT-AB 2025/01|Beschluss Liefergegenstände Zielarchitektur Postfach- und Kommunikationslösungen|Das FIT-AB beschließt gemäß Aufgabe A-6-I des FIT-AM Rahmenkonzeptes, die einschlägigen Liefergegenstände (insb. Begleitpräsentation, Projektzwischenbericht, konsolidierte Anforderungsliste (Version 0.5)) dem IT-Planungsrat in dessen 46. Sitzung zur Kenntnisnahme und Diskussion vorzulegen.|Mehrheitlich angenommen|
+
+## Beschlüsse 2024
 |Datum des Beschlusses|Beschluss ID|Thema|Beschlusstext|Beschlussergebnis|
 |-|-|-|-|-|
 |16.12.2024|FIT-AB 2024/21|Beschluss Föderale IT-Architekturrichtlinien (2)|**Das Föderale IT-Architekturboard beschließt:** <p><strong>1.</strong> Die EfA-Mindestanforderungen werden im nächsten Fortschreibungszyklus durch das FIT-AB überarbeitet und in die föderalspezifischen Ergänzungen überführt.</p><p><strong>2.</strong> Die fortgeschriebenen Nationalen und Föderalen IT-Architekturrichtlinien werden in einer Version 2.0 im Jahr 2025 dem IT-Planungsrat zum Beschluss vorgelegt.</p>|mehrheitlich angenommen|
@@ -22,5 +28,10 @@ titel: "Beschlüsse"
 |03.05.2024|FIT-AB 2024/03|Beschlussvorschlag zur EfA-Parametrisierung|**Beschlussvorschlag des FIT-AB zur EfA-Parametrisierung für den IT-PLR am 19.06.2024:** <p><strong>1.</strong> Die standardisierte Vorgehensweise der EfA-Parametrisierung ist als Teil des EfA-Prinzips verbindlich zu nutzen (siehe Anlage [wird ergänzt]). Die Frist zur Umsetzung dieses Beschlusses (gem. § 2 Abs. 2 Satz 2 des IT-Staatsvertrags) wird für alle Bereitstellenden und Nachnutzenden von EfA-Online-Diensten im OZG-Kontext auf den 31.03.2025 festgesetzt. Die Landesredaktionssysteme für den FIM-Baustein Leistungen und die FIM-Pflegeprozesse sind hinsichtlich der EfA-Parametrisierung entsprechend anzupassen.</p><p><strong>2.</strong> Für EfA-Online-Dienste, die sich im Roll-Out befinden, besteht eine Übergangsfrist. Diese EfA-Online-Dienste müssen das standardisierte Vorgehen der EfA-Parametrisierung spätestens ab dem 01.01.2026 berücksichtigen.</p>|mehrheitlich angenommen|
 |24.04.2024|FIT-AB 2024/02|Abnahme erste Fassung Glossar|<p> Das FIT-AB beschließt die erste Fassung des Glossars (Stand 05.04.2024)  mit den darin enthaltenen Begrifflichkeiten.</p><p> Redaktioneller Hinweis: Glossare werden in Versionen gepflegt und sind keine dauerhaften Dokumente. Daher ist die beschlossene Fassung lediglich als erste Version 1.0 anzusehen. Die aktuelle Fassung des Glossars findet sich in [OpenCoDE](https://gitlab.opencode.de/it-planungsrat/fit-ab/terminology) </p>|Mehrheitlich angenommen|
 |08.03.2024|FIT-AB 2024/01|Abnahme Steckbrief Adressvalidierung|Die inhaltlichen Dimensionen und der Arbeitsauftrag des Vorhabens  „Adressvalidierung“ sind im [Steckbrief](https://gitlab.opencode.de/it-planungsrat/fit-ab/vorhaben/-/issues/12#note_255271) jetzt hinreichend definiert und wurden von allen verstanden.|Mehrheitlich angenommen|
+|15.01.24|X|Abnahme Steckbrief zum Vorhaben Medienbruchfreie bilaterale Kommunikation zwischen Antragsteller:in und Behörde| Die inhaltlichen Dimensionen des Vorhabens  "Medienbruchfreie bilaterale Kommunikation zwischen Antragsteller:in und Behörde" sind im [Steckbrief](https://gitlab.opencode.de/it-planungsrat/fit-ab/vorhaben/-/issues/3)  jetzt hinreichend definiert und wurden von allen FIT-AB-Mitgliedern verstanden. Mit diesem Beschluss wird Durchführung des Vorhabens beschlossen.| Mehrheitlich angenommen|
 
+## Beschlüsse 2023
 
+|Datum des Beschlusses|Beschluss ID|Thema|Beschlusstext|Beschlussergebnis|
+|-|-|-|-|-|
+|*Hier folgen*|*morgen die*|*Beschlüsse des*|*FIT-AB für*|*2023*|
