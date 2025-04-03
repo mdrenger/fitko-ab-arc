@@ -21,7 +21,7 @@ Neue Tagesordnungspunkte können im [Sitzungsmanagement-Tracker des Föderalen A
 
 ### Clickanleitung zur Anmeldung von TOPs
 
-**Schritt 1**: Wenn Sie einen [Tagesordnungspunkt für eine Regelsitzung](https://gitlab.opencode.de/it-planungsrat/fit-ab/sitzungsmanagement/-/issues/new) oder eine [Sondersitzung anmelden](https://gitlab.opencode.de/it-planungsrat/fit-ab/sitzungsmanagement/-/issues/new?issuable_template=sondersitzung) möchten, clicken Sie bitte unter [Verfahren zur Anmeldung von TOPs](#verfahren-zur-anmeldung-von-tops) den entsprechenden Button. Der Link führt Sie direkt zur jeweiligen Seite auf open Code:
+**Schritt 1**: Wenn Sie einen [Tagesordnungspunkt für eine Regelsitzung](https://gitlab.opencode.de/it-planungsrat/fit-ab/sitzungsmanagement/-/issues/new) oder eine [Sondersitzung anmelden](https://gitlab.opencode.de/it-planungsrat/fit-ab/sitzungsmanagement/-/issues/new?issuable_template=sondersitzung) möchten, clicken Sie bitte unter [Verfahren zur Anmeldung von TOPs](#verfahren-zur-anmeldung-von-tops) den entsprechenden Button. Der Link führt Sie direkt zur jeweiligen Seite auf openCode:
 
 ![Neuen Tagesordnungspunkt für eine Regelsitzung anmelden/ Anmeldung einer Sondersitzung](/images/abbildungen-fit-ab/01_Clickanleitung.png)
 
