@@ -7,7 +7,7 @@ slug: "/fit-ab/top"
 
 Die Vorbereitung von Sitzungen des FIT-AB wird über die Plattform openCode organisiert.
 FIT-AB-Mitglieder haben die Möglichkeit, über den [Sitzungsmanagement-Tracker](https://gitlab.opencode.de/it-planungsrat/fit-ab/sitzungsmanagement/-/boards/1217) des Föderalen IT-Architekturboards auf openCode Sondersitzungen einzuberufen und Themen für die Tagesordnung von Regelsitzungen einzureichen (nur für FIT-AB-Mitglieder einsehbar).
-Eine Anleitung zur initialen Registrierung auf openCode und zur Nutzung des Sitzungsmanagement-Trackers ist [hier einsehbar](https://nextcloud.fitko.de/f/1916748) (*nur für FIT-AB-Mitglieder*).
+
 
 ## Verfahren zur Anmeldung von TOPs
 
@@ -18,6 +18,32 @@ Neue Tagesordnungspunkte können im [Sitzungsmanagement-Tracker des Föderalen A
 
 | [Anmeldung einer Sondersitzung](https://gitlab.opencode.de/it-planungsrat/fit-ab/sitzungsmanagement/-/issues/new?issuable_template=sondersitzung) |
 | ----- |
+
+### Clickanleitung zur Anmeldung von TOPs
+
+**Schritt 1**: Wenn Sie einen [Tagesordnungspunkt für eine Regelsitzung](https://gitlab.opencode.de/it-planungsrat/fit-ab/sitzungsmanagement/-/issues/new) oder eine [Sondersitzung anmelden](https://gitlab.opencode.de/it-planungsrat/fit-ab/sitzungsmanagement/-/issues/new?issuable_template=sondersitzung) möchten, clicken Sie bitte unter [Verfahren zur Anmeldung von TOPs](#verfahren-zur-anmeldung-von-tops) den entsprechenden Button. Der Link führt Sie direkt zur jeweiligen Seite auf openCode:
+
+![Neuen Tagesordnungspunkt für eine Regelsitzung anmelden/ Anmeldung einer Sondersitzung](/images/abbildungen-fit-ab/01_Clickanleitung.png)
+
+**Schritt 2**: Füllen Sie die Vorlage **vollständig** aus und reichen Sie den TOP für die Regelsitzung/ die Anmeldung einer Sondersitzung durch das Clicken auf "Create issue" ein:
+
+![TOP einreichen/ Sondersitzung Anmelden](/images/abbildungen-fit-ab/02_Clickanleitung.png)
+
+**Schritt 3** (*optional*): Das erstellte Issue, also der TOP für die Regelsitzung oder die angemeldete Sondersitzung, kann von allen FIT-AB-Mitgliedern eingesehen und kommentiert werden. Die Kommentare der FIT-AB-Mitglieder sind öffentlich einsehbar:
+
+![Einsicht und Kommentierung durch FIT-AB-Mitglieder](/images/abbildungen-fit-ab/03_Clickanleitung.png)
+
+**Schritt 4** (*optional*): Sie können Benachrichtigungen zum erstellten Issue aktivieren:
+
+![Aktivierung von Noticications](/images/abbildungen-fit-ab/04_Clickanleitung.png)
+
+**Schritt 5**: Sie können in openCode das Issue-Board mit allen eingereichten TOPs bzw. angemeldeten Sondersitzung über "Plan" und "Issueboard" einsehen:
+
+![Einsehen aller TOPs und Sondersitzungen 1](/images/abbildungen-fit-ab/05_Clickanleitung.png)
+
+![Einsehen aller TOPs und Sondersitzungen 2](/images/abbildungen-fit-ab/06_Clickanleitung.png)
+
+Sie finden eine detailliertere Anleitung zur initialen Registrierung auf openCode und zur Nutzung des Sitzungsmanagement-Trackers auch [hier](https://nextcloud.fitko.de/f/1916748) (*nur für FIT-AB-Mitglieder*).
 
 ## Timeline für Regelsitzungen
 
