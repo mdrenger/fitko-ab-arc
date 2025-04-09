@@ -9,7 +9,7 @@ titel: "Beschlüsse"
 ## Beschlüsse 2025
 |Datum des Beschlusses|Beschluss ID|Beschlusstext|Beschlussergebnis|
 |-|-|-|-|
-|25.02.2025|FIT-AB 2025/01|**Beschluss Liefergegenstände Zielarchitektur Postfach- und Kommunikationslösungen** <br /><br /> Das FIT-AB beschließt gemäß Aufgabe A-6-I des FIT-AM Rahmenkonzeptes, die einschlägigen Liefergegenstände (insb. Begleitpräsentation, Projektzwischenbericht, konsolidierte Anforderungsliste (Version 0.5)) dem IT-Planungsrat in dessen 46. Sitzung zur Kenntnisnahme und Diskussion vorzulegen.|mehrheitlich angenommen|
+|25.02.2025|FIT-AB 2025/01|**Beschluss Liefergegenstände Zielarchitektur Postfach- und Kommunikationslösungen** <br /><br /> Das FIT-AB beschließt gemäß Aufgabe [A-6-I des FIT-AM Rahmenkonzeptes](https://www.it-planungsrat.de/fileadmin/beschluesse/2024/Beschluss2024-26_F%C3%B6derales_IT-Architekturmanagement_Rahmenkonzept_Version_2.0.pdf), die einschlägigen Liefergegenstände (insb. Begleitpräsentation, Projektzwischenbericht, konsolidierte Anforderungsliste (Version 0.5)) dem IT-Planungsrat in dessen 46. Sitzung zur Kenntnisnahme und Diskussion vorzulegen.|mehrheitlich angenommen|
 
 ## Beschlüsse 2024
 |Datum des Beschlusses|Beschluss ID|Beschlusstext|Beschlussergebnis|
