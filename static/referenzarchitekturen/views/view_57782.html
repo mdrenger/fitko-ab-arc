@@ -1,0 +1,1591 @@
+﻿<!DOCTYPE html>
+<!-- saved from url=(0014)about:internet -->
+<!-- 
+The MIT License (MIT)
+
+Copyright (c) 2013 BiZZdesign B.V.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software (excluding any data contained between <svg></svg> elements, 
+as the copyright for that data lies with its respective copyright owner)
+and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<html lang="en">
+	<head>
+		<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+		<meta charset="utf-8">
+		<title>InSite</title>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="description" content="">
+		<meta name="author" content="">
+		<meta http-equiv="x-ua-compatible" content="IE=Edge">
+
+		<!-- CSS styles -->
+		<link href="../css/insite.css" rel="stylesheet">
+
+		<!-- Fav and touch icons -->
+		<link rel="apple-touch-icon-precomposed" sizes="144x144" href="../img/insite-icon-144.png">
+		<link rel="apple-touch-icon-precomposed" sizes="114x114" href="../img/insite-icon-114.png">
+		<link rel="apple-touch-icon-precomposed" sizes="72x72" href="../img/insite-icon-72.png">
+		<link rel="apple-touch-icon-precomposed" href="../img/insite-icon-57.png">
+		<link rel="shortcut icon" href="../img/insite-icon.png">
+	</head>
+
+	<body>
+	   <div id="navbarId" class="navbar navbar-default navbar-fixed-top">
+            <div class="navbar-header">
+                <span id="header"></span>
+            </div>
+			<form id="myForm" class="navbar-form navbar-right" role="search" onsubmit="return searchForm()">
+				<div class="form-group">
+				  <input id="search" name="SearchField" type="text" class="form-control" placeholder="Search"> </div>
+			</form>
+			<script>
+				function searchForm() {
+					window.location.href = '../search.html?' + document.forms["myForm"]["SearchField"].value;
+					
+					return false;
+				}
+			</script>
+        </div>
+
+		<div class="col-xs-12 col-md-9 col-md-offset-3 col-lg-10 col-lg-offset-2 all-models sidebar-whiteout-header">
+			<div class="row">
+				<div class="col-md-12">
+					<div id="view" class="section">
+						<div class="page-header">
+							<h1 id="diagram">IST-Informationsfluss Self-Service Verfahren für Verfahrensbeteiligte
+							</h1>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div id="sidebar" class="col-md-3 col-lg-2 affix">
+			<div class="sidebar-nav">
+				<ul id="sidebar-contents-target" class="nav nav-index-sidebar nav-list" >
+					<!-- replaced with handlebar template results -->
+				</ul>
+			</div>
+		</div>
+
+		<div class="col-xs-12 col-md-9 col-md-offset-3 col-lg-10 col-lg-offset-2 all-models add-bottom-margin sidebar-whiteout-main-div">
+			<div class="row">
+				<div class="col-md-12" style="overflow-x:auto">
+					<div class="section">
+						<div id="main" style="visibility:hidden;position:relative;direction:ltr;">
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" bizzid="57782" width="49.03cm" height="29.02cm" viewBox="0 0 4903.00 2902.00" preserveAspectRatio="none">
+<defs>
+<g id="symbol-MetaModels/ArchiMate/ApplicationCooperationView">
+<g>
+<g bizzid="11186" bizzconcept="Canvas" bizztype="">
+<g bizzid="11187" bizzsemantic="11187" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="rectangle">
+<g style="fill:#ffffff;fill-opacity:0.00;stroke:#000000;stroke-opacity:0.00;stroke-width:3.00;stroke-dasharray:16.00,4.00">
+<rect x="2.00" y="2.00" width="420.00" height="420.00"/>
+</g>
+<g bizzid="label11187" bizzconcept="label" bizztype="text" bizzsymbol="text"/>
+<g bizzid="11188" bizzsemantic="11188" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="component-icon">
+<g style="fill:#b8e7fc;stroke:#000000;stroke-width:10.26" transform=" translate(20.000000, 20.000000) scale(1.176471,1.747573) translate(2.000000, 2.000000)">
+<path d="M 25,15 L 25,0 L 150,0 L 150,100 L 25,100 L 25,80"/>
+<path d="M 0,15 L 50,15 L 50,40 L 0,40 L 0,15 z"/>
+<path d="M 0,55 L 50,55 L 50,80 L 0,80 L 0,55 z"/>
+<path d="M 25,40 L 25,55"/>
+</g>
+</g>
+<g bizzid="11189" bizzsemantic="11189" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="component-icon">
+<g style="fill:#b8e7fc;stroke:#000000;stroke-width:10.26" transform=" translate(240.000000, 220.000000) scale(1.176471,1.747573) translate(2.000000, 2.000000)">
+<path d="M 25,15 L 25,0 L 150,0 L 150,100 L 25,100 L 25,80"/>
+<path d="M 0,15 L 50,15 L 50,40 L 0,40 L 0,15 z"/>
+<path d="M 0,55 L 50,55 L 50,80 L 0,80 L 0,55 z"/>
+<path d="M 25,40 L 25,55"/>
+</g>
+</g>
+<g bizzid="11190" bizzconcept="ViewEdge" bizztype="relation" bizzsymbol="link">
+<g>
+<g style="fill:#ffffff;stroke:#000000;stroke-width:15.00">
+<path style="fill:none;stroke-miterlimit:1.0;stroke-linejoin:round" d="M 98.00 200.00 L 99.71 320.00 Q 100.00 340.00 120.00 340.00 L 240.00 340.00"/>
+</g>
+</g>
+</g>
+<g bizzid="11191" bizzconcept="ViewEdge" bizztype="relation" bizzsymbol="link">
+<g>
+<g style="fill:#000000;stroke:#000000;stroke-width:15.00">
+<path style="fill:none;stroke-miterlimit:1.0;stroke-linejoin:round" d="M 200.00 58.00 L 340.00 59.75 Q 360.00 60.00 360.00 80.00 L 360.00 220.00"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<g id="symbol-component-icon">
+<path d="M 25,15 L 25,0 L 150,0 L 150,100 L 25,100 L 25,80"/>
+<path d="M 0,15 L 50,15 L 50,40 L 0,40 Z"/>
+<path d="M 0,55 L 50,55 L 50,80 L 0,80 Z"/>
+<path d="M 25,40 L 25,55"/>
+</g>
+<g id="symbol-openhalfarrow">
+<path style="fill:none;stroke-linejoin:round;stroke-linecap:round;" d="M 0 30 l 15 -30"/>
+<path style="fill:none;stroke-linejoin:round;stroke-linecap:round;stroke-opacity:0" d="M 15 0 l 15 30"/>
+</g>
+</defs>
+<style>
+.object64924 {fill:#e0e0e0;stroke:#bababa;stroke-width:3.00;stroke-dasharray:16.00,4.00}
+.object64937 {fill:#b8e7fc;stroke:#47aad6;stroke-width:3.00}
+.object64935 {fill:#b8e7fc;stroke:#47aad6;stroke-width:3.00}
+.object64941 {fill:#b8e7fc;stroke:#47aad6;stroke-width:3.00}
+.object64940 {fill:#e0e0e0;stroke:#bababa;stroke-width:3.00;stroke-dasharray:16.00,4.00}
+.object64915 {fill:#b8e7fc;stroke:#47aad6;stroke-width:3.00}
+.object64914 {fill:#e0e0e0;stroke:#bababa;stroke-width:3.00;stroke-dasharray:16.00,4.00}
+.object64903 {fill:#efeedc;stroke:#c9c468;stroke-width:3.00;stroke-dasharray:16.00,4.00}
+.object64934 {fill:#b8e7fc;stroke:#47aad6;stroke-width:3.00}
+.object64950 {fill:#b8e7fc;stroke:#47aad6;stroke-width:3.00}
+.object74017 {fill:#ffffff;fill-opacity:0.00;stroke:none;stroke-width:3.00}
+.object64970 {fill:#b8e7fc;stroke:#47aad6;stroke-width:3.00}
+.object64911 {fill:#b8e7fc;stroke:#47aad6;stroke-width:3.00}
+.object64927 {fill:#b8e7fc;stroke:#47aad6;stroke-width:3.00}
+.object64926 {fill:#b8e7fc;stroke:#47aad6;stroke-width:3.00}
+.object64966 {fill:#b8e7fc;stroke:#47aad6;stroke-width:3.00}
+.object64920 {fill:#b8e7fc;stroke:#47aad6;stroke-width:3.00}
+.object64921 {fill:#b8e7fc;stroke:#47aad6;stroke-width:3.00}
+.object74015 {fill:#ffffff;stroke:#d9d9d9;stroke-width:3.00;stroke-dasharray:16.00,4.00}
+.object64962 {stroke:#000000;stroke-width:3.00}
+.object64904 {stroke:#000000;stroke-width:3.00}
+.object64952 {stroke:#000000;stroke-width:3.00;stroke-dasharray:16.00,4.00}
+.object64936 {stroke:#000000;stroke-width:3.00;stroke-dasharray:16.00,4.00}
+.object64968 {stroke:#000000;stroke-width:3.00}
+.object64905 {stroke:#000000;stroke-width:3.00;stroke-dasharray:16.00,4.00}
+.object64960 {stroke:#000000;stroke-width:3.00;stroke-dasharray:16.00,4.00}
+.object64946 {stroke:#000000;stroke-width:3.00;stroke-dasharray:16.00,4.00}
+.object64957 {stroke:#000000;stroke-width:3.00;stroke-dasharray:16.00,4.00}
+.object64954 {stroke:#000000;stroke-width:3.00;stroke-dasharray:16.00,4.00}
+.object64931 {fill:#e1e1e1;stroke:#bbbbbb;stroke-width:6.00}
+.object64951 {fill:#b8e7fc;stroke:#47aad6;stroke-width:3.00}
+.object64967 {fill:#b8e7fc;stroke:#47aad6;stroke-width:3.00}
+.object64969 {fill:#b8e7fc;stroke:#47aad6;stroke-width:3.00}
+.object64916 {fill:#b8e7fc;stroke:#47aad6;stroke-width:3.00}
+.object64925 {fill:#b8e7fc;stroke:#47aad6;stroke-width:3.00}
+.object64942 {fill:#b8e7fc;stroke:#47aad6;stroke-width:3.00}
+.object64919 {fill:#e0e0e0;stroke:#bababa;stroke-width:3.00;stroke-dasharray:16.00,4.00}
+.icon64911 {fill:none;stroke:#000000;stroke-width:7.24}
+.icon64927 {fill:none;stroke:#000000;stroke-width:7.24}
+.icon64969 {fill:none;stroke:#000000;stroke-width:7.24}
+.icon64916 {fill:none;stroke:#000000;stroke-width:7.24}
+.icon64942 {fill:none;stroke:#000000;stroke-width:7.24}
+.icon64925 {fill:none;stroke:#000000;stroke-width:7.24}
+.icon64970 {fill:none;stroke:#000000;stroke-width:7.24}
+.icon64920 {fill:none;stroke:#000000;stroke-width:7.24}
+.icon64951 {fill:none;stroke:#000000;stroke-width:7.24}
+.icon64950 {fill:none;stroke:#000000;stroke-width:7.24}
+.icon64941 {fill:none;stroke:#000000;stroke-width:7.24}
+.icon64934 {fill:none;stroke:#000000;stroke-width:7.24}
+.icon64967 {fill:none;stroke:#000000;stroke-width:7.24}
+.icon64935 {fill:none;stroke:#000000;stroke-width:7.24}
+.icon64966 {fill:none;stroke:#000000;stroke-width:7.24}
+.icon64926 {fill:none;stroke:#000000;stroke-width:7.24}
+.icon64921 {fill:none;stroke:#000000;stroke-width:7.24}
+.icon64931 {fill:none;stroke:#000000;stroke-width:18.82}
+.icon64915 {fill:none;stroke:#000000;stroke-width:7.24}
+.icon64937 {fill:none;stroke:#000000;stroke-width:7.24}
+.object64938 {stroke:#000000;stroke-width:3.00;stroke-dasharray:16.00,4.00}
+.object64948 {stroke:#000000;stroke-width:3.00;stroke-dasharray:16.00,4.00}
+.object64944 {stroke:#000000;stroke-width:3.00;stroke-dasharray:16.00,4.00}
+.object64932 {stroke:#000000;stroke-width:3.00;stroke-dasharray:16.00,4.00}
+.object64955 {stroke:#000000;stroke-width:3.00;stroke-dasharray:16.00,4.00}
+.object64917 {stroke:#000000;stroke-width:3.00;stroke-dasharray:16.00,4.00}
+.object64909 {stroke:#000000;stroke-width:3.00;stroke-dasharray:16.00,4.00}
+.object64907 {stroke:#000000;stroke-width:3.00;stroke-dasharray:16.00,4.00}
+.object64959 {fill:#e0e0e0;stroke:#bababa;stroke-width:3.00;stroke-dasharray:16.00,4.00}
+.object64964 {stroke:#000000;stroke-width:3.00}
+.object64912 {stroke:#000000;stroke-width:3.00;stroke-dasharray:16.00,4.00}
+.object64973 {stroke:#000000;stroke-width:3.00}
+.object64922 {stroke:#000000;stroke-width:3.00;stroke-dasharray:16.00,4.00}
+.object64972 {stroke:#000000;stroke-width:3.00}
+.object64930 {stroke:#000000;stroke-width:3.00;stroke-dasharray:16.00,4.00}
+.object64971 {stroke:#000000;stroke-width:3.00}
+.object64943 {stroke:#000000;stroke-width:3.00;stroke-dasharray:16.00,4.00}
+.object64975 {stroke:#000000;stroke-width:3.00}
+.object64928 {stroke:#000000;stroke-width:3.00;stroke-dasharray:16.00,4.00}
+</style>
+<defs>
+</defs>
+<g>
+<use xlink:href="#background"></use>
+<g bizzid="57782" bizzconcept="Canvas" bizztype="">
+<g bizzid="64959" bizzsemantic="64238" bizzconcept="CompositeGrouping" bizztype="node" bizzsymbol="group">
+<g class="object64959">
+<path d="M 2545.00 1560.00 v -60.00 h -765.00 v 60.00 h 1020.00 v 320.00 h -1020.00 v -320.00"/>
+</g>
+<use xlink:href="#object64959-report"></use>
+<g bizzid="label64959" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="Arial" font-size="35.28" fill="#000000">
+<text x="1790.00" y="1542.00">Verfahrensmanagement</text>
+</g>
+</g>
+<g bizzid="64911" bizzsemantic="58265" bizzconcept="ApplicationComponent" bizztype="node" bizzsymbol="rectangle">
+<g class="object64911">
+<rect x="2080.00" y="1620.00" width="400.00" height="160.00"/>
+</g>
+<use xlink:href="#object64911-report"></use>
+<g bizzid="icon64911" bizzconcept="icon" bizztype="node" bizzsymbol="component-icon">
+<g class="icon64911" transform=" translate(2430.000000, 1630.000000) scale(0.261438,0.291262) translate(2.000000, 2.000000)">
+<use xlink:href="#symbol-component-icon"></use>
+</g>
+</g>
+<g bizzid="label64911" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="Arial" font-size="35.28" fill="#000000">
+<text x="2202.00" y="1691.00">[ABB002] </text>
+<text x="2170.50" y="1732.00">Fachverfahren</text>
+</g>
+</g>
+<g>
+<g style="fill:#000000;stroke:none;stroke-width:1.00">
+</g>
+<g transform="translate(2430.00, 1740.00)" style="fill:#000000;stroke:none;stroke-width:1.00">
+<g bizzsemantic="58263"  bizzid="d93e923e-6514-f011-851e-06731a5f45eb"><g style="fill-opacity:0;stroke-opacity:0"><rect x="0.00" y="0.00" width="40.00" height="30.00"/>
+</g><g transform=" translate(0.000000, 0.000000) scale(0.784314,0.588235) translate(-6.000000, -7.000000)">
+<path d="m 30.5,41.3 c 0.1,0.4 0.1,0.8 0.1,1.2 0,2.2 -0.8,4.2 -2.4,5.7 L 25,51.4 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -4.5,0 -8.1,-3.6 -8.1,-8.1 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 0.4,0 0.8,0.1 1.2,0.1 L 26.3,32 c -1.2,-0.4 -2.4,-0.6 -3.7,-0.6 -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,6.1 5,11.1 11.1,11.1 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 c 2.1,-2.1 3.3,-4.9 3.3,-7.9 0,-1.3 -0.2,-2.5 -0.6,-3.7 l -2.6,2.5"/>
+<path d="m 44.9,9 c -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,1.3 0.2,2.5 0.6,3.7 l 2.5,-2.5 c -0.1,-0.4 -0.1,-0.8 -0.1,-1.2 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 4.5,0 8.1,3.6 8.1,8.1 0,2.2 -0.8,4.2 -2.4,5.7 l -3.2,3.2 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -0.4,0 -0.8,-0.1 -1.2,-0.1 L 38,33.8 c 1.2,0.4 2.4,0.6 3.7,0.6 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 C 54.9,25.8 56.1,23 56.1,20 56,14 51,9 44.9,9"/>
+<path d="m 24.1,42.5 c -0.4,0 -0.8,-0.2 -1.1,-0.5 -0.6,-0.6 -0.6,-1.6 0,-2.3 l 16,-16 c 0.6,-0.6 1.6,-0.6 2.3,0 0.6,0.6 0.6,1.6 0,2.3 l -16,16 c -0.4,0.4 -0.8,0.5 -1.2,0.5"/>
+</g>
+</g>
+</g>
+</g>
+<use xlink:href="#object64911-lvl"></use>
+</g>
+<use xlink:href="#object64959-lvl"></use>
+</g>
+<g bizzid="64903" bizzsemantic="64273" bizzconcept="CompositeGrouping" bizztype="node" bizzsymbol="group">
+<g class="object64903">
+<path d="M 2800.00 320.00 v -60.00 h -1620.00 v 60.00 h 2160.00 v 840.00 h -2160.00 v -840.00"/>
+</g>
+<use xlink:href="#object64903-report"></use>
+<g bizzid="label64903" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="Arial" font-size="35.28" fill="#000000">
+<text x="1190.00" y="302.00">Self-Service f&#xfc;r Verfahrenbeteiligte</text>
+</g>
+</g>
+<g bizzid="64925" bizzsemantic="58327" bizzconcept="ApplicationComponent" bizztype="node" bizzsymbol="rectangle">
+<g class="object64925">
+<rect x="1280.00" y="360.00" width="400.00" height="160.00"/>
+</g>
+<use xlink:href="#object64925-report"></use>
+<g bizzid="icon64925" bizzconcept="icon" bizztype="node" bizzsymbol="component-icon">
+<g class="icon64925" transform=" translate(1630.000000, 370.000000) scale(0.261438,0.291262) translate(2.000000, 2.000000)">
+<use xlink:href="#symbol-component-icon"></use>
+</g>
+</g>
+<g bizzid="label64925" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="Arial" font-size="35.28" fill="#000000">
+<text x="1402.00" y="431.00">[ABB009] </text>
+<text x="1383.50" y="472.00">Bezahldienst</text>
+</g>
+</g>
+<g>
+<g style="fill:#000000;stroke:none;stroke-width:1.00">
+</g>
+<g transform="translate(1630.00, 480.00)" style="fill:#000000;stroke:none;stroke-width:1.00">
+<g bizzsemantic="57502"  bizzid="6bf4d237-6514-f011-851e-06731a5f45eb"><g style="fill-opacity:0;stroke-opacity:0"><rect x="0.00" y="0.00" width="40.00" height="30.00"/>
+</g><g transform=" translate(0.000000, 0.000000) scale(0.784314,0.588235) translate(-6.000000, -7.000000)">
+<path d="m 30.5,41.3 c 0.1,0.4 0.1,0.8 0.1,1.2 0,2.2 -0.8,4.2 -2.4,5.7 L 25,51.4 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -4.5,0 -8.1,-3.6 -8.1,-8.1 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 0.4,0 0.8,0.1 1.2,0.1 L 26.3,32 c -1.2,-0.4 -2.4,-0.6 -3.7,-0.6 -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,6.1 5,11.1 11.1,11.1 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 c 2.1,-2.1 3.3,-4.9 3.3,-7.9 0,-1.3 -0.2,-2.5 -0.6,-3.7 l -2.6,2.5"/>
+<path d="m 44.9,9 c -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,1.3 0.2,2.5 0.6,3.7 l 2.5,-2.5 c -0.1,-0.4 -0.1,-0.8 -0.1,-1.2 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 4.5,0 8.1,3.6 8.1,8.1 0,2.2 -0.8,4.2 -2.4,5.7 l -3.2,3.2 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -0.4,0 -0.8,-0.1 -1.2,-0.1 L 38,33.8 c 1.2,0.4 2.4,0.6 3.7,0.6 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 C 54.9,25.8 56.1,23 56.1,20 56,14 51,9 44.9,9"/>
+<path d="m 24.1,42.5 c -0.4,0 -0.8,-0.2 -1.1,-0.5 -0.6,-0.6 -0.6,-1.6 0,-2.3 l 16,-16 c 0.6,-0.6 1.6,-0.6 2.3,0 0.6,0.6 0.6,1.6 0,2.3 l -16,16 c -0.4,0.4 -0.8,0.5 -1.2,0.5"/>
+</g>
+</g>
+</g>
+</g>
+<use xlink:href="#object64925-lvl"></use>
+</g>
+<g bizzid="64920" bizzsemantic="57445" bizzconcept="ApplicationComponent" bizztype="node" bizzsymbol="rectangle">
+<g class="object64920">
+<rect x="1780.00" y="930.00" width="400.00" height="160.00"/>
+</g>
+<use xlink:href="#object64920-report"></use>
+<g bizzid="icon64920" bizzconcept="icon" bizztype="node" bizzsymbol="component-icon">
+<g class="icon64920" transform=" translate(2130.000000, 940.000000) scale(0.261438,0.291262) translate(2.000000, 2.000000)">
+<use xlink:href="#symbol-component-icon"></use>
+</g>
+</g>
+<g bizzid="label64920" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="Arial" font-size="35.28" fill="#000000">
+<text x="1902.00" y="980.50">[ABB023] </text>
+<text x="1863.00" y="1021.50">Akteneinsichts-&#xa;</text>
+<text x="1938.00" y="1062.50">portal</text>
+</g>
+</g>
+<g>
+<g style="fill:#000000;stroke:none;stroke-width:1.00">
+</g>
+<g transform="translate(2130.00, 1050.00)" style="fill:#000000;stroke:none;stroke-width:1.00">
+<g bizzsemantic="57446"  bizzid="e15f352b-6514-f011-851e-06731a5f45eb"><g style="fill-opacity:0;stroke-opacity:0"><rect x="0.00" y="0.00" width="40.00" height="30.00"/>
+</g><g transform=" translate(0.000000, 0.000000) scale(0.784314,0.588235) translate(-6.000000, -7.000000)">
+<path d="m 30.5,41.3 c 0.1,0.4 0.1,0.8 0.1,1.2 0,2.2 -0.8,4.2 -2.4,5.7 L 25,51.4 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -4.5,0 -8.1,-3.6 -8.1,-8.1 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 0.4,0 0.8,0.1 1.2,0.1 L 26.3,32 c -1.2,-0.4 -2.4,-0.6 -3.7,-0.6 -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,6.1 5,11.1 11.1,11.1 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 c 2.1,-2.1 3.3,-4.9 3.3,-7.9 0,-1.3 -0.2,-2.5 -0.6,-3.7 l -2.6,2.5"/>
+<path d="m 44.9,9 c -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,1.3 0.2,2.5 0.6,3.7 l 2.5,-2.5 c -0.1,-0.4 -0.1,-0.8 -0.1,-1.2 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 4.5,0 8.1,3.6 8.1,8.1 0,2.2 -0.8,4.2 -2.4,5.7 l -3.2,3.2 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -0.4,0 -0.8,-0.1 -1.2,-0.1 L 38,33.8 c 1.2,0.4 2.4,0.6 3.7,0.6 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 C 54.9,25.8 56.1,23 56.1,20 56,14 51,9 44.9,9"/>
+<path d="m 24.1,42.5 c -0.4,0 -0.8,-0.2 -1.1,-0.5 -0.6,-0.6 -0.6,-1.6 0,-2.3 l 16,-16 c 0.6,-0.6 1.6,-0.6 2.3,0 0.6,0.6 0.6,1.6 0,2.3 l -16,16 c -0.4,0.4 -0.8,0.5 -1.2,0.5"/>
+</g>
+</g>
+</g>
+</g>
+<use xlink:href="#object64920-lvl"></use>
+</g>
+<g bizzid="64927" bizzsemantic="58287" bizzconcept="ApplicationComponent" bizztype="node" bizzsymbol="rectangle">
+<g class="object64927">
+<rect x="2320.00" y="930.00" width="400.00" height="160.00"/>
+</g>
+<use xlink:href="#object64927-report"></use>
+<g bizzid="icon64927" bizzconcept="icon" bizztype="node" bizzsymbol="component-icon">
+<g class="icon64927" transform=" translate(2670.000000, 940.000000) scale(0.261438,0.291262) translate(2.000000, 2.000000)">
+<use xlink:href="#symbol-component-icon"></use>
+</g>
+</g>
+<g bizzid="label64927" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="Arial" font-size="35.28" fill="#000000">
+<text x="2442.00" y="1001.00">[ABB001] </text>
+<text x="2426.00" y="1042.00">Onlinedienst</text>
+</g>
+</g>
+<g>
+<g style="fill:#000000;stroke:none;stroke-width:1.00">
+</g>
+<g transform="translate(2670.00, 1050.00)" style="fill:#000000;stroke:none;stroke-width:1.00">
+<g bizzsemantic="57513"  bizzid="c236f724-6514-f011-851e-06731a5f45eb"><g style="fill-opacity:0;stroke-opacity:0"><rect x="0.00" y="0.00" width="40.00" height="30.00"/>
+</g><g transform=" translate(0.000000, 0.000000) scale(0.784314,0.588235) translate(-6.000000, -7.000000)">
+<path d="m 30.5,41.3 c 0.1,0.4 0.1,0.8 0.1,1.2 0,2.2 -0.8,4.2 -2.4,5.7 L 25,51.4 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -4.5,0 -8.1,-3.6 -8.1,-8.1 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 0.4,0 0.8,0.1 1.2,0.1 L 26.3,32 c -1.2,-0.4 -2.4,-0.6 -3.7,-0.6 -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,6.1 5,11.1 11.1,11.1 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 c 2.1,-2.1 3.3,-4.9 3.3,-7.9 0,-1.3 -0.2,-2.5 -0.6,-3.7 l -2.6,2.5"/>
+<path d="m 44.9,9 c -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,1.3 0.2,2.5 0.6,3.7 l 2.5,-2.5 c -0.1,-0.4 -0.1,-0.8 -0.1,-1.2 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 4.5,0 8.1,3.6 8.1,8.1 0,2.2 -0.8,4.2 -2.4,5.7 l -3.2,3.2 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -0.4,0 -0.8,-0.1 -1.2,-0.1 L 38,33.8 c 1.2,0.4 2.4,0.6 3.7,0.6 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 C 54.9,25.8 56.1,23 56.1,20 56,14 51,9 44.9,9"/>
+<path d="m 24.1,42.5 c -0.4,0 -0.8,-0.2 -1.1,-0.5 -0.6,-0.6 -0.6,-1.6 0,-2.3 l 16,-16 c 0.6,-0.6 1.6,-0.6 2.3,0 0.6,0.6 0.6,1.6 0,2.3 l -16,16 c -0.4,0.4 -0.8,0.5 -1.2,0.5"/>
+</g>
+</g>
+</g>
+</g>
+<use xlink:href="#object64927-lvl"></use>
+</g>
+<g bizzid="64926" bizzsemantic="57642" bizzconcept="ApplicationComponent" bizztype="node" bizzsymbol="rectangle">
+<g class="object64926">
+<rect x="1240.00" y="930.00" width="400.00" height="160.00"/>
+</g>
+<use xlink:href="#object64926-report"></use>
+<g bizzid="icon64926" bizzconcept="icon" bizztype="node" bizzsymbol="component-icon">
+<g class="icon64926" transform=" translate(1590.000000, 940.000000) scale(0.261438,0.291262) translate(2.000000, 2.000000)">
+<use xlink:href="#symbol-component-icon"></use>
+</g>
+</g>
+<g bizzid="label64926" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="Arial" font-size="35.28" fill="#000000">
+<text x="1362.00" y="980.50">[ABB022] </text>
+<text x="1326.50" y="1021.50">Widerspruchs-&#xa;</text>
+<text x="1394.50" y="1062.50">dienst</text>
+</g>
+</g>
+<g>
+<g style="fill:#000000;stroke:none;stroke-width:1.00">
+</g>
+<g transform="translate(1590.00, 1050.00)" style="fill:#000000;stroke:none;stroke-width:1.00">
+<g bizzsemantic="57643"  bizzid="dc77721e-6514-f011-851e-06731a5f45eb"><g style="fill-opacity:0;stroke-opacity:0"><rect x="0.00" y="0.00" width="40.00" height="30.00"/>
+</g><g transform=" translate(0.000000, 0.000000) scale(0.784314,0.588235) translate(-6.000000, -7.000000)">
+<path d="m 30.5,41.3 c 0.1,0.4 0.1,0.8 0.1,1.2 0,2.2 -0.8,4.2 -2.4,5.7 L 25,51.4 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -4.5,0 -8.1,-3.6 -8.1,-8.1 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 0.4,0 0.8,0.1 1.2,0.1 L 26.3,32 c -1.2,-0.4 -2.4,-0.6 -3.7,-0.6 -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,6.1 5,11.1 11.1,11.1 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 c 2.1,-2.1 3.3,-4.9 3.3,-7.9 0,-1.3 -0.2,-2.5 -0.6,-3.7 l -2.6,2.5"/>
+<path d="m 44.9,9 c -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,1.3 0.2,2.5 0.6,3.7 l 2.5,-2.5 c -0.1,-0.4 -0.1,-0.8 -0.1,-1.2 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 4.5,0 8.1,3.6 8.1,8.1 0,2.2 -0.8,4.2 -2.4,5.7 l -3.2,3.2 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -0.4,0 -0.8,-0.1 -1.2,-0.1 L 38,33.8 c 1.2,0.4 2.4,0.6 3.7,0.6 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 C 54.9,25.8 56.1,23 56.1,20 56,14 51,9 44.9,9"/>
+<path d="m 24.1,42.5 c -0.4,0 -0.8,-0.2 -1.1,-0.5 -0.6,-0.6 -0.6,-1.6 0,-2.3 l 16,-16 c 0.6,-0.6 1.6,-0.6 2.3,0 0.6,0.6 0.6,1.6 0,2.3 l -16,16 c -0.4,0.4 -0.8,0.5 -1.2,0.5"/>
+</g>
+</g>
+</g>
+</g>
+<use xlink:href="#object64926-lvl"></use>
+</g>
+<g bizzid="64921" bizzsemantic="57179" bizzconcept="ApplicationComponent" bizztype="node" bizzsymbol="rectangle">
+<g class="object64921">
+<rect x="2860.00" y="930.00" width="400.00" height="160.00"/>
+</g>
+<use xlink:href="#object64921-report"></use>
+<g bizzid="icon64921" bizzconcept="icon" bizztype="node" bizzsymbol="component-icon">
+<g class="icon64921" transform=" translate(3210.000000, 940.000000) scale(0.261438,0.291262) translate(2.000000, 2.000000)">
+<use xlink:href="#symbol-component-icon"></use>
+</g>
+</g>
+<g bizzid="label64921" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="Arial" font-size="35.28" fill="#000000">
+<text x="2982.00" y="980.50">[ABB021] </text>
+<text x="2938.50" y="1021.50">Statusmonitor - </text>
+<text x="2924.50" y="1062.50">Nat&#xfc;rliche Person</text>
+</g>
+</g>
+<g>
+<g style="fill:#000000;stroke:none;stroke-width:1.00">
+</g>
+<g transform="translate(3210.00, 1050.00)" style="fill:#000000;stroke:none;stroke-width:1.00">
+<g bizzsemantic="57180"  bizzid="ab8fd231-6514-f011-851e-06731a5f45eb"><g style="fill-opacity:0;stroke-opacity:0"><rect x="0.00" y="0.00" width="40.00" height="30.00"/>
+</g><g transform=" translate(0.000000, 0.000000) scale(0.784314,0.588235) translate(-6.000000, -7.000000)">
+<path d="m 30.5,41.3 c 0.1,0.4 0.1,0.8 0.1,1.2 0,2.2 -0.8,4.2 -2.4,5.7 L 25,51.4 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -4.5,0 -8.1,-3.6 -8.1,-8.1 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 0.4,0 0.8,0.1 1.2,0.1 L 26.3,32 c -1.2,-0.4 -2.4,-0.6 -3.7,-0.6 -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,6.1 5,11.1 11.1,11.1 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 c 2.1,-2.1 3.3,-4.9 3.3,-7.9 0,-1.3 -0.2,-2.5 -0.6,-3.7 l -2.6,2.5"/>
+<path d="m 44.9,9 c -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,1.3 0.2,2.5 0.6,3.7 l 2.5,-2.5 c -0.1,-0.4 -0.1,-0.8 -0.1,-1.2 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 4.5,0 8.1,3.6 8.1,8.1 0,2.2 -0.8,4.2 -2.4,5.7 l -3.2,3.2 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -0.4,0 -0.8,-0.1 -1.2,-0.1 L 38,33.8 c 1.2,0.4 2.4,0.6 3.7,0.6 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 C 54.9,25.8 56.1,23 56.1,20 56,14 51,9 44.9,9"/>
+<path d="m 24.1,42.5 c -0.4,0 -0.8,-0.2 -1.1,-0.5 -0.6,-0.6 -0.6,-1.6 0,-2.3 l 16,-16 c 0.6,-0.6 1.6,-0.6 2.3,0 0.6,0.6 0.6,1.6 0,2.3 l -16,16 c -0.4,0.4 -0.8,0.5 -1.2,0.5"/>
+</g>
+</g>
+</g>
+</g>
+<use xlink:href="#object64921-lvl"></use>
+</g>
+<g bizzid="64917" bizzsemantic="64918" bizzconcept="ApplicationComponentApplicationComponentFlow" bizztype="relation" bizzsymbol="link">
+<g>
+<g class="object64917">
+<path style="fill:none;stroke-miterlimit:1.0;stroke-linejoin:round" d="M 2520.00 930.00 L 2520.00 440.00 Q 2520.00 420.00 2500.00 420.00 L 1680.00 420.00" />
+</g>
+<g transform="translate(1680.00, 420.00) rotate(-89.999995) translate(-1680.00, -420.00)">
+<g style="fill:#000000;stroke:#000000;stroke-width:3.00">
+<path style="stroke-linejoin:round" d="M 1680.00 420.00 l 10.00 20.00 l -20.00 0.00 z"/>
+</g>
+</g>
+</g>
+<use xlink:href="#object64917-report"></use>
+<use xlink:href="#object64917-lvl"></use>
+</g>
+<use xlink:href="#object64903-lvl"></use>
+</g>
+<g bizzid="64924" bizzsemantic="64248" bizzconcept="CompositeGrouping" bizztype="node" bizzsymbol="group">
+<g class="object64924">
+<path d="M 680.00 320.00 v -60.00 h -420.00 v 60.00 h 560.00 v 840.00 h -560.00 v -840.00"/>
+</g>
+<use xlink:href="#object64924-report"></use>
+<g bizzid="64934" bizzsemantic="57356" bizzconcept="ApplicationComponent" bizztype="node" bizzsymbol="rectangle">
+<g class="object64934">
+<rect x="340.00" y="400.00" width="400.00" height="160.00"/>
+</g>
+<use xlink:href="#object64934-report"></use>
+<g bizzid="icon64934" bizzconcept="icon" bizztype="node" bizzsymbol="component-icon">
+<g class="icon64934" transform=" translate(690.000000, 410.000000) scale(0.261438,0.291262) translate(2.000000, 2.000000)">
+<use xlink:href="#symbol-component-icon"></use>
+</g>
+</g>
+<g bizzid="label64934" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="Arial" font-size="35.28" fill="#000000">
+<text x="430.00" y="471.00">[ABB011] eID-</text>
+<text x="447.00" y="512.00">Infrastruktur</text>
+</g>
+</g>
+<g>
+<g style="fill:#000000;stroke:none;stroke-width:1.00">
+</g>
+<g transform="translate(690.00, 520.00)" style="fill:#000000;stroke:none;stroke-width:1.00">
+<g bizzsemantic="57357"  bizzid="5c2e2418-6514-f011-851e-06731a5f45eb"><g style="fill-opacity:0;stroke-opacity:0"><rect x="0.00" y="0.00" width="40.00" height="30.00"/>
+</g><g transform=" translate(0.000000, 0.000000) scale(0.784314,0.588235) translate(-6.000000, -7.000000)">
+<path d="m 30.5,41.3 c 0.1,0.4 0.1,0.8 0.1,1.2 0,2.2 -0.8,4.2 -2.4,5.7 L 25,51.4 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -4.5,0 -8.1,-3.6 -8.1,-8.1 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 0.4,0 0.8,0.1 1.2,0.1 L 26.3,32 c -1.2,-0.4 -2.4,-0.6 -3.7,-0.6 -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,6.1 5,11.1 11.1,11.1 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 c 2.1,-2.1 3.3,-4.9 3.3,-7.9 0,-1.3 -0.2,-2.5 -0.6,-3.7 l -2.6,2.5"/>
+<path d="m 44.9,9 c -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,1.3 0.2,2.5 0.6,3.7 l 2.5,-2.5 c -0.1,-0.4 -0.1,-0.8 -0.1,-1.2 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 4.5,0 8.1,3.6 8.1,8.1 0,2.2 -0.8,4.2 -2.4,5.7 l -3.2,3.2 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -0.4,0 -0.8,-0.1 -1.2,-0.1 L 38,33.8 c 1.2,0.4 2.4,0.6 3.7,0.6 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 C 54.9,25.8 56.1,23 56.1,20 56,14 51,9 44.9,9"/>
+<path d="m 24.1,42.5 c -0.4,0 -0.8,-0.2 -1.1,-0.5 -0.6,-0.6 -0.6,-1.6 0,-2.3 l 16,-16 c 0.6,-0.6 1.6,-0.6 2.3,0 0.6,0.6 0.6,1.6 0,2.3 l -16,16 c -0.4,0.4 -0.8,0.5 -1.2,0.5"/>
+</g>
+</g>
+</g>
+</g>
+<use xlink:href="#object64934-lvl"></use>
+</g>
+<g bizzid="64937" bizzsemantic="58309" bizzconcept="ApplicationComponent" bizztype="node" bizzsymbol="rectangle">
+<g class="object64937">
+<rect x="340.00" y="880.00" width="400.00" height="160.00"/>
+</g>
+<use xlink:href="#object64937-report"></use>
+<g bizzid="icon64937" bizzconcept="icon" bizztype="node" bizzsymbol="component-icon">
+<g class="icon64937" transform=" translate(690.000000, 890.000000) scale(0.261438,0.291262) translate(2.000000, 2.000000)">
+<use xlink:href="#symbol-component-icon"></use>
+</g>
+</g>
+<g bizzid="label64937" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="Arial" font-size="35.28" fill="#000000">
+<text x="462.00" y="930.50">[ABB012] </text>
+<text x="429.00" y="971.50">Organisations-&#xa;</text>
+<text x="498.50" y="1012.50">konto</text>
+</g>
+</g>
+<g>
+<g style="fill:#000000;stroke:none;stroke-width:1.00">
+</g>
+<g transform="translate(690.00, 1000.00)" style="fill:#000000;stroke:none;stroke-width:1.00">
+<g bizzsemantic="57844"  bizzid="1b5e352b-6514-f011-851e-06731a5f45eb"><g style="fill-opacity:0;stroke-opacity:0"><rect x="0.00" y="0.00" width="40.00" height="30.00"/>
+</g><g transform=" translate(0.000000, 0.000000) scale(0.784314,0.588235) translate(-6.000000, -7.000000)">
+<path d="m 30.5,41.3 c 0.1,0.4 0.1,0.8 0.1,1.2 0,2.2 -0.8,4.2 -2.4,5.7 L 25,51.4 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -4.5,0 -8.1,-3.6 -8.1,-8.1 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 0.4,0 0.8,0.1 1.2,0.1 L 26.3,32 c -1.2,-0.4 -2.4,-0.6 -3.7,-0.6 -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,6.1 5,11.1 11.1,11.1 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 c 2.1,-2.1 3.3,-4.9 3.3,-7.9 0,-1.3 -0.2,-2.5 -0.6,-3.7 l -2.6,2.5"/>
+<path d="m 44.9,9 c -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,1.3 0.2,2.5 0.6,3.7 l 2.5,-2.5 c -0.1,-0.4 -0.1,-0.8 -0.1,-1.2 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 4.5,0 8.1,3.6 8.1,8.1 0,2.2 -0.8,4.2 -2.4,5.7 l -3.2,3.2 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -0.4,0 -0.8,-0.1 -1.2,-0.1 L 38,33.8 c 1.2,0.4 2.4,0.6 3.7,0.6 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 C 54.9,25.8 56.1,23 56.1,20 56,14 51,9 44.9,9"/>
+<path d="m 24.1,42.5 c -0.4,0 -0.8,-0.2 -1.1,-0.5 -0.6,-0.6 -0.6,-1.6 0,-2.3 l 16,-16 c 0.6,-0.6 1.6,-0.6 2.3,0 0.6,0.6 0.6,1.6 0,2.3 l -16,16 c -0.4,0.4 -0.8,0.5 -1.2,0.5"/>
+</g>
+</g>
+</g>
+</g>
+<use xlink:href="#object64937-lvl"></use>
+</g>
+<g bizzid="64935" bizzsemantic="58331" bizzconcept="ApplicationComponent" bizztype="node" bizzsymbol="rectangle">
+<g class="object64935">
+<rect x="340.00" y="630.00" width="400.00" height="160.00"/>
+</g>
+<use xlink:href="#object64935-report"></use>
+<g bizzid="icon64935" bizzconcept="icon" bizztype="node" bizzsymbol="component-icon">
+<g class="icon64935" transform=" translate(690.000000, 640.000000) scale(0.261438,0.291262) translate(2.000000, 2.000000)">
+<use xlink:href="#symbol-component-icon"></use>
+</g>
+</g>
+<g bizzid="label64935" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="Arial" font-size="35.28" fill="#000000">
+<text x="462.00" y="701.00">[ABB013] </text>
+<text x="447.00" y="742.00">B&#xfc;rgerkonto</text>
+</g>
+</g>
+<g>
+<g style="fill:#000000;stroke:none;stroke-width:1.00">
+</g>
+<g transform="translate(690.00, 750.00)" style="fill:#000000;stroke:none;stroke-width:1.00">
+<g bizzsemantic="57792"  bizzid="8f3b923e-6514-f011-851e-06731a5f45eb"><g style="fill-opacity:0;stroke-opacity:0"><rect x="0.00" y="0.00" width="40.00" height="30.00"/>
+</g><g transform=" translate(0.000000, 0.000000) scale(0.784314,0.588235) translate(-6.000000, -7.000000)">
+<path d="m 30.5,41.3 c 0.1,0.4 0.1,0.8 0.1,1.2 0,2.2 -0.8,4.2 -2.4,5.7 L 25,51.4 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -4.5,0 -8.1,-3.6 -8.1,-8.1 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 0.4,0 0.8,0.1 1.2,0.1 L 26.3,32 c -1.2,-0.4 -2.4,-0.6 -3.7,-0.6 -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,6.1 5,11.1 11.1,11.1 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 c 2.1,-2.1 3.3,-4.9 3.3,-7.9 0,-1.3 -0.2,-2.5 -0.6,-3.7 l -2.6,2.5"/>
+<path d="m 44.9,9 c -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,1.3 0.2,2.5 0.6,3.7 l 2.5,-2.5 c -0.1,-0.4 -0.1,-0.8 -0.1,-1.2 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 4.5,0 8.1,3.6 8.1,8.1 0,2.2 -0.8,4.2 -2.4,5.7 l -3.2,3.2 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -0.4,0 -0.8,-0.1 -1.2,-0.1 L 38,33.8 c 1.2,0.4 2.4,0.6 3.7,0.6 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 C 54.9,25.8 56.1,23 56.1,20 56,14 51,9 44.9,9"/>
+<path d="m 24.1,42.5 c -0.4,0 -0.8,-0.2 -1.1,-0.5 -0.6,-0.6 -0.6,-1.6 0,-2.3 l 16,-16 c 0.6,-0.6 1.6,-0.6 2.3,0 0.6,0.6 0.6,1.6 0,2.3 l -16,16 c -0.4,0.4 -0.8,0.5 -1.2,0.5"/>
+</g>
+</g>
+</g>
+</g>
+<use xlink:href="#object64935-lvl"></use>
+</g>
+<g bizzid="label64924" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="Arial" font-size="35.28" fill="#000000">
+<text x="270.00" y="302.00">Identity and Access Management</text>
+</g>
+</g>
+<use xlink:href="#object64924-lvl"></use>
+</g>
+<g bizzid="64907" bizzsemantic="64908" bizzconcept="ElementGroupingFlow" bizztype="relation" bizzsymbol="link">
+<g>
+<g class="object64907">
+<path style="fill:none;stroke-miterlimit:1.0;stroke-linejoin:round" d="M 740.00 480.00 L 1180.00 480.00" />
+</g>
+<g transform="translate(1180.00, 480.00) rotate(90.000000) translate(-1180.00, -480.00)">
+<g style="fill:#000000;stroke:#000000;stroke-width:3.00">
+<path style="stroke-linejoin:round" d="M 1180.00 480.00 l 10.00 20.00 l -20.00 0.00 z"/>
+</g>
+</g>
+</g>
+<use xlink:href="#object64907-report"></use>
+<use xlink:href="#object64907-lvl"></use>
+</g>
+<g bizzid="64914" bizzsemantic="64226" bizzconcept="CompositeGrouping" bizztype="node" bizzsymbol="group">
+<g class="object64914">
+<path d="M 995.00 1740.00 v -60.00 h -735.00 v 60.00 h 980.00 v 280.00 h -980.00 v -280.00"/>
+</g>
+<use xlink:href="#object64914-report"></use>
+<g bizzid="label64914" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="Arial" font-size="35.28" fill="#000000">
+<text x="270.00" y="1722.00">Finanzmanagement</text>
+</g>
+</g>
+<g bizzid="64916" bizzsemantic="58321" bizzconcept="ApplicationComponent" bizztype="node" bizzsymbol="rectangle">
+<g class="object64916">
+<rect x="320.00" y="1800.00" width="400.00" height="160.00"/>
+</g>
+<use xlink:href="#object64916-report"></use>
+<g bizzid="icon64916" bizzconcept="icon" bizztype="node" bizzsymbol="component-icon">
+<g class="icon64916" transform=" translate(670.000000, 1810.000000) scale(0.261438,0.291262) translate(2.000000, 2.000000)">
+<use xlink:href="#symbol-component-icon"></use>
+</g>
+</g>
+<g bizzid="label64916" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="Arial" font-size="35.28" fill="#000000">
+<text x="399.50" y="1871.00">[ABB004] HKR-</text>
+<text x="462.50" y="1912.00">System</text>
+</g>
+</g>
+<g>
+<g style="fill:#000000;stroke:none;stroke-width:1.00">
+</g>
+<g transform="translate(670.00, 1920.00)" style="fill:#000000;stroke:none;stroke-width:1.00">
+<g bizzsemantic="58293"  bizzid="5291d231-6514-f011-851e-06731a5f45eb"><g style="fill-opacity:0;stroke-opacity:0"><rect x="0.00" y="0.00" width="40.00" height="30.00"/>
+</g><g transform=" translate(0.000000, 0.000000) scale(0.784314,0.588235) translate(-6.000000, -7.000000)">
+<path d="m 30.5,41.3 c 0.1,0.4 0.1,0.8 0.1,1.2 0,2.2 -0.8,4.2 -2.4,5.7 L 25,51.4 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -4.5,0 -8.1,-3.6 -8.1,-8.1 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 0.4,0 0.8,0.1 1.2,0.1 L 26.3,32 c -1.2,-0.4 -2.4,-0.6 -3.7,-0.6 -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,6.1 5,11.1 11.1,11.1 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 c 2.1,-2.1 3.3,-4.9 3.3,-7.9 0,-1.3 -0.2,-2.5 -0.6,-3.7 l -2.6,2.5"/>
+<path d="m 44.9,9 c -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,1.3 0.2,2.5 0.6,3.7 l 2.5,-2.5 c -0.1,-0.4 -0.1,-0.8 -0.1,-1.2 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 4.5,0 8.1,3.6 8.1,8.1 0,2.2 -0.8,4.2 -2.4,5.7 l -3.2,3.2 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -0.4,0 -0.8,-0.1 -1.2,-0.1 L 38,33.8 c 1.2,0.4 2.4,0.6 3.7,0.6 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 C 54.9,25.8 56.1,23 56.1,20 56,14 51,9 44.9,9"/>
+<path d="m 24.1,42.5 c -0.4,0 -0.8,-0.2 -1.1,-0.5 -0.6,-0.6 -0.6,-1.6 0,-2.3 l 16,-16 c 0.6,-0.6 1.6,-0.6 2.3,0 0.6,0.6 0.6,1.6 0,2.3 l -16,16 c -0.4,0.4 -0.8,0.5 -1.2,0.5"/>
+</g>
+</g>
+</g>
+</g>
+<use xlink:href="#object64916-lvl"></use>
+</g>
+<g bizzid="64915" bizzsemantic="58311" bizzconcept="ApplicationComponent" bizztype="node" bizzsymbol="rectangle">
+<g class="object64915">
+<rect x="780.00" y="1800.00" width="400.00" height="160.00"/>
+</g>
+<use xlink:href="#object64915-report"></use>
+<g bizzid="icon64915" bizzconcept="icon" bizztype="node" bizzsymbol="component-icon">
+<g class="icon64915" transform=" translate(1130.000000, 1810.000000) scale(0.261438,0.291262) translate(2.000000, 2.000000)">
+<use xlink:href="#symbol-component-icon"></use>
+</g>
+</g>
+<g bizzid="label64915" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="Arial" font-size="35.28" fill="#000000">
+<text x="902.00" y="1850.50">[ABB010] </text>
+<text x="904.00" y="1891.50">Zahlungs-&#xa;</text>
+<text x="868.00" y="1932.50">verkehrsystem</text>
+</g>
+</g>
+<g>
+<g style="fill:#000000;stroke:none;stroke-width:1.00">
+</g>
+<g transform="translate(1130.00, 1920.00)" style="fill:#000000;stroke:none;stroke-width:1.00">
+<g bizzsemantic="58312"  bizzid="2076721e-6514-f011-851e-06731a5f45eb"><g style="fill-opacity:0;stroke-opacity:0"><rect x="0.00" y="0.00" width="40.00" height="30.00"/>
+</g><g transform=" translate(0.000000, 0.000000) scale(0.784314,0.588235) translate(-6.000000, -7.000000)">
+<path d="m 30.5,41.3 c 0.1,0.4 0.1,0.8 0.1,1.2 0,2.2 -0.8,4.2 -2.4,5.7 L 25,51.4 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -4.5,0 -8.1,-3.6 -8.1,-8.1 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 0.4,0 0.8,0.1 1.2,0.1 L 26.3,32 c -1.2,-0.4 -2.4,-0.6 -3.7,-0.6 -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,6.1 5,11.1 11.1,11.1 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 c 2.1,-2.1 3.3,-4.9 3.3,-7.9 0,-1.3 -0.2,-2.5 -0.6,-3.7 l -2.6,2.5"/>
+<path d="m 44.9,9 c -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,1.3 0.2,2.5 0.6,3.7 l 2.5,-2.5 c -0.1,-0.4 -0.1,-0.8 -0.1,-1.2 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 4.5,0 8.1,3.6 8.1,8.1 0,2.2 -0.8,4.2 -2.4,5.7 l -3.2,3.2 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -0.4,0 -0.8,-0.1 -1.2,-0.1 L 38,33.8 c 1.2,0.4 2.4,0.6 3.7,0.6 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 C 54.9,25.8 56.1,23 56.1,20 56,14 51,9 44.9,9"/>
+<path d="m 24.1,42.5 c -0.4,0 -0.8,-0.2 -1.1,-0.5 -0.6,-0.6 -0.6,-1.6 0,-2.3 l 16,-16 c 0.6,-0.6 1.6,-0.6 2.3,0 0.6,0.6 0.6,1.6 0,2.3 l -16,16 c -0.4,0.4 -0.8,0.5 -1.2,0.5"/>
+</g>
+</g>
+</g>
+</g>
+<use xlink:href="#object64915-lvl"></use>
+</g>
+<use xlink:href="#object64914-lvl"></use>
+</g>
+<g bizzid="64932" bizzsemantic="64933" bizzconcept="ApplicationComponentApplicationComponentFlow" bizztype="relation" bizzsymbol="link">
+<g>
+<g class="object64932">
+<path style="fill:none;stroke-miterlimit:1.0;stroke-linejoin:round" d="M 1280.00 440.00 L 1020.00 440.00 Q 1000.00 440.00 1000.00 460.00 L 1000.00 469.00 A 11.00,11.00 0 1 1 1000.00 491.00 L 1000.00 1800.00" />
+</g>
+<g transform="translate(1000.00, 1800.00) rotate(179.999997) translate(-1000.00, -1800.00)">
+<g style="fill:#000000;stroke:#000000;stroke-width:3.00">
+<path style="stroke-linejoin:round" d="M 1000.00 1800.00 l 10.00 20.00 l -20.00 0.00 z"/>
+</g>
+</g>
+</g>
+<use xlink:href="#object64932-report"></use>
+<use xlink:href="#object64932-lvl"></use>
+</g>
+<g bizzid="64909" bizzsemantic="64910" bizzconcept="ApplicationComponentApplicationComponentFlow" bizztype="relation" bizzsymbol="link">
+<g>
+<g class="object64909">
+<path style="fill:none;stroke-miterlimit:1.0;stroke-linejoin:round" d="M 1340.00 520.00 L 1340.00 660.00 Q 1340.00 680.00 1320.00 680.00 L 1011.00 680.00 A 11.00,11.00 0 1 0 989.00 680.00 L 920.00 680.00 Q 900.00 680.00 900.00 700.00 L 900.00 1340.00 Q 900.00 1360.00 880.00 1360.00 L 680.00 1360.00 Q 660.00 1360.00 660.00 1380.00 L 660.00 1800.00" />
+</g>
+<g transform="translate(660.00, 1800.00) rotate(179.999997) translate(-660.00, -1800.00)">
+<g style="fill:#000000;stroke:#000000;stroke-width:3.00">
+<path style="stroke-linejoin:round" d="M 660.00 1800.00 l 10.00 20.00 l -20.00 0.00 z"/>
+</g>
+</g>
+</g>
+<use xlink:href="#object64909-report"></use>
+<use xlink:href="#object64909-lvl"></use>
+</g>
+<g bizzid="64922" bizzsemantic="64923" bizzconcept="ApplicationComponentApplicationComponentFlow" bizztype="relation" bizzsymbol="link">
+<g>
+<g class="object64922">
+<path style="fill:none;stroke-miterlimit:1.0;stroke-linejoin:round" d="M 2520.00 1090.00 L 2520.00 1220.00 Q 2520.00 1240.00 2500.00 1240.00 L 2380.00 1240.00 Q 2360.00 1240.00 2360.00 1260.00 L 2360.00 1620.00" />
+</g>
+<g transform="translate(2360.00, 1620.00) rotate(179.999997) translate(-2360.00, -1620.00)">
+<g style="fill:#000000;stroke:#000000;stroke-width:3.00">
+<path style="stroke-linejoin:round" d="M 2360.00 1620.00 l 10.00 20.00 l -20.00 0.00 z"/>
+</g>
+</g>
+</g>
+<use xlink:href="#object64922-report"></use>
+<use xlink:href="#object64922-lvl"></use>
+</g>
+<g bizzid="64912" bizzsemantic="64913" bizzconcept="ApplicationComponentApplicationComponentFlow" bizztype="relation" bizzsymbol="link">
+<g>
+<g class="object64912">
+<path style="fill:none;stroke-miterlimit:1.0;stroke-linejoin:round" d="M 2080.00 1090.00 L 2080.00 1220.00 Q 2080.00 1240.00 2100.00 1240.00 L 2220.00 1240.00 Q 2240.00 1240.00 2240.00 1260.00 L 2240.00 1620.00" />
+</g>
+<g transform="translate(2240.00, 1620.00) rotate(179.999997) translate(-2240.00, -1620.00)">
+<g style="fill:#000000;stroke:#000000;stroke-width:3.00">
+<path style="stroke-linejoin:round" d="M 2240.00 1620.00 l 10.00 20.00 l -20.00 0.00 z"/>
+</g>
+</g>
+</g>
+<use xlink:href="#object64912-report"></use>
+<use xlink:href="#object64912-lvl"></use>
+</g>
+<g bizzid="64930" bizzsemantic="63763" bizzconcept="ApplicationComponentApplicationComponentFlow" bizztype="relation" bizzsymbol="link">
+<g>
+<g class="object64930">
+<path style="fill:none;stroke-miterlimit:1.0;stroke-linejoin:round" d="M 2420.00 1620.00 L 2420.00 1300.00 Q 2420.00 1280.00 2440.00 1280.00 L 2580.00 1280.00 Q 2600.00 1280.00 2600.00 1260.00 L 2600.00 1090.00" />
+</g>
+<g transform="translate(2600.00, 1090.00) rotate(0.000003) translate(-2600.00, -1090.00)">
+<g style="fill:#000000;stroke:#000000;stroke-width:3.00">
+<path style="stroke-linejoin:round" d="M 2600.00 1090.00 l 10.00 20.00 l -20.00 0.00 z"/>
+</g>
+</g>
+</g>
+<use xlink:href="#object64930-report"></use>
+<use xlink:href="#object64930-lvl"></use>
+</g>
+<g bizzid="64928" bizzsemantic="64929" bizzconcept="ApplicationComponentApplicationComponentFlow" bizztype="relation" bizzsymbol="link">
+<g>
+<g class="object64928">
+<path style="fill:none;stroke-miterlimit:1.0;stroke-linejoin:round" d="M 2180.00 1620.00 L 2180.00 1300.00 Q 2180.00 1280.00 2160.00 1280.00 L 2060.00 1280.00 Q 2040.00 1280.00 2040.00 1260.00 L 2040.00 1090.00" />
+</g>
+<g transform="translate(2040.00, 1090.00) rotate(0.000003) translate(-2040.00, -1090.00)">
+<g style="fill:#000000;stroke:#000000;stroke-width:3.00">
+<path style="stroke-linejoin:round" d="M 2040.00 1090.00 l 10.00 20.00 l -20.00 0.00 z"/>
+</g>
+</g>
+</g>
+<use xlink:href="#object64928-report"></use>
+<use xlink:href="#object64928-lvl"></use>
+</g>
+<g bizzid="64943" bizzsemantic="64064" bizzconcept="ApplicationComponentApplicationComponentFlow" bizztype="relation" bizzsymbol="link">
+<g>
+<g class="object64943">
+<path style="fill:none;stroke-miterlimit:1.0;stroke-linejoin:round" d="M 1440.00 1090.00 L 1440.00 1680.00 Q 1440.00 1700.00 1460.00 1700.00 L 2080.00 1700.00" />
+</g>
+<g transform="translate(2080.00, 1700.00) rotate(90.000000) translate(-2080.00, -1700.00)">
+<g style="fill:#000000;stroke:#000000;stroke-width:3.00">
+<path style="stroke-linejoin:round" d="M 2080.00 1700.00 l 10.00 20.00 l -20.00 0.00 z"/>
+</g>
+</g>
+</g>
+<use xlink:href="#object64943-report"></use>
+<use xlink:href="#object64943-lvl"></use>
+</g>
+<g bizzid="64940" bizzsemantic="64258" bizzconcept="CompositeGrouping" bizztype="node" bizzsymbol="group">
+<g class="object64940">
+<path d="M 4010.00 320.00 v -60.00 h -570.00 v 60.00 h 760.00 v 700.00 h -760.00 v -700.00"/>
+</g>
+<use xlink:href="#object64940-report"></use>
+<g bizzid="64942" bizzsemantic="58333" bizzconcept="ApplicationComponent" bizztype="node" bizzsymbol="rectangle">
+<g class="object64942">
+<rect x="3540.00" y="360.00" width="460.00" height="160.00"/>
+</g>
+<use xlink:href="#object64942-report"></use>
+<g bizzid="icon64942" bizzconcept="icon" bizztype="node" bizzsymbol="component-icon">
+<g class="icon64942" transform=" translate(3950.000000, 370.000000) scale(0.261438,0.291262) translate(2.000000, 2.000000)">
+<use xlink:href="#symbol-component-icon"></use>
+</g>
+</g>
+<g bizzid="label64942" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="Arial" font-size="35.28" fill="#000000">
+<text x="3645.00" y="431.00">[ABB019] OSCI </text>
+<text x="3627.50" y="472.00">Diensteverzeichnis</text>
+</g>
+</g>
+<g>
+<g style="fill:#000000;stroke:none;stroke-width:1.00">
+</g>
+<g transform="translate(3950.00, 480.00)" style="fill:#000000;stroke:none;stroke-width:1.00">
+<g bizzsemantic="57471"  bizzid="9b74721e-6514-f011-851e-06731a5f45eb"><g style="fill-opacity:0;stroke-opacity:0"><rect x="0.00" y="0.00" width="40.00" height="30.00"/>
+</g><g transform=" translate(0.000000, 0.000000) scale(0.784314,0.588235) translate(-6.000000, -7.000000)">
+<path d="m 30.5,41.3 c 0.1,0.4 0.1,0.8 0.1,1.2 0,2.2 -0.8,4.2 -2.4,5.7 L 25,51.4 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -4.5,0 -8.1,-3.6 -8.1,-8.1 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 0.4,0 0.8,0.1 1.2,0.1 L 26.3,32 c -1.2,-0.4 -2.4,-0.6 -3.7,-0.6 -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,6.1 5,11.1 11.1,11.1 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 c 2.1,-2.1 3.3,-4.9 3.3,-7.9 0,-1.3 -0.2,-2.5 -0.6,-3.7 l -2.6,2.5"/>
+<path d="m 44.9,9 c -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,1.3 0.2,2.5 0.6,3.7 l 2.5,-2.5 c -0.1,-0.4 -0.1,-0.8 -0.1,-1.2 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 4.5,0 8.1,3.6 8.1,8.1 0,2.2 -0.8,4.2 -2.4,5.7 l -3.2,3.2 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -0.4,0 -0.8,-0.1 -1.2,-0.1 L 38,33.8 c 1.2,0.4 2.4,0.6 3.7,0.6 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 C 54.9,25.8 56.1,23 56.1,20 56,14 51,9 44.9,9"/>
+<path d="m 24.1,42.5 c -0.4,0 -0.8,-0.2 -1.1,-0.5 -0.6,-0.6 -0.6,-1.6 0,-2.3 l 16,-16 c 0.6,-0.6 1.6,-0.6 2.3,0 0.6,0.6 0.6,1.6 0,2.3 l -16,16 c -0.4,0.4 -0.8,0.5 -1.2,0.5"/>
+</g>
+</g>
+</g>
+</g>
+<use xlink:href="#object64942-lvl"></use>
+</g>
+<g bizzid="64941" bizzsemantic="58168" bizzconcept="ApplicationComponent" bizztype="node" bizzsymbol="rectangle">
+<g class="object64941">
+<rect x="3540.00" y="600.00" width="460.00" height="160.00"/>
+</g>
+<use xlink:href="#object64941-report"></use>
+<g bizzid="icon64941" bizzconcept="icon" bizztype="node" bizzsymbol="component-icon">
+<g class="icon64941" transform=" translate(3950.000000, 610.000000) scale(0.261438,0.291262) translate(2.000000, 2.000000)">
+<use xlink:href="#symbol-component-icon"></use>
+</g>
+</g>
+<g bizzid="label64941" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="Arial" font-size="35.28" fill="#000000">
+<text x="3607.50" y="650.50">[ABB016] Leistungs- </text>
+<text x="3655.00" y="691.50">und Zust&#xe4;ndig-&#xa;</text>
+<text x="3649.50" y="732.50">keitsverzeichnis</text>
+</g>
+</g>
+<g>
+<g style="fill:#000000;stroke:none;stroke-width:1.00">
+</g>
+<g transform="translate(3950.00, 720.00)" style="fill:#000000;stroke:none;stroke-width:1.00">
+<g bizzsemantic="58169"  bizzid="09302418-6514-f011-851e-06731a5f45eb"><g style="fill-opacity:0;stroke-opacity:0"><rect x="0.00" y="0.00" width="40.00" height="30.00"/>
+</g><g transform=" translate(0.000000, 0.000000) scale(0.784314,0.588235) translate(-6.000000, -7.000000)">
+<path d="m 30.5,41.3 c 0.1,0.4 0.1,0.8 0.1,1.2 0,2.2 -0.8,4.2 -2.4,5.7 L 25,51.4 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -4.5,0 -8.1,-3.6 -8.1,-8.1 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 0.4,0 0.8,0.1 1.2,0.1 L 26.3,32 c -1.2,-0.4 -2.4,-0.6 -3.7,-0.6 -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,6.1 5,11.1 11.1,11.1 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 c 2.1,-2.1 3.3,-4.9 3.3,-7.9 0,-1.3 -0.2,-2.5 -0.6,-3.7 l -2.6,2.5"/>
+<path d="m 44.9,9 c -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,1.3 0.2,2.5 0.6,3.7 l 2.5,-2.5 c -0.1,-0.4 -0.1,-0.8 -0.1,-1.2 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 4.5,0 8.1,3.6 8.1,8.1 0,2.2 -0.8,4.2 -2.4,5.7 l -3.2,3.2 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -0.4,0 -0.8,-0.1 -1.2,-0.1 L 38,33.8 c 1.2,0.4 2.4,0.6 3.7,0.6 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 C 54.9,25.8 56.1,23 56.1,20 56,14 51,9 44.9,9"/>
+<path d="m 24.1,42.5 c -0.4,0 -0.8,-0.2 -1.1,-0.5 -0.6,-0.6 -0.6,-1.6 0,-2.3 l 16,-16 c 0.6,-0.6 1.6,-0.6 2.3,0 0.6,0.6 0.6,1.6 0,2.3 l -16,16 c -0.4,0.4 -0.8,0.5 -1.2,0.5"/>
+</g>
+</g>
+</g>
+</g>
+<use xlink:href="#object64941-lvl"></use>
+</g>
+<g bizzid="label64940" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="Arial" font-size="35.28" fill="#000000">
+<text x="3450.00" y="302.00">Verzeichnisinfrastrukturen</text>
+</g>
+</g>
+<use xlink:href="#object64940-lvl"></use>
+</g>
+<g bizzid="64919" bizzsemantic="64293" bizzconcept="CompositeGrouping" bizztype="node" bizzsymbol="group">
+<g class="object64919">
+<path d="M 4010.00 1350.00 v -60.00 h -570.00 v 60.00 h 760.00 v 640.00 h -760.00 v -640.00"/>
+</g>
+<use xlink:href="#object64919-report"></use>
+<g bizzid="label64919" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="Arial" font-size="35.28" fill="#000000">
+<text x="3450.00" y="1332.00">Verfahrenskommunikation</text>
+</g>
+</g>
+<g bizzid="64950" bizzsemantic="58095" bizzconcept="ApplicationComponent" bizztype="node" bizzsymbol="rectangle">
+<g class="object64950">
+<rect x="3600.00" y="1710.00" width="400.00" height="160.00"/>
+</g>
+<use xlink:href="#object64950-report"></use>
+<g bizzid="icon64950" bizzconcept="icon" bizztype="node" bizzsymbol="component-icon">
+<g class="icon64950" transform=" translate(3950.000000, 1720.000000) scale(0.261438,0.291262) translate(2.000000, 2.000000)">
+<use xlink:href="#symbol-component-icon"></use>
+</g>
+</g>
+<g bizzid="label64950" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="Arial" font-size="35.28" fill="#000000">
+<text x="3722.00" y="1760.50">[ABB015] </text>
+<text x="3717.00" y="1801.50">Postfach - </text>
+<text x="3702.50" y="1842.50">B&#xfc;rger:innen</text>
+</g>
+</g>
+<g>
+<g style="fill:#000000;stroke:none;stroke-width:1.00">
+</g>
+<g transform="translate(3950.00, 1830.00)" style="fill:#000000;stroke:none;stroke-width:1.00">
+<g bizzsemantic="58096"  bizzid="165c352b-6514-f011-851e-06731a5f45eb"><g style="fill-opacity:0;stroke-opacity:0"><rect x="0.00" y="0.00" width="40.00" height="30.00"/>
+</g><g transform=" translate(0.000000, 0.000000) scale(0.784314,0.588235) translate(-6.000000, -7.000000)">
+<path d="m 30.5,41.3 c 0.1,0.4 0.1,0.8 0.1,1.2 0,2.2 -0.8,4.2 -2.4,5.7 L 25,51.4 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -4.5,0 -8.1,-3.6 -8.1,-8.1 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 0.4,0 0.8,0.1 1.2,0.1 L 26.3,32 c -1.2,-0.4 -2.4,-0.6 -3.7,-0.6 -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,6.1 5,11.1 11.1,11.1 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 c 2.1,-2.1 3.3,-4.9 3.3,-7.9 0,-1.3 -0.2,-2.5 -0.6,-3.7 l -2.6,2.5"/>
+<path d="m 44.9,9 c -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,1.3 0.2,2.5 0.6,3.7 l 2.5,-2.5 c -0.1,-0.4 -0.1,-0.8 -0.1,-1.2 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 4.5,0 8.1,3.6 8.1,8.1 0,2.2 -0.8,4.2 -2.4,5.7 l -3.2,3.2 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -0.4,0 -0.8,-0.1 -1.2,-0.1 L 38,33.8 c 1.2,0.4 2.4,0.6 3.7,0.6 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 C 54.9,25.8 56.1,23 56.1,20 56,14 51,9 44.9,9"/>
+<path d="m 24.1,42.5 c -0.4,0 -0.8,-0.2 -1.1,-0.5 -0.6,-0.6 -0.6,-1.6 0,-2.3 l 16,-16 c 0.6,-0.6 1.6,-0.6 2.3,0 0.6,0.6 0.6,1.6 0,2.3 l -16,16 c -0.4,0.4 -0.8,0.5 -1.2,0.5"/>
+</g>
+</g>
+</g>
+</g>
+<use xlink:href="#object64950-lvl"></use>
+</g>
+<g bizzid="64951" bizzsemantic="57812" bizzconcept="ApplicationComponent" bizztype="node" bizzsymbol="rectangle">
+<g class="object64951">
+<rect x="3600.00" y="1440.00" width="400.00" height="160.00"/>
+</g>
+<use xlink:href="#object64951-report"></use>
+<g bizzid="icon64951" bizzconcept="icon" bizztype="node" bizzsymbol="component-icon">
+<g class="icon64951" transform=" translate(3950.000000, 1450.000000) scale(0.261438,0.291262) translate(2.000000, 2.000000)">
+<use xlink:href="#symbol-component-icon"></use>
+</g>
+</g>
+<g bizzid="label64951" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="Arial" font-size="35.28" fill="#000000">
+<text x="3722.00" y="1490.50">[ABB014] </text>
+<text x="3717.00" y="1531.50">Postfach - </text>
+<text x="3704.00" y="1572.50">Organisation</text>
+</g>
+</g>
+<g>
+<g style="fill:#000000;stroke:none;stroke-width:1.00">
+</g>
+<g transform="translate(3950.00, 1560.00)" style="fill:#000000;stroke:none;stroke-width:1.00">
+<g bizzsemantic="57813"  bizzid="8279721e-6514-f011-851e-06731a5f45eb"><g style="fill-opacity:0;stroke-opacity:0"><rect x="0.00" y="0.00" width="40.00" height="30.00"/>
+</g><g transform=" translate(0.000000, 0.000000) scale(0.784314,0.588235) translate(-6.000000, -7.000000)">
+<path d="m 30.5,41.3 c 0.1,0.4 0.1,0.8 0.1,1.2 0,2.2 -0.8,4.2 -2.4,5.7 L 25,51.4 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -4.5,0 -8.1,-3.6 -8.1,-8.1 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 0.4,0 0.8,0.1 1.2,0.1 L 26.3,32 c -1.2,-0.4 -2.4,-0.6 -3.7,-0.6 -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,6.1 5,11.1 11.1,11.1 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 c 2.1,-2.1 3.3,-4.9 3.3,-7.9 0,-1.3 -0.2,-2.5 -0.6,-3.7 l -2.6,2.5"/>
+<path d="m 44.9,9 c -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,1.3 0.2,2.5 0.6,3.7 l 2.5,-2.5 c -0.1,-0.4 -0.1,-0.8 -0.1,-1.2 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 4.5,0 8.1,3.6 8.1,8.1 0,2.2 -0.8,4.2 -2.4,5.7 l -3.2,3.2 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -0.4,0 -0.8,-0.1 -1.2,-0.1 L 38,33.8 c 1.2,0.4 2.4,0.6 3.7,0.6 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 C 54.9,25.8 56.1,23 56.1,20 56,14 51,9 44.9,9"/>
+<path d="m 24.1,42.5 c -0.4,0 -0.8,-0.2 -1.1,-0.5 -0.6,-0.6 -0.6,-1.6 0,-2.3 l 16,-16 c 0.6,-0.6 1.6,-0.6 2.3,0 0.6,0.6 0.6,1.6 0,2.3 l -16,16 c -0.4,0.4 -0.8,0.5 -1.2,0.5"/>
+</g>
+</g>
+</g>
+</g>
+<use xlink:href="#object64951-lvl"></use>
+</g>
+<use xlink:href="#object64919-lvl"></use>
+</g>
+<g bizzid="64952" bizzsemantic="64953" bizzconcept="ApplicationComponentApplicationComponentFlow" bizztype="relation" bizzsymbol="link">
+<g>
+<g class="object64952">
+<path style="fill:none;stroke-miterlimit:1.0;stroke-linejoin:round" d="M 2480.00 1700.00 L 3040.00 1700.00 Q 3060.00 1700.00 3060.00 1680.00 L 3060.00 1090.00" />
+</g>
+<g transform="translate(3060.00, 1090.00) rotate(0.000003) translate(-3060.00, -1090.00)">
+<g style="fill:#000000;stroke:#000000;stroke-width:3.00">
+<path style="stroke-linejoin:round" d="M 3060.00 1090.00 l 10.00 20.00 l -20.00 0.00 z"/>
+</g>
+</g>
+</g>
+<use xlink:href="#object64952-report"></use>
+<use xlink:href="#object64952-lvl"></use>
+</g>
+<g bizzid="64955" bizzsemantic="64956" bizzconcept="ApplicationComponentApplicationComponentFlow" bizztype="relation" bizzsymbol="link">
+<g>
+<g class="object64955">
+<path style="fill:none;stroke-miterlimit:1.0;stroke-linejoin:round" d="M 3540.00 720.00 L 2620.00 720.00 Q 2600.00 720.00 2600.00 740.00 L 2600.00 930.00" />
+</g>
+<g transform="translate(2600.00, 930.00) rotate(179.999997) translate(-2600.00, -930.00)">
+<g style="fill:#000000;stroke:#000000;stroke-width:3.00">
+<path style="stroke-linejoin:round" d="M 2600.00 930.00 l 10.00 20.00 l -20.00 0.00 z"/>
+</g>
+</g>
+</g>
+<use xlink:href="#object64955-report"></use>
+<use xlink:href="#object64955-lvl"></use>
+</g>
+<g bizzid="64944" bizzsemantic="64945" bizzconcept="ApplicationComponentApplicationComponentFlow" bizztype="relation" bizzsymbol="link">
+<g>
+<g class="object64944">
+<path style="fill:none;stroke-miterlimit:1.0;stroke-linejoin:round" d="M 3540.00 420.00 L 2580.00 420.00 Q 2560.00 420.00 2560.00 440.00 L 2560.00 930.00" />
+</g>
+<g transform="translate(2560.00, 930.00) rotate(179.999997) translate(-2560.00, -930.00)">
+<g style="fill:#000000;stroke:#000000;stroke-width:3.00">
+<path style="stroke-linejoin:round" d="M 2560.00 930.00 l 10.00 20.00 l -20.00 0.00 z"/>
+</g>
+</g>
+</g>
+<use xlink:href="#object64944-report"></use>
+<use xlink:href="#object64944-lvl"></use>
+</g>
+<g bizzid="64938" bizzsemantic="64939" bizzconcept="ApplicationComponentApplicationComponentFlow" bizztype="relation" bizzsymbol="link">
+<g>
+<g class="object64938">
+<path style="fill:none;stroke-miterlimit:1.0;stroke-linejoin:round" d="M 3540.00 660.00 L 2571.00 660.00 A 11.00,11.00 0 1 0 2549.00 660.00 L 2531.00 660.00 A 11.00,11.00 0 1 0 2509.00 660.00 L 1580.00 660.00 Q 1560.00 660.00 1560.00 680.00 L 1560.00 930.00" />
+</g>
+<g transform="translate(1560.00, 930.00) rotate(179.999997) translate(-1560.00, -930.00)">
+<g style="fill:#000000;stroke:#000000;stroke-width:3.00">
+<path style="stroke-linejoin:round" d="M 1560.00 930.00 l 10.00 20.00 l -20.00 0.00 z"/>
+</g>
+</g>
+</g>
+<use xlink:href="#object64938-report"></use>
+<use xlink:href="#object64938-lvl"></use>
+</g>
+<g bizzid="64948" bizzsemantic="64949" bizzconcept="ApplicationComponentApplicationComponentFlow" bizztype="relation" bizzsymbol="link">
+<g>
+<g class="object64948">
+<path style="fill:none;stroke-miterlimit:1.0;stroke-linejoin:round" d="M 3780.00 520.00 L 3780.00 560.00 Q 3780.00 580.00 3760.00 580.00 L 2571.00 580.00 A 11.00,11.00 0 1 0 2549.00 580.00 L 2531.00 580.00 A 11.00,11.00 0 1 0 2509.00 580.00 L 1460.00 580.00 Q 1440.00 580.00 1440.00 600.00 L 1440.00 930.00" />
+</g>
+<g transform="translate(1440.00, 930.00) rotate(179.999997) translate(-1440.00, -930.00)">
+<g style="fill:#000000;stroke:#000000;stroke-width:3.00">
+<path style="stroke-linejoin:round" d="M 1440.00 930.00 l 10.00 20.00 l -20.00 0.00 z"/>
+</g>
+</g>
+</g>
+<use xlink:href="#object64948-report"></use>
+<use xlink:href="#object64948-lvl"></use>
+</g>
+<g bizzid="64960" bizzsemantic="64961" bizzconcept="ElementGroupingFlow" bizztype="relation" bizzsymbol="link">
+<g>
+<g class="object64960">
+<path style="fill:none;stroke-miterlimit:1.0;stroke-linejoin:round" d="M 2660.00 1090.00 L 2660.00 1440.00 Q 2660.00 1460.00 2680.00 1460.00 L 3049.00 1460.00 A 11.00,11.00 0 1 1 3071.00 1460.00 L 3440.00 1460.00" />
+</g>
+<g transform="translate(3440.00, 1460.00) rotate(90.000000) translate(-3440.00, -1460.00)">
+<g style="fill:#000000;stroke:#000000;stroke-width:3.00">
+<path style="stroke-linejoin:round" d="M 3440.00 1460.00 l 10.00 20.00 l -20.00 0.00 z"/>
+</g>
+</g>
+</g>
+<use xlink:href="#object64960-report"></use>
+<use xlink:href="#object64960-lvl"></use>
+</g>
+<g bizzid="64905" bizzsemantic="64906" bizzconcept="ElementGroupingFlow" bizztype="relation" bizzsymbol="link">
+<g>
+<g class="object64905">
+<path style="fill:none;stroke-miterlimit:1.0;stroke-linejoin:round" d="M 1960.00 1090.00 L 1960.00 1689.00 A 11.00,11.00 0 1 1 1960.00 1711.00 L 1960.00 1900.00 Q 1960.00 1920.00 1980.00 1920.00 L 3440.00 1920.00" />
+</g>
+<g transform="translate(3440.00, 1920.00) rotate(90.000000) translate(-3440.00, -1920.00)">
+<g style="fill:#000000;stroke:#000000;stroke-width:3.00">
+<path style="stroke-linejoin:round" d="M 3440.00 1920.00 l 10.00 20.00 l -20.00 0.00 z"/>
+</g>
+</g>
+</g>
+<use xlink:href="#object64905-report"></use>
+<use xlink:href="#object64905-lvl"></use>
+</g>
+<g bizzid="64946" bizzsemantic="64947" bizzconcept="ElementGroupingFlow" bizztype="relation" bizzsymbol="link">
+<g>
+<g class="object64946">
+<path style="fill:none;stroke-miterlimit:1.0;stroke-linejoin:round" d="M 1400.00 1090.00 L 1400.00 1940.00 Q 1400.00 1960.00 1420.00 1960.00 L 3440.00 1960.00" />
+</g>
+<g transform="translate(3440.00, 1960.00) rotate(90.000000) translate(-3440.00, -1960.00)">
+<g style="fill:#000000;stroke:#000000;stroke-width:3.00">
+<path style="stroke-linejoin:round" d="M 3440.00 1960.00 l 10.00 20.00 l -20.00 0.00 z"/>
+</g>
+</g>
+</g>
+<use xlink:href="#object64946-report"></use>
+<use xlink:href="#object64946-lvl"></use>
+</g>
+<g bizzid="64957" bizzsemantic="64958" bizzconcept="ApplicationComponentApplicationComponentFlow" bizztype="relation" bizzsymbol="link">
+<g>
+<g class="object64957">
+<path style="fill:none;stroke-miterlimit:1.0;stroke-linejoin:round" d="M 3540.00 500.00 L 2571.00 500.00 A 11.00,11.00 0 1 0 2549.00 500.00 L 2531.00 500.00 A 11.00,11.00 0 1 0 2509.00 500.00 L 2100.00 500.00 Q 2080.00 500.00 2080.00 520.00 L 2080.00 569.00 A 11.00,11.00 0 1 1 2080.00 591.00 L 2080.00 649.00 A 11.00,11.00 0 1 1 2080.00 671.00 L 2080.00 930.00" />
+</g>
+<g transform="translate(2080.00, 930.00) rotate(179.999997) translate(-2080.00, -930.00)">
+<g style="fill:#000000;stroke:#000000;stroke-width:3.00">
+<path style="stroke-linejoin:round" d="M 2080.00 930.00 l 10.00 20.00 l -20.00 0.00 z"/>
+</g>
+</g>
+</g>
+<use xlink:href="#object64957-report"></use>
+<use xlink:href="#object64957-lvl"></use>
+</g>
+<g bizzid="64954" bizzsemantic="64949" bizzconcept="ApplicationComponentApplicationComponentFlow" bizztype="relation" bizzsymbol="link">
+<g>
+<g class="object64954">
+<path style="fill:none;stroke-miterlimit:1.0;stroke-linejoin:round" d="M 3540.00 460.00 L 2571.00 460.00 A 11.00,11.00 0 1 0 2549.00 460.00 L 2531.00 460.00 A 11.00,11.00 0 1 0 2509.00 460.00 L 1820.00 460.00 Q 1800.00 460.00 1800.00 480.00 L 1800.00 520.00 Q 1800.00 540.00 1780.00 540.00 L 1400.00 540.00 Q 1380.00 540.00 1380.00 560.00 L 1380.00 930.00" />
+</g>
+<g transform="translate(1380.00, 930.00) rotate(179.999997) translate(-1380.00, -930.00)">
+<g style="fill:#000000;stroke:#000000;stroke-width:3.00">
+<path style="stroke-linejoin:round" d="M 1380.00 930.00 l 10.00 20.00 l -20.00 0.00 z"/>
+</g>
+</g>
+</g>
+<use xlink:href="#object64954-report"></use>
+<use xlink:href="#object64954-lvl"></use>
+</g>
+<g bizzid="64931" bizzsemantic="58157" bizzconcept="ApplicationCooperationView" bizztype="node" bizzsymbol="rectangle">
+<g class="object64931">
+<rect x="4260.00" y="260.00" width="540.00" height="180.00"/>
+</g>
+<use xlink:href="#object64931-report"></use>
+<g bizzid="icon64931" bizzconcept="icon" bizztype="node" bizzsymbol="MetaModels/ArchiMate/ApplicationCooperationView">
+<g class="icon64931" transform=" translate(4745.000000, 270.000000) scale(0.106132,0.106383) translate(-0.000000, -0.000000)">
+<use xlink:href="#symbol-MetaModels/ArchiMate/ApplicationCooperationView"></use>
+</g>
+</g>
+<g bizzid="label64931" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="arial" font-size="35.28" fill="#000000">
+<text x="4363.00" y="341.00">IST-Informationsfluss </text>
+<text x="4353.50" y="382.00">zwischen Applikationen</text>
+</g>
+</g>
+<use xlink:href="#object64931-lvl"></use>
+</g>
+<g bizzid="64936" bizzsemantic="64447" bizzconcept="ApplicationComponentApplicationComponentFlow" bizztype="relation" bizzsymbol="link">
+<g>
+<g class="object64936">
+<path style="fill:none;stroke-miterlimit:1.0;stroke-linejoin:round" d="M 620.00 1800.00 L 620.00 1340.00 Q 620.00 1320.00 640.00 1320.00 L 840.00 1320.00 Q 860.00 1320.00 860.00 1300.00 L 860.00 491.00 A 11.00,11.00 0 1 0 860.00 469.00 L 860.00 420.00 Q 860.00 400.00 880.00 400.00 L 1280.00 400.00" />
+</g>
+<g transform="translate(1280.00, 400.00) rotate(90.000000) translate(-1280.00, -400.00)">
+<g style="fill:#000000;stroke:#000000;stroke-width:3.00">
+<path style="stroke-linejoin:round" d="M 1280.00 400.00 l 10.00 20.00 l -20.00 0.00 z"/>
+</g>
+</g>
+</g>
+<use xlink:href="#object64936-report"></use>
+<use xlink:href="#object64936-lvl"></use>
+</g>
+<g bizzid="74015" bizzsemantic="74015" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="rectangle">
+<g class="object74015">
+<rect x="1240.00" y="2100.00" width="2500.00" height="700.00"/>
+</g>
+<use xlink:href="#object74015-report"></use>
+<g bizzid="label74015" bizzconcept="label" bizztype="text" bizzsymbol="text">
+</g>
+<g bizzid="64970" bizzsemantic="58300" bizzconcept="ApplicationComponent" bizztype="node" bizzsymbol="rectangle">
+<g class="object64970">
+<rect x="1360.00" y="2200.00" width="460.00" height="160.00"/>
+</g>
+<use xlink:href="#object64970-report"></use>
+<g bizzid="icon64970" bizzconcept="icon" bizztype="node" bizzsymbol="component-icon">
+<g class="icon64970" transform=" translate(1770.000000, 2210.000000) scale(0.261438,0.291262) translate(2.000000, 2.000000)">
+<use xlink:href="#symbol-component-icon"></use>
+</g>
+</g>
+<g bizzid="label64970" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="Arial" font-size="35.28" fill="#000000">
+<text x="1422.50" y="2271.00">[ABB018] Verfahrens-&#xa;</text>
+<text x="1430.00" y="2312.00">transportinfrastruktur</text>
+</g>
+</g>
+<g>
+<g style="fill:#000000;stroke:none;stroke-width:1.00">
+</g>
+<g transform="translate(1770.00, 2320.00)" style="fill:#000000;stroke:none;stroke-width:1.00">
+<g bizzsemantic="58301"  bizzid="fd8f9f44-6514-f011-851e-06731a5f45eb"><g style="fill-opacity:0;stroke-opacity:0"><rect x="0.00" y="0.00" width="40.00" height="30.00"/>
+</g><g transform=" translate(0.000000, 0.000000) scale(0.784314,0.588235) translate(-6.000000, -7.000000)">
+<path d="m 30.5,41.3 c 0.1,0.4 0.1,0.8 0.1,1.2 0,2.2 -0.8,4.2 -2.4,5.7 L 25,51.4 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -4.5,0 -8.1,-3.6 -8.1,-8.1 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 0.4,0 0.8,0.1 1.2,0.1 L 26.3,32 c -1.2,-0.4 -2.4,-0.6 -3.7,-0.6 -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,6.1 5,11.1 11.1,11.1 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 c 2.1,-2.1 3.3,-4.9 3.3,-7.9 0,-1.3 -0.2,-2.5 -0.6,-3.7 l -2.6,2.5"/>
+<path d="m 44.9,9 c -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,1.3 0.2,2.5 0.6,3.7 l 2.5,-2.5 c -0.1,-0.4 -0.1,-0.8 -0.1,-1.2 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 4.5,0 8.1,3.6 8.1,8.1 0,2.2 -0.8,4.2 -2.4,5.7 l -3.2,3.2 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -0.4,0 -0.8,-0.1 -1.2,-0.1 L 38,33.8 c 1.2,0.4 2.4,0.6 3.7,0.6 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 C 54.9,25.8 56.1,23 56.1,20 56,14 51,9 44.9,9"/>
+<path d="m 24.1,42.5 c -0.4,0 -0.8,-0.2 -1.1,-0.5 -0.6,-0.6 -0.6,-1.6 0,-2.3 l 16,-16 c 0.6,-0.6 1.6,-0.6 2.3,0 0.6,0.6 0.6,1.6 0,2.3 l -16,16 c -0.4,0.4 -0.8,0.5 -1.2,0.5"/>
+</g>
+</g>
+</g>
+</g>
+<use xlink:href="#object64970-lvl"></use>
+</g>
+<g bizzid="64969" bizzsemantic="58092" bizzconcept="ApplicationComponent" bizztype="node" bizzsymbol="rectangle">
+<g class="object64969">
+<rect x="1920.00" y="2520.00" width="480.00" height="160.00"/>
+</g>
+<use xlink:href="#object64969-report"></use>
+<g bizzid="icon64969" bizzconcept="icon" bizztype="node" bizzsymbol="component-icon">
+<g class="icon64969" transform=" translate(2350.000000, 2530.000000) scale(0.261438,0.291262) translate(2.000000, 2.000000)">
+<use xlink:href="#symbol-component-icon"></use>
+</g>
+</g>
+<g bizzid="label64969" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="Arial" font-size="35.28" fill="#000000">
+<text x="2024.50" y="2591.00">[ABB018b] OSCI-</text>
+<text x="1994.50" y="2632.00">Transportinfrastruktur</text>
+</g>
+</g>
+<g>
+<g style="fill:#000000;stroke:none;stroke-width:1.00">
+</g>
+<g transform="translate(2350.00, 2640.00)" style="fill:#000000;stroke:none;stroke-width:1.00">
+<g bizzsemantic="58093"  bizzid="1f3af724-6514-f011-851e-06731a5f45eb"><g style="fill-opacity:0;stroke-opacity:0"><rect x="0.00" y="0.00" width="40.00" height="30.00"/>
+</g><g transform=" translate(0.000000, 0.000000) scale(0.784314,0.588235) translate(-6.000000, -7.000000)">
+<path d="m 30.5,41.3 c 0.1,0.4 0.1,0.8 0.1,1.2 0,2.2 -0.8,4.2 -2.4,5.7 L 25,51.4 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -4.5,0 -8.1,-3.6 -8.1,-8.1 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 0.4,0 0.8,0.1 1.2,0.1 L 26.3,32 c -1.2,-0.4 -2.4,-0.6 -3.7,-0.6 -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,6.1 5,11.1 11.1,11.1 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 c 2.1,-2.1 3.3,-4.9 3.3,-7.9 0,-1.3 -0.2,-2.5 -0.6,-3.7 l -2.6,2.5"/>
+<path d="m 44.9,9 c -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,1.3 0.2,2.5 0.6,3.7 l 2.5,-2.5 c -0.1,-0.4 -0.1,-0.8 -0.1,-1.2 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 4.5,0 8.1,3.6 8.1,8.1 0,2.2 -0.8,4.2 -2.4,5.7 l -3.2,3.2 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -0.4,0 -0.8,-0.1 -1.2,-0.1 L 38,33.8 c 1.2,0.4 2.4,0.6 3.7,0.6 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 C 54.9,25.8 56.1,23 56.1,20 56,14 51,9 44.9,9"/>
+<path d="m 24.1,42.5 c -0.4,0 -0.8,-0.2 -1.1,-0.5 -0.6,-0.6 -0.6,-1.6 0,-2.3 l 16,-16 c 0.6,-0.6 1.6,-0.6 2.3,0 0.6,0.6 0.6,1.6 0,2.3 l -16,16 c -0.4,0.4 -0.8,0.5 -1.2,0.5"/>
+</g>
+</g>
+</g>
+</g>
+<use xlink:href="#object64969-lvl"></use>
+</g>
+<g bizzid="64967" bizzsemantic="58303" bizzconcept="ApplicationComponent" bizztype="node" bizzsymbol="rectangle">
+<g class="object64967">
+<rect x="1360.00" y="2520.00" width="460.00" height="160.00"/>
+</g>
+<use xlink:href="#object64967-report"></use>
+<g bizzid="icon64967" bizzconcept="icon" bizztype="node" bizzsymbol="component-icon">
+<g class="icon64967" transform=" translate(1770.000000, 2530.000000) scale(0.261438,0.291262) translate(2.000000, 2.000000)">
+<use xlink:href="#symbol-component-icon"></use>
+</g>
+</g>
+<g bizzid="label64967" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="Arial" font-size="35.28" fill="#000000">
+<text x="1471.50" y="2570.50">[ABB018a] FIT-</text>
+<text x="1520.50" y="2611.50">Connect-</text>
+<text x="1424.50" y="2652.50">Transportinfrastruktur</text>
+</g>
+</g>
+<g>
+<g style="fill:#000000;stroke:none;stroke-width:1.00">
+</g>
+<g transform="translate(1770.00, 2640.00)" style="fill:#000000;stroke:none;stroke-width:1.00">
+<g bizzsemantic="58075"  bizzid="038ed231-6514-f011-851e-06731a5f45eb"><g style="fill-opacity:0;stroke-opacity:0"><rect x="0.00" y="0.00" width="40.00" height="30.00"/>
+</g><g transform=" translate(0.000000, 0.000000) scale(0.784314,0.588235) translate(-6.000000, -7.000000)">
+<path d="m 30.5,41.3 c 0.1,0.4 0.1,0.8 0.1,1.2 0,2.2 -0.8,4.2 -2.4,5.7 L 25,51.4 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -4.5,0 -8.1,-3.6 -8.1,-8.1 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 0.4,0 0.8,0.1 1.2,0.1 L 26.3,32 c -1.2,-0.4 -2.4,-0.6 -3.7,-0.6 -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,6.1 5,11.1 11.1,11.1 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 c 2.1,-2.1 3.3,-4.9 3.3,-7.9 0,-1.3 -0.2,-2.5 -0.6,-3.7 l -2.6,2.5"/>
+<path d="m 44.9,9 c -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,1.3 0.2,2.5 0.6,3.7 l 2.5,-2.5 c -0.1,-0.4 -0.1,-0.8 -0.1,-1.2 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 4.5,0 8.1,3.6 8.1,8.1 0,2.2 -0.8,4.2 -2.4,5.7 l -3.2,3.2 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -0.4,0 -0.8,-0.1 -1.2,-0.1 L 38,33.8 c 1.2,0.4 2.4,0.6 3.7,0.6 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 C 54.9,25.8 56.1,23 56.1,20 56,14 51,9 44.9,9"/>
+<path d="m 24.1,42.5 c -0.4,0 -0.8,-0.2 -1.1,-0.5 -0.6,-0.6 -0.6,-1.6 0,-2.3 l 16,-16 c 0.6,-0.6 1.6,-0.6 2.3,0 0.6,0.6 0.6,1.6 0,2.3 l -16,16 c -0.4,0.4 -0.8,0.5 -1.2,0.5"/>
+</g>
+</g>
+</g>
+</g>
+<use xlink:href="#object64967-lvl"></use>
+</g>
+<g bizzid="64968" bizzsemantic="64261" bizzconcept="ApplicationComponentApplicationComponentSpecialization" bizztype="relation" bizzsymbol="link">
+<g>
+<g class="object64968">
+<path style="fill:none;stroke-miterlimit:1.0;stroke-linejoin:round" d="M 1600.00 2520.00 L 1600.00 2360.00" />
+</g>
+<g transform="translate(1600.00, 2360.00) rotate(0.000003) translate(-1600.00, -2360.00)">
+<g style="fill:#ffffff;stroke:#000000;stroke-width:3.00">
+<path style="stroke-linejoin:round" d="M 1600.00 2360.00 l 22.50 45.00 l -45.00 0.00 z"/>
+</g>
+</g>
+</g>
+<use xlink:href="#object64968-report"></use>
+<use xlink:href="#object64968-lvl"></use>
+</g>
+<g bizzid="64904" bizzsemantic="64246" bizzconcept="ApplicationComponentApplicationComponentSpecialization" bizztype="relation" bizzsymbol="link">
+<g>
+<g class="object64904">
+<path style="fill:none;stroke-miterlimit:1.0;stroke-linejoin:round" d="M 2160.00 2520.00 L 2160.00 2500.00 Q 2160.00 2480.00 2140.00 2480.00 L 1800.00 2480.00 Q 1780.00 2480.00 1780.00 2460.00 L 1780.00 2360.00" />
+</g>
+<g transform="translate(1780.00, 2360.00) rotate(0.000003) translate(-1780.00, -2360.00)">
+<g style="fill:#ffffff;stroke:#000000;stroke-width:3.00">
+<path style="stroke-linejoin:round" d="M 1780.00 2360.00 l 22.50 45.00 l -45.00 0.00 z"/>
+</g>
+</g>
+</g>
+<use xlink:href="#object64904-report"></use>
+<use xlink:href="#object64904-lvl"></use>
+</g>
+<g bizzid="64966" bizzsemantic="58095" bizzconcept="ApplicationComponent" bizztype="node" bizzsymbol="rectangle">
+<g class="object64966">
+<rect x="2440.00" y="2220.00" width="400.00" height="160.00"/>
+</g>
+<use xlink:href="#object64966-report"></use>
+<g bizzid="icon64966" bizzconcept="icon" bizztype="node" bizzsymbol="component-icon">
+<g class="icon64966" transform=" translate(2790.000000, 2230.000000) scale(0.261438,0.291262) translate(2.000000, 2.000000)">
+<use xlink:href="#symbol-component-icon"></use>
+</g>
+</g>
+<g bizzid="label64966" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="Arial" font-size="35.28" fill="#000000">
+<text x="2562.00" y="2270.50">[ABB015] </text>
+<text x="2557.00" y="2311.50">Postfach - </text>
+<text x="2542.50" y="2352.50">B&#xfc;rger:innen</text>
+</g>
+</g>
+<g>
+<g style="fill:#000000;stroke:none;stroke-width:1.00">
+</g>
+<g transform="translate(2790.00, 2340.00)" style="fill:#000000;stroke:none;stroke-width:1.00">
+<g bizzsemantic="58096"  bizzid="165c352b-6514-f011-851e-06731a5f45eb"><g style="fill-opacity:0;stroke-opacity:0"><rect x="0.00" y="0.00" width="40.00" height="30.00"/>
+</g><g transform=" translate(0.000000, 0.000000) scale(0.784314,0.588235) translate(-6.000000, -7.000000)">
+<path d="m 30.5,41.3 c 0.1,0.4 0.1,0.8 0.1,1.2 0,2.2 -0.8,4.2 -2.4,5.7 L 25,51.4 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -4.5,0 -8.1,-3.6 -8.1,-8.1 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 0.4,0 0.8,0.1 1.2,0.1 L 26.3,32 c -1.2,-0.4 -2.4,-0.6 -3.7,-0.6 -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,6.1 5,11.1 11.1,11.1 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 c 2.1,-2.1 3.3,-4.9 3.3,-7.9 0,-1.3 -0.2,-2.5 -0.6,-3.7 l -2.6,2.5"/>
+<path d="m 44.9,9 c -3,0 -5.8,1.2 -7.9,3.3 l -3.2,3.2 c -2.1,2.1 -3.3,4.9 -3.3,7.9 0,1.3 0.2,2.5 0.6,3.7 l 2.5,-2.5 c -0.1,-0.4 -0.1,-0.8 -0.1,-1.2 0,-2.2 0.8,-4.2 2.4,-5.7 l 3.2,-3.2 c 1.5,-1.5 3.6,-2.4 5.8,-2.4 4.5,0 8.1,3.6 8.1,8.1 0,2.2 -0.8,4.2 -2.4,5.7 l -3.2,3.2 c -1.5,1.5 -3.6,2.4 -5.7,2.4 -0.4,0 -0.8,-0.1 -1.2,-0.1 L 38,33.8 c 1.2,0.4 2.4,0.6 3.7,0.6 3,0 5.8,-1.2 7.9,-3.3 l 3.2,-3.2 C 54.9,25.8 56.1,23 56.1,20 56,14 51,9 44.9,9"/>
+<path d="m 24.1,42.5 c -0.4,0 -0.8,-0.2 -1.1,-0.5 -0.6,-0.6 -0.6,-1.6 0,-2.3 l 16,-16 c 0.6,-0.6 1.6,-0.6 2.3,0 0.6,0.6 0.6,1.6 0,2.3 l -16,16 c -0.4,0.4 -0.8,0.5 -1.2,0.5"/>
+</g>
+</g>
+</g>
+</g>
+<use xlink:href="#object64966-lvl"></use>
+</g>
+<use xlink:href="#object74015-lvl"></use>
+</g>
+<g bizzid="64962" bizzsemantic="64963" bizzconcept="ElementRelationAssociation" bizztype="relation" bizzsymbol="link">
+<g>
+<g class="object64962">
+<path style="fill:none;stroke-miterlimit:1.0;stroke-linejoin:round" d="M 2840.00 2300.00 L 2980.00 2300.00 Q 3000.00 2300.00 3000.07 2280.00 L 3001.10 1971.00 A 11.00,11.00 0 1 0 3001.17 1949.00 L 3001.23 1931.00 A 11.00,11.00 0 1 0 3001.30 1909.00 L 3002.00 1700.00" />
+</g>
+<g transform="translate(3002.00, 1700.00) rotate(0.190986) translate(-3002.00, -1700.00)">
+<g style="fill:#000000;stroke:#000000;stroke-width:3.30" transform=" translate(2986.999986, 1700.000000) scale(0.909091,0.909091) translate(2.000000, 2.000000)">
+<use xlink:href="#symbol-openhalfarrow"></use>
+</g>
+</g>
+</g>
+<use xlink:href="#object64962-report"></use>
+<use xlink:href="#object64962-lvl"></use>
+</g>
+<g bizzid="64971" bizzsemantic="64066" bizzconcept="ElementRelationAssociation" bizztype="relation" bizzsymbol="link">
+<g>
+<g class="object64971">
+<path style="fill:none;stroke-miterlimit:1.0;stroke-linejoin:round" d="M 1560.00 2200.00 L 1560.00 1971.00 A 11.00,11.00 0 1 0 1560.00 1949.00 L 1560.00 1711.00 A 11.00,11.00 0 1 0 1560.00 1689.00 L 1560.00 1480.00 Q 1560.00 1460.00 1540.00 1460.00 L 1440.00 1460.00" />
+</g>
+<g transform="translate(1440.00, 1460.00) rotate(-89.999993) translate(-1440.00, -1460.00)">
+<g style="fill:#000000;stroke:#000000;stroke-width:3.30" transform=" translate(1425.000000, 1459.999995) scale(0.909091,0.909091) translate(2.000000, 2.000000)">
+<use xlink:href="#symbol-openhalfarrow"></use>
+</g>
+</g>
+</g>
+<use xlink:href="#object64971-report"></use>
+<use xlink:href="#object64971-lvl"></use>
+</g>
+<g bizzid="64972" bizzsemantic="63759" bizzconcept="ElementRelationAssociation" bizztype="relation" bizzsymbol="link">
+<g>
+<g class="object64972">
+<path style="fill:none;stroke-miterlimit:1.0;stroke-linejoin:round" d="M 1560.00 2200.00 L 1560.00 1971.00 A 11.00,11.00 0 1 0 1560.00 1949.00 L 1560.00 1711.00 A 11.00,11.00 0 1 0 1560.00 1689.00 L 1560.00 1360.00 Q 1560.00 1340.00 1580.00 1339.93 L 1949.00 1338.64 A 11.00,11.00 0 1 1 1971.00 1338.57 L 2169.00 1337.88 A 11.00,11.00 0 1 1 2191.00 1337.80 L 2229.00 1337.67 A 11.00,11.00 0 1 1 2251.00 1337.59 L 2349.00 1337.25 A 11.00,11.00 0 1 1 2371.00 1337.17 L 2420.00 1337.00" />
+</g>
+<g transform="translate(2420.00, 1337.00) rotate(89.800132) translate(-2420.00, -1337.00)">
+<g style="fill:#000000;stroke:#000000;stroke-width:3.30" transform=" translate(2405.000000, 1337.000002) scale(0.909091,0.909091) translate(2.000000, 2.000000)">
+<use xlink:href="#symbol-openhalfarrow"></use>
+</g>
+</g>
+</g>
+<use xlink:href="#object64972-report"></use>
+<use xlink:href="#object64972-lvl"></use>
+</g>
+<g bizzid="64973" bizzsemantic="64974" bizzconcept="ElementRelationAssociation" bizztype="relation" bizzsymbol="link">
+<g>
+<g class="object64973">
+<path style="fill:none;stroke-miterlimit:1.0;stroke-linejoin:round" d="M 1560.00 2200.00 L 1560.00 1971.00 A 11.00,11.00 0 1 0 1560.00 1949.00 L 1560.00 1711.00 A 11.00,11.00 0 1 0 1560.00 1689.00 L 1560.00 1400.00 Q 1560.00 1380.00 1580.00 1379.95 L 1949.00 1379.03 A 11.00,11.00 0 1 1 1971.00 1378.97 L 2169.00 1378.48 A 11.00,11.00 0 1 1 2191.00 1378.42 L 2229.00 1378.33 A 11.00,11.00 0 1 1 2251.00 1378.27 L 2360.00 1378.00" />
+</g>
+<g transform="translate(2360.00, 1378.00) rotate(89.856761) translate(-2360.00, -1378.00)">
+<g style="fill:#000000;stroke:#000000;stroke-width:3.30" transform=" translate(2345.000000, 1378.000001) scale(0.909091,0.909091) translate(2.000000, 2.000000)">
+<use xlink:href="#symbol-openhalfarrow"></use>
+</g>
+</g>
+</g>
+<use xlink:href="#object64973-report"></use>
+<use xlink:href="#object64973-lvl"></use>
+</g>
+<g bizzid="64964" bizzsemantic="64965" bizzconcept="ElementRelationAssociation" bizztype="relation" bizzsymbol="link">
+<g>
+<g class="object64964">
+<path style="fill:none;stroke-miterlimit:1.0;stroke-linejoin:round" d="M 1560.00 2200.00 L 1560.00 1971.00 A 11.00,11.00 0 1 0 1560.00 1949.00 L 1560.00 1711.00 A 11.00,11.00 0 1 0 1560.00 1689.00 L 1560.00 1440.00 Q 1560.00 1420.00 1580.00 1420.09 L 1949.00 1421.72 A 11.00,11.00 0 1 1 1971.00 1421.81 L 2169.00 1422.69 A 11.00,11.00 0 1 1 2191.00 1422.78 L 2240.00 1423.00" />
+</g>
+<g transform="translate(2240.00, 1423.00) rotate(90.252774) translate(-2240.00, -1423.00)">
+<g style="fill:#000000;stroke:#000000;stroke-width:3.30" transform=" translate(2225.000000, 1423.000000) scale(0.909091,0.909091) translate(2.000000, 2.000000)">
+<use xlink:href="#symbol-openhalfarrow"></use>
+</g>
+</g>
+</g>
+<use xlink:href="#object64964-report"></use>
+<use xlink:href="#object64964-lvl"></use>
+</g>
+<g bizzid="64975" bizzsemantic="64976" bizzconcept="ElementRelationAssociation" bizztype="relation" bizzsymbol="link">
+<g>
+<g class="object64975">
+<path style="fill:none;stroke-miterlimit:1.0;stroke-linejoin:round" d="M 1560.00 2200.00 L 1560.00 1971.00 A 11.00,11.00 0 1 0 1560.00 1949.00 L 1560.00 1711.00 A 11.00,11.00 0 1 0 1560.00 1689.00 L 1560.00 1480.00 Q 1560.00 1460.00 1580.00 1460.03 L 1949.00 1460.63 A 11.00,11.00 0 1 1 1971.00 1460.66 L 2180.00 1461.00" />
+</g>
+<g transform="translate(2180.00, 1461.00) rotate(90.092413) translate(-2180.00, -1461.00)">
+<g style="fill:#000000;stroke:#000000;stroke-width:3.30" transform=" translate(2165.000000, 1461.000004) scale(0.909091,0.909091) translate(2.000000, 2.000000)">
+<use xlink:href="#symbol-openhalfarrow"></use>
+</g>
+</g>
+</g>
+<use xlink:href="#object64975-report"></use>
+<use xlink:href="#object64975-lvl"></use>
+</g>
+<g bizzid="74017" bizzsemantic="74017" bizzconcept="ViewGraphic" bizztype="node" bizzsymbol="rectangle">
+<g class="object74017">
+<rect x="1200.00" y="2700.00" width="2460.00" height="80.00"/>
+</g>
+<use xlink:href="#object74017-report"></use>
+<g bizzid="label74017" bizzconcept="label" bizztype="text" bizzsymbol="text">
+<g font-family="arial" font-size="56.44" fill="#000000">
+<text x="1425.00" y="2762.00">Relevante Infrastrukturen f&#xfc;r den Datentransport zwischen Architekturbausteinen</text>
+</g>
+</g>
+<use xlink:href="#object74017-lvl"></use>
+</g>
+</g>
+<use xlink:href="#foreground"></use>
+</g>
+</svg>
+
+							
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-12" id="viewpointsTarget"></div>
+			<div id="objectDetails">
+			</div>
+		</div>
+
+		<script id="viewpointsTemplate" type="text/x-handlebars-template">
+           {{#if colourViews.length}}
+                <div class="md-col-12" style="display:block;margin-bottom:20px;">
+           {{else}}
+                 {{#if labelViews.length}}
+                    <div class="md-col-12" style="display:block;margin-bottom:20px;">
+                 {{/if}}
+           {{/if}}
+           {{#if colourViews.length}}
+                <div id="colorViewpointLegendFiller" class="row">
+                    <div class="col-md-12">
+                        &nbsp;
+                    </div>
+                </div>
+                {{#each colourViews}}
+                <div>
+                    <div viewpointId="{{id}}" class="row viewpointLegend cutofftext" style="text-align:center;display:none;width:100%;" onclick="$(this).toggleClass('cutofftext')">
+                        <i class="fa fa-adjust fa-fw"></i>
+                        <span id="{{id}}LegendContent"></span>
+                    </div>
+                </div>
+                {{/each}}
+            {{/if}}
+
+            {{#if labelViews.length}}
+                <div id="labelViewpointLegendFiller" class="row">
+                    <div class="col-md-12">
+                        &nbsp;
+                    </div>
+                </div>
+                {{#each labelViews}}
+                <div >
+                    <div viewpointId="{{id}}" class="row viewpointLegend cutofftext" style="text-align:center;display:none;width:100%;" onclick="$(this).toggleClass('cutofftext')">
+                        <i class="fa fa-tag fa-fw"></i>
+                        <span id="{{id}}LegendContent"></span>
+                    </div>
+                </div>
+                {{/each}}
+            {{/if}}
+            {{#if colourViews.length}}
+                </div>
+            {{else}}
+                 {{#if labelViews.length}}
+                    </div>
+                 {{/if}}
+            {{/if}}
+
+            {{#if viewpoints.length}}
+            <div id="viewpointsList" class="section" style="display:block;">
+                {{#if colourViews.length}}
+                <div class="row" style="padding-bottom:20px;">
+                    {{#each colourViews}}
+                    <div class="col-md-6" >
+                        <div class="row" style="padding-bottom:5px;">
+                            <div class="col-md-12">
+                                <a viewpointId="{{id}}" viewpointType="color" class="viewpointButton btn btn-default btn-viewpoint-off" style="width:65px;"><i class="fa fa-adjust fa-fw"></i></a> {{name}} 
+                            </div>               
+                        </div>
+                    </div>
+                    {{/each}}
+                </div>
+                {{/if}}
+                
+                {{#if labelViews.length}}
+                <div class="row" style="padding-bottom:20px;">
+                    {{#each labelViews}}
+                    <div class="col-md-6" >
+                        <div class="row" style="padding-bottom:5px;">
+                            <div class="col-md-12">
+                                <a viewpointId="{{id}}" viewpointType="label" class="viewpointButton btn btn-default btn-viewpoint-off" style="width:65px;"><i class="fa fa-tag fa-fw"></i></a> {{name}} 
+                            </div>               
+                        </div>
+                    </div>
+                    {{/each}}
+                </div>
+                {{/if}}
+                {{#if highlightViews.length}}
+                <div class="row" style="padding-bottom:20px;">
+                    {{#each highlightViews}}
+                    <div class="col-md-6" >
+                        <div class="row" style="padding-bottom:5px;">
+                            <div class="col-md-12">
+                               <a viewpointId="{{id}}" viewpointType="highlight" class="viewpointButton btn btn-default btn-viewpoint-off" style="width:65px;"><i class="fa fa-lightbulb-o fa-fw"></i></a> {{name}} 
+                            </div>               
+                        </div>
+                    </div>
+                    {{/each}}
+                </div>
+                {{/if}}
+            </div>
+            {{/if}}
+        </script>
+
+		<script id="layout-template" type="text/x-handlebars-template">
+			<div id="info" class="row">
+			</div>
+			<div id="views" class="row">
+			</div>
+			<div id="relations" class="row">
+			</div>
+		</script>
+
+		<script id="sidebar-contents" type="text/x-handlebars-template">
+			<h3 class="insite-break-word" style="display:none;">{{object_name}}</h3>
+			{{#each sections}}
+				<li><a href="#{{this.id}}">{{this.title}}</a></li>
+			{{/each}}
+		</script>
+
+		<!-- Javascript
+		================================================== -->
+		<!-- Placed at the end of the document so the pages load faster -->
+
+		<script>
+			// A relative URL to the root of InSite. 
+			var insiteRootUrl = "../";
+		</script>
+
+		<!-- If Handlebars templates are precompiled, only the handlebars runtime is needed. -->
+		<!--script src="../lib/handlebars.runtime.js"></script-->
+		<script src="../lib/handlebars.js"></script>
+
+		<script src="../lib/underscore.js"></script>
+		<script src="../lib/jquery.js"></script>
+		<script src="../lib/i18next.js"></script>
+		<script src="../lib/bootstrap.js"></script>
+		<script src="../lib/backbone.js"></script>
+		<script src="../lib/backbone.marionette.js"></script>
+		<script src="../lib/persist.js"></script>
+        <script src="../lib/fastclick.js"></script>
+
+		<!-- Precompiled templates -->
+		<script src="../js/templates/object-templates.js"></script>
+		<script src="../js/templates/header-template.js"></script>
+
+        <script src="../data/all_objects_data_mapping.js" charset="utf-8"></script>
+        <script src="../data/all_objects_on_views.js" charset="utf-8"></script>
+		<script src="../data/view_57782_data.js"></script>
+		<script src="../data/config_data.js"></script>
+		<script src="../data/models_data.js"></script>
+
+		<script src="../js/insite-translations.js"></script>
+		<script src="../js/insite.js"></script>
+		<script src="../js/header.js"></script>
+		<script src="../js/object.js"></script>
+		<script src="../js/insite-diagram-view.js"></script>
+
+	    <script>
+			// Create the InSiteState model and start InSite
+			var insiteState = new InSiteState(
+			{
+				objectId	: viewData.id
+			});
+			InSite.start(insiteState);
+
+		    $(document).ready(function()
+			{
+				/* set the text for all the section chevron-up icon */
+				$('.section-a-icon').attr('title', i18n.t('index-page-section-up'));
+				$('#search').attr("placeholder", i18n.t('help_search'));	
+				
+				/* the data needed for the templates */
+				var templateParams = {
+					object_name:  InsiteUtils.getLanguageData(viewData.id).name, 
+					sections: InsiteUtils.getSectionsForObject(viewData.id, true)
+				};
+
+				/* First execute the template for the sidebar contents */
+				var sidebarContentsTemplateScript = $("#sidebar-contents").html();
+				var sidebarContentsTemplate = Handlebars.compile (sidebarContentsTemplateScript);
+				$('#sidebar-contents-target').append (sidebarContentsTemplate (templateParams));
+			});
+
+			$("body").on("click", "a", function() 
+			{
+				fromTop = 72;
+				href = $(this).attr("href");
+
+				// If href is set, points to an Anchor, and the Anchor is not simply #
+				if(href && href.indexOf("#") != -1 && href.indexOf("#") != href.length - 1) 
+				{
+					href = href.substring(href.indexOf("#"));
+					if($(href).length > 0) // If element exists
+					{ 
+						$('html, body').animate({scrollTop: $(href).offset().top - fromTop}, 0);
+						/* IRE-1337: Have to ensure the 'a' element losses focus, so that the focus CSS attributes are deactivated. This is a problem
+						 * especially in firefox
+						 */
+						$(this).blur();
+						return false;
+					}
+				}
+			});
+
+			/* IRE-1343: Ensure the sidebar is hidden when the x position is scrolled beyond the width of the sidebar. This, in combination with the white background
+			 * of the main div of the page, prevents the sidebar from being seen through the view when scrolling to the right while the view is actually overflowing the normal 
+			 * div width. This should only be done if the sidebar is affixed to the left of the screen.
+			 */
+			var lastScrollLeft = 0;
+			var hideSidebar = false;
+			var showSidebar = true;
+			
+			function determineSidebarVisibility()
+			{
+				if($('#sidebar').css('position') != 'static')/* only if the sidebar is affixed to the side */
+				{
+					var documentScrollLeft = $(document).scrollLeft();
+					if (lastScrollLeft != documentScrollLeft) 
+					{
+						lastScrollLeft = documentScrollLeft;
+						if(lastScrollLeft > $('#sidebar').width() && !hideSidebar)
+						{
+							$('#sidebar').css("display", "none");
+							hideSidebar = true;
+							showSidebar = false;
+						}
+						if(lastScrollLeft <= $('#sidebar').width() && !showSidebar)
+						{
+							$('#sidebar').css("display", "block");
+							hideSidebar = false;
+							showSidebar = true;
+						}
+					}
+				} else
+				{
+					$('#sidebar').css("display", "block");
+					hideSidebar = false;
+					showSidebar = true;
+				}
+			}
+
+			$(window).scroll(function() 
+			{
+				determineSidebarVisibility();
+			});
+
+			$(window).resize(function() 
+			{
+				determineSidebarVisibility();
+			});
+	    </script>
+	</body>
+</html>
