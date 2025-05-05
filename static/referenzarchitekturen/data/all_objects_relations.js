@@ -1,1809 +1,2215 @@
 var objectRelations = {
-"233496" : [{"via": "wird zugeordnet auf","to": ["233495"]}]
+"61891" : [{"via": "assoziiert mit","to": ["57205"]}]
 ,
-"233502" : [{"via": "wird zugeordnet auf","to": ["233501"]}]
+"61657" : [{"via": "wird unterstützt von","to": ["61620","61669"]}]
 ,
-"233499" : [{"via": "wird zugeordnet auf","to": ["233498"]}]
+"62161" : [{"via": "assoziiert mit","to": ["61402"]}]
 ,
-"233508" : [{"via": "wird zugeordnet auf","to": ["233507"]}]
+"61454" : [{"via": "wird spezialisert durch","to": ["61452"]}]
 ,
-"233505" : [{"via": "wird zugeordnet auf","to": ["233504"]}]
+"61452" : [{"via": "spezialisiert","to": ["61454"]},{"via": "unterstützt","to": ["61448"]}]
 ,
-"233495" : [{"via": "wird zugeordnet auf","to": ["233496"]}]
+"61669" : [{"via": "unterstützt","to": ["61657"]}]
 ,
-"233504" : [{"via": "wird zugeordnet auf","to": ["233505"]}]
+"61724" : [{"via": "aggregiert","to": ["61820","61879"]}]
 ,
-"233507" : [{"via": "wird zugeordnet auf","to": ["233508"]}]
+"61820" : [{"via": "aggregiert von","to": ["61724"]}]
 ,
-"233501" : [{"via": "wird zugeordnet auf","to": ["233502"]}]
+"61788" : [{"via": "aggregiert","to": ["61788"]},{"via": "aggregiert von","to": ["61788"]}]
 ,
-"233498" : [{"via": "wird zugeordnet auf","to": ["233499"]}]
+"61879" : [{"via": "aggregiert von","to": ["61724"]}]
 ,
-"240543" : [{"via": "wird zugeordnet auf","to": ["240527"]}]
+"61883" : [{"via": "assoziiert mit","to": ["57205"]}]
 ,
-"240516" : [{"via": "wird zugeordnet auf","to": ["240512"]}]
+"61893" : [{"via": "aggregiert von","to": ["61612"]}]
 ,
-"240514" : [{"via": "wird zugeordnet auf","to": ["240518"]}]
+"61620" : [{"via": "aggregiert","to": ["61620"]},{"via": "aggregiert von","to": ["61620"]},{"via": "unterstützt","to": ["61657"]}]
 ,
-"240506" : [{"via": "wird zugeordnet auf","to": ["240541"]}]
+"61612" : [{"via": "aggregiert","to": ["61893"]},{"via": "assoziiert mit","to": ["61609"]},{"via": "unterstützt","to": ["61536","61540","61569"]}]
 ,
-"240535" : [{"via": "wird zugeordnet auf","to": ["240534"]}]
+"61526" : [{"via": "assoziiert mit","to": ["61675"]},{"via": "realisiert","to": ["61676"]},{"via": "unterstützt","to": ["61526"]},{"via": "wird unterstützt von","to": ["61526"]}]
 ,
-"240554" : [{"via": "wird zugeordnet auf","to": ["240532"]}]
+"61339" : [{"via": "wird spezialisert durch","to": ["61337","61343","61378"]}]
 ,
-"240510" : [{"via": "wird zugeordnet auf","to": ["240546"]}]
+"61341" : [{"via": "ist zusammengesetzt aus","to": ["61419","61436"]}]
 ,
-"240544" : [{"via": "wird zugeordnet auf","to": ["240539"]}]
+"61417" : [{"via": "wird unterstützt von","to": ["61398","61419","61436"]}]
 ,
-"240550" : [{"via": "wird zugeordnet auf","to": ["240559"]}]
+"61398" : [{"via": "unterstützt","to": ["61417"]}]
 ,
-"240538" : [{"via": "wird zugeordnet auf","to": ["240537"]}]
+"61540" : [{"via": "wird unterstützt von","to": ["61609","61612"]}]
 ,
-"240558" : [{"via": "wird zugeordnet auf","to": ["240551"]}]
+"61569" : [{"via": "ist zusammengesetzt aus","to": ["61532","61538","61542","61552","61567","71919"]},{"via": "wird unterstützt von","to": ["61609","61612"]}]
 ,
-"240524" : [{"via": "wird zugeordnet auf","to": ["240523"]}]
+"61536" : [{"via": "ist zusammengesetzt aus","to": ["61544","61565"]},{"via": "wird unterstützt von","to": ["61609","61612"]}]
 ,
-"240519" : [{"via": "wird zugeordnet auf","to": ["240520"]}]
+"61609" : [{"via": "assoziiert mit","to": ["61612"]},{"via": "ist Teil von","to": ["61329"]},{"via": "unterstützt","to": ["61536","61540","61569"]}]
 ,
-"240531" : [{"via": "verbindet","to": ["240532"]}]
+"61329" : [{"via": "ist zusammengesetzt aus","to": ["61579","61609"]}]
 ,
-"240526" : [{"via": "verbindet","to": ["240527"]}]
+"62155" : [{"via": "assoziiert mit","to": ["58183"]}]
 ,
-"240553" : [{"via": "verbindet","to": ["240539"]}]
+"61980" : [{"via": "assoziiert mit","to": ["58221"]}]
 ,
-"240556" : [{"via": "verbindet","to": ["240532"]}]
+"62132" : [{"via": "assoziiert mit","to": ["58682"]}]
 ,
-"240532" : [{"via": "ist verbunden durch","to": ["240531","240556"]},{"via": "wird zugeordnet auf","to": ["240554"]}]
+"62092" : [{"via": "ist zusammengesetzt aus","to": ["62080","62157"]}]
 ,
-"240551" : [{"via": "wird zugeordnet auf","to": ["240558"]}]
+"62157" : [{"via": "ist Teil von","to": ["62092"]}]
 ,
-"240546" : [{"via": "wird zugeordnet auf","to": ["240510"]}]
+"62080" : [{"via": "ist Teil von","to": ["62092"]}]
 ,
-"240527" : [{"via": "ist verbunden durch","to": ["240526"]},{"via": "wird zugeordnet auf","to": ["240543"]}]
+"62098" : [{"via": "ist zusammengesetzt aus","to": ["62074","62159"]}]
 ,
-"240512" : [{"via": "wird zugeordnet auf","to": ["240516"]}]
+"62159" : [{"via": "ist Teil von","to": ["62098"]}]
 ,
-"240518" : [{"via": "wird zugeordnet auf","to": ["240514"]}]
+"62074" : [{"via": "ist Teil von","to": ["62098"]}]
 ,
-"240520" : [{"via": "wird zugeordnet auf","to": ["240519"]}]
+"71919" : [{"via": "ist Teil von","to": ["61569"]}]
 ,
-"240534" : [{"via": "wird zugeordnet auf","to": ["240535"]}]
+"61782" : [{"via": "sendet Output an","to": ["61833"]}]
 ,
-"240523" : [{"via": "wird zugeordnet auf","to": ["240524"]}]
+"61833" : [{"via": "bekommt Input von","to": ["61782"]}]
 ,
-"240541" : [{"via": "wird zugeordnet auf","to": ["240506"]}]
+"61567" : [{"via": "ist Teil von","to": ["61569"]}]
 ,
-"240539" : [{"via": "ist verbunden durch","to": ["240553"]},{"via": "wird zugeordnet auf","to": ["240544"]}]
+"61552" : [{"via": "ist Teil von","to": ["61569"]}]
 ,
-"240537" : [{"via": "wird zugeordnet auf","to": ["240538"]}]
+"61544" : [{"via": "ist Teil von","to": ["61536"]}]
 ,
-"240559" : [{"via": "wird zugeordnet auf","to": ["240550"]}]
+"61538" : [{"via": "ist Teil von","to": ["61569"]}]
 ,
-"233449" : [{"via": "wird zugeordnet auf","to": ["233448"]}]
+"61565" : [{"via": "ist Teil von","to": ["61536"]}]
 ,
-"233460" : [{"via": "wird zugeordnet auf","to": ["233459"]}]
+"61532" : [{"via": "ist Teil von","to": ["61569"]}]
 ,
-"233466" : [{"via": "wird zugeordnet auf","to": ["233465"]}]
+"61542" : [{"via": "ist Teil von","to": ["61569"]}]
 ,
-"233469" : [{"via": "wird zugeordnet auf","to": ["233468"]}]
+"61676" : [{"via": "ist realisiert von","to": ["61526"]}]
 ,
-"233472" : [{"via": "wird zugeordnet auf","to": ["233471"]}]
+"61675" : [{"via": "assoziiert mit","to": ["61526"]}]
 ,
-"233428" : [{"via": "wird zugeordnet auf","to": ["233427"]}]
+"71701" : [{"via": "assoziiert mit","to": ["61415"]}]
 ,
-"233463" : [{"via": "wird zugeordnet auf","to": ["233462"]}]
+"62177" : [{"via": "assoziiert mit","to": ["61402"]}]
 ,
-"233443" : [{"via": "wird zugeordnet auf","to": ["233442"]}]
+"62201" : [{"via": "assoziiert mit","to": ["57094"]}]
 ,
-"233437" : [{"via": "wird zugeordnet auf","to": ["233436"]}]
+"62165" : [{"via": "assoziiert mit","to": ["57155"]}]
 ,
-"233452" : [{"via": "wird zugeordnet auf","to": ["233451"]}]
+"62217" : [{"via": "assoziiert mit","to": ["61415"]}]
 ,
-"233431" : [{"via": "wird zugeordnet auf","to": ["233430"]}]
+"62215" : [{"via": "assoziiert mit","to": ["57155"]}]
 ,
-"233425" : [{"via": "wird zugeordnet auf","to": ["233424"]}]
+"62219" : [{"via": "assoziiert mit","to": ["58682"]}]
 ,
-"233434" : [{"via": "wird zugeordnet auf","to": ["233433"]}]
+"62221" : [{"via": "assoziiert mit","to": ["57155"]}]
 ,
-"233440" : [{"via": "wird zugeordnet auf","to": ["233439"]}]
+"61306" : [{"via": "spezialisiert","to": ["61301"]},{"via": "zugewiesen an","to": ["61319"]}]
 ,
-"233417" : [{"via": "wird zugeordnet auf","to": ["233416"]}]
+"61301" : [{"via": "wird spezialisert durch","to": ["61306"]},{"via": "zugewiesen an","to": ["61319","61357"]}]
 ,
-"233455" : [{"via": "wird zugeordnet auf","to": ["233454"]}]
+"61374" : [{"via": "zugewiesen an","to": ["61313","61353","61357"]}]
 ,
-"233420" : [{"via": "wird zugeordnet auf","to": ["233419"]}]
+"61440" : [{"via": "spezialisiert","to": ["61450"]},{"via": "zugewiesen an","to": ["61468"]}]
 ,
-"233414" : [{"via": "wird zugeordnet auf","to": ["233413"]}]
+"61390" : [{"via": "zugewiesen an","to": ["61319","61422"]}]
 ,
-"233478" : [{"via": "wird zugeordnet auf","to": ["233477"]}]
+"61450" : [{"via": "wird spezialisert durch","to": ["61440"]}]
 ,
-"233446" : [{"via": "wird zugeordnet auf","to": ["233445"]}]
+"61313" : [{"via": "hat eine Zuweisung von","to": ["61374"]},{"via": "wird unterstützt von","to": ["61386"]}]
 ,
-"233475" : [{"via": "wird zugeordnet auf","to": ["233474"]}]
+"61357" : [{"via": "assoziiert mit","to": ["61319"]},{"via": "hat eine Zuweisung von","to": ["61301","61374"]},{"via": "wird unterstützt von","to": ["61361"]}]
 ,
-"233448" : [{"via": "wird zugeordnet auf","to": ["233449"]}]
+"61319" : [{"via": "assoziiert mit","to": ["61357","61422"]},{"via": "hat eine Zuweisung von","to": ["61301","61306","61390"]},{"via": "wird unterstützt von","to": ["61345","61361"]}]
 ,
-"233424" : [{"via": "wird zugeordnet auf","to": ["233425"]}]
+"61353" : [{"via": "hat eine Zuweisung von","to": ["61374"]},{"via": "wird unterstützt von","to": ["61386"]}]
 ,
-"233465" : [{"via": "wird zugeordnet auf","to": ["233466"]}]
+"61422" : [{"via": "assoziiert mit","to": ["61319"]},{"via": "hat eine Zuweisung von","to": ["61390"]},{"via": "wird unterstützt von","to": ["61345"]}]
 ,
-"233468" : [{"via": "wird zugeordnet auf","to": ["233469"]}]
+"61448" : [{"via": "assoziiert mit","to": ["61468"]},{"via": "wird unterstützt von","to": ["61452"]}]
 ,
-"233459" : [{"via": "wird zugeordnet auf","to": ["233460"]}]
+"61468" : [{"via": "assoziiert mit","to": ["61448"]},{"via": "hat eine Zuweisung von","to": ["61440"]}]
 ,
-"233471" : [{"via": "wird zugeordnet auf","to": ["233472"]}]
+"61579" : [{"via": "ist Teil von","to": ["61329"]}]
 ,
-"233430" : [{"via": "wird zugeordnet auf","to": ["233431"]}]
+"61345" : [{"via": "unterstützt","to": ["61319","61422"]}]
 ,
-"233439" : [{"via": "wird zugeordnet auf","to": ["233440"]}]
+"61378" : [{"via": "spezialisiert","to": ["61339"]}]
 ,
-"233445" : [{"via": "wird zugeordnet auf","to": ["233446"]}]
+"61361" : [{"via": "unterstützt","to": ["61319","61357"]}]
 ,
-"233433" : [{"via": "wird zugeordnet auf","to": ["233434"]}]
+"61337" : [{"via": "spezialisiert","to": ["61339"]}]
 ,
-"233474" : [{"via": "wird zugeordnet auf","to": ["233475"]}]
+"61343" : [{"via": "spezialisiert","to": ["61339"]}]
 ,
-"233457" : [{"via": "verbindet","to": ["233427"]}]
+"61436" : [{"via": "ist Teil von","to": ["61341"]},{"via": "unterstützt","to": ["61417"]}]
 ,
-"233422" : [{"via": "verbindet","to": ["233416"]}]
+"61419" : [{"via": "ist Teil von","to": ["61341"]},{"via": "unterstützt","to": ["61417"]}]
 ,
-"233427" : [{"via": "ist verbunden durch","to": ["233457"]},{"via": "wird zugeordnet auf","to": ["233428"]}]
+"61386" : [{"via": "unterstützt","to": ["61313","61353"]}]
 ,
-"233442" : [{"via": "wird zugeordnet auf","to": ["233443"]}]
+"71894" : [{"via": "<unknown role>","to": ["71909"]}]
 ,
-"233462" : [{"via": "wird zugeordnet auf","to": ["233463"]}]
+"71909" : [{"via": "<unknown role>","to": ["57202"]}]
 ,
-"233451" : [{"via": "wird zugeordnet auf","to": ["233452"]}]
+"61608" : [{"via": "<unknown role>","to": ["61653"]}]
 ,
-"233436" : [{"via": "wird zugeordnet auf","to": ["233437"]}]
+"61653" : [{"via": "<unknown role>","to": ["61609"]}]
 ,
-"233416" : [{"via": "ist verbunden durch","to": ["233422"]},{"via": "wird zugeordnet auf","to": ["233417"]}]
+"62168" : [{"via": "<unknown role>","to": ["62167"]}]
 ,
-"233419" : [{"via": "wird zugeordnet auf","to": ["233420"]}]
+"62167" : [{"via": "<unknown role>","to": ["57202"]}]
 ,
-"233413" : [{"via": "wird zugeordnet auf","to": ["233414"]}]
+"61340" : [{"via": "<unknown role>","to": ["61365"]}]
 ,
-"233454" : [{"via": "wird zugeordnet auf","to": ["233455"]}]
+"61305" : [{"via": "<unknown role>","to": ["61458"]}]
 ,
-"233477" : [{"via": "wird zugeordnet auf","to": ["233478"]}]
+"61365" : [{"via": "<unknown role>","to": ["61341"]}]
 ,
-"240711" : [{"via": "wird zugeordnet auf","to": ["240705"]}]
+"61458" : [{"via": "<unknown role>","to": ["61306"]}]
 ,
-"240702" : [{"via": "wird zugeordnet auf","to": ["240720"]}]
+"61474" : [{"via": "<unknown role>","to": ["61519"]}]
 ,
-"240713" : [{"via": "wird zugeordnet auf","to": ["240728"]}]
+"61519" : [{"via": "<unknown role>","to": ["57202"]}]
 ,
-"240712" : [{"via": "wird zugeordnet auf","to": ["240726"]}]
+"62425" : [{"via": "bekommt Input von","to": ["62427"]},{"via": "unterstützt","to": ["62413"]}]
 ,
-"240693" : [{"via": "wird zugeordnet auf","to": ["240692"]}]
+"62427" : [{"via": "sendet Output an","to": ["62425"]},{"via": "unterstützt","to": ["62415","62429","62436"]}]
 ,
-"240706" : [{"via": "wird zugeordnet auf","to": ["240690"]}]
+"62434" : [{"via": "unterstützt","to": ["62429","62436"]},{"via": "wird unterstützt von","to": ["62438"]}]
 ,
-"240709" : [{"via": "wird zugeordnet auf","to": ["240742"]}]
+"62438" : [{"via": "unterstützt","to": ["62434"]}]
 ,
-"240735" : [{"via": "wird zugeordnet auf","to": ["240729"]}]
+"62419" : [{"via": "bekommt Input von","to": ["62421"]}]
 ,
-"240698" : [{"via": "wird zugeordnet auf","to": ["240697"]}]
+"62421" : [{"via": "sendet Output an","to": ["62419"]}]
 ,
-"240708" : [{"via": "wird zugeordnet auf","to": ["240703"]}]
+"62423" : [{"via": "ist zusammengesetzt aus","to": ["62429","62436"]}]
 ,
-"240694" : [{"via": "wird zugeordnet auf","to": ["240699"]}]
+"62436" : [{"via": "hat eine Zuweisung von","to": ["62415"]},{"via": "ist Teil von","to": ["62423"]},{"via": "löst aus","to": ["62429"]},{"via": "wird unterstützt von","to": ["62427","62434"]}]
 ,
-"240714" : [{"via": "wird zugeordnet auf","to": ["240704"]}]
+"62429" : [{"via": "ausgelöst von","to": ["62436"]},{"via": "hat eine Zuweisung von","to": ["62413"]},{"via": "ist Teil von","to": ["62423"]},{"via": "wird unterstützt von","to": ["62427","62434"]}]
 ,
-"240690" : [{"via": "ist verbunden durch","to": ["240718"]},{"via": "wird zugeordnet auf","to": ["240706"]}]
+"62413" : [{"via": "wird unterstützt von","to": ["62425"]},{"via": "zugewiesen an","to": ["62429"]}]
 ,
-"240742" : [{"via": "wird zugeordnet auf","to": ["240709"]}]
+"62415" : [{"via": "wird unterstützt von","to": ["62427"]},{"via": "zugewiesen an","to": ["62436"]}]
 ,
-"240729" : [{"via": "wird zugeordnet auf","to": ["240735"]}]
+"57593" : [{"via": "assoziiert mit","to": ["57996"]}]
 ,
-"240705" : [{"via": "ist verbunden durch","to": ["240717","240731"]},{"via": "wird zugeordnet auf","to": ["240711"]}]
+"57996" : [{"via": "assoziiert mit","to": ["57593"]}]
 ,
-"240704" : [{"via": "wird zugeordnet auf","to": ["240714"]}]
+"61028" : [{"via": "<unknown role>","to": ["58495","58506"]}]
 ,
-"240692" : [{"via": "wird zugeordnet auf","to": ["240693"]}]
+"61027" : [{"via": "<unknown role>","to": ["58503"]}]
 ,
-"240699" : [{"via": "wird zugeordnet auf","to": ["240694"]}]
+"61032" : [{"via": "<unknown role>","to": ["58495"]}]
 ,
-"240697" : [{"via": "wird zugeordnet auf","to": ["240698"]}]
+"61022" : [{"via": "<unknown role>","to": ["58495"]}]
 ,
-"240703" : [{"via": "wird zugeordnet auf","to": ["240708"]}]
+"61023" : [{"via": "<unknown role>","to": ["58496","58501","58503"]}]
 ,
-"240720" : [{"via": "ist verbunden durch","to": ["240737"]},{"via": "wird zugeordnet auf","to": ["240702"]}]
+"60786" : [{"via": "ist Teil von","to": ["60803"]},{"via": "ist realisiert von","to": ["60795"]}]
 ,
-"240726" : [{"via": "wird zugeordnet auf","to": ["240712"]}]
+"60793" : [{"via": "ist zusammengesetzt aus","to": ["60803"]}]
 ,
-"240728" : [{"via": "wird zugeordnet auf","to": ["240713"]}]
+"60803" : [{"via": "ist Teil von","to": ["60793"]},{"via": "ist zusammengesetzt aus","to": ["60786"]}]
 ,
-"240717" : [{"via": "verbindet","to": ["240705"]}]
+"60795" : [{"via": "aggregiert von","to": ["60820"]},{"via": "assoziiert mit","to": ["60795"]},{"via": "bekommt Input von","to": ["60795"]},{"via": "ist realisiert von","to": ["60811"]},{"via": "realisiert","to": ["60786"]},{"via": "sendet Output an","to": ["60795"]}]
 ,
-"240718" : [{"via": "verbindet","to": ["240690"]}]
+"60820" : [{"via": "aggregiert","to": ["60795"]},{"via": "ausgelöst von","to": ["60820"]},{"via": "löst aus","to": ["60820"]}]
 ,
-"240731" : [{"via": "verbindet","to": ["240705"]}]
+"60811" : [{"via": "ausgelöst von","to": ["60811"]},{"via": "löst aus","to": ["60811"]},{"via": "realisiert","to": ["60795"]}]
 ,
-"240737" : [{"via": "verbindet","to": ["240720"]}]
+"72492" : [{"via": "<unknown role>","to": ["72493"]}]
 ,
-"240813" : [{"via": "wird zugeordnet auf","to": ["240811"]}]
+"72493" : [{"via": "<unknown role>","to": ["72492"]}]
 ,
-"240801" : [{"via": "wird zugeordnet auf","to": ["240800"]}]
+"72477" : [{"via": "<unknown role>","to": ["72478","72481"]}]
 ,
-"240791" : [{"via": "wird zugeordnet auf","to": ["240803"]}]
+"72481" : [{"via": "<unknown role>","to": ["72477","72478","72483","72485"]}]
 ,
-"240795" : [{"via": "wird zugeordnet auf","to": ["240794"]}]
+"72483" : [{"via": "<unknown role>","to": ["72481"]}]
 ,
-"240798" : [{"via": "wird zugeordnet auf","to": ["240797"]}]
+"72485" : [{"via": "<unknown role>","to": ["72481"]}]
 ,
-"240804" : [{"via": "wird zugeordnet auf","to": ["240809"]}]
+"72478" : [{"via": "<unknown role>","to": ["72477","72481"]}]
 ,
-"240815" : [{"via": "wird zugeordnet auf","to": ["240812"]}]
+"72467" : [{"via": "<unknown role>","to": ["72468","72470","72472","72475"]}]
 ,
-"240807" : [{"via": "wird zugeordnet auf","to": ["240806"]}]
+"72470" : [{"via": "<unknown role>","to": ["72467","72472"]}]
 ,
-"240811" : [{"via": "wird zugeordnet auf","to": ["240813"]}]
+"72468" : [{"via": "<unknown role>","to": ["72467"]}]
 ,
-"240794" : [{"via": "wird zugeordnet auf","to": ["240795"]}]
+"72472" : [{"via": "<unknown role>","to": ["72467","72470"]}]
 ,
-"240800" : [{"via": "wird zugeordnet auf","to": ["240801"]}]
+"72475" : [{"via": "<unknown role>","to": ["72467"]}]
 ,
-"240797" : [{"via": "wird zugeordnet auf","to": ["240798"]}]
+"72573" : [{"via": "<unknown role>","to": ["72578"]}]
 ,
-"240803" : [{"via": "wird zugeordnet auf","to": ["240791"]}]
+"72578" : [{"via": "<unknown role>","to": ["72573"]}]
 ,
-"240809" : [{"via": "wird zugeordnet auf","to": ["240804"]}]
+"72742" : [{"via": "<unknown role>","to": ["72602","72723"]}]
 ,
-"240806" : [{"via": "wird zugeordnet auf","to": ["240807"]}]
+"72602" : [{"via": "<unknown role>","to": ["72742"]}]
 ,
-"240812" : [{"via": "wird zugeordnet auf","to": ["240815"]}]
+"72610" : [{"via": "<unknown role>","to": ["72681"]}]
 ,
-"240867" : [{"via": "wird zugeordnet auf","to": ["240876"]}]
+"72646" : [{"via": "<unknown role>","to": ["72582"]}]
 ,
-"240858" : [{"via": "wird zugeordnet auf","to": ["240857"]}]
+"72582" : [{"via": "<unknown role>","to": ["72615","72646"]}]
 ,
-"240847" : [{"via": "wird zugeordnet auf","to": ["240846"]}]
+"72723" : [{"via": "<unknown role>","to": ["72615","72742"]}]
 ,
-"240855" : [{"via": "wird zugeordnet auf","to": ["240854"]}]
+"72615" : [{"via": "<unknown role>","to": ["72582","72723"]}]
 ,
-"240873" : [{"via": "wird zugeordnet auf","to": ["240872"]}]
+"72681" : [{"via": "<unknown role>","to": ["72610"]}]
 ,
-"240866" : [{"via": "wird zugeordnet auf","to": ["240879"]}]
+"71398" : [{"via": "aggregiert von","to": ["71414"]},{"via": "ausgelöst von","to": ["71389"]},{"via": "löst aus","to": ["71389"]}]
 ,
-"240859" : [{"via": "wird zugeordnet auf","to": ["240843"]}]
+"71402" : [{"via": "bekommt Input von","to": ["71402"]},{"via": "ist Teil von","to": ["71388"]},{"via": "sendet Output an","to": ["71402"]}]
 ,
-"240870" : [{"via": "wird zugeordnet auf","to": ["240868"]}]
+"71394" : [{"via": "aggregiert","to": ["71394"]},{"via": "aggregiert von","to": ["71394","71414"]},{"via": "assoziiert mit","to": ["71394"]},{"via": "ist realisiert von","to": ["71423"]},{"via": "realisiert","to": ["71376"]},{"via": "spezialisiert","to": ["71394"]},{"via": "wird spezialisert durch","to": ["71394"]},{"via": "zugegriffen von","to": ["71389"]}]
 ,
-"240852" : [{"via": "wird zugeordnet auf","to": ["240851"]}]
+"71389" : [{"via": "aggregiert von","to": ["71414"]},{"via": "ausgelöst von","to": ["71389","71398"]},{"via": "hat eine Zuweisung von","to": ["71388"]},{"via": "ist Teil von","to": ["71389"]},{"via": "ist zusammengesetzt aus","to": ["71389"]},{"via": "löst aus","to": ["71389","71398"]},{"via": "realisiert","to": ["71265","71376","71392"]},{"via": "wird unterstützt von","to": ["71416","71426","71435"]},{"via": "zugreift","to": ["71394"]}]
 ,
-"240843" : [{"via": "ist verbunden durch","to": ["240862"]},{"via": "wird zugeordnet auf","to": ["240859"]}]
+"71388" : [{"via": "aggregiert","to": ["71388"]},{"via": "aggregiert von","to": ["71388"]},{"via": "assoziiert mit","to": ["71388"]},{"via": "ist zusammengesetzt aus","to": ["71402"]},{"via": "spezialisiert","to": ["71388"]},{"via": "wird spezialisert durch","to": ["71388"]},{"via": "wird unterstützt von","to": ["71392","71416"]},{"via": "zugewiesen an","to": ["71389","71392"]}]
 ,
-"240868" : [{"via": "wird zugeordnet auf","to": ["240870"]}]
+"71392" : [{"via": "hat eine Zuweisung von","to": ["71388"]},{"via": "ist realisiert von","to": ["71389"]},{"via": "unterstützt","to": ["71388"]}]
 ,
-"240851" : [{"via": "wird zugeordnet auf","to": ["240852"]}]
+"71376" : [{"via": "assoziiert mit","to": ["71414"]},{"via": "ist Teil von","to": ["71376"]},{"via": "ist realisiert von","to": ["71389","71394","71426"]},{"via": "ist zusammengesetzt aus","to": ["71376"]},{"via": "unterstützt","to": ["71265"]}]
 ,
-"240876" : [{"via": "ist verbunden durch","to": ["240863"]},{"via": "wird zugeordnet auf","to": ["240867"]}]
+"71265" : [{"via": "assoziiert mit","to": ["71378","71381","71383"]},{"via": "ist Teil von","to": ["71265"]},{"via": "ist realisiert von","to": ["71389"]},{"via": "ist zusammengesetzt aus","to": ["71265"]},{"via": "realisiert","to": ["71381"]},{"via": "unterstützt","to": ["71265"]},{"via": "wird unterstützt von","to": ["71265","71376"]}]
 ,
-"240879" : [{"via": "wird zugeordnet auf","to": ["240866"]}]
+"71414" : [{"via": "aggregiert","to": ["71389","71394","71398","71414","71416","71423","71426"]},{"via": "aggregiert von","to": ["71414"]},{"via": "assoziiert mit","to": ["71376"]},{"via": "ist realisiert von","to": ["71421"]}]
 ,
-"240872" : [{"via": "wird zugeordnet auf","to": ["240873"]}]
+"71421" : [{"via": "realisiert","to": ["71414"]},{"via": "wird spezialisert durch","to": ["71420"]}]
 ,
-"240854" : [{"via": "wird zugeordnet auf","to": ["240855"]}]
+"71420" : [{"via": "spezialisiert","to": ["71421"]}]
 ,
-"240846" : [{"via": "wird zugeordnet auf","to": ["240847"]}]
+"71416" : [{"via": "aggregiert von","to": ["71414"]},{"via": "realisiert","to": ["71426"]},{"via": "unterstützt","to": ["71388","71389"]},{"via": "wird unterstützt von","to": ["71426"]}]
 ,
-"240857" : [{"via": "wird zugeordnet auf","to": ["240858"]}]
+"71435" : [{"via": "aggregiert von","to": ["71433"]},{"via": "bekommt Input von","to": ["71435"]},{"via": "ist realisiert von","to": ["71433"]},{"via": "ist zusammengesetzt aus","to": ["71431"]},{"via": "realisiert","to": ["71426"]},{"via": "sendet Output an","to": ["71435"]},{"via": "unterstützt","to": ["71389"]},{"via": "wird unterstützt von","to": ["71426"]}]
 ,
-"240862" : [{"via": "verbindet","to": ["240843"]}]
+"71431" : [{"via": "ist Teil von","to": ["71435"]},{"via": "unterstützt","to": ["71433"]},{"via": "zugewiesen an","to": ["71426"]}]
 ,
-"240863" : [{"via": "verbindet","to": ["240876"]}]
+"71426" : [{"via": "aggregiert von","to": ["71414"]},{"via": "hat eine Zuweisung von","to": ["71431"]},{"via": "ist realisiert von","to": ["71416","71423","71435"]},{"via": "realisiert","to": ["71376"]},{"via": "unterstützt","to": ["71389","71416","71426","71435"]},{"via": "wird unterstützt von","to": ["71426"]}]
 ,
-"240916" : [{"via": "wird zugeordnet auf","to": ["240915"]}]
+"71423" : [{"via": "aggregiert von","to": ["71414","71433"]},{"via": "realisiert","to": ["71394","71426"]}]
 ,
-"240925" : [{"via": "wird zugeordnet auf","to": ["240923"]}]
+"71378" : [{"via": "assoziiert mit","to": ["71265"]}]
 ,
-"240927" : [{"via": "wird zugeordnet auf","to": ["240926"]}]
+"71381" : [{"via": "assoziiert mit","to": ["71265","71383"]},{"via": "ist realisiert von","to": ["71265"]}]
 ,
-"240919" : [{"via": "wird zugeordnet auf","to": ["240918"]}]
+"71383" : [{"via": "assoziiert mit","to": ["71265","71381"]}]
 ,
-"240929" : [{"via": "wird zugeordnet auf","to": ["240930"]}]
+"71433" : [{"via": "aggregiert","to": ["71423","71435"]},{"via": "realisiert","to": ["71435"]},{"via": "wird unterstützt von","to": ["71431"]}]
 ,
-"240933" : [{"via": "wird zugeordnet auf","to": ["240932"]}]
+"69414" : [{"via": "wird zugeordnet auf","to": ["69423"]}]
 ,
-"240915" : [{"via": "wird zugeordnet auf","to": ["240916"]}]
+"69416" : [{"via": "wird zugeordnet auf","to": ["69421"]}]
 ,
-"240918" : [{"via": "wird zugeordnet auf","to": ["240919"]}]
+"69421" : [{"via": "wird zugeordnet auf","to": ["69416"]}]
 ,
-"240926" : [{"via": "wird zugeordnet auf","to": ["240927"]}]
+"69423" : [{"via": "wird zugeordnet auf","to": ["69414"]}]
 ,
-"240923" : [{"via": "wird zugeordnet auf","to": ["240925"]}]
+"69498" : [{"via": "wird zugeordnet auf","to": ["69519"]}]
 ,
-"240930" : [{"via": "wird zugeordnet auf","to": ["240929"]}]
+"69491" : [{"via": "verbindet","to": ["69510"]}]
 ,
-"240932" : [{"via": "wird zugeordnet auf","to": ["240933"]}]
+"69487" : [{"via": "verbindet","to": ["69481"]}]
 ,
-"240991" : [{"via": "besitzt","to": ["240988"]},{"via": "ist verbunden durch","to": ["240997"]},{"via": "wird zugeordnet auf","to": ["241001"]}]
+"69506" : [{"via": "besitzt","to": ["69510"]},{"via": "ist verbunden durch","to": ["69515"]},{"via": "wird zugeordnet auf","to": ["69501"]}]
 ,
-"240989" : [{"via": "gehört","to": ["240988"]},{"via": "ist verbunden durch","to": ["240999"]},{"via": "wird zugeordnet auf","to": ["241003"]}]
+"69481" : [{"via": "gehört","to": ["69510"]},{"via": "ist verbunden durch","to": ["69487"]},{"via": "wird zugeordnet auf","to": ["69527"]}]
 ,
-"241005" : [{"via": "wird zugeordnet auf","to": ["241010"]}]
+"69510" : [{"via": "besitzt","to": ["69481"]},{"via": "gehört","to": ["69506"]},{"via": "ist verbunden durch","to": ["69491","69517"]},{"via": "wird zugeordnet auf","to": ["69535"]}]
 ,
-"240995" : [{"via": "verbindet","to": ["240988"]}]
+"69513" : [{"via": "wird zugeordnet auf","to": ["69529"]}]
 ,
-"240999" : [{"via": "verbindet","to": ["240989"]}]
+"69515" : [{"via": "verbindet","to": ["69506"]}]
 ,
-"240988" : [{"via": "besitzt","to": ["240989"]},{"via": "gehört","to": ["240991"]},{"via": "ist verbunden durch","to": ["240993","240995"]},{"via": "wird zugeordnet auf","to": ["241012"]}]
+"69517" : [{"via": "verbindet","to": ["69510"]}]
 ,
-"241007" : [{"via": "wird zugeordnet auf","to": ["241008"]}]
+"69501" : [{"via": "wird zugeordnet auf","to": ["69506"]}]
 ,
-"240997" : [{"via": "verbindet","to": ["240991"]}]
+"69519" : [{"via": "wird zugeordnet auf","to": ["69498"]}]
 ,
-"240993" : [{"via": "verbindet","to": ["240988"]}]
+"69529" : [{"via": "wird zugeordnet auf","to": ["69513"]}]
 ,
-"241012" : [{"via": "wird zugeordnet auf","to": ["240988"]}]
+"69527" : [{"via": "wird zugeordnet auf","to": ["69481"]}]
 ,
-"241003" : [{"via": "wird zugeordnet auf","to": ["240989"]}]
+"69535" : [{"via": "wird zugeordnet auf","to": ["69510"]}]
 ,
-"241010" : [{"via": "wird zugeordnet auf","to": ["241005"]}]
+"68095" : [{"via": "wird zugeordnet auf","to": ["68091"]}]
 ,
-"241001" : [{"via": "wird zugeordnet auf","to": ["240991"]}]
+"68099" : [{"via": "wird zugeordnet auf","to": ["68093"]}]
 ,
-"241008" : [{"via": "wird zugeordnet auf","to": ["241007"]}]
+"68097" : [{"via": "wird zugeordnet auf","to": ["68092"]}]
 ,
-"241048" : [{"via": "wird zugeordnet auf","to": ["241049"]}]
+"68093" : [{"via": "wird zugeordnet auf","to": ["68099"]}]
 ,
-"241050" : [{"via": "wird zugeordnet auf","to": ["241052"]}]
+"68091" : [{"via": "wird zugeordnet auf","to": ["68095"]}]
 ,
-"241049" : [{"via": "wird zugeordnet auf","to": ["241048"]}]
+"68092" : [{"via": "wird zugeordnet auf","to": ["68097"]}]
 ,
-"241052" : [{"via": "wird zugeordnet auf","to": ["241050"]}]
+"69374" : [{"via": "wird zugeordnet auf","to": ["69302"]}]
 ,
-"239452" : [{"via": "wird zugeordnet auf","to": ["239448"]}]
+"69305" : [{"via": "wird zugeordnet auf","to": ["69352"]}]
 ,
-"239456" : [{"via": "wird zugeordnet auf","to": ["239450"]}]
+"69327" : [{"via": "wird zugeordnet auf","to": ["69338"]}]
 ,
-"239454" : [{"via": "wird zugeordnet auf","to": ["239449"]}]
+"69364" : [{"via": "wird zugeordnet auf","to": ["69343"]}]
 ,
-"239448" : [{"via": "wird zugeordnet auf","to": ["239452"]}]
+"69361" : [{"via": "wird zugeordnet auf","to": ["69316"]}]
 ,
-"239449" : [{"via": "wird zugeordnet auf","to": ["239454"]}]
+"69366" : [{"via": "wird zugeordnet auf","to": ["69310"]}]
 ,
-"239450" : [{"via": "wird zugeordnet auf","to": ["239456"]}]
+"69382" : [{"via": "wird zugeordnet auf","to": ["69379"]}]
 ,
-"230774" : [{"via": "ist eine Verfeinerung von","to": ["230779"]}]
+"69308" : [{"via": "wird zugeordnet auf","to": ["69370"]}]
 ,
-"230896" : [{"via": "ist eine Verfeinerung von","to": ["230941"]}]
+"69395" : [{"via": "wird zugeordnet auf","to": ["69392"]}]
 ,
-"230660" : [{"via": "ist eine Verfeinerung von","to": ["230659"]}]
+"69341" : [{"via": "wird zugeordnet auf","to": ["69405"]}]
 ,
-"230663" : [{"via": "ist eine Verfeinerung von","to": ["230662"]}]
+"69368" : [{"via": "wird zugeordnet auf","to": ["69330"]}]
 ,
-"230855" : [{"via": "ist eine Verfeinerung von","to": ["230854"]}]
+"69390" : [{"via": "wird zugeordnet auf","to": ["69381"]}]
 ,
-"230872" : [{"via": "ist eine Verfeinerung von","to": ["230871"]}]
+"69372" : [{"via": "wird zugeordnet auf","to": ["69336"]}]
 ,
-"230582" : [{"via": "ist eine Verfeinerung von","to": ["230682"]}]
+"69394" : [{"via": "verbindet","to": ["69379"]}]
 ,
-"230574" : [{"via": "ist eine Verfeinerung von","to": ["230573"]}]
+"69397" : [{"via": "verbindet","to": ["69302"]}]
 ,
-"230634" : [{"via": "ist eine Verfeinerung von","to": ["230633"]}]
+"69302" : [{"via": "ist verbunden durch","to": ["69397"]},{"via": "wird zugeordnet auf","to": ["69374"]}]
 ,
-"230679" : [{"via": "ist eine Verfeinerung von","to": ["230678"]}]
+"69310" : [{"via": "wird zugeordnet auf","to": ["69366"]}]
 ,
-"230803" : [{"via": "ist eine Verfeinerung von","to": ["230802"]}]
+"69316" : [{"via": "wird zugeordnet auf","to": ["69361"]}]
 ,
-"230782" : [{"via": "ist eine Verfeinerung von","to": ["230781"]}]
+"69338" : [{"via": "wird zugeordnet auf","to": ["69327"]}]
 ,
-"230852" : [{"via": "ist eine Verfeinerung von","to": ["230851"]}]
+"69352" : [{"via": "wird zugeordnet auf","to": ["69305"]}]
 ,
-"230837" : [{"via": "ist eine Verfeinerung von","to": ["230836"]}]
+"69343" : [{"via": "wird zugeordnet auf","to": ["69364"]}]
 ,
-"230927" : [{"via": "ist eine Verfeinerung von","to": ["230926"]}]
+"69336" : [{"via": "wird zugeordnet auf","to": ["69372"]}]
 ,
-"230936" : [{"via": "ist eine Verfeinerung von","to": ["230935"]}]
+"69401" : [{"via": "verbindet","to": ["69392"]}]
 ,
-"230947" : [{"via": "ist eine Verfeinerung von","to": ["230946"]}]
+"69346" : [{"via": "verbindet","to": ["69379"]}]
 ,
-"230950" : [{"via": "ist eine Verfeinerung von","to": ["230949"]}]
+"69392" : [{"via": "ist verbunden durch","to": ["69401"]},{"via": "wird zugeordnet auf","to": ["69395"]}]
 ,
-"230953" : [{"via": "ist eine Verfeinerung von","to": ["230952"]}]
+"69330" : [{"via": "wird zugeordnet auf","to": ["69368"]}]
 ,
-"230974" : [{"via": "ist eine Verfeinerung von","to": ["230973"]}]
+"69405" : [{"via": "wird zugeordnet auf","to": ["69341"]}]
 ,
-"230965" : [{"via": "ist eine Verfeinerung von","to": ["230964"]}]
+"69379" : [{"via": "ist verbunden durch","to": ["69346","69394"]},{"via": "wird zugeordnet auf","to": ["69382"]}]
 ,
-"230980" : [{"via": "ist eine Verfeinerung von","to": ["230979"]}]
+"69381" : [{"via": "wird zugeordnet auf","to": ["69390"]}]
 ,
-"230956" : [{"via": "ist eine Verfeinerung von","to": ["230955"]}]
+"69370" : [{"via": "wird zugeordnet auf","to": ["69308"]}]
 ,
-"230968" : [{"via": "ist eine Verfeinerung von","to": ["230967"]}]
+"69445" : [{"via": "wird zugeordnet auf","to": ["69426"]}]
 ,
-"230737" : [{"via": "ist eine Verfeinerung von","to": ["230736"]}]
+"69459" : [{"via": "wird zugeordnet auf","to": ["69438"]}]
 ,
-"230731" : [{"via": "ist eine Verfeinerung von","to": ["230730"]}]
+"69461" : [{"via": "wird zugeordnet auf","to": ["69434"]}]
 ,
-"230800" : [{"via": "ist eine Verfeinerung von","to": ["230799"]}]
+"69449" : [{"via": "wird zugeordnet auf","to": ["69442"]}]
 ,
-"230650" : [{"via": "ist eine Verfeinerung von","to": ["230649"]}]
+"69451" : [{"via": "wird zugeordnet auf","to": ["69436"]}]
 ,
-"235171" : [{"via": "<unknown role>","to": ["235170"]}]
+"69453" : [{"via": "wird zugeordnet auf","to": ["69440"]}]
 ,
-"235186" : [{"via": "<unknown role>","to": ["235185"]}]
+"69455" : [{"via": "wird zugeordnet auf","to": ["69430"]}]
 ,
-"235182" : [{"via": "<unknown role>","to": ["235181"]}]
+"69475" : [{"via": "wird zugeordnet auf","to": ["69473"]}]
 ,
-"235170" : [{"via": "<unknown role>","to": ["235179"]}]
+"69426" : [{"via": "wird zugeordnet auf","to": ["69445"]}]
 ,
-"235181" : [{"via": "<unknown role>","to": ["235183"]}]
+"69434" : [{"via": "wird zugeordnet auf","to": ["69461"]}]
 ,
-"235185" : [{"via": "<unknown role>","to": ["235191"]}]
+"69436" : [{"via": "wird zugeordnet auf","to": ["69451"]}]
 ,
-"237281" : [{"via": "<unknown role>","to": ["237299"]}]
+"69430" : [{"via": "wird zugeordnet auf","to": ["69455"]}]
 ,
-"237283" : [{"via": "<unknown role>","to": ["237318"]}]
+"69473" : [{"via": "wird zugeordnet auf","to": ["69475"]}]
 ,
-"237299" : [{"via": "<unknown role>","to": ["232063"]}]
+"69440" : [{"via": "wird zugeordnet auf","to": ["69453"]}]
 ,
-"237318" : [{"via": "<unknown role>","to": ["232051"]}]
+"69442" : [{"via": "wird zugeordnet auf","to": ["69449"]}]
 ,
-"230752" : [{"via": "ist eine Verfeinerung von","to": ["230751"]}]
+"69438" : [{"via": "wird zugeordnet auf","to": ["69459"]}]
 ,
-"230620" : [{"via": "ist eine Verfeinerung von","to": ["230768"]}]
+"69225" : [{"via": "wird zugeordnet auf","to": ["69221"]}]
 ,
-"240307" : [{"via": "<unknown role>","to": ["240334"]}]
+"69216" : [{"via": "wird zugeordnet auf","to": ["69204"]}]
 ,
-"240313" : [{"via": "<unknown role>","to": ["240325"]}]
+"69214" : [{"via": "wird zugeordnet auf","to": ["69200"]}]
 ,
-"240325" : [{"via": "<unknown role>","to": ["232048"]}]
+"69220" : [{"via": "wird zugeordnet auf","to": ["69209"]}]
 ,
-"240334" : [{"via": "<unknown role>","to": ["232032"]}]
+"69237" : [{"via": "wird zugeordnet auf","to": ["69206"]}]
 ,
-"230718" : [{"via": "ist eine Verfeinerung von","to": ["230717"]}]
+"69241" : [{"via": "wird zugeordnet auf","to": ["69233"]}]
 ,
-"230791" : [{"via": "ist eine Verfeinerung von","to": ["230790"]}]
+"69261" : [{"via": "wird zugeordnet auf","to": ["69262"]}]
 ,
-"230670" : [{"via": "ist eine Verfeinerung von","to": ["230669"]}]
+"69249" : [{"via": "wird zugeordnet auf","to": ["69285"]}]
 ,
-"230709" : [{"via": "ist eine Verfeinerung von","to": ["230708"]}]
+"69281" : [{"via": "wird zugeordnet auf","to": ["69289"]}]
 ,
-"230623" : [{"via": "ist eine Verfeinerung von","to": ["230622"]}]
+"69267" : [{"via": "wird zugeordnet auf","to": ["69256"]}]
 ,
-"230641" : [{"via": "ist eine Verfeinerung von","to": ["230640"]}]
+"69265" : [{"via": "wird zugeordnet auf","to": ["69269"]}]
 ,
-"230613" : [{"via": "ist eine Verfeinerung von","to": ["230612"]}]
+"69295" : [{"via": "wird zugeordnet auf","to": ["69276"]}]
 ,
-"230762" : [{"via": "ist eine Verfeinerung von","to": ["230761"]}]
+"69221" : [{"via": "ist verbunden durch","to": ["69274","69279"]},{"via": "wird zugeordnet auf","to": ["69225"]}]
 ,
-"230647" : [{"via": "ist eine Verfeinerung von","to": ["230814"]}]
+"69200" : [{"via": "wird zugeordnet auf","to": ["69214"]}]
 ,
-"230657" : [{"via": "ist eine Verfeinerung von","to": ["230656"]}]
+"69206" : [{"via": "wird zugeordnet auf","to": ["69237"]}]
 ,
-"230828" : [{"via": "ist eine Verfeinerung von","to": ["230827"]}]
+"69204" : [{"via": "wird zugeordnet auf","to": ["69216"]}]
 ,
-"230747" : [{"via": "ist eine Verfeinerung von","to": ["230746"]}]
+"69209" : [{"via": "wird zugeordnet auf","to": ["69220"]}]
 ,
-"230812" : [{"via": "ist eine Verfeinerung von","to": ["230811"]}]
+"69233" : [{"via": "wird zugeordnet auf","to": ["69241"]}]
 ,
-"230744" : [{"via": "ist eine Verfeinerung von","to": ["230743"]}]
+"69262" : [{"via": "ist verbunden durch","to": ["69299"]},{"via": "wird zugeordnet auf","to": ["69261"]}]
 ,
-"230806" : [{"via": "ist eine Verfeinerung von","to": ["230805"]}]
+"69289" : [{"via": "wird zugeordnet auf","to": ["69281"]}]
 ,
-"230602" : [{"via": "ist eine Verfeinerung von","to": ["230601"]}]
+"69285" : [{"via": "wird zugeordnet auf","to": ["69249"]}]
 ,
-"238369" : [{"via": "<unknown role>","to": ["238407"]}]
+"69256" : [{"via": "ist verbunden durch","to": ["69283"]},{"via": "wird zugeordnet auf","to": ["69267"]}]
 ,
-"238401" : [{"via": "<unknown role>","to": ["238400"]}]
+"69276" : [{"via": "wird zugeordnet auf","to": ["69295"]}]
 ,
-"238400" : [{"via": "<unknown role>","to": ["238403"]}]
+"69269" : [{"via": "wird zugeordnet auf","to": ["69265"]}]
 ,
-"238407" : [{"via": "<unknown role>","to": ["235709"]}]
+"69274" : [{"via": "verbindet","to": ["69221"]}]
 ,
-"230644" : [{"via": "ist eine Verfeinerung von","to": ["230816"]}]
+"69283" : [{"via": "verbindet","to": ["69256"]}]
 ,
-"230617" : [{"via": "ist eine Verfeinerung von","to": ["230616"]}]
+"69279" : [{"via": "verbindet","to": ["69221"]}]
 ,
-"230809" : [{"via": "ist eine Verfeinerung von","to": ["230808"]}]
+"69299" : [{"via": "verbindet","to": ["69262"]}]
 ,
-"230841" : [{"via": "ist eine Verfeinerung von","to": ["230840"]}]
+"69723" : [{"via": "wird zugeordnet auf","to": ["69726"]}]
 ,
-"230844" : [{"via": "ist eine Verfeinerung von","to": ["230843"]}]
+"69671" : [{"via": "wird zugeordnet auf","to": ["69714"]}]
 ,
-"230831" : [{"via": "ist eine Verfeinerung von","to": ["230830"]}]
+"69701" : [{"via": "wird zugeordnet auf","to": ["69689"]}]
 ,
-"239329" : [{"via": "<unknown role>","to": ["239335"]}]
+"69728" : [{"via": "wird zugeordnet auf","to": ["69685"]}]
 ,
-"239335" : [{"via": "<unknown role>","to": ["235251"]}]
+"69682" : [{"via": "wird zugeordnet auf","to": ["69709"]}]
 ,
-"230819" : [{"via": "ist eine Verfeinerung von","to": ["230818"]}]
+"69697" : [{"via": "wird zugeordnet auf","to": ["69695"]}]
 ,
-"230577" : [{"via": "ist eine Verfeinerung von","to": ["230576"]}]
+"69699" : [{"via": "wird zugeordnet auf","to": ["69722"]}]
 ,
-"230690" : [{"via": "ist eine Verfeinerung von","to": ["230689"]}]
+"69703" : [{"via": "wird zugeordnet auf","to": ["69676"]}]
 ,
-"230766" : [{"via": "ist eine Verfeinerung von","to": ["230765"]}]
+"69730" : [{"via": "wird zugeordnet auf","to": ["69720"]}]
 ,
-"239064" : [{"via": "<unknown role>","to": ["239027"]}]
+"69673" : [{"via": "verbindet","to": ["69714"]}]
 ,
-"239027" : [{"via": "<unknown role>","to": ["239028","239064"]}]
+"69693" : [{"via": "verbindet","to": ["69726"]}]
 ,
-"239028" : [{"via": "<unknown role>","to": ["239027"]}]
+"69714" : [{"via": "ist verbunden durch","to": ["69673"]},{"via": "wird zugeordnet auf","to": ["69671"]}]
 ,
-"235742" : [{"via": "<unknown role>","to": ["235741","235749"]}]
+"69685" : [{"via": "wird zugeordnet auf","to": ["69728"]}]
 ,
-"235749" : [{"via": "<unknown role>","to": ["235742"]}]
+"69689" : [{"via": "wird zugeordnet auf","to": ["69701"]}]
 ,
-"235741" : [{"via": "<unknown role>","to": ["235742"]}]
+"69726" : [{"via": "ist verbunden durch","to": ["69693"]},{"via": "wird zugeordnet auf","to": ["69723"]}]
 ,
-"241664" : [{"via": "<unknown role>","to": ["241667"]}]
+"69695" : [{"via": "wird zugeordnet auf","to": ["69697"]}]
 ,
-"241667" : [{"via": "<unknown role>","to": ["236133"]}]
+"69709" : [{"via": "wird zugeordnet auf","to": ["69682"]}]
 ,
-"241613" : [{"via": "<unknown role>","to": ["241616"]}]
+"69676" : [{"via": "wird zugeordnet auf","to": ["69703"]}]
 ,
-"241616" : [{"via": "<unknown role>","to": ["232125"]}]
+"69720" : [{"via": "wird zugeordnet auf","to": ["69730"]}]
 ,
-"241593" : [{"via": "<unknown role>","to": ["241592"]}]
+"69722" : [{"via": "wird zugeordnet auf","to": ["69699"]}]
 ,
-"241592" : [{"via": "<unknown role>","to": ["232127"]}]
+"60164" : [{"via": "wird zugeordnet auf","to": ["60163"]}]
 ,
-"241838" : [{"via": "<unknown role>","to": ["241842"]}]
+"60176" : [{"via": "wird zugeordnet auf","to": ["60175"]}]
 ,
-"241842" : [{"via": "<unknown role>","to": ["232332"]}]
+"60173" : [{"via": "wird zugeordnet auf","to": ["60172"]}]
 ,
-"236856" : [{"via": "<unknown role>","to": ["236857"]}]
+"60167" : [{"via": "wird zugeordnet auf","to": ["60166"]}]
 ,
-"236862" : [{"via": "<unknown role>","to": ["236867"]}]
+"60170" : [{"via": "wird zugeordnet auf","to": ["60169"]}]
 ,
-"236859" : [{"via": "<unknown role>","to": ["236860"]}]
+"60163" : [{"via": "wird zugeordnet auf","to": ["60164"]}]
 ,
-"236864" : [{"via": "<unknown role>","to": ["236865"]}]
+"60169" : [{"via": "wird zugeordnet auf","to": ["60170"]}]
 ,
-"236865" : [{"via": "<unknown role>","to": ["232127"]}]
+"60175" : [{"via": "wird zugeordnet auf","to": ["60176"]}]
 ,
-"236867" : [{"via": "<unknown role>","to": ["232125"]}]
+"60166" : [{"via": "wird zugeordnet auf","to": ["60167"]}]
 ,
-"236860" : [{"via": "<unknown role>","to": ["232332"]}]
+"60172" : [{"via": "wird zugeordnet auf","to": ["60173"]}]
 ,
-"236857" : [{"via": "<unknown role>","to": ["236133"]}]
+"69645" : [{"via": "wird zugeordnet auf","to": ["69655"]}]
 ,
-"241187" : [{"via": "hat eine Zuweisung von","to": ["230678"]},{"via": "realisiert","to": ["231916"]},{"via": "unterstützt","to": ["236385","236403"]},{"via": "wird unterstützt von","to": ["241226"]}]
+"69651" : [{"via": "wird zugeordnet auf","to": ["69653"]}]
 ,
-"241224" : [{"via": "hat eine Zuweisung von","to": ["230678"]},{"via": "unterstützt","to": ["236403","236405"]}]
+"69641" : [{"via": "wird zugeordnet auf","to": ["69637"]}]
 ,
-"241226" : [{"via": "hat eine Zuweisung von","to": ["230730"]},{"via": "realisiert","to": ["231916"]},{"via": "unterstützt","to": ["241187","241228"]}]
+"69659" : [{"via": "wird zugeordnet auf","to": ["69657"]}]
 ,
-"241228" : [{"via": "hat eine Zuweisung von","to": ["230802"]},{"via": "realisiert","to": ["231910"]},{"via": "unterstützt","to": ["236394"]},{"via": "wird unterstützt von","to": ["241226"]}]
+"69633" : [{"via": "wird zugeordnet auf","to": ["69639"]}]
 ,
-"241230" : [{"via": "hat eine Zuweisung von","to": ["230678"]},{"via": "realisiert","to": ["231915"]},{"via": "unterstützt","to": ["236392"]}]
+"69628" : [{"via": "wird zugeordnet auf","to": ["69631"]}]
 ,
-"241537" : [{"via": "ist zusammengesetzt aus","to": ["231894","231897","231907"]}]
+"69655" : [{"via": "wird zugeordnet auf","to": ["69645"]}]
 ,
-"231897" : [{"via": "ist Teil von","to": ["241537"]}]
+"69639" : [{"via": "wird zugeordnet auf","to": ["69633"]}]
 ,
-"231894" : [{"via": "ist Teil von","to": ["241537"]}]
+"69637" : [{"via": "wird zugeordnet auf","to": ["69641"]}]
 ,
-"231907" : [{"via": "ist Teil von","to": ["241537"]}]
+"69653" : [{"via": "wird zugeordnet auf","to": ["69651"]}]
 ,
-"230871" : [{"via": "ist realisiert von","to": ["230682","230851","230941","232334"]},{"via": "unterstützt","to": ["230799","232125","232127","232332"]},{"via": "wird verfeinert in","to": ["230872"]}]
+"69657" : [{"via": "wird zugeordnet auf","to": ["69659"]}]
 ,
-"241543" : [{"via": "ist zusammengesetzt aus","to": ["231900","231908","241519","241549"]}]
+"69631" : [{"via": "wird zugeordnet auf","to": ["69628"]}]
 ,
-"231900" : [{"via": "ist Teil von","to": ["241543"]}]
+"60117" : [{"via": "wird zugeordnet auf","to": ["60116"]}]
 ,
-"231908" : [{"via": "ist Teil von","to": ["241543"]}]
+"60082" : [{"via": "wird zugeordnet auf","to": ["60081"]}]
 ,
-"241519" : [{"via": "ist Teil von","to": ["241543"]},{"via": "ist zusammengesetzt aus","to": ["231906"]}]
+"60085" : [{"via": "wird zugeordnet auf","to": ["60084"]}]
 ,
-"231906" : [{"via": "ist Teil von","to": ["241519"]}]
+"60088" : [{"via": "wird zugeordnet auf","to": ["60087"]}]
 ,
-"231917" : [{"via": "ist realisiert von","to": ["235702","235705","235711","235713"]}]
+"60146" : [{"via": "wird zugeordnet auf","to": ["60145"]}]
 ,
-"241549" : [{"via": "ist Teil von","to": ["241543"]},{"via": "ist zusammengesetzt aus","to": ["231902","231909"]}]
+"60123" : [{"via": "wird zugeordnet auf","to": ["60122"]}]
 ,
-"231902" : [{"via": "ist Teil von","to": ["241549"]}]
+"60099" : [{"via": "wird zugeordnet auf","to": ["60098"]}]
 ,
-"231909" : [{"via": "ist Teil von","to": ["241549"]}]
+"60111" : [{"via": "wird zugeordnet auf","to": ["60110"]}]
 ,
-"241532" : [{"via": "ist zusammengesetzt aus","to": ["231904","231918","241533"]}]
+"60093" : [{"via": "wird zugeordnet auf","to": ["60092"]}]
 ,
-"231904" : [{"via": "ist Teil von","to": ["241532"]}]
+"60105" : [{"via": "wird zugeordnet auf","to": ["60104"]}]
 ,
-"231918" : [{"via": "ist Teil von","to": ["241532"]}]
+"60108" : [{"via": "wird zugeordnet auf","to": ["60107"]}]
 ,
-"241533" : [{"via": "ist Teil von","to": ["241532"]},{"via": "ist zusammengesetzt aus","to": ["231896","231903"]}]
+"60120" : [{"via": "wird zugeordnet auf","to": ["60119"]}]
 ,
-"231896" : [{"via": "ist Teil von","to": ["241533"]}]
+"60131" : [{"via": "wird zugeordnet auf","to": ["60130"]}]
 ,
-"231903" : [{"via": "ist Teil von","to": ["241533"]}]
+"60096" : [{"via": "wird zugeordnet auf","to": ["60095"]}]
 ,
-"241553" : [{"via": "ist zusammengesetzt aus","to": ["231880","231884","231899","231910","231916","241529","241530"]}]
+"60102" : [{"via": "wird zugeordnet auf","to": ["60101"]}]
 ,
-"231899" : [{"via": "ist Teil von","to": ["241553"]}]
+"60128" : [{"via": "wird zugeordnet auf","to": ["60127"]}]
 ,
-"231884" : [{"via": "ist Teil von","to": ["241553"]}]
+"60140" : [{"via": "wird zugeordnet auf","to": ["60139"]}]
 ,
-"231887" : [{"via": "ist Teil von","to": ["241530"]}]
+"60114" : [{"via": "wird zugeordnet auf","to": ["60113"]}]
 ,
-"231892" : [{"via": "ist Teil von","to": ["241530"]},{"via": "unterstützt","to": ["232127"]}]
+"60137" : [{"via": "wird zugeordnet auf","to": ["60136"]}]
 ,
-"231880" : [{"via": "ist Teil von","to": ["241553"]}]
+"60134" : [{"via": "wird zugeordnet auf","to": ["60133"]}]
 ,
-"231910" : [{"via": "ist Teil von","to": ["241553"]},{"via": "ist realisiert von","to": ["241228"]}]
+"60143" : [{"via": "wird zugeordnet auf","to": ["60142"]}]
 ,
-"231915" : [{"via": "ist realisiert von","to": ["241230"]}]
+"60081" : [{"via": "ist verbunden durch","to": ["60090"]},{"via": "wird zugeordnet auf","to": ["60082"]}]
 ,
-"231912" : [{"via": "ist realisiert von","to": ["232208","232313","236986","237376","238388","238394"]}]
+"60087" : [{"via": "wird zugeordnet auf","to": ["60088"]}]
 ,
-"231916" : [{"via": "ist Teil von","to": ["241553"]},{"via": "ist realisiert von","to": ["241187","241226"]}]
+"60084" : [{"via": "wird zugeordnet auf","to": ["60085"]}]
 ,
-"241529" : [{"via": "ist Teil von","to": ["241553"]},{"via": "ist zusammengesetzt aus","to": ["231905","231913","231914"]}]
+"60122" : [{"via": "wird zugeordnet auf","to": ["60123"]}]
 ,
-"231905" : [{"via": "ist Teil von","to": ["241529"]}]
+"60145" : [{"via": "wird zugeordnet auf","to": ["60146"]}]
 ,
-"231914" : [{"via": "ist Teil von","to": ["241529"]}]
+"60092" : [{"via": "ist verbunden durch","to": ["60125"]},{"via": "wird zugeordnet auf","to": ["60093"]}]
 ,
-"231913" : [{"via": "ist Teil von","to": ["241529"]}]
+"60104" : [{"via": "wird zugeordnet auf","to": ["60105"]}]
 ,
-"241530" : [{"via": "ist Teil von","to": ["241553"]},{"via": "ist zusammengesetzt aus","to": ["231887","231892"]}]
+"60107" : [{"via": "wird zugeordnet auf","to": ["60108"]}]
 ,
-"230662" : [{"via": "wird verfeinert in","to": ["230663"]}]
+"60130" : [{"via": "wird zugeordnet auf","to": ["60131"]}]
 ,
-"230659" : [{"via": "wird verfeinert in","to": ["230660"]}]
+"60119" : [{"via": "wird zugeordnet auf","to": ["60120"]}]
 ,
-"230854" : [{"via": "ist realisiert von","to": ["230576","230802"]},{"via": "unterstützt","to": ["232125","232127"]},{"via": "wird verfeinert in","to": ["230855"]}]
+"60116" : [{"via": "wird zugeordnet auf","to": ["60117"]}]
 ,
-"241554" : [{"via": "ist zusammengesetzt aus","to": ["231890","231898","231911"]}]
+"60098" : [{"via": "wird zugeordnet auf","to": ["60099"]}]
 ,
-"231898" : [{"via": "ist Teil von","to": ["241554"]}]
+"60110" : [{"via": "wird zugeordnet auf","to": ["60111"]}]
 ,
-"231890" : [{"via": "ist Teil von","to": ["241554"]},{"via": "ist realisiert von","to": ["235238","235240","235245"]}]
+"60095" : [{"via": "wird zugeordnet auf","to": ["60096"]}]
 ,
-"231911" : [{"via": "ist Teil von","to": ["241554"]}]
+"60101" : [{"via": "wird zugeordnet auf","to": ["60102"]}]
 ,
-"236876" : [{"via": "ist realisiert von","to": ["235784"]},{"via": "spezialisiert","to": ["230941"]}]
+"60127" : [{"via": "wird zugeordnet auf","to": ["60128"]}]
 ,
-"236880" : [{"via": "spezialisiert","to": ["230941"]}]
+"60113" : [{"via": "wird zugeordnet auf","to": ["60114"]}]
 ,
-"230779" : [{"via": "ist realisiert von","to": ["230678","239308"]},{"via": "realisiert","to": ["232332"]},{"via": "unterstützt","to": ["230751"]},{"via": "wird verfeinert in","to": ["230774"]}]
+"60133" : [{"via": "wird zugeordnet auf","to": ["60134"]}]
 ,
-"230941" : [{"via": "realisiert","to": ["230871","232332"]},{"via": "unterstützt","to": ["230751"]},{"via": "wird spezialisert durch","to": ["236876","236880"]},{"via": "wird verfeinert in","to": ["230896"]}]
+"60139" : [{"via": "wird zugeordnet auf","to": ["60140"]}]
 ,
-"241142" : [{"via": "unterstützt","to": ["230751"]}]
+"60142" : [{"via": "wird zugeordnet auf","to": ["60143"]}]
 ,
-"235346" : [{"via": "hat eine Zuweisung von","to": ["230781"]},{"via": "unterstützt","to": ["235220"]},{"via": "wird unterstützt von","to": ["231966","232262"]}]
+"60136" : [{"via": "wird zugeordnet auf","to": ["60137"]}]
 ,
-"238332" : [{"via": "ist zusammengesetzt aus","to": ["230656","230761","230814"]},{"via": "realisiert","to": ["232127"]}]
+"60125" : [{"via": "verbindet","to": ["60092"]}]
 ,
-"230656" : [{"via": "ausgelöst von","to": ["235872","239519"]},{"via": "bekommt Input von","to": ["230814"]},{"via": "ist Teil von","to": ["238332"]},{"via": "ist zusammengesetzt aus","to": ["235861","235864","235868"]},{"via": "löst aus","to": ["235889"]},{"via": "realisiert","to": ["232127"]},{"via": "wird unterstützt von","to": ["230802","235152"]},{"via": "wird verfeinert in","to": ["230657"]}]
+"60090" : [{"via": "verbindet","to": ["60081"]}]
 ,
-"235868" : [{"via": "hat eine Zuweisung von","to": ["235176"]},{"via": "ist Teil von","to": ["230656"]},{"via": "löst aus","to": ["235864"]},{"via": "wird unterstützt von","to": ["235112"]}]
+"72854" : [{"via": "ausgelöst von","to": ["72851"]},{"via": "ist realisiert von","to": ["72853"]},{"via": "realisiert","to": ["72856"]}]
 ,
-"235861" : [{"via": "ausgelöst von","to": ["235864"]},{"via": "hat eine Zuweisung von","to": ["235176"]},{"via": "ist Teil von","to": ["230656"]}]
+"72851" : [{"via": "löst aus","to": ["72854"]}]
 ,
-"235864" : [{"via": "ausgelöst von","to": ["235868"]},{"via": "ist Teil von","to": ["230656"]},{"via": "ist zusammengesetzt aus","to": ["235853","235857","235866","235879"]},{"via": "löst aus","to": ["235861"]}]
+"72853" : [{"via": "realisiert","to": ["72854"]}]
 ,
-"235857" : [{"via": "hat eine Zuweisung von","to": ["235176"]},{"via": "ist Teil von","to": ["235864"]}]
+"66516" : [{"via": "bekommt Input von","to": ["63718","64075"]},{"via": "ist Teil von","to": ["66373"]},{"via": "sendet Output an","to": ["63718","63786","64075"]}]
 ,
-"235866" : [{"via": "hat eine Zuweisung von","to": ["235176"]},{"via": "ist Teil von","to": ["235864"]}]
+"66502" : [{"via": "bekommt Input von","to": ["63706","64082"]},{"via": "sendet Output an","to": ["63706","63788","64082"]}]
 ,
-"235853" : [{"via": "hat eine Zuweisung von","to": ["235176"]},{"via": "ist Teil von","to": ["235864"]}]
+"66535" : [{"via": "bekommt Input von","to": ["64075"]},{"via": "sendet Output an","to": ["63786","64075"]}]
 ,
-"235879" : [{"via": "hat eine Zuweisung von","to": ["235176"]},{"via": "ist Teil von","to": ["235864"]}]
+"66500" : [{"via": "bekommt Input von","to": ["63783","64089"]},{"via": "sendet Output an","to": ["63783","63790","64089"]}]
 ,
-"230814" : [{"via": "ausgelöst von","to": ["239519"]},{"via": "ist Teil von","to": ["238332"]},{"via": "ist zusammengesetzt aus","to": ["237411","237417","237420"]},{"via": "löst aus","to": ["235872"]},{"via": "realisiert","to": ["232127"]},{"via": "sendet Output an","to": ["230656"]},{"via": "wird verfeinert in","to": ["230647"]}]
+"67391" : [{"via": "ist Teil von","to": ["63713"]},{"via": "sendet Output an","to": ["64844"]}]
 ,
-"237417" : [{"via": "hat eine Zuweisung von","to": ["235251"]},{"via": "ist Teil von","to": ["230814"]},{"via": "löst aus","to": ["237420"]},{"via": "wird unterstützt von","to": ["230573","230926","230967"]}]
+"68283" : [{"via": "bekommt Input von","to": ["63718"]},{"via": "ist Teil von","to": ["63713"]}]
 ,
-"237411" : [{"via": "ausgelöst von","to": ["237420"]},{"via": "hat eine Zuweisung von","to": ["235176"]},{"via": "ist Teil von","to": ["230814"]},{"via": "wird unterstützt von","to": ["230802","231966","235138"]}]
+"71142" : [{"via": "ist Teil von","to": ["66373"]}]
 ,
-"237420" : [{"via": "ausgelöst von","to": ["237417"]},{"via": "hat eine Zuweisung von","to": ["235251"]},{"via": "ist Teil von","to": ["230814"]},{"via": "löst aus","to": ["237411"]},{"via": "wird unterstützt von","to": ["230926","230967"]}]
+"71123" : [{"via": "ist Teil von","to": ["66373"]}]
 ,
-"230761" : [{"via": "ausgelöst von","to": ["235889"]},{"via": "ist Teil von","to": ["238332"]},{"via": "ist zusammengesetzt aus","to": ["237873","237877","237881"]},{"via": "löst aus","to": ["238061"]},{"via": "realisiert","to": ["232127"]},{"via": "wird verfeinert in","to": ["230762"]}]
+"63706" : [{"via": "bekommt Input von","to": ["63704","63728","63788","64082","66502"]},{"via": "ist Teil von","to": ["63716"]},{"via": "sendet Output an","to": ["63788","64082","66502"]}]
 ,
-"237877" : [{"via": "ausgelöst von","to": ["237873"]},{"via": "hat eine Zuweisung von","to": ["235176"]},{"via": "ist Teil von","to": ["230761"]},{"via": "löst aus","to": ["237881"]},{"via": "wird unterstützt von","to": ["230802","230926","235474"]}]
+"63728" : [{"via": "ist Teil von","to": ["63713"]},{"via": "sendet Output an","to": ["63706"]}]
 ,
-"237881" : [{"via": "ausgelöst von","to": ["237877"]},{"via": "hat eine Zuweisung von","to": ["235251"]},{"via": "ist Teil von","to": ["230761"]},{"via": "wird unterstützt von","to": ["230573","230967","237936"]}]
+"63708" : [{"via": "bekommt Input von","to": ["63718"]},{"via": "ist Teil von","to": ["63713"]},{"via": "sendet Output an","to": ["63718"]}]
 ,
-"237873" : [{"via": "hat eine Zuweisung von","to": ["235176"]},{"via": "ist Teil von","to": ["230761"]},{"via": "löst aus","to": ["237877"]},{"via": "wird unterstützt von","to": ["230573","230802","237936","237947"]}]
+"63704" : [{"via": "ist Teil von","to": ["63730"]},{"via": "sendet Output an","to": ["63706"]}]
 ,
-"238310" : [{"via": "assoziiert mit","to": ["232125"]},{"via": "ist zusammengesetzt aus","to": ["230818","230830"]},{"via": "realisiert","to": ["232125"]}]
+"63718" : [{"via": "bekommt Input von","to": ["63708","63786","64068","64075","64841","64846","64848","66226","66516"]},{"via": "ist Teil von","to": ["63716"]},{"via": "sendet Output an","to": ["63708","63786","64075","65162","65165","66226","66516","68283"]}]
 ,
-"230830" : [{"via": "ausgelöst von","to": ["239589"]},{"via": "ist Teil von","to": ["238310"]},{"via": "ist zusammengesetzt aus","to": ["239255","239265","239267","239586"]},{"via": "löst aus","to": ["239806"]},{"via": "realisiert","to": ["232125"]},{"via": "wird unterstützt von","to": ["230926"]},{"via": "wird verfeinert in","to": ["230831"]}]
+"63783" : [{"via": "bekommt Input von","to": ["63790","64068","64089","66500"]},{"via": "ist Teil von","to": ["63716"]},{"via": "sendet Output an","to": ["63790","64089","66500"]}]
 ,
-"239255" : [{"via": "ausgelöst von","to": ["239267"]},{"via": "hat eine Zuweisung von","to": ["235596"]},{"via": "ist Teil von","to": ["230830"]},{"via": "löst aus","to": ["239265"]},{"via": "wird unterstützt von","to": ["230967","231966","232262"]}]
+"63788" : [{"via": "bekommt Input von","to": ["63706","66502"]},{"via": "ist Teil von","to": ["63781"]},{"via": "sendet Output an","to": ["63706"]}]
 ,
-"239267" : [{"via": "hat eine Zuweisung von","to": ["235176"]},{"via": "ist Teil von","to": ["230830"]},{"via": "löst aus","to": ["239255"]},{"via": "wird unterstützt von","to": ["230802","231966","235474","236260"]}]
+"63786" : [{"via": "bekommt Input von","to": ["63718","63779","63793","66516","66535"]},{"via": "ist Teil von","to": ["63713"]},{"via": "sendet Output an","to": ["63718","63793"]}]
 ,
-"239265" : [{"via": "ausgelöst von","to": ["239255"]},{"via": "hat eine Zuweisung von","to": ["235596"]},{"via": "ist Teil von","to": ["230830"]},{"via": "wird unterstützt von","to": ["230967","236225","236249"]}]
+"63793" : [{"via": "bekommt Input von","to": ["63786","64075"]},{"via": "ist Teil von","to": ["63716"]},{"via": "sendet Output an","to": ["63786","64075"]}]
 ,
-"239586" : [{"via": "ausgelöst von","to": ["239575"]},{"via": "ist Teil von","to": ["230830"]},{"via": "wird unterstützt von","to": ["235104"]}]
+"63779" : [{"via": "bekommt Input von","to": ["64841","64844","64846","64848"]},{"via": "ist Teil von","to": ["63716"]},{"via": "sendet Output an","to": ["63786"]}]
 ,
-"230818" : [{"via": "ausgelöst von","to": ["238224"]},{"via": "ist Teil von","to": ["238310"]},{"via": "ist zusammengesetzt aus","to": ["237725","237733","237735"]},{"via": "löst aus","to": ["238208"]},{"via": "realisiert","to": ["232125"]},{"via": "wird unterstützt von","to": ["230802","230926"]},{"via": "wird verfeinert in","to": ["230819"]}]
+"63790" : [{"via": "bekommt Input von","to": ["63783","66500"]},{"via": "ist Teil von","to": ["63781"]},{"via": "sendet Output an","to": ["63783"]}]
 ,
-"237735" : [{"via": "ausgelöst von","to": ["237733"]},{"via": "hat eine Zuweisung von","to": ["235176","235251","235596"]},{"via": "ist Teil von","to": ["230818"]},{"via": "wird unterstützt von","to": ["230802","230926","230967","231966","236225","236249"]}]
+"64089" : [{"via": "bekommt Input von","to": ["63783","66500"]},{"via": "ist Teil von","to": ["64084"]},{"via": "sendet Output an","to": ["63783","66500"]}]
 ,
-"237733" : [{"via": "ausgelöst von","to": ["237725"]},{"via": "hat eine Zuweisung von","to": ["235176","235251","235596"]},{"via": "ist Teil von","to": ["230818"]},{"via": "löst aus","to": ["237735"]},{"via": "wird unterstützt von","to": ["230802","230926","230967","231966","232262"]}]
+"64082" : [{"via": "bekommt Input von","to": ["63706","66502"]},{"via": "ist Teil von","to": ["64084"]},{"via": "sendet Output an","to": ["63706","66502"]}]
 ,
-"237725" : [{"via": "hat eine Zuweisung von","to": ["237748"]},{"via": "ist Teil von","to": ["230818"]},{"via": "löst aus","to": ["237733"]},{"via": "wird unterstützt von","to": ["231966","235474","236260"]}]
+"64068" : [{"via": "ist Teil von","to": ["64084"]},{"via": "sendet Output an","to": ["63718","63783"]}]
 ,
-"238315" : [{"via": "ist zusammengesetzt aus","to": ["230743","230805"]},{"via": "realisiert","to": ["232127"]}]
+"64075" : [{"via": "bekommt Input von","to": ["63718","63793","66516","66535"]},{"via": "ist Teil von","to": ["63713"]},{"via": "sendet Output an","to": ["63718","63793","66516","66535"]}]
 ,
-"230805" : [{"via": "ausgelöst von","to": ["236569","239568"]},{"via": "ist Teil von","to": ["238315"]},{"via": "ist zusammengesetzt aus","to": ["238801","238805","238825","238827"]},{"via": "realisiert","to": ["232127"]},{"via": "sendet Output an","to": ["230746","230827","235639"]},{"via": "wird verfeinert in","to": ["230806"]}]
+"66226" : [{"via": "bekommt Input von","to": ["63718"]},{"via": "sendet Output an","to": ["63718"]}]
 ,
-"238801" : [{"via": "ausgelöst von","to": ["238805"]},{"via": "hat eine Zuweisung von","to": ["235176"]},{"via": "ist Teil von","to": ["230805"]},{"via": "wird unterstützt von","to": ["230802","235138","235952"]}]
+"64846" : [{"via": "ist Teil von","to": ["63781"]},{"via": "sendet Output an","to": ["63718","63779","64844"]}]
 ,
-"238805" : [{"via": "ausgelöst von","to": ["238827"]},{"via": "hat eine Zuweisung von","to": ["235251"]},{"via": "ist Teil von","to": ["230805"]},{"via": "löst aus","to": ["238801"]},{"via": "wird unterstützt von","to": ["230678","230926","230967","231966","232262","235339","238841"]}]
+"64844" : [{"via": "bekommt Input von","to": ["64841","64846","64848","67391"]},{"via": "ist Teil von","to": ["64857"]},{"via": "sendet Output an","to": ["63779"]}]
 ,
-"238825" : [{"via": "hat eine Zuweisung von","to": ["235176"]},{"via": "ist Teil von","to": ["230805"]},{"via": "löst aus","to": ["238827"]},{"via": "wird unterstützt von","to": ["230802","235152"]}]
+"64841" : [{"via": "ist Teil von","to": ["63781"]},{"via": "sendet Output an","to": ["63718","63779","64844"]}]
 ,
-"238827" : [{"via": "ausgelöst von","to": ["238825"]},{"via": "hat eine Zuweisung von","to": ["235176"]},{"via": "ist Teil von","to": ["230805"]},{"via": "löst aus","to": ["238805"]},{"via": "wird unterstützt von","to": ["230802","230926","231966","235474"]}]
+"64848" : [{"via": "ist Teil von","to": ["63781"]},{"via": "sendet Output an","to": ["63718","63779","64844"]}]
 ,
-"230743" : [{"via": "ausgelöst von","to": ["235644"]},{"via": "ist Teil von","to": ["238315"]},{"via": "ist zusammengesetzt aus","to": ["235637","235646","235651"]},{"via": "realisiert","to": ["232127"]},{"via": "sendet Output an","to": ["230746","230827","235639"]},{"via": "wird verfeinert in","to": ["230744"]}]
+"65162" : [{"via": "bekommt Input von","to": ["63718","65162"]},{"via": "sendet Output an","to": ["65162","65165"]}]
 ,
-"235651" : [{"via": "hat eine Zuweisung von","to": ["235176"]},{"via": "ist Teil von","to": ["230743"]},{"via": "löst aus","to": ["235637"]},{"via": "wird unterstützt von","to": ["230802","230926","235152","235474","235952"]}]
+"65165" : [{"via": "bekommt Input von","to": ["63718","65162"]}]
 ,
-"235646" : [{"via": "ausgelöst von","to": ["235637"]},{"via": "hat eine Zuweisung von","to": ["235176","235251"]},{"via": "ist Teil von","to": ["230743"]},{"via": "wird unterstützt von","to": ["230802","235952"]}]
+"61697" : [{"via": "ist realisiert von","to": ["58653"]}]
 ,
-"235637" : [{"via": "ausgelöst von","to": ["235651"]},{"via": "hat eine Zuweisung von","to": ["235251"]},{"via": "ist Teil von","to": ["230743"]},{"via": "löst aus","to": ["235646"]},{"via": "wird unterstützt von","to": ["230926","230967","231966","232262"]}]
+"61703" : [{"via": "ist realisiert von","to": ["58967"]}]
 ,
-"238327" : [{"via": "ist zusammengesetzt aus","to": ["230576","230689"]},{"via": "realisiert","to": ["232127"]}]
+"61716" : [{"via": "ist realisiert von","to": ["59670"]}]
 ,
-"230576" : [{"via": "ausgelöst von","to": ["236611","237349"]},{"via": "ist Teil von","to": ["238327"]},{"via": "ist zusammengesetzt aus","to": ["236200","236205","236215"]},{"via": "löst aus","to": ["237340"]},{"via": "realisiert","to": ["230854","232127"]},{"via": "wird unterstützt von","to": ["230678","230730","230802","230926","230967"]},{"via": "wird verfeinert in","to": ["230577"]}]
+"61699" : [{"via": "ist realisiert von","to": ["58654"]}]
 ,
-"236205" : [{"via": "ausgelöst von","to": ["236215"]},{"via": "hat eine Zuweisung von","to": ["235251"]},{"via": "ist Teil von","to": ["230576"]},{"via": "löst aus","to": ["236200"]},{"via": "wird unterstützt von","to": ["230678","230926","230967","231966","232262","235339"]}]
+"61695" : [{"via": "assoziiert mit","to": ["61722"]},{"via": "ist realisiert von","to": ["57202"]}]
 ,
-"236200" : [{"via": "ausgelöst von","to": ["236205"]},{"via": "ist Teil von","to": ["230576"]},{"via": "wird unterstützt von","to": ["230678","230926","230967","232262","236225","236242","236249"]}]
+"67950" : [{"via": "hat eine Zuweisung von","to": ["58287"]},{"via": "ist zusammengesetzt aus","to": ["67939","67944","67960"]},{"via": "realisiert","to": ["59445"]}]
 ,
-"236215" : [{"via": "hat eine Zuweisung von","to": ["235176"]},{"via": "ist Teil von","to": ["230576"]},{"via": "löst aus","to": ["236205"]},{"via": "wird unterstützt von","to": ["230802","231966","235474","236260"]}]
+"67944" : [{"via": "ausgelöst von","to": ["67939"]},{"via": "ist Teil von","to": ["67950"]},{"via": "löst aus","to": ["67960"]},{"via": "wird unterstützt von","to": ["58396","67864"]}]
 ,
-"230689" : [{"via": "ausgelöst von","to": ["237349","240102"]},{"via": "ist Teil von","to": ["238327"]},{"via": "ist zusammengesetzt aus","to": ["236436","236441"]},{"via": "löst aus","to": ["240087"]},{"via": "realisiert","to": ["232127"]},{"via": "wird verfeinert in","to": ["230690"]}]
+"67939" : [{"via": "ist Teil von","to": ["67950"]},{"via": "löst aus","to": ["67944"]},{"via": "wird unterstützt von","to": ["58394"]}]
 ,
-"236441" : [{"via": "ausgelöst von","to": ["236436"]},{"via": "hat eine Zuweisung von","to": ["235251","236433"]},{"via": "ist Teil von","to": ["230689"]},{"via": "wird unterstützt von","to": ["230979","236560"]}]
+"67960" : [{"via": "ausgelöst von","to": ["67944"]},{"via": "ist Teil von","to": ["67950"]}]
 ,
-"236436" : [{"via": "hat eine Zuweisung von","to": ["235176"]},{"via": "ist Teil von","to": ["230689"]},{"via": "löst aus","to": ["236441"]},{"via": "wird unterstützt von","to": ["230802","230979","236557"]}]
+"72911" : [{"via": "sendet Output an","to": ["70301"]}]
 ,
-"238329" : [{"via": "ist zusammengesetzt aus","to": ["230612","230640"]},{"via": "realisiert","to": ["232127"]}]
+"70301" : [{"via": "bekommt Input von","to": ["70341","72911"]},{"via": "ist Teil von","to": ["57812"]},{"via": "sendet Output an","to": ["70341"]}]
 ,
-"230612" : [{"via": "ausgelöst von","to": ["237578","242374"]},{"via": "ist Teil von","to": ["238329"]},{"via": "ist zusammengesetzt aus","to": ["237576","237584"]},{"via": "löst aus","to": ["237569"]},{"via": "realisiert","to": ["232127"]},{"via": "wird verfeinert in","to": ["230613"]}]
+"70341" : [{"via": "bekommt Input von","to": ["70301"]},{"via": "ist Teil von","to": ["57812"]},{"via": "sendet Output an","to": ["70301"]},{"via": "zugreift","to": ["58957"]}]
 ,
-"237576" : [{"via": "ausgelöst von","to": ["237584"]},{"via": "hat eine Zuweisung von","to": ["235251"]},{"via": "ist Teil von","to": ["230612"]},{"via": "wird unterstützt von","to": ["230926","230946","238359"]}]
+"72888" : [{"via": "assoziiert mit","to": ["72887"]}]
 ,
-"237584" : [{"via": "hat eine Zuweisung von","to": ["235176"]},{"via": "ist Teil von","to": ["230612"]},{"via": "löst aus","to": ["237576"]},{"via": "wird unterstützt von","to": ["230802","235121"]}]
+"72893" : [{"via": "assoziiert mit","to": ["72887"]}]
 ,
-"230640" : [{"via": "assoziiert mit","to": ["236477","236481","236487"]},{"via": "ausgelöst von","to": ["239668"]},{"via": "ist Teil von","to": ["238329"]},{"via": "ist zusammengesetzt aus","to": ["235411","235414","235438"]},{"via": "löst aus","to": ["239673"]},{"via": "realisiert","to": ["232127"]},{"via": "wird verfeinert in","to": ["230641"]}]
+"72895" : [{"via": "assoziiert mit","to": ["72887"]}]
 ,
-"235411" : [{"via": "ausgelöst von","to": ["235414"]},{"via": "hat eine Zuweisung von","to": ["235176"]},{"via": "ist Teil von","to": ["230640"]},{"via": "wird unterstützt von","to": ["230802","230926","231966","235474"]}]
+"72891" : [{"via": "assoziiert mit","to": ["72887"]}]
 ,
-"235414" : [{"via": "ausgelöst von","to": ["235438"]},{"via": "hat eine Zuweisung von","to": ["235176"]},{"via": "ist Teil von","to": ["230640"]},{"via": "löst aus","to": ["235411"]},{"via": "wird unterstützt von","to": ["230802","230926","235152"]}]
+"72897" : [{"via": "assoziiert mit","to": ["72887"]}]
 ,
-"235438" : [{"via": "hat eine Zuweisung von","to": ["235251"]},{"via": "ist Teil von","to": ["230640"]},{"via": "löst aus","to": ["235414"]},{"via": "wird unterstützt von","to": ["230926","230967","231966","232262"]}]
+"72887" : [{"via": "assoziiert mit","to": ["72888","72891","72893","72895","72897"]}]
 ,
-"238293" : [{"via": "ist zusammengesetzt aus","to": ["230717"]},{"via": "realisiert","to": ["232127"]}]
+"61722" : [{"via": "assoziiert mit","to": ["57202","61695"]}]
 ,
-"230717" : [{"via": "ausgelöst von","to": ["236597"]},{"via": "ist Teil von","to": ["238293"]},{"via": "ist zusammengesetzt aus","to": ["235913","235917","235919"]},{"via": "löst aus","to": ["239442"]},{"via": "realisiert","to": ["232127"]},{"via": "sendet Output an","to": ["230746","230827"]},{"via": "wird unterstützt von","to": ["230678","230730","230802","230926","230967"]},{"via": "wird verfeinert in","to": ["230718"]}]
+"61701" : [{"via": "assoziiert mit","to": ["57202"]}]
 ,
-"235919" : [{"via": "ausgelöst von","to": ["235917"]},{"via": "hat eine Zuweisung von","to": ["235176"]},{"via": "ist Teil von","to": ["230717"]},{"via": "wird unterstützt von","to": ["230802","235138","235952"]}]
+"61683" : [{"via": "assoziiert mit","to": ["57202"]}]
 ,
-"235913" : [{"via": "hat eine Zuweisung von","to": ["235176"]},{"via": "ist Teil von","to": ["230717"]},{"via": "löst aus","to": ["235917"]},{"via": "wird unterstützt von","to": ["230802","230926","231966","235474"]}]
+"61691" : [{"via": "assoziiert mit","to": ["57202"]}]
 ,
-"235917" : [{"via": "ausgelöst von","to": ["235913"]},{"via": "hat eine Zuweisung von","to": ["235173"]},{"via": "ist Teil von","to": ["230717"]},{"via": "löst aus","to": ["235919"]},{"via": "wird unterstützt von","to": ["230678","230926","230967","231966","232262","235959"]}]
+"61680" : [{"via": "assoziiert mit","to": ["57202"]}]
 ,
-"238295" : [{"via": "ist zusammengesetzt aus","to": ["230622","230669","230708","230790"]},{"via": "realisiert","to": ["232127"]}]
+"68679" : [{"via": "ausgelöst von","to": ["57152"]},{"via": "löst aus","to": ["57385"]}]
 ,
-"230622" : [{"via": "ausgelöst von","to": ["236177"]},{"via": "bekommt Input von","to": ["230708"]},{"via": "ist Teil von","to": ["238295"]},{"via": "ist zusammengesetzt aus","to": ["236169","236190"]},{"via": "löst aus","to": ["236182"]},{"via": "realisiert","to": ["232127"]},{"via": "wird verfeinert in","to": ["230623"]}]
+"68681" : [{"via": "ausgelöst von","to": ["57385"]},{"via": "löst aus","to": ["57112"]}]
 ,
-"236169" : [{"via": "ausgelöst von","to": ["236190"]},{"via": "hat eine Zuweisung von","to": ["235251"]},{"via": "ist Teil von","to": ["230622"]},{"via": "wird unterstützt von","to": ["230949","232414"]}]
+"64744" : [{"via": "löst aus","to": ["63602"]}]
 ,
-"236190" : [{"via": "ausgelöst von","to": ["236164"]},{"via": "hat eine Zuweisung von","to": ["236300"]},{"via": "ist Teil von","to": ["230622"]},{"via": "löst aus","to": ["236169"]},{"via": "wird unterstützt von","to": ["230952","232151"]}]
+"64730" : [{"via": "ausgelöst von","to": ["63602"]}]
 ,
-"230669" : [{"via": "ausgelöst von","to": ["236182","236398","239750"]},{"via": "bekommt Input von","to": ["230708","230768"]},{"via": "ist Teil von","to": ["238295"]},{"via": "ist zusammengesetzt aus","to": ["238024","238034","238038"]},{"via": "löst aus","to": ["239757","239765"]},{"via": "realisiert","to": ["232127"]},{"via": "sendet Output an","to": ["230811"]},{"via": "wird verfeinert in","to": ["230670"]}]
+"63602" : [{"via": "ausgelöst von","to": ["64744"]},{"via": "ist zusammengesetzt aus","to": ["63600","63611","63613"]},{"via": "löst aus","to": ["64730"]}]
 ,
-"238024" : [{"via": "ausgelöst von","to": ["238038"]},{"via": "hat eine Zuweisung von","to": ["235176"]},{"via": "ist Teil von","to": ["230669"]},{"via": "löst aus","to": ["238034"]},{"via": "wird unterstützt von","to": ["230781","232009"]}]
+"63600" : [{"via": "ausgelöst von","to": ["63611"]},{"via": "ist Teil von","to": ["63602"]},{"via": "löst aus","to": ["63613"]},{"via": "wird unterstützt von","to": ["63620","68730"]}]
 ,
-"238038" : [{"via": "hat eine Zuweisung von","to": ["235176"]},{"via": "ist Teil von","to": ["230669"]},{"via": "löst aus","to": ["238024"]},{"via": "wird unterstützt von","to": ["230781","232009"]}]
+"63611" : [{"via": "ist Teil von","to": ["63602"]},{"via": "löst aus","to": ["63600"]},{"via": "wird unterstützt von","to": ["57642","58287","68706","68721"]}]
 ,
-"238034" : [{"via": "ausgelöst von","to": ["238024"]},{"via": "hat eine Zuweisung von","to": ["235176"]},{"via": "ist Teil von","to": ["230669"]},{"via": "wird unterstützt von","to": ["230802","235104","235155"]}]
+"63613" : [{"via": "ausgelöst von","to": ["63600"]},{"via": "ist Teil von","to": ["63602"]},{"via": "wird unterstützt von","to": ["63620","68730"]}]
 ,
-"230708" : [{"via": "ausgelöst von","to": ["238669"]},{"via": "ist Teil von","to": ["238295"]},{"via": "ist zusammengesetzt aus","to": ["235207","235220","235222","236164"]},{"via": "löst aus","to": ["236177","239750","241697"]},{"via": "realisiert","to": ["232127"]},{"via": "sendet Output an","to": ["230622","230669"]},{"via": "wird verfeinert in","to": ["230709"]}]
+"67353" : [{"via": "aggregiert","to": ["63781","64084","66373","67312","67342","67349"]},{"via": "assoziiert mit","to": ["63716"]}]
 ,
-"235222" : [{"via": "ausgelöst von","to": ["235220"]},{"via": "hat eine Zuweisung von","to": ["235251"]},{"via": "ist Teil von","to": ["230708"]},{"via": "wird unterstützt von","to": ["230678","230926","230967","231966","232262","235339"]}]
+"66373" : [{"via": "aggregiert von","to": ["67353"]},{"via": "ist zusammengesetzt aus","to": ["66516","71123","71142"]},{"via": "wird unterstützt von","to": ["57812","58001","58265"]},{"via": "zugewiesen an","to": ["57210","57246","57249","65442","65454","66350","67146"]}]
 ,
-"235207" : [{"via": "ausgelöst von","to": ["238671"]},{"via": "hat eine Zuweisung von","to": ["235176"]},{"via": "ist Teil von","to": ["230708"]},{"via": "löst aus","to": ["235220"]},{"via": "wird unterstützt von","to": ["230781","230802","235104","235155"]}]
+"67312" : [{"via": "aggregiert von","to": ["67353"]},{"via": "sendet Output an","to": ["63730","63836"]}]
 ,
-"235220" : [{"via": "ausgelöst von","to": ["235207"]},{"via": "hat eine Zuweisung von","to": ["235176"]},{"via": "ist Teil von","to": ["230708"]},{"via": "löst aus","to": ["235222"]},{"via": "wird unterstützt von","to": ["230802","230926","231966","235343","235346"]}]
+"67342" : [{"via": "aggregiert","to": ["63781"]},{"via": "aggregiert von","to": ["67353"]},{"via": "wird spezialisert durch","to": ["67361"]}]
 ,
-"236164" : [{"via": "hat eine Zuweisung von","to": ["235251"]},{"via": "ist Teil von","to": ["230708"]},{"via": "löst aus","to": ["236190"]},{"via": "wird unterstützt von","to": ["230949","232411"]}]
+"67361" : [{"via": "spezialisiert","to": ["67342"]}]
 ,
-"230790" : [{"via": "ausgelöst von","to": ["239765"]},{"via": "ist Teil von","to": ["238295"]},{"via": "ist zusammengesetzt aus","to": ["236734","236736"]},{"via": "löst aus","to": ["239791"]},{"via": "realisiert","to": ["232127"]},{"via": "wird verfeinert in","to": ["230791"]}]
+"67349" : [{"via": "aggregiert von","to": ["67353"]}]
 ,
-"236734" : [{"via": "hat eine Zuweisung von","to": ["235176"]},{"via": "ist Teil von","to": ["230790"]},{"via": "löst aus","to": ["236736"]},{"via": "wird unterstützt von","to": ["230781","230802","230926","231966","235104","235155"]}]
+"63781" : [{"via": "aggregiert","to": ["63713","67318","67372"]},{"via": "aggregiert von","to": ["67342","67353"]},{"via": "assoziiert mit","to": ["65108","65114"]},{"via": "ist zusammengesetzt aus","to": ["63788","63790","64841","64846","64848"]},{"via": "löst aus","to": ["64625"]},{"via": "wird spezialisert durch","to": ["64084"]},{"via": "wird unterstützt von","to": ["57445","58287","58309","58311","58327","58331"]},{"via": "zugewiesen an","to": ["63750","63937","64125","64134","64701","64706","64760","65068","65345","66062","66064","66201","66358","66360","66492","67431"]}]
 ,
-"236736" : [{"via": "ausgelöst von","to": ["236734"]},{"via": "hat eine Zuweisung von","to": ["235251"]},{"via": "ist Teil von","to": ["230790"]},{"via": "wird unterstützt von","to": ["230926","230967"]}]
+"67318" : [{"via": "aggregiert von","to": ["63781"]},{"via": "assoziiert mit","to": ["67347"]},{"via": "wird spezialisert durch","to": ["67316","67325"]}]
 ,
-"238297" : [{"via": "ist zusammengesetzt aus","to": ["230808","230840","230843"]},{"via": "realisiert","to": ["232125"]}]
+"67316" : [{"via": "bekommt Input von","to": ["63730"]},{"via": "sendet Output an","to": ["63716"]},{"via": "spezialisiert","to": ["67318"]}]
 ,
-"230808" : [{"via": "ausgelöst von","to": ["235837","237505"]},{"via": "bekommt Input von","to": ["230765"]},{"via": "hat eine Zuweisung von","to": ["235176","237748"]},{"via": "ist Teil von","to": ["238297"]},{"via": "ist zusammengesetzt aus","to": ["237501","237509","237511","237514","237522"]},{"via": "löst aus","to": ["236836","237517","237520"]},{"via": "realisiert","to": ["232125"]},{"via": "wird unterstützt von","to": ["230802","235152","235952"]},{"via": "wird verfeinert in","to": ["230809"]}]
+"67325" : [{"via": "bekommt Input von","to": ["63730"]},{"via": "sendet Output an","to": ["63716"]},{"via": "spezialisiert","to": ["67318"]}]
 ,
-"237509" : [{"via": "ist Teil von","to": ["230808"]}]
+"67372" : [{"via": "aggregiert von","to": ["63781"]},{"via": "wird spezialisert durch","to": ["63730","67347"]}]
 ,
-"237511" : [{"via": "ist Teil von","to": ["230808"]}]
+"67347" : [{"via": "assoziiert mit","to": ["67318"]},{"via": "spezialisiert","to": ["67372"]}]
 ,
-"237501" : [{"via": "ist Teil von","to": ["230808"]}]
+"63730" : [{"via": "assoziiert mit","to": ["63713"]},{"via": "bekommt Input von","to": ["67312"]},{"via": "ist zusammengesetzt aus","to": ["63704"]},{"via": "sendet Output an","to": ["67316","67325"]},{"via": "spezialisiert","to": ["67372"]}]
 ,
-"237514" : [{"via": "ist Teil von","to": ["230808"]}]
+"63713" : [{"via": "aggregiert von","to": ["63781"]},{"via": "assoziiert mit","to": ["63730"]},{"via": "ist zusammengesetzt aus","to": ["63708","63728","63786","64075","67391","68283"]},{"via": "wird spezialisert durch","to": ["63836","63838"]},{"via": "wird unterstützt von","to": ["58287","58307","58327"]},{"via": "zugewiesen an","to": ["57009","64165","64168","64187","64410","65007","65019","65032","65803","65833","65839"]}]
 ,
-"237522" : [{"via": "ist Teil von","to": ["230808"]},{"via": "wird unterstützt von","to": ["239873"]}]
+"63838" : [{"via": "sendet Output an","to": ["63716"]},{"via": "spezialisiert","to": ["63713"]},{"via": "wird unterstützt von","to": ["57812","58287","58309"]}]
 ,
-"230840" : [{"via": "ausgelöst von","to": ["237517"]},{"via": "bekommt Input von","to": ["230765"]},{"via": "hat eine Zuweisung von","to": ["235176","237748"]},{"via": "ist Teil von","to": ["238297"]},{"via": "ist zusammengesetzt aus","to": ["239559","239575"]},{"via": "löst aus","to": ["236836","238224","238669","239501","239568","239589","239600"]},{"via": "realisiert","to": ["232125"]},{"via": "sendet Output an","to": ["230616"]},{"via": "wird unterstützt von","to": ["230802","235152","235952"]},{"via": "wird verfeinert in","to": ["230841"]}]
+"63836" : [{"via": "bekommt Input von","to": ["67312"]},{"via": "spezialisiert","to": ["63713"]},{"via": "wird unterstützt von","to": ["57179","57356","58095","58287","58331"]}]
 ,
-"239575" : [{"via": "ausgelöst von","to": ["239559"]},{"via": "ist Teil von","to": ["230840"]},{"via": "löst aus","to": ["239586"]}]
+"64084" : [{"via": "aggregiert von","to": ["67353"]},{"via": "ist zusammengesetzt aus","to": ["64068","64082","64089"]},{"via": "spezialisiert","to": ["63781"]},{"via": "wird unterstützt von","to": ["57642"]},{"via": "zugewiesen an","to": ["63954","63956","63961","65436","66358","66360","67914","67923"]}]
 ,
-"239559" : [{"via": "ist Teil von","to": ["230840"]},{"via": "löst aus","to": ["239575"]}]
+"67338" : [{"via": "assoziiert mit","to": ["63716","64857"]}]
 ,
-"230843" : [{"via": "ausgelöst von","to": ["235809","235827"]},{"via": "bekommt Input von","to": ["230616","230816"]},{"via": "hat eine Zuweisung von","to": ["235176","237748"]},{"via": "ist Teil von","to": ["238297"]},{"via": "ist zusammengesetzt aus","to": ["235825","235829","235833","235846"]},{"via": "löst aus","to": ["235837"]},{"via": "realisiert","to": ["232125"]},{"via": "wird unterstützt von","to": ["230802","235152"]},{"via": "wird verfeinert in","to": ["230844"]}]
+"63716" : [{"via": "assoziiert mit","to": ["65060","65104","67338","67353"]},{"via": "bekommt Input von","to": ["63838","67316","67325"]},{"via": "ist zusammengesetzt aus","to": ["63706","63718","63779","63783","63793"]},{"via": "wird unterstützt von","to": ["57445","57812","58265","58307","58321"]},{"via": "zugewiesen an","to": ["57210","57213","57235","57246","57249","57385","63748","63919","63922","63959","64134","64139","64346","64350","64354","64359","64361","64372","64406","64412","64770","65021","65063","65343","65442","65454","66057","66209","66358","66360","66484","66488","66622","66634","66636","67142","67144","67256","67301","67428","67441","67443","67925"]}]
 ,
-"235846" : [{"via": "ausgelöst von","to": ["235829"]},{"via": "ist Teil von","to": ["230843"]},{"via": "löst aus","to": ["235825"]},{"via": "wird unterstützt von","to": ["235952"]}]
+"64857" : [{"via": "assoziiert mit","to": ["67338"]},{"via": "ist zusammengesetzt aus","to": ["64844"]},{"via": "wird unterstützt von","to": ["58311"]},{"via": "zugewiesen an","to": ["64727","65837"]}]
 ,
-"235825" : [{"via": "ausgelöst von","to": ["235846"]},{"via": "ist Teil von","to": ["230843"]},{"via": "löst aus","to": ["235833"]}]
+"65060" : [{"via": "assoziiert mit","to": ["63716"]},{"via": "wird unterstützt von","to": ["58307"]},{"via": "zugewiesen an","to": ["65068"]}]
 ,
-"235829" : [{"via": "ist Teil von","to": ["230843"]},{"via": "löst aus","to": ["235846"]},{"via": "wird unterstützt von","to": ["235138"]}]
+"66284" : [{"via": "assoziiert mit","to": ["66278","66282"]}]
 ,
-"235833" : [{"via": "ausgelöst von","to": ["235825"]},{"via": "ist Teil von","to": ["230843"]},{"via": "wird unterstützt von","to": ["235112"]}]
+"66239" : [{"via": "assoziiert mit","to": ["66237","66248","66256","66258","66266"]}]
 ,
-"230601" : [{"via": "ausgelöst von","to": ["236117"]},{"via": "hat eine Zuweisung von","to": ["235173"]},{"via": "ist zusammengesetzt aus","to": ["236103","236113","236115","236119"]},{"via": "löst aus","to": ["236109"]},{"via": "realisiert","to": ["236133"]},{"via": "sendet Output an","to": ["230751"]},{"via": "wird unterstützt von","to": ["230964","230979"]},{"via": "wird verfeinert in","to": ["230602"]}]
+"66266" : [{"via": "assoziiert mit","to": ["66237","66239","66258","66260","66282"]}]
 ,
-"236115" : [{"via": "ist Teil von","to": ["230601"]},{"via": "löst aus","to": ["236119"]},{"via": "wird unterstützt von","to": ["230979","237376"]}]
+"66258" : [{"via": "assoziiert mit","to": ["66237","66239","66266","66278","66282"]}]
 ,
-"236103" : [{"via": "ausgelöst von","to": ["236119"]},{"via": "ist Teil von","to": ["230601"]},{"via": "löst aus","to": ["236113"]},{"via": "wird unterstützt von","to": ["230979","237376"]}]
+"66254" : [{"via": "assoziiert mit","to": ["66264","66282"]}]
 ,
-"236113" : [{"via": "ausgelöst von","to": ["236103"]},{"via": "ist Teil von","to": ["230601"]},{"via": "wird unterstützt von","to": ["230979","237376"]}]
+"66262" : [{"via": "assoziiert mit","to": ["66248"]}]
 ,
-"236119" : [{"via": "ausgelöst von","to": ["236115"]},{"via": "ist Teil von","to": ["230601"]},{"via": "löst aus","to": ["236103"]},{"via": "wird unterstützt von","to": ["230979","237376"]}]
+"66278" : [{"via": "assoziiert mit","to": ["66258","66284"]}]
 ,
-"230616" : [{"via": "ausgelöst von","to": ["239501"]},{"via": "bekommt Input von","to": ["230840"]},{"via": "ist zusammengesetzt aus","to": ["238506","238508","238510"]},{"via": "löst aus","to": ["235809","237505"]},{"via": "realisiert","to": ["232125"]},{"via": "sendet Output an","to": ["230843"]},{"via": "wird unterstützt von","to": ["230802","238528"]},{"via": "wird verfeinert in","to": ["230617"]}]
+"66268" : [{"via": "assoziiert mit","to": ["66237"]}]
 ,
-"238510" : [{"via": "ausgelöst von","to": ["238508"]},{"via": "hat eine Zuweisung von","to": ["237748"]},{"via": "ist Teil von","to": ["230616"]},{"via": "wird unterstützt von","to": ["230955"]}]
+"66282" : [{"via": "assoziiert mit","to": ["66252","66254","66258","66266","66284"]}]
 ,
-"238508" : [{"via": "ausgelöst von","to": ["238506"]},{"via": "hat eine Zuweisung von","to": ["235176"]},{"via": "ist Teil von","to": ["230616"]},{"via": "löst aus","to": ["238510"]},{"via": "wird unterstützt von","to": ["232023"]}]
+"66241" : [{"via": "assoziiert mit","to": ["66252"]}]
 ,
-"238506" : [{"via": "hat eine Zuweisung von","to": ["235176"]},{"via": "ist Teil von","to": ["230616"]},{"via": "löst aus","to": ["238508"]},{"via": "wird unterstützt von","to": ["232023"]}]
+"66252" : [{"via": "assoziiert mit","to": ["66241","66246","66260","66282"]}]
 ,
-"230649" : [{"via": "ausgelöst von","to": ["236398","236410"]},{"via": "bekommt Input von","to": ["230751","230768"]},{"via": "ist zusammengesetzt aus","to": ["236380","236392","236394","236403"]},{"via": "löst aus","to": ["236396"]},{"via": "realisiert","to": ["232332"]},{"via": "sendet Output an","to": ["230811"]},{"via": "wird verfeinert in","to": ["230650"]}]
+"66246" : [{"via": "assoziiert mit","to": ["66252"]}]
 ,
-"236403" : [{"via": "ausgelöst von","to": ["236380"]},{"via": "hat eine Zuweisung von","to": ["235173"]},{"via": "ist Teil von","to": ["230649"]},{"via": "löst aus","to": ["236394"]},{"via": "wird unterstützt von","to": ["230678","235339","241187","241224"]}]
+"66248" : [{"via": "assoziiert mit","to": ["66239","66262"]}]
 ,
-"236394" : [{"via": "ausgelöst von","to": ["236403"]},{"via": "hat eine Zuweisung von","to": ["235176"]},{"via": "ist Teil von","to": ["230649"]},{"via": "wird unterstützt von","to": ["230802","235474","241228"]}]
+"66256" : [{"via": "assoziiert mit","to": ["66237","66239"]}]
 ,
-"236380" : [{"via": "ausgelöst von","to": ["236392"]},{"via": "hat eine Zuweisung von","to": ["235173"]},{"via": "ist Teil von","to": ["230649"]},{"via": "ist zusammengesetzt aus","to": ["236385","236405"]},{"via": "löst aus","to": ["236403"]}]
+"66237" : [{"via": "assoziiert mit","to": ["66239","66256","66258","66266","66268"]}]
 ,
-"236385" : [{"via": "ist Teil von","to": ["236380"]},{"via": "wird unterstützt von","to": ["230678","235339","241187"]}]
+"66260" : [{"via": "assoziiert mit","to": ["66252","66266"]}]
 ,
-"236405" : [{"via": "ist Teil von","to": ["236380"]},{"via": "wird unterstützt von","to": ["230678","236242","241224"]}]
+"66264" : [{"via": "assoziiert mit","to": ["66254"]}]
 ,
-"236392" : [{"via": "hat eine Zuweisung von","to": ["235173"]},{"via": "ist Teil von","to": ["230649"]},{"via": "löst aus","to": ["236380"]},{"via": "wird unterstützt von","to": ["230678","237225","241230"]}]
+"68454" : [{"via": "ausgelöst von","to": ["57080"]},{"via": "löst aus","to": ["57213"]}]
 ,
-"235639" : [{"via": "bekommt Input von","to": ["230743","230805"]},{"via": "ist zusammengesetzt aus","to": ["230746","230811","230827"]},{"via": "löst aus","to": ["235644","236569"]},{"via": "realisiert","to": ["232127"]}]
+"68446" : [{"via": "ausgelöst von","to": ["57112"]},{"via": "löst aus","to": ["57080"]}]
 ,
-"230811" : [{"via": "ausgelöst von","to": ["236396","239757"]},{"via": "bekommt Input von","to": ["230649","230669"]},{"via": "hat eine Zuweisung von","to": ["235176"]},{"via": "ist Teil von","to": ["235639"]},{"via": "ist zusammengesetzt aus","to": ["235117","235119","235124","235130","235136"]},{"via": "löst aus","to": ["236578","240204"]},{"via": "realisiert","to": ["232127"]},{"via": "wird unterstützt von","to": ["230802","235152"]},{"via": "wird verfeinert in","to": ["230812"]}]
+"68462" : [{"via": "ausgelöst von","to": ["57080"]},{"via": "löst aus","to": ["57196"]}]
 ,
-"235117" : [{"via": "ausgelöst von","to": ["235130"]},{"via": "ist Teil von","to": ["230811"]},{"via": "wird unterstützt von","to": ["235104","235155"]}]
+"68488" : [{"via": "ausgelöst von","to": ["57196"]}]
 ,
-"235124" : [{"via": "ist Teil von","to": ["230811"]},{"via": "löst aus","to": ["235136"]},{"via": "wird unterstützt von","to": ["235138"]}]
+"68503" : [{"via": "ausgelöst von","to": ["57241"]}]
 ,
-"235130" : [{"via": "ausgelöst von","to": ["235119"]},{"via": "ist Teil von","to": ["230811"]},{"via": "löst aus","to": ["235117"]},{"via": "wird unterstützt von","to": ["235112"]}]
+"68735" : [{"via": "ausgelöst von","to": ["57091"]}]
 ,
-"235136" : [{"via": "ausgelöst von","to": ["235124"]},{"via": "ist Teil von","to": ["230811"]},{"via": "löst aus","to": ["235119"]},{"via": "wird unterstützt von","to": ["235121"]}]
+"68749" : [{"via": "löst aus","to": ["57091"]}]
 ,
-"235119" : [{"via": "ausgelöst von","to": ["235136"]},{"via": "ist Teil von","to": ["230811"]},{"via": "löst aus","to": ["235130"]}]
+"68845" : [{"via": "ausgelöst von","to": ["57213"]}]
 ,
-"230827" : [{"via": "ausgelöst von","to": ["236578"]},{"via": "bekommt Input von","to": ["230717","230743","230805"]},{"via": "hat eine Zuweisung von","to": ["235176"]},{"via": "ist Teil von","to": ["235639"]},{"via": "ist zusammengesetzt aus","to": ["236572","236581","236583","236585"]},{"via": "löst aus","to": ["235644","236569","236590","236597","236611"]},{"via": "realisiert","to": ["232127"]},{"via": "wird unterstützt von","to": ["230802","235152"]},{"via": "wird verfeinert in","to": ["230828"]}]
+"68326" : [{"via": "ausgelöst von","to": ["57052"]}]
 ,
-"236585" : [{"via": "ist Teil von","to": ["230827"]},{"via": "wird unterstützt von","to": ["239873"]}]
+"68320" : [{"via": "löst aus","to": ["57052"]}]
 ,
-"236581" : [{"via": "ist Teil von","to": ["230827"]}]
+"66657" : [{"via": "ausgelöst von","to": ["57167"]}]
 ,
-"236583" : [{"via": "ist Teil von","to": ["230827"]}]
+"66867" : [{"via": "ausgelöst von","to": ["57246"]},{"via": "löst aus","to": ["57224"]}]
 ,
-"236572" : [{"via": "ist Teil von","to": ["230827"]}]
+"66852" : [{"via": "ausgelöst von","to": ["57224"]}]
 ,
-"230746" : [{"via": "ausgelöst von","to": ["236590"]},{"via": "bekommt Input von","to": ["230717","230743","230805"]},{"via": "ist Teil von","to": ["235639"]},{"via": "ist zusammengesetzt aus","to": ["238626","238671"]},{"via": "löst aus","to": ["235644","236569","236597","237349","238669"]},{"via": "realisiert","to": ["232127"]},{"via": "wird unterstützt von","to": ["230802","235152"]},{"via": "wird verfeinert in","to": ["230747"]}]
+"67299" : [{"via": "ausgelöst von","to": ["57152","57246"]},{"via": "löst aus","to": ["57112"]}]
 ,
-"238671" : [{"via": "ausgelöst von","to": ["238626"]},{"via": "hat eine Zuweisung von","to": ["235176"]},{"via": "ist Teil von","to": ["230746"]},{"via": "löst aus","to": ["235207"]},{"via": "wird unterstützt von","to": ["235104"]}]
+"67903" : [{"via": "löst aus","to": ["57651"]}]
 ,
-"238626" : [{"via": "hat eine Zuweisung von","to": ["235176"]},{"via": "ist Teil von","to": ["230746"]},{"via": "ist zusammengesetzt aus","to": ["238631","238665"]},{"via": "löst aus","to": ["238671"]}]
+"67898" : [{"via": "ausgelöst von","to": ["57651"]}]
 ,
-"238665" : [{"via": "ist Teil von","to": ["238626"]}]
+"68085" : [{"via": "ausgelöst von","to": ["57129"]}]
 ,
-"238631" : [{"via": "ist Teil von","to": ["238626"]}]
+"68172" : [{"via": "löst aus","to": ["57068","57216"]}]
 ,
-"230768" : [{"via": "ausgelöst von","to": ["237166"]},{"via": "bekommt Input von","to": ["230751"]},{"via": "ist zusammengesetzt aus","to": ["237151","237156","237181","237185","237187"]},{"via": "löst aus","to": ["236398"]},{"via": "realisiert","to": ["232332"]},{"via": "sendet Output an","to": ["230649","230669"]},{"via": "wird unterstützt von","to": ["230678","230781","230949","230952"]},{"via": "wird verfeinert in","to": ["230620"]}]
+"68154" : [{"via": "ausgelöst von","to": ["57246"]},{"via": "löst aus","to": ["57022"]}]
 ,
-"237187" : [{"via": "ausgelöst von","to": ["237151"]},{"via": "hat eine Zuweisung von","to": ["236300"]},{"via": "ist Teil von","to": ["230768"]},{"via": "löst aus","to": ["237185"]},{"via": "wird unterstützt von","to": ["230952","232151"]}]
+"68246" : [{"via": "ausgelöst von","to": ["57246"]},{"via": "löst aus","to": ["57241"]}]
 ,
-"237151" : [{"via": "ausgelöst von","to": ["237181"]},{"via": "hat eine Zuweisung von","to": ["235173"]},{"via": "ist Teil von","to": ["230768"]},{"via": "löst aus","to": ["237187"]},{"via": "wird unterstützt von","to": ["230949","232411"]}]
+"68256" : [{"via": "ausgelöst von","to": ["57246"]}]
 ,
-"237181" : [{"via": "ausgelöst von","to": ["237156"]},{"via": "hat eine Zuweisung von","to": ["235173"]},{"via": "ist Teil von","to": ["230768"]},{"via": "löst aus","to": ["237151"]},{"via": "wird unterstützt von","to": ["230678","238895"]}]
+"68222" : [{"via": "ausgelöst von","to": ["57246"]},{"via": "löst aus","to": ["57207"]}]
 ,
-"237156" : [{"via": "ausgelöst von","to": ["235684"]},{"via": "ist Teil von","to": ["230768"]},{"via": "löst aus","to": ["237181"]},{"via": "wird unterstützt von","to": ["230678","238884"]}]
+"70932" : [{"via": "ausgelöst von","to": ["57112"]}]
 ,
-"237185" : [{"via": "ausgelöst von","to": ["237187"]},{"via": "hat eine Zuweisung von","to": ["235173"]},{"via": "ist Teil von","to": ["230768"]},{"via": "wird unterstützt von","to": ["230678","230949","232414","238904"]}]
+"71115" : [{"via": "löst aus","to": ["57019"]}]
 ,
-"230765" : [{"via": "ausgelöst von","to": ["236836","237520"]},{"via": "ist zusammengesetzt aus","to": ["236830","236834","236844"]},{"via": "realisiert","to": ["232125"]},{"via": "sendet Output an","to": ["230808","230840"]},{"via": "wird unterstützt von","to": ["230926","231966"]},{"via": "wird verfeinert in","to": ["230766"]}]
+"64131" : [{"via": "ausgelöst von","to": ["57152","57235","64127"]},{"via": "löst aus","to": ["57147"]}]
 ,
-"236844" : [{"via": "hat eine Zuweisung von","to": ["235176","237748"]},{"via": "ist Teil von","to": ["230765"]},{"via": "löst aus","to": ["236830"]},{"via": "wird unterstützt von","to": ["230802","235474","235952"]}]
+"65444" : [{"via": "ausgelöst von","to": ["57210","57246"]},{"via": "löst aus","to": ["57171"]}]
 ,
-"236834" : [{"via": "ausgelöst von","to": ["236830"]},{"via": "hat eine Zuweisung von","to": ["235176","237748"]},{"via": "ist Teil von","to": ["230765"]},{"via": "wird unterstützt von","to": ["230802","235138","235474","236830"]}]
+"65819" : [{"via": "ausgelöst von","to": ["57164"]},{"via": "löst aus","to": ["57177"]}]
 ,
-"236830" : [{"via": "ausgelöst von","to": ["236844"]},{"via": "hat eine Zuweisung von","to": ["235596"]},{"via": "ist Teil von","to": ["230765"]},{"via": "löst aus","to": ["236834"]},{"via": "unterstützt","to": ["236834"]},{"via": "wird unterstützt von","to": ["230967","232262"]}]
+"65999" : [{"via": "ausgelöst von","to": ["57152"]},{"via": "löst aus","to": ["56970","57091"]}]
 ,
-"230816" : [{"via": "ausgelöst von","to": ["237362"]},{"via": "ist zusammengesetzt aus","to": ["235449","235453","235456","235458"]},{"via": "löst aus","to": ["235827"]},{"via": "realisiert","to": ["232125"]},{"via": "sendet Output an","to": ["230843"]},{"via": "wird verfeinert in","to": ["230644"]}]
+"65990" : [{"via": "ausgelöst von","to": ["56970"]},{"via": "löst aus","to": ["66012"]}]
 ,
-"235456" : [{"via": "ausgelöst von","to": ["235449"]},{"via": "hat eine Zuweisung von","to": ["235596"]},{"via": "ist Teil von","to": ["230816"]},{"via": "löst aus","to": ["235458"]},{"via": "wird unterstützt von","to": ["230926","230967","230973","231966","232262","235468"]}]
+"66012" : [{"via": "ausgelöst von","to": ["65990"]},{"via": "löst aus","to": ["57218"]}]
 ,
-"235458" : [{"via": "ausgelöst von","to": ["235456"]},{"via": "hat eine Zuweisung von","to": ["235176"]},{"via": "ist Teil von","to": ["230816"]},{"via": "wird unterstützt von","to": ["230802","231966","235474"]}]
+"66142" : [{"via": "ausgelöst von","to": ["57210"]},{"via": "löst aus","to": ["57246"]}]
 ,
-"235449" : [{"via": "ausgelöst von","to": ["235453"]},{"via": "hat eine Zuweisung von","to": ["235596"]},{"via": "ist Teil von","to": ["230816"]},{"via": "löst aus","to": ["235456"]},{"via": "wird unterstützt von","to": ["230926","230967","230973","231966","232262","235488"]}]
+"66126" : [{"via": "ausgelöst von","to": ["57022"]},{"via": "löst aus","to": ["57210"]}]
 ,
-"235453" : [{"via": "hat eine Zuweisung von","to": ["235596"]},{"via": "ist Teil von","to": ["230816"]},{"via": "löst aus","to": ["235449"]},{"via": "wird unterstützt von","to": ["230973","235488"]}]
+"66146" : [{"via": "ausgelöst von","to": ["57210"]},{"via": "löst aus","to": ["57171"]}]
 ,
-"230751" : [{"via": "ausgelöst von","to": ["236109"]},{"via": "bekommt Input von","to": ["230601"]},{"via": "ist zusammengesetzt aus","to": ["235678","235682","235698"]},{"via": "löst aus","to": ["236410","237166"]},{"via": "realisiert","to": ["232332"]},{"via": "sendet Output an","to": ["230649","230768"]},{"via": "wird unterstützt von","to": ["230678","230682","230736","230779","230851","230941","241142"]},{"via": "wird verfeinert in","to": ["230752"]}]
+"66205" : [{"via": "löst aus","to": ["57019"]}]
 ,
-"235678" : [{"via": "ausgelöst von","to": ["235698"]},{"via": "hat eine Zuweisung von","to": ["235173"]},{"via": "ist Teil von","to": ["230751"]},{"via": "löst aus","to": ["235682"]},{"via": "wird unterstützt von","to": ["230678","236023"]}]
+"66194" : [{"via": "ausgelöst von","to": ["57019"]}]
 ,
-"235682" : [{"via": "ausgelöst von","to": ["235678"]},{"via": "hat eine Zuweisung von","to": ["235173"]},{"via": "ist Teil von","to": ["230751"]},{"via": "ist zusammengesetzt aus","to": ["235684","235686","235688"]},{"via": "wird unterstützt von","to": ["230678","236018"]}]
+"65224" : [{"via": "ausgelöst von","to": ["57152","57235"]},{"via": "löst aus","to": ["57129"]}]
 ,
-"235686" : [{"via": "ist Teil von","to": ["235682"]}]
+"65214" : [{"via": "ausgelöst von","to": ["57235"]},{"via": "löst aus","to": ["57152"]}]
 ,
-"235684" : [{"via": "ist Teil von","to": ["235682"]},{"via": "löst aus","to": ["237156"]}]
+"65238" : [{"via": "ausgelöst von","to": ["57235"]},{"via": "löst aus","to": ["56970"]}]
 ,
-"235688" : [{"via": "ist Teil von","to": ["235682"]}]
+"64302" : [{"via": "ausgelöst von","to": ["57022"]},{"via": "löst aus","to": ["57249"]}]
 ,
-"235698" : [{"via": "hat eine Zuweisung von","to": ["235173"]},{"via": "ist Teil von","to": ["230751"]},{"via": "löst aus","to": ["235678"]},{"via": "wird unterstützt von","to": ["230678","236018"]}]
+"64365" : [{"via": "ausgelöst von","to": ["57216"]},{"via": "löst aus","to": ["57068"]}]
 ,
-"239223" : [{"via": "sendet Output an","to": ["230678"]},{"via": "unterstützt","to": ["239287"]}]
+"64320" : [{"via": "ausgelöst von","to": ["57218"]},{"via": "löst aus","to": ["57249"]}]
 ,
-"235696" : [{"via": "bekommt Input von","to": ["230678","230926","230949","230967","230979"]},{"via": "sendet Output an","to": ["230678"]}]
+"64328" : [{"via": "ausgelöst von","to": ["57249"]},{"via": "löst aus","to": ["57210"]}]
 ,
-"232334" : [{"via": "realisiert","to": ["230871"]}]
+"64382" : [{"via": "ausgelöst von","to": ["57068"]},{"via": "löst aus","to": ["57167"]}]
 ,
-"241835" : [{"via": "assoziiert mit","to": ["237008","237072"]}]
+"64647" : [{"via": "ausgelöst von","to": ["57009"]},{"via": "löst aus","to": ["57164"]}]
 ,
-"241399" : [{"via": "assoziiert mit","to": ["237072"]}]
+"64655" : [{"via": "löst aus","to": ["57009"]}]
 ,
-"231962" : [{"via": "realisiert","to": ["230926"]}]
+"64714" : [{"via": "ausgelöst von","to": ["57112"]},{"via": "löst aus","to": ["57033"]}]
 ,
-"231960" : [{"via": "realisiert","to": ["230736","230851","230926","230967"]}]
+"64719" : [{"via": "ausgelöst von","to": ["57033"]},{"via": "löst aus","to": ["57080"]}]
 ,
-"231964" : [{"via": "realisiert","to": ["230633","230736","230851","230926","230967","230979"]}]
+"65027" : [{"via": "ausgelöst von","to": ["57177"]},{"via": "löst aus","to": ["57065","57080"]}]
 ,
-"231961" : [{"via": "realisiert","to": ["230633","230736","230851","230926","230967","230979"]}]
+"65037" : [{"via": "ausgelöst von","to": ["57164"]},{"via": "löst aus","to": ["57065"]}]
 ,
-"231958" : [{"via": "realisiert","to": ["230926"]}]
+"65023" : [{"via": "ausgelöst von","to": ["57065"]},{"via": "löst aus","to": ["57213"]}]
 ,
-"231963" : [{"via": "realisiert","to": ["230736","230851","230926","230967"]}]
+"65191" : [{"via": "ausgelöst von","to": ["57152","57235","64127"]},{"via": "löst aus","to": ["57207"]}]
 ,
-"232091" : [{"via": "realisiert","to": ["230836"]}]
+"65203" : [{"via": "ausgelöst von","to": ["57213"]},{"via": "löst aus","to": ["57235"]}]
 ,
-"232103" : [{"via": "realisiert","to": ["230730","230964"]}]
+"72856" : [{"via": "ist realisiert von","to": ["72854"]}]
 ,
-"232101" : [{"via": "realisiert","to": ["230730"]}]
+"71090" : [{"via": "unterstützt","to": ["61943"]},{"via": "wird unterstützt von","to": ["61943"]}]
 ,
-"232182" : [{"via": "realisiert","to": ["230633","230979"]}]
+"71085" : [{"via": "ist Teil von","to": ["61943"]}]
 ,
-"232205" : [{"via": "realisiert","to": ["230964"]}]
+"71087" : [{"via": "ist Teil von","to": ["61943"]}]
 ,
-"232181" : [{"via": "realisiert","to": ["230633","230979"]}]
+"61918" : [{"via": "ist zusammengesetzt aus","to": ["61940","61951"]},{"via": "unterstützt","to": ["57202"]},{"via": "wird unterstützt von","to": ["57202"]}]
 ,
-"232177" : [{"via": "realisiert","to": ["230979"]}]
+"61940" : [{"via": "ist Teil von","to": ["61918"]}]
 ,
-"232180" : [{"via": "realisiert","to": ["230633","230979"]}]
+"61951" : [{"via": "ist Teil von","to": ["61918"]}]
 ,
-"232282" : [{"via": "realisiert","to": ["230736"]}]
+"61945" : [{"via": "ist zusammengesetzt aus","to": ["61947","61949"]},{"via": "wird unterstützt von","to": ["57202"]}]
 ,
-"232228" : [{"via": "realisiert","to": ["230851","230967"]}]
+"61949" : [{"via": "ist Teil von","to": ["61945"]}]
 ,
-"232230" : [{"via": "realisiert","to": ["230851","230967"]}]
+"61947" : [{"via": "ist Teil von","to": ["61945"]}]
 ,
-"232407" : [{"via": "realisiert","to": ["230949"]}]
+"61943" : [{"via": "ist zusammengesetzt aus","to": ["61916","61927","61955","61957","61959","71085","71087"]},{"via": "unterstützt","to": ["57202","71090"]},{"via": "wird unterstützt von","to": ["71090"]}]
 ,
-"232405" : [{"via": "realisiert","to": ["230949"]}]
+"61916" : [{"via": "ist Teil von","to": ["61943"]}]
 ,
-"232400" : [{"via": "realisiert","to": ["230949"]}]
+"61927" : [{"via": "ist Teil von","to": ["61943"]}]
 ,
-"232409" : [{"via": "realisiert","to": ["230949"]}]
+"61957" : [{"via": "ist Teil von","to": ["61943"]}]
 ,
-"235762" : [{"via": "sendet Output an","to": ["235787"]}]
+"61955" : [{"via": "ist Teil von","to": ["61943"]}]
 ,
-"235772" : [{"via": "bekommt Input von","to": ["235778"]},{"via": "sendet Output an","to": ["235751","235778","235787","235796"]}]
+"61959" : [{"via": "ist Teil von","to": ["61943"]}]
 ,
-"235739" : [{"via": "bekommt Input von","to": ["235751","235787"]},{"via": "sendet Output an","to": ["235751","235787"]}]
+"61961" : [{"via": "ist zusammengesetzt aus","to": ["61953","61963","61965","61967"]},{"via": "wird unterstützt von","to": ["57202"]}]
 ,
-"235751" : [{"via": "bekommt Input von","to": ["235739","235772","235787"]},{"via": "sendet Output an","to": ["235739","235787"]}]
+"61963" : [{"via": "ist Teil von","to": ["61961"]}]
 ,
-"235778" : [{"via": "bekommt Input von","to": ["235772"]},{"via": "sendet Output an","to": ["235772","235796"]}]
+"61967" : [{"via": "ist Teil von","to": ["61961"]}]
 ,
-"235784" : [{"via": "bekommt Input von","to": ["230851"]},{"via": "realisiert","to": ["236876","240068"]}]
+"61965" : [{"via": "ist Teil von","to": ["61961"]}]
 ,
-"235796" : [{"via": "bekommt Input von","to": ["235772","235778"]}]
+"61953" : [{"via": "ist Teil von","to": ["61961"]}]
 ,
-"235787" : [{"via": "bekommt Input von","to": ["235739","235751","235762","235772"]},{"via": "sendet Output an","to": ["235739","235751"]}]
+"57202" : [{"via": "assoziiert mit","to": ["61680","61683","61691","61701","61722"]},{"via": "ist zusammengesetzt aus","to": ["58653","58654","58967","59670"]},{"via": "realisiert","to": ["61695"]},{"via": "unterstützt","to": ["61918","61945","61961"]},{"via": "wird unterstützt von","to": ["57366","61918","61943"]},{"via": "wird verfeinert in","to": ["57203"]}]
 ,
-"236088" : [{"via": "assoziiert mit","to": ["230730"]}]
+"59670" : [{"via": "ist Teil von","to": ["57202"]},{"via": "ist realisiert von","to": ["57009"]},{"via": "realisiert","to": ["61716"]},{"via": "wird unterstützt von","to": ["57094"]}]
 ,
-"236536" : [{"via": "bekommt Input von","to": ["235178","236536"]},{"via": "sendet Output an","to": ["236536","236539"]}]
+"58653" : [{"via": "ist Teil von","to": ["57202"]},{"via": "ist realisiert von","to": ["56970","57019","57033","57052","57068","57080","57091","57112","57129","57147","57152","57167","57196","57207","57213","57216","57235","64127","66934","66936","66957","66968","66970","66973"]},{"via": "realisiert","to": ["61697"]},{"via": "wird unterstützt von","to": ["57094","57155","57366","58047","58165","58185","58221","58232","58244","58252","58254"]}]
 ,
-"236539" : [{"via": "bekommt Input von","to": ["235178","236536"]}]
+"58654" : [{"via": "ist Teil von","to": ["57202"]},{"via": "ist realisiert von","to": ["57065","57164","57177","57188","57340"]},{"via": "realisiert","to": ["61699"]},{"via": "wird unterstützt von","to": ["57155","57205","57366","58047","58221","58230","58232"]}]
 ,
-"237601" : [{"via": "bekommt Input von","to": ["235178"]},{"via": "sendet Output an","to": ["235178"]}]
+"58967" : [{"via": "assoziiert mit","to": ["66951"]},{"via": "ist Teil von","to": ["57202"]},{"via": "ist realisiert von","to": ["57022","57171","57210","57218","57224","57241","57246","57249","66939","66951"]},{"via": "realisiert","to": ["61703"]},{"via": "wird unterstützt von","to": ["57094","57155","57366","58232","58244","58252"]}]
 ,
-"237891" : [{"via": "bekommt Input von","to": ["235166","235594"]},{"via": "sendet Output an","to": ["235166","235258","235594"]}]
+"59257" : [{"via": "aggregiert von","to": ["58937","58959"]},{"via": "realisiert","to": ["58252"]},{"via": "zugegriffen von","to": ["58265"]}]
 ,
-"237889" : [{"via": "bekommt Input von","to": ["235253","235601"]},{"via": "sendet Output an","to": ["235253","235260","235601"]}]
+"59265" : [{"via": "realisiert","to": ["58252"]},{"via": "zugegriffen von","to": ["58265"]}]
 ,
-"237924" : [{"via": "bekommt Input von","to": ["235587"]},{"via": "sendet Output an","to": ["235256","235587"]}]
+"59286" : [{"via": "aggregiert","to": ["58736","58971","59088","59119","59120","59287","65531","65546","65598","65669"]},{"via": "realisiert","to": ["58252","58254"]},{"via": "zugegriffen von","to": ["58265"]}]
 ,
-"237905" : [{"via": "bekommt Input von","to": ["235178","235587"]},{"via": "ist Teil von","to": ["237748"]},{"via": "sendet Output an","to": ["235178","235256","235587"]}]
+"59287" : [{"via": "aggregiert von","to": ["59286"]},{"via": "realisiert","to": ["58252"]},{"via": "zugegriffen von","to": ["58265"]}]
 ,
-"242382" : [{"via": "ist Teil von","to": ["237748"]}]
+"59285" : [{"via": "realisiert","to": ["58252"]},{"via": "zugegriffen von","to": ["58265"]}]
 ,
-"242401" : [{"via": "ist Teil von","to": ["237748"]}]
+"59636" : [{"via": "realisiert","to": ["58207"]},{"via": "zugegriffen von","to": ["64271"]}]
 ,
-"238761" : [{"via": "sendet Output an","to": ["236287"]}]
+"59686" : [{"via": "aggregiert","to": ["58769","65595","65600","65612","65654","65660","65676"]},{"via": "realisiert","to": ["57094"]}]
 ,
-"239627" : [{"via": "bekommt Input von","to": ["235178"]},{"via": "ist Teil von","to": ["235173"]}]
+"59682" : [{"via": "realisiert","to": ["57094"]}]
 ,
-"236291" : [{"via": "ist Teil von","to": ["235251"]},{"via": "sendet Output an","to": ["235178","235249","236287"]}]
+"59684" : [{"via": "realisiert","to": ["57094"]}]
 ,
-"236284" : [{"via": "ist Teil von","to": ["235251"]},{"via": "sendet Output an","to": ["235178","235249","236287"]}]
+"58633" : [{"via": "assoziiert mit","to": ["58631"]},{"via": "realisiert","to": ["58047"]},{"via": "spezialisiert","to": ["65610"]}]
 ,
-"236287" : [{"via": "bekommt Input von","to": ["236284","236289","236291","238761"]},{"via": "ist Teil von","to": ["236300"]},{"via": "sendet Output an","to": ["235249"]}]
+"58631" : [{"via": "aggregiert von","to": ["65669"]},{"via": "assoziiert mit","to": ["58633","70476","71860"]},{"via": "realisiert","to": ["58047"]}]
 ,
-"236289" : [{"via": "ist Teil von","to": ["235251"]},{"via": "sendet Output an","to": ["235178","235249","236287"]}]
+"58635" : [{"via": "realisiert","to": ["58047"]}]
 ,
-"235178" : [{"via": "bekommt Input von","to": ["235168","235256","235580","235587","236284","236289","236291","237601","237905"]},{"via": "ist Teil von","to": ["235176"]},{"via": "sendet Output an","to": ["235168","235256","235587","236536","236539","237601","237905","239627"]}]
+"58634" : [{"via": "aggregiert von","to": ["65669"]},{"via": "realisiert","to": ["58047","58221"]}]
 ,
-"235164" : [{"via": "ist Teil von","to": ["235190"]},{"via": "sendet Output an","to": ["235166"]}]
+"58632" : [{"via": "realisiert","to": ["58047","58221"]},{"via": "spezialisiert","to": ["65610"]}]
 ,
-"235166" : [{"via": "bekommt Input von","to": ["235164","235188","235258","235594","237891"]},{"via": "ist Teil von","to": ["235176"]},{"via": "sendet Output an","to": ["235258","235594","237891"]}]
+"58740" : [{"via": "realisiert","to": ["57155","58221"]}]
 ,
-"235168" : [{"via": "bekommt Input von","to": ["235178"]},{"via": "ist Teil von","to": ["235173"]},{"via": "sendet Output an","to": ["235178"]}]
+"58736" : [{"via": "aggregiert von","to": ["58937","59286","65669"]},{"via": "realisiert","to": ["58221","58232"]},{"via": "zugegriffen von","to": ["58265"]}]
 ,
-"235188" : [{"via": "ist Teil von","to": ["235173"]},{"via": "sendet Output an","to": ["235166"]}]
+"58771" : [{"via": "realisiert","to": ["58221"]}]
 ,
-"235258" : [{"via": "bekommt Input von","to": ["235166","237891"]},{"via": "ist Teil von","to": ["235251"]},{"via": "sendet Output an","to": ["235166"]}]
+"58767" : [{"via": "realisiert","to": ["57155","58221"]},{"via": "spezialisiert","to": ["65550","65585"]}]
 ,
-"235253" : [{"via": "bekommt Input von","to": ["235260","235580","235601","237889"]},{"via": "ist Teil von","to": ["235176"]},{"via": "sendet Output an","to": ["235260","235601","237889"]}]
+"58794" : [{"via": "realisiert","to": ["58165","58244"]},{"via": "zugegriffen von","to": ["58265","58307"]}]
 ,
-"235260" : [{"via": "bekommt Input von","to": ["235253","237889"]},{"via": "ist Teil von","to": ["235251"]},{"via": "sendet Output an","to": ["235253"]}]
+"58773" : [{"via": "realisiert","to": ["58221"]}]
 ,
-"235263" : [{"via": "bekommt Input von","to": ["235256","235587"]},{"via": "ist Teil von","to": ["235176"]},{"via": "sendet Output an","to": ["235256","235587"]}]
+"58769" : [{"via": "aggregiert von","to": ["59686"]},{"via": "realisiert","to": ["58221"]}]
 ,
-"235249" : [{"via": "bekommt Input von","to": ["236284","236287","236289","236291"]},{"via": "ist Teil von","to": ["235176"]},{"via": "sendet Output an","to": ["235256"]}]
+"58917" : [{"via": "realisiert","to": ["58185"]},{"via": "spezialisiert","to": ["58959"]}]
 ,
-"235256" : [{"via": "bekommt Input von","to": ["235178","235249","235263","237905","237924"]},{"via": "ist Teil von","to": ["235173"]},{"via": "sendet Output an","to": ["235178","235263"]}]
+"58942" : [{"via": "realisiert","to": ["57155","58244"]},{"via": "spezialisiert","to": ["65550"]}]
 ,
-"235587" : [{"via": "bekommt Input von","to": ["235178","235263","237905","237924"]},{"via": "ist Teil von","to": ["235173"]},{"via": "sendet Output an","to": ["235178","235263","237905","237924"]}]
+"58937" : [{"via": "aggregiert","to": ["58736","59010","59088","59119","59120","59257","65593"]},{"via": "aggregiert von","to": ["65531"]},{"via": "realisiert","to": ["57155","58232"]},{"via": "zugegriffen von","to": ["58287"]}]
 ,
-"235601" : [{"via": "bekommt Input von","to": ["235253","237889"]},{"via": "ist Teil von","to": ["235596"]},{"via": "sendet Output an","to": ["235253","237889"]}]
+"58971" : [{"via": "aggregiert von","to": ["59286"]},{"via": "realisiert","to": ["57155","58232","58252"]},{"via": "zugegriffen von","to": ["58265"]}]
 ,
-"235594" : [{"via": "bekommt Input von","to": ["235166","237891"]},{"via": "ist Teil von","to": ["235596"]},{"via": "sendet Output an","to": ["235166","237891"]}]
+"58963" : [{"via": "realisiert","to": ["57155","58232","58244"]},{"via": "spezialisiert","to": ["65550"]},{"via": "zugegriffen von","to": ["58265"]}]
 ,
-"235580" : [{"via": "ist Teil von","to": ["235596"]},{"via": "sendet Output an","to": ["235178","235253"]}]
+"58957" : [{"via": "realisiert","to": ["57155","58232","58252"]},{"via": "spezialisiert","to": ["58959"]},{"via": "zugegriffen von","to": ["57812","58265","70341"]}]
 ,
-"239294" : [{"via": "hat eine Zuweisung von","to": ["230678"]},{"via": "ist zusammengesetzt aus","to": ["239283","239287","239304"]},{"via": "realisiert","to": ["239308"]}]
+"58955" : [{"via": "realisiert","to": ["57155","58232","58252"]},{"via": "spezialisiert","to": ["58959"]},{"via": "zugegriffen von","to": ["57812","58095","58287"]}]
 ,
-"239287" : [{"via": "ausgelöst von","to": ["239283"]},{"via": "ist Teil von","to": ["239294"]},{"via": "löst aus","to": ["239304"]},{"via": "wird unterstützt von","to": ["232210","239223"]}]
+"58961" : [{"via": "realisiert","to": ["57155"]}]
 ,
-"239283" : [{"via": "ist Teil von","to": ["239294"]},{"via": "löst aus","to": ["239287"]},{"via": "wird unterstützt von","to": ["232208"]}]
+"58953" : [{"via": "realisiert","to": ["57155","58232","58252"]},{"via": "zugegriffen von","to": ["57445","58265"]}]
 ,
-"239304" : [{"via": "ausgelöst von","to": ["239287"]},{"via": "ist Teil von","to": ["239294"]}]
+"59008" : [{"via": "realisiert","to": ["58230"]},{"via": "spezialisiert","to": ["59011"]}]
 ,
-"240068" : [{"via": "ist realisiert von","to": ["235784"]}]
+"59010" : [{"via": "aggregiert","to": ["65642"]},{"via": "aggregiert von","to": ["58937"]},{"via": "realisiert","to": ["58230","58232"]},{"via": "zugegriffen von","to": ["58265","58287"]}]
 ,
-"240072" : [{"via": "löst aus","to": ["240079"]},{"via": "wird unterstützt von","to": ["232226"]}]
+"59011" : [{"via": "aggregiert","to": ["65642"]},{"via": "realisiert","to": ["58230"]},{"via": "spezialisiert","to": ["65606"]},{"via": "wird spezialisert durch","to": ["59008"]}]
 ,
-"240066" : [{"via": "ausgelöst von","to": ["240079"]}]
+"58973" : [{"via": "realisiert","to": ["57155","58252"]},{"via": "spezialisiert","to": ["58959"]}]
 ,
-"240079" : [{"via": "ausgelöst von","to": ["240072"]},{"via": "löst aus","to": ["240066"]}]
+"59012" : [{"via": "aggregiert","to": ["65642"]},{"via": "realisiert","to": ["58230"]},{"via": "spezialisiert","to": ["65606"]}]
 ,
-"242314" : [{"via": "ausgelöst von","to": ["242319"]},{"via": "ist realisiert von","to": ["242325"]},{"via": "realisiert","to": ["242321"]}]
+"58959" : [{"via": "aggregiert","to": ["59257"]},{"via": "aggregiert von","to": ["65531"]},{"via": "realisiert","to": ["57155"]},{"via": "wird spezialisert durch","to": ["58917","58955","58957","58965","58973"]}]
 ,
-"242319" : [{"via": "löst aus","to": ["242314"]}]
+"58965" : [{"via": "aggregiert","to": ["65646"]},{"via": "realisiert","to": ["57155","58232","58252"]},{"via": "spezialisiert","to": ["58959"]}]
 ,
-"242325" : [{"via": "realisiert","to": ["242314"]}]
+"58969" : [{"via": "realisiert","to": ["57155"]},{"via": "spezialisiert","to": ["65550"]}]
 ,
-"237762" : [{"via": "sendet Output an","to": ["235205"]}]
+"58975" : [{"via": "realisiert","to": ["57155","58254"]}]
 ,
-"235205" : [{"via": "bekommt Input von","to": ["235203","237762"]},{"via": "ist Teil von","to": ["230926"]},{"via": "sendet Output an","to": ["235203"]}]
+"59120" : [{"via": "aggregiert von","to": ["58937","59286"]},{"via": "realisiert","to": ["58232","58252"]},{"via": "spezialisiert","to": ["65523","65646"]},{"via": "zugegriffen von","to": ["58265"]}]
 ,
-"235203" : [{"via": "bekommt Input von","to": ["235205"]},{"via": "ist Teil von","to": ["230926"]},{"via": "sendet Output an","to": ["235205"]},{"via": "zugreift","to": ["236978"]}]
+"59088" : [{"via": "aggregiert","to": ["65606","65646"]},{"via": "aggregiert von","to": ["58937","59286"]},{"via": "realisiert","to": ["58232","58252"]},{"via": "zugegriffen von","to": ["58265","58287"]}]
 ,
-"236396" : [{"via": "ausgelöst von","to": ["230649"]},{"via": "löst aus","to": ["230811"]}]
+"59119" : [{"via": "aggregiert von","to": ["58937","59286"]},{"via": "realisiert","to": ["58232","58252"]},{"via": "zugegriffen von","to": ["58265"]}]
 ,
-"236398" : [{"via": "ausgelöst von","to": ["230768"]},{"via": "löst aus","to": ["230649","230669"]}]
+"59178" : [{"via": "realisiert","to": ["57366","58207"]}]
 ,
-"236410" : [{"via": "ausgelöst von","to": ["230751"]},{"via": "löst aus","to": ["230649"]}]
+"65523" : [{"via": "aggregiert von","to": ["65593"]},{"via": "wird spezialisert durch","to": ["59120"]}]
 ,
-"236611" : [{"via": "ausgelöst von","to": ["230827"]},{"via": "löst aus","to": ["230576"]}]
+"65531" : [{"via": "aggregiert","to": ["58937","58959","65550","65585"]},{"via": "aggregiert von","to": ["59286"]}]
 ,
-"236569" : [{"via": "ausgelöst von","to": ["230746","230827","235639"]},{"via": "löst aus","to": ["230805"]}]
+"65550" : [{"via": "aggregiert von","to": ["65531"]},{"via": "wird spezialisert durch","to": ["58767","58942","58963","58969"]}]
 ,
-"236597" : [{"via": "ausgelöst von","to": ["230746","230827"]},{"via": "löst aus","to": ["230717"]}]
+"65574" : [{"via": "aggregiert von","to": ["65595","65676"]},{"via": "zugegriffen von","to": ["58265"]}]
 ,
-"236578" : [{"via": "ausgelöst von","to": ["230811"]},{"via": "löst aus","to": ["230827"]}]
+"65590" : [{"via": "aggregiert","to": ["65612"]}]
 ,
-"236590" : [{"via": "ausgelöst von","to": ["230827"]},{"via": "löst aus","to": ["230746"]}]
+"65585" : [{"via": "aggregiert von","to": ["65531","65669"]},{"via": "wird spezialisert durch","to": ["58767"]}]
 ,
-"236836" : [{"via": "ausgelöst von","to": ["230808","230840"]},{"via": "löst aus","to": ["230765"]}]
+"65593" : [{"via": "aggregiert","to": ["65523"]},{"via": "aggregiert von","to": ["58937"]}]
 ,
-"237166" : [{"via": "ausgelöst von","to": ["230751"]},{"via": "löst aus","to": ["230768"]}]
+"65546" : [{"via": "aggregiert von","to": ["59286"]}]
 ,
-"237349" : [{"via": "ausgelöst von","to": ["230746"]},{"via": "löst aus","to": ["230576","230689"]}]
+"65598" : [{"via": "aggregiert von","to": ["59286"]}]
 ,
-"237362" : [{"via": "ausgelöst von","to": ["237340"]},{"via": "löst aus","to": ["230816"]}]
+"65606" : [{"via": "aggregiert von","to": ["59088"]},{"via": "spezialisiert","to": ["65646"]},{"via": "wird spezialisert durch","to": ["59011","59012"]}]
 ,
-"237340" : [{"via": "ausgelöst von","to": ["230576"]},{"via": "löst aus","to": ["237362"]}]
+"65610" : [{"via": "aggregiert von","to": ["65669"]},{"via": "assoziiert mit","to": ["71860"]},{"via": "wird spezialisert durch","to": ["58632","58633"]}]
 ,
-"237505" : [{"via": "ausgelöst von","to": ["230616"]},{"via": "löst aus","to": ["230808"]}]
+"65640" : [{"via": "spezialisiert","to": ["65624"]}]
 ,
-"237520" : [{"via": "ausgelöst von","to": ["230808"]},{"via": "löst aus","to": ["230765"]}]
+"65642" : [{"via": "aggregiert von","to": ["59010","59011","59012","65652"]}]
 ,
-"237517" : [{"via": "ausgelöst von","to": ["230808"]},{"via": "löst aus","to": ["230840"]}]
+"65644" : [{"via": "spezialisiert","to": ["65624"]}]
 ,
-"237569" : [{"via": "ausgelöst von","to": ["230612"]}]
+"65646" : [{"via": "aggregiert von","to": ["58965","59088"]},{"via": "wird spezialisert durch","to": ["59120","65606"]}]
 ,
-"237578" : [{"via": "löst aus","to": ["230612"]}]
+"65624" : [{"via": "wird spezialisert durch","to": ["65635","65640","65644","65652","65654"]}]
 ,
-"238061" : [{"via": "ausgelöst von","to": ["230761"]}]
+"65612" : [{"via": "aggregiert","to": ["65676"]},{"via": "aggregiert von","to": ["59686","65590"]}]
 ,
-"238208" : [{"via": "ausgelöst von","to": ["230818"]}]
+"65595" : [{"via": "aggregiert","to": ["65574"]},{"via": "aggregiert von","to": ["59686"]}]
 ,
-"238224" : [{"via": "ausgelöst von","to": ["230840"]},{"via": "löst aus","to": ["230818"]}]
+"65652" : [{"via": "aggregiert","to": ["65642"]},{"via": "spezialisiert","to": ["65624"]}]
 ,
-"242374" : [{"via": "löst aus","to": ["230612"]}]
+"65654" : [{"via": "aggregiert von","to": ["59686"]},{"via": "spezialisiert","to": ["65624"]}]
 ,
-"238669" : [{"via": "ausgelöst von","to": ["230746","230840"]},{"via": "löst aus","to": ["230708"]}]
+"65635" : [{"via": "spezialisiert","to": ["65624"]}]
 ,
-"239442" : [{"via": "ausgelöst von","to": ["230717"]}]
+"65600" : [{"via": "aggregiert von","to": ["59686"]}]
 ,
-"239501" : [{"via": "ausgelöst von","to": ["230840"]},{"via": "löst aus","to": ["230616"]}]
+"65669" : [{"via": "aggregiert","to": ["58631","58634","58736","65585","65610"]},{"via": "aggregiert von","to": ["59286"]}]
 ,
-"239568" : [{"via": "ausgelöst von","to": ["230840"]},{"via": "löst aus","to": ["230805"]}]
+"65660" : [{"via": "aggregiert von","to": ["59686"]}]
 ,
-"239519" : [{"via": "löst aus","to": ["230656","230814"]}]
+"65676" : [{"via": "aggregiert","to": ["65574"]},{"via": "aggregiert von","to": ["59686","65612"]}]
 ,
-"239589" : [{"via": "ausgelöst von","to": ["230840"]},{"via": "löst aus","to": ["230830"]}]
+"71113" : [{"via": "unterstützt","to": ["57164"]}]
 ,
-"239600" : [{"via": "ausgelöst von","to": ["230840"]}]
+"57188" : [{"via": "ist realisiert von","to": ["58287","59445"]},{"via": "realisiert","to": ["58654"]},{"via": "unterstützt","to": ["57164"]},{"via": "wird verfeinert in","to": ["57183"]}]
 ,
-"239668" : [{"via": "löst aus","to": ["230640"]}]
+"57340" : [{"via": "realisiert","to": ["57366","58654"]},{"via": "unterstützt","to": ["57164"]},{"via": "wird spezialisert durch","to": ["65484","65488"]},{"via": "wird verfeinert in","to": ["57298"]}]
 ,
-"239673" : [{"via": "ausgelöst von","to": ["230640"]}]
+"65484" : [{"via": "ist realisiert von","to": ["64271"]},{"via": "spezialisiert","to": ["57340"]}]
 ,
-"239750" : [{"via": "ausgelöst von","to": ["230708"]},{"via": "löst aus","to": ["230669"]}]
+"65488" : [{"via": "spezialisiert","to": ["57340"]}]
 ,
-"239757" : [{"via": "ausgelöst von","to": ["230669"]},{"via": "löst aus","to": ["230811"]}]
+"61324" : [{"via": "ist zusammengesetzt aus","to": ["57660","58183","58207","58674"]}]
 ,
-"239765" : [{"via": "ausgelöst von","to": ["230669"]},{"via": "löst aus","to": ["230790"]}]
+"58183" : [{"via": "assoziiert mit","to": ["62155"]},{"via": "ist Teil von","to": ["61324"]},{"via": "wird verfeinert in","to": ["58042"]}]
 ,
-"239791" : [{"via": "ausgelöst von","to": ["230790"]}]
+"58207" : [{"via": "ist Teil von","to": ["61324"]},{"via": "ist realisiert von","to": ["58425","58837","59178","59195","59228","59397","59443","59593","59619","59636"]},{"via": "wird verfeinert in","to": ["58163"]}]
 ,
-"239806" : [{"via": "ausgelöst von","to": ["230830"]}]
+"58674" : [{"via": "ist Teil von","to": ["61324"]}]
 ,
-"240087" : [{"via": "ausgelöst von","to": ["230689"]}]
+"57366" : [{"via": "ist realisiert von","to": ["57340","57356","58872","59165","59168","59178"]},{"via": "unterstützt","to": ["57202","58653","58654","58967"]},{"via": "wird verfeinert in","to": ["57367"]}]
 ,
-"240102" : [{"via": "löst aus","to": ["230689"]}]
+"57660" : [{"via": "ist Teil von","to": ["61324"]},{"via": "wird verfeinert in","to": ["57661"]}]
 ,
-"240204" : [{"via": "ausgelöst von","to": ["230811"]}]
+"61333" : [{"via": "ist zusammengesetzt aus","to": ["57763","58250","58679","58680","61402","61524"]}]
 ,
-"235644" : [{"via": "ausgelöst von","to": ["230746","230827","235639"]},{"via": "löst aus","to": ["230743"]}]
+"61402" : [{"via": "assoziiert mit","to": ["62161","62177"]},{"via": "ist Teil von","to": ["61333"]},{"via": "ist zusammengesetzt aus","to": ["57826","58204"]}]
 ,
-"235809" : [{"via": "ausgelöst von","to": ["230616"]},{"via": "löst aus","to": ["230843"]}]
+"58204" : [{"via": "ist Teil von","to": ["61402"]},{"via": "wird verfeinert in","to": ["58205"]}]
 ,
-"235827" : [{"via": "ausgelöst von","to": ["230816"]},{"via": "löst aus","to": ["230843"]}]
+"58680" : [{"via": "ist Teil von","to": ["61333"]}]
 ,
-"235872" : [{"via": "ausgelöst von","to": ["230814"]},{"via": "löst aus","to": ["230656"]}]
+"57826" : [{"via": "ist Teil von","to": ["61402"]},{"via": "wird verfeinert in","to": ["57459"]}]
 ,
-"235837" : [{"via": "ausgelöst von","to": ["230843"]},{"via": "löst aus","to": ["230808"]}]
+"61524" : [{"via": "ist Teil von","to": ["61333"]}]
 ,
-"235889" : [{"via": "ausgelöst von","to": ["230656"]},{"via": "löst aus","to": ["230761"]}]
+"58250" : [{"via": "ist Teil von","to": ["61333"]},{"via": "wird verfeinert in","to": ["58210"]}]
 ,
-"236109" : [{"via": "ausgelöst von","to": ["230601"]},{"via": "löst aus","to": ["230751"]}]
+"58679" : [{"via": "ist Teil von","to": ["61333"]}]
 ,
-"236117" : [{"via": "löst aus","to": ["230601"]}]
+"57763" : [{"via": "ist Teil von","to": ["61333"]},{"via": "wird verfeinert in","to": ["57764"]}]
 ,
-"236182" : [{"via": "ausgelöst von","to": ["230622"]},{"via": "löst aus","to": ["230669"]}]
+"61410" : [{"via": "ist zusammengesetzt aus","to": ["57691","58242","58682","61412","61415","61426"]}]
 ,
-"236177" : [{"via": "ausgelöst von","to": ["230708"]},{"via": "löst aus","to": ["230622"]}]
+"61412" : [{"via": "ist Teil von","to": ["61410"]},{"via": "ist zusammengesetzt aus","to": ["58059","58174"]}]
 ,
-"241697" : [{"via": "ausgelöst von","to": ["230708"]}]
+"58059" : [{"via": "ist Teil von","to": ["61412"]},{"via": "wird verfeinert in","to": ["58060"]}]
 ,
-"239123" : [{"via": "assoziiert mit","to": ["239128"]},{"via": "ist realisiert von","to": ["230799"]}]
+"58174" : [{"via": "ist Teil von","to": ["61412"]},{"via": "wird verfeinert in","to": ["58175"]}]
 ,
-"239153" : [{"via": "ist realisiert von","to": ["232125"]}]
+"61426" : [{"via": "ist Teil von","to": ["61410"]}]
 ,
-"239141" : [{"via": "ist realisiert von","to": ["232332"]}]
+"61415" : [{"via": "assoziiert mit","to": ["62217","71701"]},{"via": "ist Teil von","to": ["61410"]},{"via": "ist zusammengesetzt aus","to": ["58238","58678","58681","58683"]}]
 ,
-"239149" : [{"via": "ist realisiert von","to": ["232127"]}]
+"58238" : [{"via": "ist Teil von","to": ["61415"]},{"via": "wird verfeinert in","to": ["58189"]}]
 ,
-"239143" : [{"via": "ist realisiert von","to": ["236133"]}]
+"58230" : [{"via": "ist realisiert von","to": ["58873","59008","59010","59011","59012","59018","59020"]},{"via": "unterstützt","to": ["58654"]},{"via": "wird verfeinert in","to": ["57028"]}]
 ,
-"242321" : [{"via": "ist realisiert von","to": ["242314"]}]
+"58683" : [{"via": "ist Teil von","to": ["61415"]}]
 ,
-"242294" : [{"via": "assoziiert mit","to": ["242295","242298","242300","242302","242304"]}]
+"58681" : [{"via": "ist Teil von","to": ["61415"]}]
 ,
-"239128" : [{"via": "assoziiert mit","to": ["230799","239123"]}]
+"58678" : [{"via": "ist Teil von","to": ["61415"]}]
 ,
-"239135" : [{"via": "assoziiert mit","to": ["230799"]}]
+"58234" : [{"via": "wird verfeinert in","to": ["57056"]}]
 ,
-"239131" : [{"via": "assoziiert mit","to": ["230799"]}]
+"58242" : [{"via": "ist Teil von","to": ["61410"]},{"via": "wird verfeinert in","to": ["57381"]}]
 ,
-"239137" : [{"via": "assoziiert mit","to": ["230799"]}]
+"58682" : [{"via": "assoziiert mit","to": ["62132","62219"]},{"via": "ist Teil von","to": ["61410"]}]
 ,
-"239133" : [{"via": "assoziiert mit","to": ["230799"]}]
+"57691" : [{"via": "ist Teil von","to": ["61410"]},{"via": "wird verfeinert in","to": ["57280"]}]
 ,
-"242298" : [{"via": "assoziiert mit","to": ["242294"]}]
+"61428" : [{"via": "ist zusammengesetzt aus","to": ["58047","58196","58221"]}]
 ,
-"242302" : [{"via": "assoziiert mit","to": ["242294"]}]
+"58047" : [{"via": "ist Teil von","to": ["61428"]},{"via": "ist realisiert von","to": ["58628","58631","58632","58633","58634","58635","58637","58638","58639","58640"]},{"via": "unterstützt","to": ["58653","58654"]},{"via": "wird verfeinert in","to": ["58048"]}]
 ,
-"242300" : [{"via": "assoziiert mit","to": ["242294"]}]
+"58196" : [{"via": "ist Teil von","to": ["61428"]},{"via": "wird verfeinert in","to": ["58197"]}]
 ,
-"242304" : [{"via": "assoziiert mit","to": ["242294"]}]
+"58221" : [{"via": "assoziiert mit","to": ["61980"]},{"via": "ist Teil von","to": ["61428"]},{"via": "ist realisiert von","to": ["58632","58634","58640","58736","58738","58740","58744","58746","58750","58753","58755","58757","58759","58762","58763","58764","58765","58767","58769","58771","58773"]},{"via": "unterstützt","to": ["58653","58654"]},{"via": "wird verfeinert in","to": ["58069"]}]
 ,
-"242295" : [{"via": "assoziiert mit","to": ["242294"]}]
+"61382" : [{"via": "ist zusammengesetzt aus","to": ["57155","58180","58225","58232","58252","58677"]}]
 ,
-"237616" : [{"via": "assoziiert mit","to": ["237627"]}]
+"58180" : [{"via": "ist Teil von","to": ["61382"]},{"via": "wird verfeinert in","to": ["58181"]}]
 ,
-"237641" : [{"via": "assoziiert mit","to": ["237612","237614","237633","237635","237657"]}]
+"58165" : [{"via": "ist realisiert von","to": ["58413","58423","58794"]},{"via": "unterstützt","to": ["58653"]},{"via": "wird verfeinert in","to": ["58166"]}]
 ,
-"237612" : [{"via": "assoziiert mit","to": ["237614","237631","237633","237641","237643"]}]
+"58185" : [{"via": "ist realisiert von","to": ["58831","58917","58920","58922"]},{"via": "unterstützt","to": ["58653"]},{"via": "wird verfeinert in","to": ["58186"]}]
 ,
-"237633" : [{"via": "assoziiert mit","to": ["237612","237614","237641","237653","237657"]}]
+"58232" : [{"via": "ist Teil von","to": ["61382"]},{"via": "ist realisiert von","to": ["58736","58833","58835","58937","58953","58955","58957","58963","58965","58971","59010","59088","59090","59095","59100","59107","59109","59111","59113","59116","59119","59120"]},{"via": "unterstützt","to": ["58653","58654","58967"]},{"via": "wird verfeinert in","to": ["58192"]}]
 ,
-"237621" : [{"via": "assoziiert mit","to": ["237627"]}]
+"58244" : [{"via": "ist realisiert von","to": ["56970","58265","58794","58942","58963","59155"]},{"via": "unterstützt","to": ["58653","58967"]},{"via": "wird verfeinert in","to": ["58202"]}]
 ,
-"237631" : [{"via": "assoziiert mit","to": ["237612","237614"]}]
+"58225" : [{"via": "ist Teil von","to": ["61382"]},{"via": "wird verfeinert in","to": ["58226"]}]
 ,
-"237635" : [{"via": "assoziiert mit","to": ["237627","237641"]}]
+"58252" : [{"via": "ist Teil von","to": ["61382"]},{"via": "ist realisiert von","to": ["58757","58953","58955","58957","58965","58971","58973","59088","59119","59120","59257","59262","59265","59276","59278","59280","59282","59285","59286","59287","70373"]},{"via": "unterstützt","to": ["58653","58967"]},{"via": "wird verfeinert in","to": ["57968"]}]
 ,
-"237623" : [{"via": "assoziiert mit","to": ["237614","237637"]}]
+"58254" : [{"via": "ist realisiert von","to": ["58975","59286","59306","59307"]},{"via": "unterstützt","to": ["58653"]},{"via": "wird verfeinert in","to": ["58213"]}]
 ,
-"237614" : [{"via": "assoziiert mit","to": ["237612","237623","237631","237633","237641"]}]
+"58677" : [{"via": "ist Teil von","to": ["61382"]}]
 ,
-"237629" : [{"via": "assoziiert mit","to": ["237639","237657"]}]
+"57094" : [{"via": "assoziiert mit","to": ["62201"]},{"via": "ist realisiert von","to": ["58394","58422","58424","59278","59325","59682","59684","59686"]},{"via": "unterstützt","to": ["58653","58967","59670"]},{"via": "wird verfeinert in","to": ["57095"]}]
 ,
-"237637" : [{"via": "assoziiert mit","to": ["237623"]}]
+"57155" : [{"via": "assoziiert mit","to": ["62165","62215","62221"]},{"via": "ist Teil von","to": ["61382"]},{"via": "ist realisiert von","to": ["58740","58767","58931","58932","58933","58934","58935","58937","58942","58953","58955","58957","58959","58961","58963","58965","58969","58971","58973","58975","70315","70370"]},{"via": "unterstützt","to": ["58653","58654","58967"]},{"via": "wird verfeinert in","to": ["57156"]}]
 ,
-"237627" : [{"via": "assoziiert mit","to": ["237616","237621","237635","237657"]}]
+"57205" : [{"via": "assoziiert mit","to": ["61883","61891"]},{"via": "ist realisiert von","to": ["59367","70375"]},{"via": "unterstützt","to": ["58654"]},{"via": "wird verfeinert in","to": ["56997"]}]
 ,
-"237639" : [{"via": "assoziiert mit","to": ["237629"]}]
+"68730" : [{"via": "hat eine Zuweisung von","to": ["63620"]},{"via": "unterstützt","to": ["63600","63613","68706","68721"]}]
 ,
-"237653" : [{"via": "assoziiert mit","to": ["237633","237659"]}]
+"68721" : [{"via": "hat eine Zuweisung von","to": ["58287"]},{"via": "unterstützt","to": ["63611"]},{"via": "wird unterstützt von","to": ["68730"]}]
 ,
-"237643" : [{"via": "assoziiert mit","to": ["237612"]}]
+"68706" : [{"via": "hat eine Zuweisung von","to": ["57642"]},{"via": "unterstützt","to": ["63611"]},{"via": "wird unterstützt von","to": ["68730"]}]
 ,
-"237659" : [{"via": "assoziiert mit","to": ["237653","237657"]}]
+"66629" : [{"via": "wird unterstützt von","to": ["58738"]}]
 ,
-"237657" : [{"via": "assoziiert mit","to": ["237627","237629","237633","237641","237659"]}]
+"67439" : [{"via": "hat eine Zuweisung von","to": ["58265"]},{"via": "unterstützt","to": ["57207"]}]
 ,
-"236300" : [{"via": "assoziiert mit","to": ["238710"]},{"via": "ist zusammengesetzt aus","to": ["236287"]},{"via": "wird unterstützt von","to": ["230952"]},{"via": "zugewiesen an","to": ["236190","237187"]}]
+"59227" : [{"via": "ist realisiert von","to": ["57812"]},{"via": "unterstützt","to": ["57129","57207"]}]
 ,
-"236433" : [{"via": "assoziiert mit","to": ["235176"]},{"via": "wird unterstützt von","to": ["230979"]},{"via": "zugewiesen an","to": ["236441"]}]
+"59228" : [{"via": "ist realisiert von","to": ["57812"]},{"via": "realisiert","to": ["58207"]},{"via": "spezialisiert","to": ["65751"]}]
 ,
-"238723" : [{"via": "aggregiert","to": ["235251","235596","237748","238682","238712","238719"]},{"via": "assoziiert mit","to": ["235176"]}]
+"59262" : [{"via": "ist realisiert von","to": ["58265"]},{"via": "realisiert","to": ["58252"]},{"via": "unterstützt","to": ["57129","57207","57213","57249"]}]
 ,
-"237748" : [{"via": "aggregiert von","to": ["238723"]},{"via": "ist zusammengesetzt aus","to": ["237905","242382","242401"]},{"via": "wird unterstützt von","to": ["230802","230926","230955"]},{"via": "zugewiesen an","to": ["230808","230840","230843","236834","236844","237725","238510"]}]
+"59278" : [{"via": "ist realisiert von","to": ["58265"]},{"via": "realisiert","to": ["57094","58252"]},{"via": "unterstützt","to": ["57213","57249"]}]
 ,
-"238682" : [{"via": "aggregiert von","to": ["238723"]},{"via": "sendet Output an","to": ["235190","235306"]}]
+"59280" : [{"via": "ist realisiert von","to": ["58265"]},{"via": "realisiert","to": ["58252"]},{"via": "unterstützt","to": ["57152","57210","57235","57249","67428"]}]
 ,
-"238712" : [{"via": "aggregiert","to": ["235251"]},{"via": "aggregiert von","to": ["238723"]},{"via": "wird spezialisert durch","to": ["238731"]}]
+"59276" : [{"via": "ist realisiert von","to": ["58265"]},{"via": "realisiert","to": ["58252"]},{"via": "unterstützt","to": ["57129","57207"]}]
 ,
-"238731" : [{"via": "spezialisiert","to": ["238712"]}]
+"59282" : [{"via": "ist realisiert von","to": ["58265"]},{"via": "realisiert","to": ["58252"]},{"via": "unterstützt","to": ["57213","57249"]}]
 ,
-"238719" : [{"via": "aggregiert von","to": ["238723"]}]
+"59220" : [{"via": "ist realisiert von","to": ["57812"]},{"via": "unterstützt","to": ["57112","57129","57207","59542","63888"]}]
 ,
-"235251" : [{"via": "aggregiert","to": ["235173","238684","238742"]},{"via": "aggregiert von","to": ["238712","238723"]},{"via": "assoziiert mit","to": ["236481","236487"]},{"via": "ist zusammengesetzt aus","to": ["235258","235260","236284","236289","236291"]},{"via": "wird spezialisert durch","to": ["235596"]},{"via": "wird unterstützt von","to": ["230573","230678","230949","230952"]},{"via": "zugewiesen an","to": ["235222","235438","235637","235646","236164","236169","236205","236441","236736","237417","237420","237576","237733","237735","237881","238805"]}]
+"59306" : [{"via": "ist realisiert von","to": ["58265"]},{"via": "realisiert","to": ["58254"]},{"via": "wird unterstützt von","to": ["59307"]}]
 ,
-"238742" : [{"via": "aggregiert von","to": ["235251"]},{"via": "wird spezialisert durch","to": ["235190","238715"]}]
+"59307" : [{"via": "ist realisiert von","to": ["57445"]},{"via": "realisiert","to": ["58254"]},{"via": "unterstützt","to": ["59306"]}]
 ,
-"238715" : [{"via": "assoziiert mit","to": ["238684"]},{"via": "spezialisiert","to": ["238742"]}]
+"59325" : [{"via": "ist realisiert von","to": ["57721"]},{"via": "realisiert","to": ["57094"]},{"via": "unterstützt","to": ["58307","58422","58424"]},{"via": "wird unterstützt von","to": ["58394"]}]
 ,
-"235190" : [{"via": "assoziiert mit","to": ["235173"]},{"via": "bekommt Input von","to": ["238682"]},{"via": "ist zusammengesetzt aus","to": ["235164"]},{"via": "sendet Output an","to": ["238688","238694"]},{"via": "spezialisiert","to": ["238742"]}]
+"59397" : [{"via": "ist realisiert von","to": ["57179"]},{"via": "realisiert","to": ["58207"]},{"via": "spezialisiert","to": ["65751"]}]
 ,
-"238684" : [{"via": "aggregiert von","to": ["235251"]},{"via": "assoziiert mit","to": ["238715"]},{"via": "wird spezialisert durch","to": ["238688","238694"]}]
+"59367" : [{"via": "ist realisiert von","to": ["58287"]},{"via": "realisiert","to": ["57205"]},{"via": "unterstützt","to": ["57065"]}]
 ,
-"238688" : [{"via": "bekommt Input von","to": ["235190"]},{"via": "sendet Output an","to": ["235176"]},{"via": "spezialisiert","to": ["238684"]}]
+"59443" : [{"via": "ist realisiert von","to": ["58287"]},{"via": "realisiert","to": ["58207"]},{"via": "spezialisiert","to": ["65751"]}]
 ,
-"238694" : [{"via": "bekommt Input von","to": ["235190"]},{"via": "sendet Output an","to": ["235176"]},{"via": "spezialisiert","to": ["238684"]}]
+"59444" : [{"via": "ist realisiert von","to": ["58287"]},{"via": "unterstützt","to": ["57164"]}]
 ,
-"235173" : [{"via": "aggregiert von","to": ["235251"]},{"via": "assoziiert mit","to": ["235190"]},{"via": "ist zusammengesetzt aus","to": ["235168","235188","235256","235587","239627"]},{"via": "wird spezialisert durch","to": ["235306","235308"]},{"via": "wird unterstützt von","to": ["230678","230949","230979"]},{"via": "zugewiesen an","to": ["230601","235678","235682","235698","235917","236380","236392","236403","237151","237181","237185"]}]
+"59442" : [{"via": "ist realisiert von","to": ["58287"]},{"via": "unterstützt","to": ["57164"]}]
 ,
-"235306" : [{"via": "bekommt Input von","to": ["238682"]},{"via": "spezialisiert","to": ["235173"]},{"via": "wird unterstützt von","to": ["230678","230682","230851","230946","230967"]}]
+"59445" : [{"via": "hat eine Zuweisung von","to": ["58287"]},{"via": "ist realisiert von","to": ["58287","67950"]},{"via": "realisiert","to": ["57188"]}]
 ,
-"235308" : [{"via": "sendet Output an","to": ["235176"]},{"via": "spezialisiert","to": ["235173"]},{"via": "wird unterstützt von","to": ["230678","230736","230926"]}]
+"59541" : [{"via": "ist realisiert von","to": ["58265"]},{"via": "wird unterstützt von","to": ["58413"]}]
 ,
-"235596" : [{"via": "aggregiert von","to": ["238723"]},{"via": "ist zusammengesetzt aus","to": ["235580","235594","235601"]},{"via": "spezialisiert","to": ["235251"]},{"via": "wird unterstützt von","to": ["230973"]},{"via": "zugewiesen an","to": ["235449","235453","235456","236830","237733","237735","239255","239265"]}]
+"59543" : [{"via": "ist realisiert von","to": ["58265"]},{"via": "unterstützt","to": ["57207"]}]
 ,
-"238710" : [{"via": "assoziiert mit","to": ["235176","236300"]}]
+"59539" : [{"via": "ist realisiert von","to": ["58265"]},{"via": "unterstützt","to": ["57235","66144"]}]
 ,
-"235176" : [{"via": "assoziiert mit","to": ["236433","236477","238710","238723"]},{"via": "bekommt Input von","to": ["235308","238688","238694"]},{"via": "ist zusammengesetzt aus","to": ["235166","235178","235249","235253","235263"]},{"via": "wird unterstützt von","to": ["230573","230781","230802","230926","230979"]},{"via": "zugewiesen an","to": ["230808","230811","230827","230840","230843","235207","235220","235411","235414","235458","235646","235651","235853","235857","235861","235866","235868","235879","235913","235919","236215","236394","236436","236734","236834","236844","237411","237584","237733","237735","237873","237877","238024","238034","238038","238506","238508","238626","238671","238801","238825","238827","239267"]}]
+"59544" : [{"via": "ist realisiert von","to": ["58265"]},{"via": "unterstützt","to": ["57065"]},{"via": "wird unterstützt von","to": ["58935"]}]
 ,
-"236637" : [{"via": "ist zusammengesetzt aus","to": ["236632","236634","236639","236641","242278","242281"]},{"via": "unterstützt","to": ["230799","242276"]},{"via": "wird unterstützt von","to": ["242276"]}]
+"59540" : [{"via": "ist realisiert von","to": ["58265"]},{"via": "unterstützt","to": ["57235"]}]
 ,
-"236632" : [{"via": "ist Teil von","to": ["236637"]}]
+"59542" : [{"via": "ist realisiert von","to": ["58265"]},{"via": "unterstützt","to": ["57112","57129","57207"]},{"via": "wird unterstützt von","to": ["58841","58935","59220"]}]
 ,
-"236639" : [{"via": "ist Teil von","to": ["236637"]}]
+"59593" : [{"via": "ist realisiert von","to": ["57642"]},{"via": "realisiert","to": ["58207"]},{"via": "spezialisiert","to": ["65751"]}]
 ,
-"236641" : [{"via": "ist Teil von","to": ["236637"]}]
+"59619" : [{"via": "ist realisiert von","to": ["57445"]},{"via": "realisiert","to": ["58207"]},{"via": "spezialisiert","to": ["65751"]}]
 ,
-"236634" : [{"via": "ist Teil von","to": ["236637"]}]
+"63888" : [{"via": "unterstützt","to": ["57112"]},{"via": "wird unterstützt von","to": ["58841","58935","59220"]}]
 ,
-"236643" : [{"via": "ist zusammengesetzt aus","to": ["236627","236645","236647","236649"]},{"via": "wird unterstützt von","to": ["230799"]}]
+"63901" : [{"via": "unterstützt","to": ["57112","57129","57207"]},{"via": "wird unterstützt von","to": ["58935"]}]
 ,
-"236645" : [{"via": "ist Teil von","to": ["236643"]}]
+"70518" : [{"via": "unterstützt","to": ["58287"]}]
 ,
-"236647" : [{"via": "ist Teil von","to": ["236643"]}]
+"70500" : [{"via": "unterstützt","to": ["58287"]}]
 ,
-"236649" : [{"via": "ist Teil von","to": ["236643"]}]
+"70509" : [{"via": "unterstützt","to": ["58287"]}]
 ,
-"236627" : [{"via": "ist Teil von","to": ["236643"]}]
+"70495" : [{"via": "unterstützt","to": ["58168","58287"]}]
 ,
-"236657" : [{"via": "wird unterstützt von","to": ["230799"]}]
+"58422" : [{"via": "ist realisiert von","to": ["58307"]},{"via": "realisiert","to": ["57094"]},{"via": "unterstützt","to": ["57009"]},{"via": "wird unterstützt von","to": ["58394","59325"]}]
 ,
-"236665" : [{"via": "unterstützt","to": ["230799"]},{"via": "wird unterstützt von","to": ["230799"]}]
+"58423" : [{"via": "ist realisiert von","to": ["58307"]},{"via": "realisiert","to": ["58165"]}]
 ,
-"242276" : [{"via": "unterstützt","to": ["236637"]},{"via": "wird unterstützt von","to": ["236637"]}]
+"58413" : [{"via": "ist realisiert von","to": ["58307"]},{"via": "realisiert","to": ["58165"]},{"via": "unterstützt","to": ["59541"]}]
 ,
-"242281" : [{"via": "ist Teil von","to": ["236637"]}]
+"58424" : [{"via": "ist realisiert von","to": ["58307"]},{"via": "realisiert","to": ["57094"]},{"via": "unterstützt","to": ["57009"]},{"via": "wird unterstützt von","to": ["58394","59325"]}]
 ,
-"242278" : [{"via": "ist Teil von","to": ["236637"]}]
+"58394" : [{"via": "ist realisiert von","to": ["58168"]},{"via": "realisiert","to": ["57094"]},{"via": "unterstützt","to": ["57721","58168","58307","58422","58424","59325","67939"]}]
 ,
-"230799" : [{"via": "assoziiert mit","to": ["239128","239131","239133","239135","239137"]},{"via": "ist zusammengesetzt aus","to": ["232125","232127","232332","236133"]},{"via": "realisiert","to": ["239123"]},{"via": "unterstützt","to": ["236643","236657","236665"]},{"via": "wird unterstützt von","to": ["230871","236637","236665"]},{"via": "wird verfeinert in","to": ["230800"]}]
+"58395" : [{"via": "ist realisiert von","to": ["58168"]},{"via": "unterstützt","to": ["57721"]}]
 ,
-"236133" : [{"via": "ist Teil von","to": ["230799"]},{"via": "ist realisiert von","to": ["230601"]},{"via": "realisiert","to": ["239143"]}]
+"58396" : [{"via": "ist realisiert von","to": ["58168"]},{"via": "unterstützt","to": ["67944"]}]
 ,
-"232127" : [{"via": "ist Teil von","to": ["230799"]},{"via": "ist realisiert von","to": ["230576","230612","230622","230640","230656","230669","230689","230708","230717","230743","230746","230761","230790","230805","230811","230814","230827","235639","238293","238295","238315","238327","238329","238332"]},{"via": "realisiert","to": ["239149"]},{"via": "wird unterstützt von","to": ["230854","230871","231892"]}]
+"58425" : [{"via": "ist realisiert von","to": ["58307"]},{"via": "realisiert","to": ["58207"]},{"via": "spezialisiert","to": ["65751"]}]
 ,
-"232125" : [{"via": "assoziiert mit","to": ["238310"]},{"via": "ist Teil von","to": ["230799"]},{"via": "ist realisiert von","to": ["230616","230765","230808","230816","230818","230830","230840","230843","238297","238310"]},{"via": "realisiert","to": ["239153"]},{"via": "wird unterstützt von","to": ["230854","230871"]}]
+"58638" : [{"via": "realisiert","to": ["58047"]},{"via": "wird unterstützt von","to": ["58637"]}]
 ,
-"232332" : [{"via": "ist Teil von","to": ["230799"]},{"via": "ist realisiert von","to": ["230649","230751","230768","230779","230941"]},{"via": "realisiert","to": ["239141"]},{"via": "wird unterstützt von","to": ["230871"]}]
+"58639" : [{"via": "hat eine Zuweisung von","to": ["58327"]},{"via": "ist realisiert von","to": ["58327"]},{"via": "realisiert","to": ["58047"]},{"via": "unterstützt","to": ["57177","58637"]},{"via": "wird unterstützt von","to": ["58637"]}]
 ,
-"236368" : [{"via": "aggregiert von","to": ["236950","237030","237070"]},{"via": "zugegriffen von","to": ["230802"]}]
+"58628" : [{"via": "ist realisiert von","to": ["58321"]},{"via": "realisiert","to": ["58047"]},{"via": "unterstützt","to": ["57213","58755"]}]
 ,
-"236370" : [{"via": "aggregiert von","to": ["237070"]}]
+"58637" : [{"via": "ist realisiert von","to": ["58321"]},{"via": "realisiert","to": ["58047"]},{"via": "unterstützt","to": ["57177","58638","58639"]},{"via": "wird unterstützt von","to": ["58639","58640","58738","58750"]}]
 ,
-"236521" : [{"via": "spezialisiert","to": ["236942"]},{"via": "zugegriffen von","to": ["230802"]}]
+"58640" : [{"via": "ist realisiert von","to": ["58311"]},{"via": "realisiert","to": ["58047","58221"]},{"via": "unterstützt","to": ["57177","58637","58750","64727"]}]
 ,
-"236510" : [{"via": "zugegriffen von","to": ["230802","230979"]}]
+"58738" : [{"via": "ist realisiert von","to": ["58327"]},{"via": "realisiert","to": ["58221"]},{"via": "unterstützt","to": ["57177","58637","58762","58764","64706","66629"]}]
 ,
-"236671" : [{"via": "aggregiert","to": ["237046"]},{"via": "spezialisiert","to": ["235446"]}]
+"58744" : [{"via": "ist realisiert von","to": ["58287"]},{"via": "realisiert","to": ["58221"]},{"via": "unterstützt","to": ["57177"]},{"via": "wird unterstützt von","to": ["58750"]}]
 ,
-"236684" : [{"via": "spezialisiert","to": ["235446"]}]
+"58750" : [{"via": "ist realisiert von","to": ["58327"]},{"via": "realisiert","to": ["58221"]},{"via": "unterstützt","to": ["57177","58637","58744","58765","64701"]},{"via": "wird unterstützt von","to": ["58640"]}]
 ,
-"236934" : [{"via": "spezialisiert","to": ["235446"]}]
+"58746" : [{"via": "hat eine Zuweisung von","to": ["58321"]},{"via": "ist realisiert von","to": ["58321"]},{"via": "realisiert","to": ["58221"]},{"via": "unterstützt","to": ["57112"]}]
 ,
-"236899" : [{"via": "aggregiert von","to": ["236986"]}]
+"58753" : [{"via": "ist realisiert von","to": ["58265"]},{"via": "realisiert","to": ["58221"]},{"via": "unterstützt","to": ["57112"]}]
 ,
-"236914" : [{"via": "aggregiert von","to": ["236991"]},{"via": "wird spezialisert durch","to": ["235716"]}]
+"58755" : [{"via": "ist realisiert von","to": ["58265"]},{"via": "realisiert","to": ["58221"]},{"via": "unterstützt","to": ["57213"]},{"via": "wird unterstützt von","to": ["58628"]}]
 ,
-"236922" : [{"via": "aggregiert","to": ["235446","236942","236950","236982"]},{"via": "aggregiert von","to": ["237030"]}]
+"58763" : [{"via": "ist realisiert von","to": ["58265"]},{"via": "realisiert","to": ["58221"]},{"via": "unterstützt","to": ["57213"]}]
 ,
-"236978" : [{"via": "spezialisiert","to": ["235446"]},{"via": "zugegriffen von","to": ["230802","235203"]}]
+"58759" : [{"via": "ist realisiert von","to": ["58287"]},{"via": "realisiert","to": ["58221"]},{"via": "unterstützt","to": ["57177"]}]
 ,
-"236950" : [{"via": "aggregiert","to": ["235676","235711","235716","235718","236368","236991","237062"]},{"via": "aggregiert von","to": ["236922"]},{"via": "zugegriffen von","to": ["230678"]}]
+"58762" : [{"via": "ist realisiert von","to": ["58287"]},{"via": "realisiert","to": ["58221"]},{"via": "unterstützt","to": ["57177"]},{"via": "wird unterstützt von","to": ["58738"]}]
 ,
-"236982" : [{"via": "aggregiert von","to": ["236922","237070"]},{"via": "wird spezialisert durch","to": ["235245"]}]
+"58765" : [{"via": "realisiert","to": ["58221"]},{"via": "wird unterstützt von","to": ["58750"]}]
 ,
-"236991" : [{"via": "aggregiert","to": ["236914"]},{"via": "aggregiert von","to": ["236950"]}]
+"58757" : [{"via": "ist realisiert von","to": ["58265"]},{"via": "realisiert","to": ["58221","58252"]},{"via": "unterstützt","to": ["67301"]}]
 ,
-"236938" : [{"via": "aggregiert von","to": ["237030"]}]
+"58764" : [{"via": "ist realisiert von","to": ["58287"]},{"via": "realisiert","to": ["58221"]},{"via": "unterstützt","to": ["65839"]},{"via": "wird unterstützt von","to": ["58738"]}]
 ,
-"236986" : [{"via": "aggregiert","to": ["236899","236993","236998","237010","237054","237060","237078"]},{"via": "realisiert","to": ["231912"]}]
+"58837" : [{"via": "ist realisiert von","to": ["58095"]},{"via": "realisiert","to": ["58207"]},{"via": "spezialisiert","to": ["65751"]}]
 ,
-"236959" : [{"via": "spezialisiert","to": ["236942"]}]
+"58835" : [{"via": "ist realisiert von","to": ["58095"]},{"via": "realisiert","to": ["58232"]},{"via": "unterstützt","to": ["57065","59109"]}]
 ,
-"236993" : [{"via": "aggregiert","to": ["236969"]},{"via": "aggregiert von","to": ["236986"]}]
+"58831" : [{"via": "ist realisiert von","to": ["58095"]},{"via": "realisiert","to": ["58185"]},{"via": "unterstützt","to": ["57179","58265","58920","58922"]}]
 ,
-"236996" : [{"via": "aggregiert von","to": ["237030"]}]
+"58833" : [{"via": "ist realisiert von","to": ["58095"]},{"via": "realisiert","to": ["58232"]}]
 ,
-"236998" : [{"via": "aggregiert von","to": ["236986"]}]
+"58841" : [{"via": "ist realisiert von","to": ["58095"]},{"via": "unterstützt","to": ["57112","57129","57207","59542","63888"]}]
 ,
-"236948" : [{"via": "spezialisiert","to": ["236942"]}]
+"58872" : [{"via": "ist realisiert von","to": ["58309"]},{"via": "realisiert","to": ["57366"]},{"via": "unterstützt","to": ["65751"]}]
 ,
-"236942" : [{"via": "aggregiert von","to": ["236922"]},{"via": "wird spezialisert durch","to": ["235245","236521","236948","236959"]}]
+"58873" : [{"via": "ist realisiert von","to": ["58309"]},{"via": "realisiert","to": ["58230"]},{"via": "unterstützt","to": ["57164","59107"]}]
 ,
-"236969" : [{"via": "aggregiert von","to": ["236993","237078"]},{"via": "zugegriffen von","to": ["230802"]}]
+"58839" : [{"via": "ist realisiert von","to": ["58095"]},{"via": "unterstützt","to": ["57129","57207"]}]
 ,
-"236971" : [{"via": "spezialisiert","to": ["235446"]},{"via": "zugegriffen von","to": ["230678","230926","230967"]}]
+"58920" : [{"via": "realisiert","to": ["58185"]},{"via": "wird unterstützt von","to": ["58831"]}]
 ,
-"236988" : [{"via": "aggregiert","to": ["237010"]}]
+"58931" : [{"via": "ist realisiert von","to": ["57642"]},{"via": "realisiert","to": ["57155"]},{"via": "wird unterstützt von","to": ["58935"]}]
 ,
-"237052" : [{"via": "aggregiert","to": ["237042"]},{"via": "spezialisiert","to": ["237022"]}]
+"58922" : [{"via": "ist realisiert von","to": ["57179"]},{"via": "realisiert","to": ["58185"]},{"via": "wird unterstützt von","to": ["58831"]}]
 ,
-"237054" : [{"via": "aggregiert von","to": ["236986"]},{"via": "spezialisiert","to": ["237022"]}]
+"58933" : [{"via": "ist realisiert von","to": ["58001"]},{"via": "realisiert","to": ["57155"]},{"via": "unterstützt","to": ["58932"]},{"via": "wird unterstützt von","to": ["58932"]}]
 ,
-"237060" : [{"via": "aggregiert von","to": ["236986"]}]
+"58934" : [{"via": "ist realisiert von","to": ["57445"]},{"via": "realisiert","to": ["57155"]},{"via": "wird unterstützt von","to": ["58935"]}]
 ,
-"237034" : [{"via": "spezialisiert","to": ["237022"]}]
+"58935" : [{"via": "ist realisiert von","to": ["58300"]},{"via": "realisiert","to": ["57155"]},{"via": "unterstützt","to": ["57065","57112","57129","57207","58931","58934","59542","59544","63888","63901"]}]
 ,
-"237044" : [{"via": "spezialisiert","to": ["237022"]}]
+"58932" : [{"via": "ist realisiert von","to": ["58284"]},{"via": "realisiert","to": ["57155"]},{"via": "unterstützt","to": ["58933"]},{"via": "wird unterstützt von","to": ["58933"]}]
 ,
-"237036" : [{"via": "assoziiert mit","to": ["237072"]},{"via": "spezialisiert","to": ["237008"]}]
+"59020" : [{"via": "ist realisiert von","to": ["58331"]},{"via": "realisiert","to": ["58230"]},{"via": "unterstützt","to": ["57164","59107"]}]
 ,
-"237042" : [{"via": "aggregiert von","to": ["235702","235711","235713","237052"]}]
+"59018" : [{"via": "ist realisiert von","to": ["57356"]},{"via": "realisiert","to": ["58230"]},{"via": "unterstützt","to": ["57164","58331","59107"]}]
 ,
-"237062" : [{"via": "aggregiert von","to": ["235446","236950"]},{"via": "zugegriffen von","to": ["230802"]}]
+"59109" : [{"via": "ist realisiert von","to": ["58287"]},{"via": "realisiert","to": ["58232"]},{"via": "unterstützt","to": ["57065"]},{"via": "wird unterstützt von","to": ["58835","59116"]}]
 ,
-"237008" : [{"via": "aggregiert von","to": ["237070"]},{"via": "assoziiert mit","to": ["241835"]},{"via": "wird spezialisert durch","to": ["235238","237036"]}]
+"59090" : [{"via": "ist realisiert von","to": ["57812"]},{"via": "realisiert","to": ["58232"]}]
 ,
-"237004" : [{"via": "aggregiert von","to": ["235676"]},{"via": "spezialisiert","to": ["237046"]},{"via": "wird spezialisert durch","to": ["235702","235713"]}]
+"59095" : [{"via": "ist realisiert von","to": ["57445"]},{"via": "realisiert","to": ["58232"]}]
 ,
-"237040" : [{"via": "spezialisiert","to": ["237022"]}]
+"59100" : [{"via": "ist realisiert von","to": ["57642"]},{"via": "realisiert","to": ["58232"]}]
 ,
-"237022" : [{"via": "wird spezialisert durch","to": ["237034","237040","237044","237052","237054"]}]
+"59107" : [{"via": "ist realisiert von","to": ["58287"]},{"via": "realisiert","to": ["58232"]},{"via": "unterstützt","to": ["57164"]},{"via": "wird unterstützt von","to": ["58873","59018","59020"]}]
 ,
-"237030" : [{"via": "aggregiert","to": ["235573","235676","235716","235718","236368","236922","236938","236996","237070","240435"]},{"via": "zugegriffen von","to": ["230802"]}]
+"59113" : [{"via": "ist realisiert von","to": ["58287"]},{"via": "realisiert","to": ["58232"]},{"via": "unterstützt","to": ["57129","57164"]}]
 ,
-"237010" : [{"via": "aggregiert","to": ["237078"]},{"via": "aggregiert von","to": ["236986","236988"]}]
+"59116" : [{"via": "ist realisiert von","to": ["57812"]},{"via": "realisiert","to": ["58232"]},{"via": "unterstützt","to": ["57065","59109"]}]
 ,
-"237046" : [{"via": "aggregiert von","to": ["235676","236671"]},{"via": "wird spezialisert durch","to": ["235716","237004"]}]
+"59111" : [{"via": "ist realisiert von","to": ["58287"]},{"via": "realisiert","to": ["58232"]},{"via": "unterstützt","to": ["57207"]}]
 ,
-"237072" : [{"via": "aggregiert von","to": ["237070"]},{"via": "assoziiert mit","to": ["237036","241399","241835"]}]
+"59195" : [{"via": "ist realisiert von","to": ["58327"]},{"via": "realisiert","to": ["58207"]},{"via": "spezialisiert","to": ["65751"]}]
 ,
-"237070" : [{"via": "aggregiert","to": ["236368","236370","236982","237008","237072"]},{"via": "aggregiert von","to": ["237030"]}]
+"59155" : [{"via": "ist realisiert von","to": ["58265"]},{"via": "realisiert","to": ["58244"]}]
 ,
-"237078" : [{"via": "aggregiert","to": ["236969"]},{"via": "aggregiert von","to": ["236986","237010"]}]
+"59165" : [{"via": "ist realisiert von","to": ["58331"]},{"via": "realisiert","to": ["57366"]},{"via": "unterstützt","to": ["65751"]}]
 ,
-"237471" : [{"via": "zugegriffen von","to": ["230573","230802","230926","230967"]}]
+"65751" : [{"via": "hat eine Zuweisung von","to": ["64271"]},{"via": "unterstützt","to": ["64630","64636"]},{"via": "wird spezialisert durch","to": ["58425","58837","59195","59228","59397","59443","59593","59619"]},{"via": "wird unterstützt von","to": ["58872","59165"]}]
 ,
-"238388" : [{"via": "realisiert","to": ["231912"]}]
+"64490" : [{"via": "unterstützt","to": ["57129"]}]
 ,
-"238416" : [{"via": "zugegriffen von","to": ["230802"]}]
+"58001" : [{"via": "bekommt Input von","to": ["58284","58333"]},{"via": "realisiert","to": ["58933"]},{"via": "sendet Output an","to": ["58284"]},{"via": "spezialisiert","to": ["58265"]},{"via": "unterstützt","to": ["66373","67146"]},{"via": "wird verfeinert in","to": ["57752"]}]
 ,
-"238394" : [{"via": "realisiert","to": ["231912"]}]
+"58028" : [{"via": "wird verfeinert in","to": ["57364"]}]
 ,
-"239839" : [{"via": "zugegriffen von","to": ["230802"]}]
+"58095" : [{"via": "assoziiert mit","to": ["64953","65114"]},{"via": "bekommt Input von","to": ["58265","58287","58321","58331"]},{"via": "ist realisiert von","to": ["58417","58418","58815","58821","58824","58825"]},{"via": "realisiert","to": ["58831","58833","58835","58837","58839","58841"]},{"via": "sendet Output an","to": ["58265","64185"]},{"via": "unterstützt","to": ["56970","57019","57052","57065","57112","57129","57147","57167","57171","57196","57207","57218","57224","57241","63750","63836","63937","63954","63961","64125","64410","64755","64760","65032","65345","65436","66358","66360","66492","67431","67914","67923"]},{"via": "wird verfeinert in","to": ["58096"]},{"via": "zugreift","to": ["58955"]}]
 ,
-"235245" : [{"via": "realisiert","to": ["231890"]},{"via": "spezialisiert","to": ["236942","236982"]}]
+"58168" : [{"via": "bekommt Input von","to": ["57721"]},{"via": "ist realisiert von","to": ["58391","58392"]},{"via": "realisiert","to": ["58394","58395","58396"]},{"via": "sendet Output an","to": ["57642","58265","58287","58307"]},{"via": "unterstützt","to": ["64641"]},{"via": "wird unterstützt von","to": ["58394","70495"]},{"via": "wird verfeinert in","to": ["58169"]}]
 ,
-"235240" : [{"via": "realisiert","to": ["231890"]}]
+"58265" : [{"via": "bekommt Input von","to": ["57445","57642","57812","58095","58168","58287","58321","58327","58333","64293"]},{"via": "realisiert","to": ["58244","58753","58755","58757","58763","59155","59262","59276","59278","59280","59282","59306","59539","59540","59541","59542","59543","59544"]},{"via": "sendet Output an","to": ["57179","57445","57812","58095","58287","58307","58321","58327","64293"]},{"via": "unterstützt","to": ["56970","57019","57022","57052","57065","57068","57080","57091","57112","57129","57147","57152","57167","57171","57196","57207","57210","57213","57216","57218","57224","57235","57241","57246","57249","57385","63716","63748","63919","63922","63959","64134","64139","64406","64412","64770","65021","65063","65343","65442","65454","66057","66209","66358","66360","66373","66484","66488","66634","67428","67441","67443","67925"]},{"via": "wird spezialisert durch","to": ["58001","58284"]},{"via": "wird unterstützt von","to": ["58831"]},{"via": "wird verfeinert in","to": ["58263"]},{"via": "zugewiesen an","to": ["67439","70373"]},{"via": "zugreift","to": ["58736","58794","58953","58957","58963","58971","59010","59088","59119","59120","59257","59265","59285","59286","59287","65574"]}]
 ,
-"235238" : [{"via": "realisiert","to": ["231890"]},{"via": "spezialisiert","to": ["237008"]}]
+"58284" : [{"via": "bekommt Input von","to": ["58001"]},{"via": "realisiert","to": ["58932"]},{"via": "sendet Output an","to": ["58001"]},{"via": "spezialisiert","to": ["58265"]},{"via": "unterstützt","to": ["67142","67144"]},{"via": "wird verfeinert in","to": ["58285"]}]
 ,
-"235446" : [{"via": "aggregiert","to": ["237062"]},{"via": "aggregiert von","to": ["236922"]},{"via": "wird spezialisert durch","to": ["236671","236684","236934","236971","236978"]}]
+"58287" : [{"via": "bekommt Input von","to": ["57356","58168","58265","58307","58309","58321","58327","58331","58333","63620","64185","64258","67864"]},{"via": "realisiert","to": ["57188","58744","58759","58762","58764","59107","59109","59111","59113","59367","59442","59443","59444","59445"]},{"via": "sendet Output an","to": ["57812","58095","58265","58327","64185","64293"]},{"via": "unterstützt","to": ["56970","57065","57112","57129","57164","57177","57207","63611","63713","63750","63781","63836","63838","64410","64651","64755","64760","65012","65019","65030","65032","65808","65833","65839","67431"]},{"via": "wird unterstützt von","to": ["70495","70500","70509","70518"]},{"via": "wird verfeinert in","to": ["57513"]},{"via": "zugewiesen an","to": ["59445","67950","68721","70315","70368","70375"]},{"via": "zugreift","to": ["58937","58955","59010","59088"]}]
 ,
-"235573" : [{"via": "aggregiert von","to": ["237030"]},{"via": "zugegriffen von","to": ["230802"]}]
+"58323" : [{"via": "wird verfeinert in","to": ["58172"]}]
 ,
-"235676" : [{"via": "aggregiert","to": ["237004","237046"]},{"via": "aggregiert von","to": ["236950","237030"]},{"via": "zugegriffen von","to": ["230678","230802"]}]
+"58331" : [{"via": "bekommt Input von","to": ["57356"]},{"via": "ist realisiert von","to": ["58417","58418","58815","58821","58824","58825"]},{"via": "realisiert","to": ["59020","59165"]},{"via": "sendet Output an","to": ["57179","57445","57642","58095","58287","58327","64271","64293"]},{"via": "unterstützt","to": ["57164","63781","63836","64165","64625"]},{"via": "wird unterstützt von","to": ["59018"]},{"via": "wird verfeinert in","to": ["57792"]}]
 ,
-"235716" : [{"via": "aggregiert von","to": ["236950","237030"]},{"via": "spezialisiert","to": ["236914","237046"]},{"via": "zugegriffen von","to": ["230802"]}]
+"58333" : [{"via": "ist realisiert von","to": ["59376"]},{"via": "ist zusammengesetzt aus","to": ["63620"]},{"via": "sendet Output an","to": ["57445","57642","58001","58265","58287"]},{"via": "wird verfeinert in","to": ["57471"]}]
 ,
-"235711" : [{"via": "aggregiert","to": ["237042"]},{"via": "aggregiert von","to": ["236950"]},{"via": "realisiert","to": ["231917"]},{"via": "zugegriffen von","to": ["230678","230802"]}]
+"63620" : [{"via": "ist Teil von","to": ["58333"]},{"via": "sendet Output an","to": ["57642","58287"]},{"via": "unterstützt","to": ["63600","63613"]},{"via": "zugewiesen an","to": ["68730"]}]
 ,
-"235702" : [{"via": "aggregiert","to": ["237042"]},{"via": "realisiert","to": ["231917"]},{"via": "spezialisiert","to": ["237004"]},{"via": "wird spezialisert durch","to": ["235705"]}]
+"58335" : [{"via": "wird verfeinert in","to": ["58315"]}]
 ,
-"235705" : [{"via": "realisiert","to": ["231917"]},{"via": "spezialisiert","to": ["235702"]}]
+"58300" : [{"via": "assoziiert mit","to": ["63763","63777","64064","64582","64589","64913","64923","64929","64947"]},{"via": "ist realisiert von","to": ["58391","59705"]},{"via": "realisiert","to": ["58935"]},{"via": "unterstützt","to": ["56970","57065","57112","57129","57207","57216","57218","63959","63961","64760","64770","65012","65021","66064","67431","67443"]},{"via": "wird spezialisert durch","to": ["58092","58303"]},{"via": "wird verfeinert in","to": ["58301"]},{"via": "zugewiesen an","to": ["70370"]}]
 ,
-"235713" : [{"via": "aggregiert","to": ["237042"]},{"via": "realisiert","to": ["231917"]},{"via": "spezialisiert","to": ["237004"]}]
+"58092" : [{"via": "spezialisiert","to": ["58300"]},{"via": "wird verfeinert in","to": ["58093"]}]
 ,
-"235718" : [{"via": "aggregiert von","to": ["236950","237030"]},{"via": "zugegriffen von","to": ["230802"]}]
+"58303" : [{"via": "spezialisiert","to": ["58300"]},{"via": "wird verfeinert in","to": ["58075"]}]
 ,
-"240435" : [{"via": "aggregiert von","to": ["237030"]},{"via": "zugegriffen von","to": ["230802"]}]
+"58311" : [{"via": "bekommt Input von","to": ["58327"]},{"via": "realisiert","to": ["58640"]},{"via": "sendet Output an","to": ["58321"]},{"via": "unterstützt","to": ["57080","57177","63781","64727","64857","65837","66622","66634","66636"]},{"via": "wird verfeinert in","to": ["58312"]}]
 ,
-"238359" : [{"via": "unterstützt","to": ["237576"]},{"via": "wird unterstützt von","to": ["238346"]}]
+"58307" : [{"via": "bekommt Input von","to": ["57721","58168","58265"]},{"via": "ist realisiert von","to": ["58408","58410","58415","58416","58417","58418"]},{"via": "realisiert","to": ["58413","58422","58423","58424","58425"]},{"via": "sendet Output an","to": ["58287","64185"]},{"via": "unterstützt","to": ["57009","57091","63713","63716","65060","65063","65068"]},{"via": "wird unterstützt von","to": ["58394","59325"]},{"via": "wird verfeinert in","to": ["56982"]},{"via": "zugreift","to": ["58794"]}]
 ,
-"238346" : [{"via": "unterstützt","to": ["230802","230946","235121","238359"]}]
+"58309" : [{"via": "bekommt Input von","to": ["57356"]},{"via": "ist realisiert von","to": ["58417","58418","58815","58824","58865"]},{"via": "realisiert","to": ["58872","58873"]},{"via": "sendet Output an","to": ["57179","57445","57642","57812","58287","58327","64271","64293"]},{"via": "unterstützt","to": ["57164","63781","63838","64165","64625"]},{"via": "wird verfeinert in","to": ["57844"]}]
 ,
-"236560" : [{"via": "unterstützt","to": ["236441"]}]
+"58321" : [{"via": "bekommt Input von","to": ["58265","58311","58327"]},{"via": "realisiert","to": ["58628","58637","58746"]},{"via": "sendet Output an","to": ["57812","58095","58265","58287","58327"]},{"via": "unterstützt","to": ["57080","57112","57177","57196","57213","57385","63635","63675","63716","63748","65343","65837","66622","66636"]},{"via": "wird verfeinert in","to": ["58293"]},{"via": "zugewiesen an","to": ["58746"]}]
 ,
-"236557" : [{"via": "unterstützt","to": ["236260","236436"]}]
+"58327" : [{"via": "bekommt Input von","to": ["58265","58287","58309","58321","58331"]},{"via": "ist realisiert von","to": ["59184","59187","59188","59189"]},{"via": "realisiert","to": ["58639","58738","58750","59195"]},{"via": "sendet Output an","to": ["58265","58287","58311","58321","64185"]},{"via": "unterstützt","to": ["57080","57177","57385","63690","63713","63781","64701","64706","65803","65833","65837","65839","66622","66634","66636"]},{"via": "wird verfeinert in","to": ["57502"]},{"via": "zugewiesen an","to": ["58639"]}]
 ,
-"237225" : [{"via": "unterstützt","to": ["236392"]}]
+"57179" : [{"via": "bekommt Input von","to": ["58265","58309","58331"]},{"via": "realisiert","to": ["58922","59397"]},{"via": "unterstützt","to": ["57019","63836","66201"]},{"via": "wird unterstützt von","to": ["58831"]},{"via": "wird verfeinert in","to": ["57180"]}]
 ,
-"237376" : [{"via": "realisiert","to": ["231912"]},{"via": "unterstützt","to": ["236103","236113","236115","236119"]},{"via": "wird unterstützt von","to": ["232208","232313"]}]
+"57356" : [{"via": "realisiert","to": ["57366","59018"]},{"via": "sendet Output an","to": ["57445","57642","58287","58309","58331","64273"]},{"via": "unterstützt","to": ["57164","63836","64165"]},{"via": "wird verfeinert in","to": ["57357"]}]
 ,
-"237449" : [{"via": "unterstützt","to": ["235339"]}]
+"57445" : [{"via": "bekommt Input von","to": ["57356","58265","58309","58331","58333"]},{"via": "realisiert","to": ["58934","59095","59307","59619"]},{"via": "sendet Output an","to": ["58265","64293"]},{"via": "unterstützt","to": ["57167","57216","63716","63781","66062","66064","66484","66492"]},{"via": "wird verfeinert in","to": ["57446"]},{"via": "zugreift","to": ["58953"]}]
 ,
-"237936" : [{"via": "unterstützt","to": ["237873","237881","237947"]}]
+"57642" : [{"via": "bekommt Input von","to": ["57356","58168","58309","58331","58333","63620"]},{"via": "realisiert","to": ["58931","59100","59593"]},{"via": "sendet Output an","to": ["58265","64293"]},{"via": "unterstützt","to": ["57218","63611","63954","63956","63961","64084"]},{"via": "wird verfeinert in","to": ["57643"]},{"via": "zugewiesen an","to": ["68706"]}]
 ,
-"237947" : [{"via": "unterstützt","to": ["237873"]},{"via": "wird unterstützt von","to": ["237936"]}]
+"57721" : [{"via": "ist realisiert von","to": ["58408","58410","58416","58417","58418"]},{"via": "realisiert","to": ["59325"]},{"via": "sendet Output an","to": ["58168","58307"]},{"via": "unterstützt","to": ["64641"]},{"via": "wird unterstützt von","to": ["58394","58395"]},{"via": "wird verfeinert in","to": ["57722"]}]
 ,
-"238512" : [{"via": "unterstützt","to": ["238498"]},{"via": "wird unterstützt von","to": ["238498"]}]
+"57812" : [{"via": "assoziiert mit","to": ["65104","65114"]},{"via": "bekommt Input von","to": ["58265","58287","58309","58321"]},{"via": "ist realisiert von","to": ["58417","58418","58815","58824","59222","59241"]},{"via": "ist zusammengesetzt aus","to": ["70301","70341"]},{"via": "realisiert","to": ["59090","59116","59220","59227","59228"]},{"via": "sendet Output an","to": ["58265","64185"]},{"via": "unterstützt","to": ["56970","57052","57065","57112","57129","57147","57167","57171","57196","57207","57218","57224","57241","63716","63838","63919","63937","63954","63961","64125","64139","64406","64410","64755","64760","65032","65343","65345","66201","66358","66360","66373","66488","67431","67443"]},{"via": "wird verfeinert in","to": ["57813"]},{"via": "zugreift","to": ["58955","58957"]}]
 ,
-"238498" : [{"via": "unterstützt","to": ["238512"]},{"via": "wird unterstützt von","to": ["238512"]}]
+"63763" : [{"via": "assoziiert mit","to": ["58300"]}]
 ,
-"238528" : [{"via": "unterstützt","to": ["230616"]}]
+"63777" : [{"via": "assoziiert mit","to": ["58300"]}]
 ,
-"238841" : [{"via": "unterstützt","to": ["238805"]}]
+"64064" : [{"via": "assoziiert mit","to": ["58300"]}]
 ,
-"238884" : [{"via": "unterstützt","to": ["237156"]}]
+"64929" : [{"via": "assoziiert mit","to": ["58300"]}]
 ,
-"238895" : [{"via": "unterstützt","to": ["237181"]},{"via": "wird unterstützt von","to": ["232411"]}]
+"64913" : [{"via": "assoziiert mit","to": ["58300"]}]
 ,
-"238904" : [{"via": "unterstützt","to": ["237185"]},{"via": "wird unterstützt von","to": ["232414"]}]
+"64923" : [{"via": "assoziiert mit","to": ["58300"]}]
 ,
-"239308" : [{"via": "hat eine Zuweisung von","to": ["230678"]},{"via": "ist realisiert von","to": ["239294"]},{"via": "realisiert","to": ["230779"]}]
+"64947" : [{"via": "assoziiert mit","to": ["58300"]}]
 ,
-"239873" : [{"via": "unterstützt","to": ["236585","237522"]}]
+"64953" : [{"via": "assoziiert mit","to": ["58095"]}]
 ,
-"236260" : [{"via": "unterstützt","to": ["236215","237725","239267"]},{"via": "wird unterstützt von","to": ["236557"]}]
+"65108" : [{"via": "assoziiert mit","to": ["57052","63781"]}]
 ,
-"236242" : [{"via": "unterstützt","to": ["236200","236405"]}]
+"65114" : [{"via": "assoziiert mit","to": ["57052","57812","58095","63781"]}]
 ,
-"236249" : [{"via": "unterstützt","to": ["236200","237735","239265"]}]
+"65104" : [{"via": "assoziiert mit","to": ["57052","57812","63716"]}]
 ,
-"235104" : [{"via": "unterstützt","to": ["232262","235117","235207","236734","238034","238671","239586"]},{"via": "wird unterstützt von","to": ["232009","232411","232414","235368"]}]
+"66934" : [{"via": "ist zusammengesetzt aus","to": ["57129"]},{"via": "realisiert","to": ["58653"]}]
 ,
-"235112" : [{"via": "unterstützt","to": ["235130","235833","235868"]}]
+"57129" : [{"via": "ausgelöst von","to": ["65224"]},{"via": "ist Teil von","to": ["66934"]},{"via": "ist zusammengesetzt aus","to": ["64406","64410","64412"]},{"via": "löst aus","to": ["68085"]},{"via": "realisiert","to": ["58653"]},{"via": "sendet Output an","to": ["57152","57235"]},{"via": "wird unterstützt von","to": ["57812","58095","58265","58287","58300","58839","58841","58935","59113","59220","59227","59262","59276","59542","63901","64490"]},{"via": "wird verfeinert in","to": ["57130"]}]
 ,
-"235152" : [{"via": "unterstützt","to": ["230656","230746","230808","230811","230827","230840","230843","235414","235651","238825"]}]
+"64410" : [{"via": "ausgelöst von","to": ["64406"]},{"via": "hat eine Zuweisung von","to": ["63713"]},{"via": "ist Teil von","to": ["57129"]},{"via": "löst aus","to": ["64412"]},{"via": "wird unterstützt von","to": ["57812","58095","58287"]}]
 ,
-"235155" : [{"via": "unterstützt","to": ["231966","235117","235207","236734","238034"]},{"via": "wird unterstützt von","to": ["232411","232414"]}]
+"64406" : [{"via": "hat eine Zuweisung von","to": ["63716"]},{"via": "ist Teil von","to": ["57129"]},{"via": "löst aus","to": ["64410"]},{"via": "wird unterstützt von","to": ["57812","58265"]}]
 ,
-"235121" : [{"via": "unterstützt","to": ["235136","237584"]},{"via": "wird unterstützt von","to": ["238346"]}]
+"64412" : [{"via": "ausgelöst von","to": ["64410"]},{"via": "hat eine Zuweisung von","to": ["63716"]},{"via": "ist Teil von","to": ["57129"]},{"via": "wird unterstützt von","to": ["58265"]}]
 ,
-"235138" : [{"via": "unterstützt","to": ["235124","235829","235919","236834","237411","238801"]}]
+"66970" : [{"via": "ist zusammengesetzt aus","to": ["57019","57052"]},{"via": "realisiert","to": ["58653"]}]
 ,
-"235343" : [{"via": "unterstützt","to": ["235220"]},{"via": "wird unterstützt von","to": ["232099"]}]
+"57019" : [{"via": "ausgelöst von","to": ["66205","71115"]},{"via": "ist Teil von","to": ["66970"]},{"via": "ist zusammengesetzt aus","to": ["66201","66209"]},{"via": "löst aus","to": ["66194"]},{"via": "realisiert","to": ["58653"]},{"via": "wird unterstützt von","to": ["57179","58095","58265"]},{"via": "wird verfeinert in","to": ["57020"]}]
 ,
-"235368" : [{"via": "unterstützt","to": ["235104"]}]
+"66209" : [{"via": "hat eine Zuweisung von","to": ["63716"]},{"via": "ist Teil von","to": ["57019"]},{"via": "löst aus","to": ["66201"]},{"via": "wird unterstützt von","to": ["58265"]}]
 ,
-"235339" : [{"via": "unterstützt","to": ["235222","236205","236385","236403","238805"]},{"via": "wird unterstützt von","to": ["231966","232099","232262","237449"]}]
+"66201" : [{"via": "ausgelöst von","to": ["66209"]},{"via": "hat eine Zuweisung von","to": ["63781"]},{"via": "ist Teil von","to": ["57019"]},{"via": "wird unterstützt von","to": ["57179","57812"]}]
 ,
-"235468" : [{"via": "unterstützt","to": ["235456"]},{"via": "wird unterstützt von","to": ["232099"]}]
+"57052" : [{"via": "assoziiert mit","to": ["65104","65108","65114"]},{"via": "ausgelöst von","to": ["68320"]},{"via": "ist Teil von","to": ["66970"]},{"via": "ist zusammengesetzt aus","to": ["63919","63922","63937"]},{"via": "löst aus","to": ["68326"]},{"via": "realisiert","to": ["58653"]},{"via": "wird unterstützt von","to": ["57812","58095","58265"]},{"via": "wird verfeinert in","to": ["57053"]}]
 ,
-"235488" : [{"via": "unterstützt","to": ["235449","235453"]}]
+"63919" : [{"via": "ausgelöst von","to": ["63922"]},{"via": "hat eine Zuweisung von","to": ["63716"]},{"via": "ist Teil von","to": ["57052"]},{"via": "wird unterstützt von","to": ["57812","58265"]}]
 ,
-"235474" : [{"via": "unterstützt","to": ["235411","235458","235651","235913","236215","236394","236834","236844","237725","237877","238827","239267"]},{"via": "wird unterstützt von","to": ["231966","232099","232262"]}]
+"63922" : [{"via": "ausgelöst von","to": ["63937"]},{"via": "hat eine Zuweisung von","to": ["63716"]},{"via": "ist Teil von","to": ["57052"]},{"via": "löst aus","to": ["63919"]},{"via": "wird unterstützt von","to": ["58265"]}]
 ,
-"235952" : [{"via": "hat eine Zuweisung von","to": ["230802"]},{"via": "unterstützt","to": ["230808","230840","235646","235651","235846","235919","236844","238801"]}]
+"63937" : [{"via": "hat eine Zuweisung von","to": ["63781"]},{"via": "ist Teil von","to": ["57052"]},{"via": "löst aus","to": ["63922"]},{"via": "wird unterstützt von","to": ["57812","58095"]}]
 ,
-"236009" : [{"via": "unterstützt","to": ["230851","236023"]}]
+"66936" : [{"via": "ist zusammengesetzt aus","to": ["57033","57080","57112","57196","57385"]},{"via": "realisiert","to": ["58653"]}]
 ,
-"235959" : [{"via": "unterstützt","to": ["235917"]},{"via": "wird unterstützt von","to": ["232099"]}]
+"57033" : [{"via": "ausgelöst von","to": ["64714"]},{"via": "bekommt Input von","to": ["57112"]},{"via": "ist Teil von","to": ["66936"]},{"via": "ist zusammengesetzt aus","to": ["64701","64706","64727"]},{"via": "löst aus","to": ["64719"]},{"via": "realisiert","to": ["58653"]},{"via": "wird verfeinert in","to": ["57034"]}]
 ,
-"236018" : [{"via": "unterstützt","to": ["235682","235698"]}]
+"64701" : [{"via": "hat eine Zuweisung von","to": ["63781"]},{"via": "ist Teil von","to": ["57033"]},{"via": "löst aus","to": ["64727"]},{"via": "wird unterstützt von","to": ["58327","58750"]}]
 ,
-"236023" : [{"via": "unterstützt","to": ["235678"]},{"via": "wird unterstützt von","to": ["232226","232290","236009"]}]
+"64727" : [{"via": "ausgelöst von","to": ["64701"]},{"via": "hat eine Zuweisung von","to": ["64857"]},{"via": "ist Teil von","to": ["57033"]},{"via": "löst aus","to": ["64706"]},{"via": "wird unterstützt von","to": ["58311","58640"]}]
 ,
-"236225" : [{"via": "unterstützt","to": ["236200","237735","239265"]}]
+"64706" : [{"via": "ausgelöst von","to": ["64727"]},{"via": "hat eine Zuweisung von","to": ["63781"]},{"via": "ist Teil von","to": ["57033"]},{"via": "wird unterstützt von","to": ["58327","58738"]}]
 ,
-"231966" : [{"via": "ist realisiert von","to": ["230926"]},{"via": "unterstützt","to": ["230765","230973","235220","235222","235339","235346","235411","235438","235449","235456","235458","235474","235637","235913","235917","236205","236215","236734","237411","237725","237733","237735","238805","238827","239255","239267"]},{"via": "wird unterstützt von","to": ["235155"]}]
+"57080" : [{"via": "ausgelöst von","to": ["64719","65027","68446"]},{"via": "bekommt Input von","to": ["57112","57177"]},{"via": "ist Teil von","to": ["66936"]},{"via": "ist zusammengesetzt aus","to": ["66622","66634","66636"]},{"via": "löst aus","to": ["68454","68462"]},{"via": "realisiert","to": ["58653"]},{"via": "sendet Output an","to": ["57213"]},{"via": "wird unterstützt von","to": ["58265","58311","58321","58327"]},{"via": "wird verfeinert in","to": ["57081"]}]
 ,
-"232009" : [{"via": "ist realisiert von","to": ["230781"]},{"via": "unterstützt","to": ["235104","238024","238038"]},{"via": "wird unterstützt von","to": ["232151","232411","232414"]}]
+"66636" : [{"via": "hat eine Zuweisung von","to": ["63716"]},{"via": "ist Teil von","to": ["57080"]},{"via": "löst aus","to": ["66622"]},{"via": "wird unterstützt von","to": ["58311","58321","58327"]}]
 ,
-"232099" : [{"via": "ist realisiert von","to": ["230730"]},{"via": "unterstützt","to": ["235339","235343","235468","235474","235959"]}]
+"66634" : [{"via": "ausgelöst von","to": ["66622"]},{"via": "hat eine Zuweisung von","to": ["63716"]},{"via": "ist Teil von","to": ["57080"]},{"via": "wird unterstützt von","to": ["58265","58311","58327"]}]
 ,
-"232151" : [{"via": "ist realisiert von","to": ["230952"]},{"via": "unterstützt","to": ["230949","232009","236190","237187"]}]
+"66622" : [{"via": "ausgelöst von","to": ["66636"]},{"via": "hat eine Zuweisung von","to": ["63716"]},{"via": "ist Teil von","to": ["57080"]},{"via": "löst aus","to": ["66634"]},{"via": "wird unterstützt von","to": ["58311","58321","58327"]}]
 ,
-"232226" : [{"via": "ist realisiert von","to": ["230851"]},{"via": "unterstützt","to": ["236023","240072"]}]
+"57112" : [{"via": "ausgelöst von","to": ["67299","68681"]},{"via": "bekommt Input von","to": ["57385"]},{"via": "ist Teil von","to": ["66936"]},{"via": "ist zusammengesetzt aus","to": ["63748","63750"]},{"via": "löst aus","to": ["64714","68446","70932"]},{"via": "realisiert","to": ["58653"]},{"via": "sendet Output an","to": ["57033","57080"]},{"via": "wird unterstützt von","to": ["57812","58095","58265","58287","58300","58321","58746","58753","58841","58935","59220","59542","63888","63901"]},{"via": "wird verfeinert in","to": ["57113"]}]
 ,
-"232199" : [{"via": "ist realisiert von","to": ["230964"]},{"via": "unterstützt","to": ["230633"]}]
+"63748" : [{"via": "hat eine Zuweisung von","to": ["63716"]},{"via": "ist Teil von","to": ["57112"]},{"via": "löst aus","to": ["63750"]},{"via": "wird unterstützt von","to": ["58265","58321"]}]
 ,
-"232208" : [{"via": "ist realisiert von","to": ["230964"]},{"via": "realisiert","to": ["231912"]},{"via": "unterstützt","to": ["230633","230964","230979","232313","237376","239283"]}]
+"63750" : [{"via": "ausgelöst von","to": ["63748"]},{"via": "hat eine Zuweisung von","to": ["63781"]},{"via": "ist Teil von","to": ["57112"]},{"via": "wird unterstützt von","to": ["58095","58287"]}]
 ,
-"232210" : [{"via": "ist realisiert von","to": ["230964"]},{"via": "unterstützt","to": ["239287"]}]
+"57196" : [{"via": "ausgelöst von","to": ["68462"]},{"via": "ist Teil von","to": ["66936"]},{"via": "ist zusammengesetzt aus","to": ["65343","65345"]},{"via": "löst aus","to": ["68488"]},{"via": "realisiert","to": ["58653"]},{"via": "wird unterstützt von","to": ["57812","58095","58265","58321"]},{"via": "wird verfeinert in","to": ["57197"]}]
 ,
-"232262" : [{"via": "ist realisiert von","to": ["230967"]},{"via": "unterstützt","to": ["235222","235339","235346","235438","235449","235456","235474","235637","235917","236200","236205","236830","237733","238805","239255"]},{"via": "wird unterstützt von","to": ["235104"]}]
+"65345" : [{"via": "ausgelöst von","to": ["65343"]},{"via": "hat eine Zuweisung von","to": ["63781"]},{"via": "ist Teil von","to": ["57196"]},{"via": "wird unterstützt von","to": ["57812","58095"]}]
 ,
-"232290" : [{"via": "ist realisiert von","to": ["230736"]},{"via": "unterstützt","to": ["236023"]}]
+"65343" : [{"via": "hat eine Zuweisung von","to": ["63716"]},{"via": "ist Teil von","to": ["57196"]},{"via": "löst aus","to": ["65345"]},{"via": "wird unterstützt von","to": ["57812","58265","58321"]}]
 ,
-"232313" : [{"via": "ist realisiert von","to": ["230633"]},{"via": "realisiert","to": ["231912"]},{"via": "unterstützt","to": ["230979","237376"]},{"via": "wird unterstützt von","to": ["232208"]}]
+"57385" : [{"via": "ausgelöst von","to": ["68679"]},{"via": "hat eine Zuweisung von","to": ["63716"]},{"via": "ist Teil von","to": ["66936"]},{"via": "ist zusammengesetzt aus","to": ["63675","63690"]},{"via": "löst aus","to": ["68681"]},{"via": "sendet Output an","to": ["57112"]},{"via": "wird unterstützt von","to": ["58265","58321","58327"]},{"via": "wird verfeinert in","to": ["57386"]}]
 ,
-"232411" : [{"via": "ist realisiert von","to": ["230949"]},{"via": "unterstützt","to": ["232009","235104","235155","236164","237151","238895"]}]
+"63675" : [{"via": "ist Teil von","to": ["57385"]},{"via": "löst aus","to": ["63690"]},{"via": "wird unterstützt von","to": ["58321"]}]
 ,
-"232416" : [{"via": "hat eine Zuweisung von","to": ["230949"]},{"via": "ist realisiert von","to": ["230949"]},{"via": "unterstützt","to": ["230781"]}]
+"63690" : [{"via": "ausgelöst von","to": ["63675"]},{"via": "ist Teil von","to": ["57385"]},{"via": "wird unterstützt von","to": ["58327"]}]
 ,
-"232414" : [{"via": "ist realisiert von","to": ["230949"]},{"via": "unterstützt","to": ["232009","235104","235155","236169","237185","238904"]}]
+"66951" : [{"via": "assoziiert mit","to": ["58967"]},{"via": "ist zusammengesetzt aus","to": ["57224","57241"]},{"via": "realisiert","to": ["58967"]}]
 ,
-"241147" : [{"via": "unterstützt","to": ["230678"]}]
+"57241" : [{"via": "ausgelöst von","to": ["68246"]},{"via": "ist Teil von","to": ["66951"]},{"via": "ist zusammengesetzt aus","to": ["67914","67923","67925","68242"]},{"via": "löst aus","to": ["68503"]},{"via": "realisiert","to": ["58967"]},{"via": "wird unterstützt von","to": ["57812","58095","58265"]},{"via": "wird verfeinert in","to": ["57242"]}]
 ,
-"241150" : [{"via": "unterstützt","to": ["230678","230964"]}]
+"67925" : [{"via": "hat eine Zuweisung von","to": ["63716"]},{"via": "ist Teil von","to": ["57241"]},{"via": "löst aus","to": ["67914"]},{"via": "wird unterstützt von","to": ["58265"]}]
 ,
-"241154" : [{"via": "unterstützt","to": ["230678"]}]
+"67923" : [{"via": "ausgelöst von","to": ["67914"]},{"via": "hat eine Zuweisung von","to": ["64084"]},{"via": "ist Teil von","to": ["57241"]},{"via": "wird unterstützt von","to": ["58095"]}]
 ,
-"241158" : [{"via": "unterstützt","to": ["230678"]}]
+"67914" : [{"via": "ausgelöst von","to": ["67925"]},{"via": "hat eine Zuweisung von","to": ["64084"]},{"via": "ist Teil von","to": ["57241"]},{"via": "löst aus","to": ["67923"]},{"via": "wird unterstützt von","to": ["58095"]}]
 ,
-"230573" : [{"via": "bekommt Input von","to": ["230682","230736","230802","230851"]},{"via": "sendet Output an","to": ["230802"]},{"via": "unterstützt","to": ["235176","235251","237417","237873","237881"]},{"via": "wird verfeinert in","to": ["230574"]},{"via": "zugreift","to": ["237471"]}]
+"68242" : [{"via": "ausgelöst von","to": ["68231"]},{"via": "ist Teil von","to": ["57241"]}]
 ,
-"230633" : [{"via": "bekommt Input von","to": ["230979"]},{"via": "ist realisiert von","to": ["231961","231964","232180","232181","232182"]},{"via": "realisiert","to": ["232313"]},{"via": "sendet Output an","to": ["230964","230979"]},{"via": "wird unterstützt von","to": ["232199","232208"]},{"via": "wird verfeinert in","to": ["230634"]}]
+"57224" : [{"via": "ausgelöst von","to": ["66867"]},{"via": "ist Teil von","to": ["66951"]},{"via": "ist zusammengesetzt aus","to": ["66350","66358","66360"]},{"via": "löst aus","to": ["66852"]},{"via": "realisiert","to": ["58967"]},{"via": "wird unterstützt von","to": ["57812","58095","58265"]},{"via": "wird verfeinert in","to": ["57225"]}]
 ,
-"230682" : [{"via": "realisiert","to": ["230871"]},{"via": "sendet Output an","to": ["230573","230678","230736","230851","230973"]},{"via": "unterstützt","to": ["230751","235306"]},{"via": "wird verfeinert in","to": ["230582"]}]
+"66358" : [{"via": "ausgelöst von","to": ["66350"]},{"via": "hat eine Zuweisung von","to": ["63716","63781","64084"]},{"via": "ist Teil von","to": ["57224"]},{"via": "löst aus","to": ["66360"]},{"via": "wird unterstützt von","to": ["57812","58095","58265"]}]
 ,
-"230678" : [{"via": "bekommt Input von","to": ["230682","230730","230736","230802","230836","230851","230949","230964","230979","235696","239223"]},{"via": "realisiert","to": ["230779"]},{"via": "sendet Output an","to": ["230730","230926","230949","230967","235696"]},{"via": "unterstützt","to": ["230576","230717","230751","230768","235173","235222","235251","235306","235308","235678","235682","235698","235917","236200","236205","236385","236392","236403","236405","237156","237181","237185","238805"]},{"via": "wird unterstützt von","to": ["241147","241150","241154","241158"]},{"via": "wird verfeinert in","to": ["230679"]},{"via": "zugewiesen an","to": ["239294","239308","241187","241224","241230"]},{"via": "zugreift","to": ["235676","235711","236950","236971"]}]
+"66350" : [{"via": "hat eine Zuweisung von","to": ["66373"]},{"via": "ist Teil von","to": ["57224"]},{"via": "löst aus","to": ["66358"]}]
 ,
-"232023" : [{"via": "bekommt Input von","to": ["230955"]},{"via": "sendet Output an","to": ["230955"]},{"via": "spezialisiert","to": ["230802"]},{"via": "unterstützt","to": ["238506","238508"]}]
+"66360" : [{"via": "ausgelöst von","to": ["66358"]},{"via": "hat eine Zuweisung von","to": ["63716","63781","64084"]},{"via": "ist Teil von","to": ["57224"]},{"via": "wird unterstützt von","to": ["57812","58095","58265"]}]
 ,
-"230802" : [{"via": "bekommt Input von","to": ["230573","230730","230781","230836","230926","230949","230967","230973"]},{"via": "realisiert","to": ["230854"]},{"via": "sendet Output an","to": ["230573","230678","230730","230781","230926","230949","230967","230979"]},{"via": "unterstützt","to": ["230576","230616","230656","230717","230746","230808","230811","230818","230827","230840","230843","235176","235207","235220","235411","235414","235458","235646","235651","235913","235919","236215","236394","236436","236734","236834","236844","237411","237584","237733","237735","237748","237873","237877","238034","238801","238825","238827","239267"]},{"via": "wird spezialisert durch","to": ["230955","232023"]},{"via": "wird unterstützt von","to": ["238346"]},{"via": "wird verfeinert in","to": ["230803"]},{"via": "zugewiesen an","to": ["235952","241228"]},{"via": "zugreift","to": ["235573","235676","235711","235716","235718","236368","236510","236521","236969","236978","237030","237062","237471","238416","239839","240435"]}]
+"66957" : [{"via": "ist zusammengesetzt aus","to": ["57147","57207"]},{"via": "realisiert","to": ["58653"]}]
 ,
-"230781" : [{"via": "bekommt Input von","to": ["230802","230949","230952"]},{"via": "realisiert","to": ["232009"]},{"via": "sendet Output an","to": ["230730","230802","230926","230949"]},{"via": "unterstützt","to": ["230768","235176","235207","236734","238024","238038"]},{"via": "wird unterstützt von","to": ["232416"]},{"via": "wird verfeinert in","to": ["230782"]},{"via": "zugewiesen an","to": ["235346"]}]
+"57147" : [{"via": "ausgelöst von","to": ["64131"]},{"via": "ist Teil von","to": ["66957"]},{"via": "ist zusammengesetzt aus","to": ["64125","64134","64139"]},{"via": "realisiert","to": ["58653"]},{"via": "sendet Output an","to": ["57152","57235","64127"]},{"via": "wird unterstützt von","to": ["57812","58095","58265"]},{"via": "wird verfeinert in","to": ["57148"]}]
 ,
-"230851" : [{"via": "bekommt Input von","to": ["230682"]},{"via": "ist realisiert von","to": ["231960","231961","231963","231964","232228","232230"]},{"via": "realisiert","to": ["230871","232226"]},{"via": "sendet Output an","to": ["230573","230678","230967","230973","235784"]},{"via": "unterstützt","to": ["230751","235306"]},{"via": "wird unterstützt von","to": ["236009"]},{"via": "wird verfeinert in","to": ["230852"]}]
+"64125" : [{"via": "ausgelöst von","to": ["64139"]},{"via": "hat eine Zuweisung von","to": ["63781"]},{"via": "ist Teil von","to": ["57147"]},{"via": "löst aus","to": ["64134"]},{"via": "wird unterstützt von","to": ["57812","58095"]}]
 ,
-"230836" : [{"via": "ist realisiert von","to": ["232091"]},{"via": "sendet Output an","to": ["230678","230802","230955","230973"]},{"via": "wird verfeinert in","to": ["230837"]}]
+"64139" : [{"via": "hat eine Zuweisung von","to": ["63716"]},{"via": "ist Teil von","to": ["57147"]},{"via": "löst aus","to": ["64125"]},{"via": "wird unterstützt von","to": ["57812","58265"]}]
 ,
-"230935" : [{"via": "wird verfeinert in","to": ["230936"]}]
+"64134" : [{"via": "ausgelöst von","to": ["64125"]},{"via": "hat eine Zuweisung von","to": ["63716","63781"]},{"via": "ist Teil von","to": ["57147"]},{"via": "wird unterstützt von","to": ["58265"]}]
 ,
-"230946" : [{"via": "bekommt Input von","to": ["230967"]},{"via": "unterstützt","to": ["235306","237576"]},{"via": "wird unterstützt von","to": ["238346"]},{"via": "wird verfeinert in","to": ["230947"]}]
+"57207" : [{"via": "ausgelöst von","to": ["65191","68222"]},{"via": "ist Teil von","to": ["66957"]},{"via": "ist zusammengesetzt aus","to": ["67428","67431","67441","67443"]},{"via": "realisiert","to": ["58653"]},{"via": "sendet Output an","to": ["57152","57235","64127"]},{"via": "wird unterstützt von","to": ["57812","58095","58265","58287","58300","58839","58841","58935","59111","59220","59227","59262","59276","59542","59543","63901","67439"]},{"via": "wird verfeinert in","to": ["57208"]}]
 ,
-"230949" : [{"via": "bekommt Input von","to": ["230678","230781","230802"]},{"via": "ist realisiert von","to": ["232400","232405","232407","232409"]},{"via": "realisiert","to": ["232411","232414","232416"]},{"via": "sendet Output an","to": ["230678","230781","230802","230952","235696"]},{"via": "unterstützt","to": ["230768","235173","235251","236164","236169","237151","237185"]},{"via": "wird unterstützt von","to": ["232151"]},{"via": "wird verfeinert in","to": ["230950"]},{"via": "zugewiesen an","to": ["232416"]}]
+"67428" : [{"via": "ausgelöst von","to": ["67431"]},{"via": "hat eine Zuweisung von","to": ["63716"]},{"via": "ist Teil von","to": ["57207"]},{"via": "wird unterstützt von","to": ["58265","59280"]}]
 ,
-"230926" : [{"via": "assoziiert mit","to": ["236477","236487"]},{"via": "bekommt Input von","to": ["230678","230736","230781","230802"]},{"via": "ist realisiert von","to": ["231958","231960","231961","231962","231963","231964"]},{"via": "ist zusammengesetzt aus","to": ["235203","235205"]},{"via": "realisiert","to": ["231966"]},{"via": "sendet Output an","to": ["230802","235696"]},{"via": "unterstützt","to": ["230576","230717","230765","230818","230830","235176","235220","235222","235308","235411","235414","235438","235449","235456","235637","235651","235913","235917","236200","236205","236734","236736","237417","237420","237576","237733","237735","237748","237877","238805","238827"]},{"via": "wird verfeinert in","to": ["230927"]},{"via": "zugreift","to": ["236971","237471"]}]
+"67441" : [{"via": "hat eine Zuweisung von","to": ["63716"]},{"via": "ist Teil von","to": ["57207"]},{"via": "löst aus","to": ["67443"]},{"via": "wird unterstützt von","to": ["58265"]}]
 ,
-"230979" : [{"via": "bekommt Input von","to": ["230633","230802","230964"]},{"via": "ist realisiert von","to": ["231961","231964","232177","232180","232181","232182"]},{"via": "sendet Output an","to": ["230633","230678","230964","235696"]},{"via": "unterstützt","to": ["230601","235173","235176","236103","236113","236115","236119","236433","236436","236441"]},{"via": "wird unterstützt von","to": ["232208","232313"]},{"via": "wird verfeinert in","to": ["230980"]},{"via": "zugreift","to": ["236510"]}]
+"67443" : [{"via": "ausgelöst von","to": ["67441"]},{"via": "hat eine Zuweisung von","to": ["63716"]},{"via": "ist Teil von","to": ["57207"]},{"via": "löst aus","to": ["67431"]},{"via": "wird unterstützt von","to": ["57812","58265","58300"]}]
 ,
-"230964" : [{"via": "bekommt Input von","to": ["230633","230979"]},{"via": "ist realisiert von","to": ["232103","232205"]},{"via": "realisiert","to": ["232199","232208","232210"]},{"via": "sendet Output an","to": ["230678","230973","230979"]},{"via": "unterstützt","to": ["230601"]},{"via": "wird unterstützt von","to": ["232208","241150"]},{"via": "wird verfeinert in","to": ["230965"]}]
+"67431" : [{"via": "ausgelöst von","to": ["67443"]},{"via": "hat eine Zuweisung von","to": ["63781"]},{"via": "ist Teil von","to": ["57207"]},{"via": "löst aus","to": ["67428"]},{"via": "wird unterstützt von","to": ["57812","58095","58287","58300"]}]
 ,
-"230967" : [{"via": "assoziiert mit","to": ["236487"]},{"via": "bekommt Input von","to": ["230678","230802","230851"]},{"via": "ist realisiert von","to": ["231960","231961","231963","231964","232228","232230"]},{"via": "realisiert","to": ["232262"]},{"via": "sendet Output an","to": ["230802","230946","235696"]},{"via": "unterstützt","to": ["230576","230717","235222","235306","235438","235449","235456","235637","235917","236200","236205","236736","236830","237417","237420","237733","237735","237881","238805","239255","239265"]},{"via": "wird verfeinert in","to": ["230968"]},{"via": "zugreift","to": ["236971","237471"]}]
+"66973" : [{"via": "ist zusammengesetzt aus","to": ["57068","57167","57216"]},{"via": "realisiert","to": ["58653"]}]
 ,
-"230952" : [{"via": "bekommt Input von","to": ["230949"]},{"via": "realisiert","to": ["232151"]},{"via": "sendet Output an","to": ["230781"]},{"via": "unterstützt","to": ["230768","235251","236190","236300","237187"]},{"via": "wird verfeinert in","to": ["230953"]}]
+"57068" : [{"via": "ausgelöst von","to": ["64365","68172"]},{"via": "bekommt Input von","to": ["57216"]},{"via": "ist Teil von","to": ["66973"]},{"via": "ist zusammengesetzt aus","to": ["64354","64357","64361"]},{"via": "löst aus","to": ["64382"]},{"via": "realisiert","to": ["58653"]},{"via": "wird unterstützt von","to": ["58265"]},{"via": "wird verfeinert in","to": ["57069"]}]
 ,
-"230973" : [{"via": "bekommt Input von","to": ["230682","230736","230836","230851","230964"]},{"via": "sendet Output an","to": ["230730","230802"]},{"via": "unterstützt","to": ["235449","235453","235456","235596"]},{"via": "wird unterstützt von","to": ["231966"]},{"via": "wird verfeinert in","to": ["230974"]}]
+"64354" : [{"via": "ausgelöst von","to": ["64357"]},{"via": "hat eine Zuweisung von","to": ["63716"]},{"via": "ist Teil von","to": ["57068"]}]
 ,
-"230955" : [{"via": "bekommt Input von","to": ["230836","232023"]},{"via": "sendet Output an","to": ["232023"]},{"via": "spezialisiert","to": ["230802"]},{"via": "unterstützt","to": ["237748","238510"]},{"via": "wird verfeinert in","to": ["230956"]}]
+"64357" : [{"via": "ausgelöst von","to": ["64361"]},{"via": "ist Teil von","to": ["57068"]},{"via": "ist zusammengesetzt aus","to": ["64346","64350","64359","64372"]},{"via": "löst aus","to": ["64354"]}]
 ,
-"230736" : [{"via": "bekommt Input von","to": ["230682"]},{"via": "ist realisiert von","to": ["231960","231961","231963","231964","232282"]},{"via": "realisiert","to": ["232290"]},{"via": "sendet Output an","to": ["230573","230678","230926","230973"]},{"via": "unterstützt","to": ["230751","235308"]},{"via": "wird verfeinert in","to": ["230737"]}]
+"64359" : [{"via": "hat eine Zuweisung von","to": ["63716"]},{"via": "ist Teil von","to": ["64357"]}]
 ,
-"230730" : [{"via": "assoziiert mit","to": ["236088","241190"]},{"via": "bekommt Input von","to": ["230678","230781","230802","230973"]},{"via": "ist realisiert von","to": ["232101","232103"]},{"via": "realisiert","to": ["232099"]},{"via": "sendet Output an","to": ["230678","230802"]},{"via": "unterstützt","to": ["230576","230717"]},{"via": "wird spezialisert durch","to": ["232021","232022"]},{"via": "wird verfeinert in","to": ["230731"]},{"via": "zugewiesen an","to": ["241226"]}]
+"64372" : [{"via": "hat eine Zuweisung von","to": ["63716"]},{"via": "ist Teil von","to": ["64357"]}]
 ,
-"232021" : [{"via": "spezialisiert","to": ["230730"]}]
+"64350" : [{"via": "hat eine Zuweisung von","to": ["63716"]},{"via": "ist Teil von","to": ["64357"]}]
 ,
-"232022" : [{"via": "spezialisiert","to": ["230730"]}]
+"64346" : [{"via": "hat eine Zuweisung von","to": ["63716"]},{"via": "ist Teil von","to": ["64357"]}]
 ,
-"241190" : [{"via": "assoziiert mit","to": ["230730"]}]
+"64361" : [{"via": "hat eine Zuweisung von","to": ["63716"]},{"via": "ist Teil von","to": ["57068"]},{"via": "löst aus","to": ["64357"]}]
 ,
-"236477" : [{"via": "assoziiert mit","to": ["230640","230926","235176"]}]
+"57167" : [{"via": "ausgelöst von","to": ["64382"]},{"via": "ist Teil von","to": ["66973"]},{"via": "ist zusammengesetzt aus","to": ["66484","66488","66492"]},{"via": "löst aus","to": ["66657"]},{"via": "realisiert","to": ["58653"]},{"via": "wird unterstützt von","to": ["57445","57812","58095","58265"]},{"via": "wird verfeinert in","to": ["57168"]}]
 ,
-"236481" : [{"via": "assoziiert mit","to": ["230640","235251"]}]
+"66484" : [{"via": "hat eine Zuweisung von","to": ["63716"]},{"via": "ist Teil von","to": ["57167"]},{"via": "löst aus","to": ["66488"]},{"via": "wird unterstützt von","to": ["57445","58265"]}]
 ,
-"236487" : [{"via": "assoziiert mit","to": ["230640","230926","230967","235251"]}]
+"66488" : [{"via": "ausgelöst von","to": ["66484"]},{"via": "hat eine Zuweisung von","to": ["63716"]},{"via": "ist Teil von","to": ["57167"]},{"via": "löst aus","to": ["66492"]},{"via": "wird unterstützt von","to": ["57812","58265"]}]
 ,
-"244015" : [{"via": "aktiviert durch","to": ["244017","244019"]}]
+"66492" : [{"via": "ausgelöst von","to": ["66488"]},{"via": "hat eine Zuweisung von","to": ["63781"]},{"via": "ist Teil von","to": ["57167"]},{"via": "wird unterstützt von","to": ["57445","58095"]}]
 ,
-"244025" : [{"via": "aktiviert","to": ["244022"]}]
+"57216" : [{"via": "ausgelöst von","to": ["68172"]},{"via": "ist Teil von","to": ["66973"]},{"via": "ist zusammengesetzt aus","to": ["66057","66062","66064"]},{"via": "löst aus","to": ["64365"]},{"via": "realisiert","to": ["58653"]},{"via": "sendet Output an","to": ["57068"]},{"via": "wird unterstützt von","to": ["57445","58265","58300"]},{"via": "wird verfeinert in","to": ["57059"]}]
 ,
-"244019" : [{"via": "aktiviert","to": ["244015","244020"]},{"via": "aktiviert durch","to": ["244022"]}]
+"66057" : [{"via": "ausgelöst von","to": ["66064"]},{"via": "hat eine Zuweisung von","to": ["63716"]},{"via": "ist Teil von","to": ["57216"]},{"via": "wird unterstützt von","to": ["58265"]}]
 ,
-"244022" : [{"via": "aktiviert","to": ["244019"]},{"via": "aktiviert durch","to": ["244017","244025"]}]
+"66064" : [{"via": "ausgelöst von","to": ["66062"]},{"via": "hat eine Zuweisung von","to": ["63781"]},{"via": "ist Teil von","to": ["57216"]},{"via": "löst aus","to": ["66057"]},{"via": "wird unterstützt von","to": ["57445","58300"]}]
 ,
-"244020" : [{"via": "aktiviert","to": ["244017"]},{"via": "aktiviert durch","to": ["244019"]}]
+"66062" : [{"via": "hat eine Zuweisung von","to": ["63781"]},{"via": "ist Teil von","to": ["57216"]},{"via": "löst aus","to": ["66064"]},{"via": "wird unterstützt von","to": ["57445"]}]
 ,
-"244017" : [{"via": "aktiviert","to": ["244015","244022"]},{"via": "aktiviert durch","to": ["244020"]}]
+"66939" : [{"via": "ist zusammengesetzt aus","to": ["57210","57246","57249"]},{"via": "realisiert","to": ["58967"]}]
 ,
-"234010" : [{"via": "bekommt Input von","to": ["234014"]},{"via": "unterstützt","to": ["233999"]}]
+"57210" : [{"via": "ausgelöst von","to": ["64328","66126"]},{"via": "bekommt Input von","to": ["57171"]},{"via": "hat eine Zuweisung von","to": ["63716","66373"]},{"via": "ist Teil von","to": ["66939"]},{"via": "ist zusammengesetzt aus","to": ["66130","66134","66136","66139","66144"]},{"via": "löst aus","to": ["65444","66142","66146"]},{"via": "realisiert","to": ["58967"]},{"via": "wird unterstützt von","to": ["58265","59280"]},{"via": "wird verfeinert in","to": ["57211"]}]
 ,
-"234014" : [{"via": "sendet Output an","to": ["234010"]},{"via": "unterstützt","to": ["234001","234024","234026"]}]
+"66134" : [{"via": "ist Teil von","to": ["57210"]}]
 ,
-"234042" : [{"via": "unterstützt","to": ["234039"]}]
+"66130" : [{"via": "ist Teil von","to": ["57210"]}]
 ,
-"234039" : [{"via": "unterstützt","to": ["234024","234026"]},{"via": "wird unterstützt von","to": ["234042"]}]
+"66136" : [{"via": "ist Teil von","to": ["57210"]}]
 ,
-"234007" : [{"via": "sendet Output an","to": ["234005"]}]
+"66139" : [{"via": "ist Teil von","to": ["57210"]}]
 ,
-"234005" : [{"via": "bekommt Input von","to": ["234007"]}]
+"66144" : [{"via": "ist Teil von","to": ["57210"]},{"via": "wird unterstützt von","to": ["59539"]}]
 ,
-"234016" : [{"via": "ist zusammengesetzt aus","to": ["234024","234026"]}]
+"57249" : [{"via": "ausgelöst von","to": ["64302","64320"]},{"via": "bekommt Input von","to": ["57022","57218"]},{"via": "hat eine Zuweisung von","to": ["63716","66373"]},{"via": "ist Teil von","to": ["66939"]},{"via": "ist zusammengesetzt aus","to": ["64318","64322","64326","64339"]},{"via": "löst aus","to": ["64328"]},{"via": "realisiert","to": ["58967"]},{"via": "wird unterstützt von","to": ["58265","59262","59278","59280","59282"]},{"via": "wird verfeinert in","to": ["57250"]}]
 ,
-"234024" : [{"via": "ausgelöst von","to": ["234026"]},{"via": "hat eine Zuweisung von","to": ["233999"]},{"via": "ist Teil von","to": ["234016"]},{"via": "wird unterstützt von","to": ["234014","234039"]}]
+"64318" : [{"via": "ausgelöst von","to": ["64339"]},{"via": "ist Teil von","to": ["57249"]},{"via": "löst aus","to": ["64326"]}]
 ,
-"234026" : [{"via": "hat eine Zuweisung von","to": ["234001"]},{"via": "ist Teil von","to": ["234016"]},{"via": "löst aus","to": ["234024"]},{"via": "wird unterstützt von","to": ["234014","234039"]}]
+"64339" : [{"via": "ausgelöst von","to": ["64322"]},{"via": "ist Teil von","to": ["57249"]},{"via": "löst aus","to": ["64318"]}]
 ,
-"234001" : [{"via": "wird unterstützt von","to": ["234014"]},{"via": "zugewiesen an","to": ["234026"]}]
+"64322" : [{"via": "ist Teil von","to": ["57249"]},{"via": "löst aus","to": ["64339"]}]
 ,
-"233999" : [{"via": "wird unterstützt von","to": ["234010"]},{"via": "zugewiesen an","to": ["234024"]}]
+"64326" : [{"via": "ausgelöst von","to": ["64318"]},{"via": "ist Teil von","to": ["57249"]}]
 ,
-"58128" : [{"via": "assoziiert mit","to": ["231566"]}]
+"57246" : [{"via": "ausgelöst von","to": ["66142"]},{"via": "bekommt Input von","to": ["57171"]},{"via": "hat eine Zuweisung von","to": ["63716","66373"]},{"via": "ist Teil von","to": ["66939"]},{"via": "ist zusammengesetzt aus","to": ["68215","68231"]},{"via": "löst aus","to": ["65444","66867","67299","68154","68222","68246","68256"]},{"via": "realisiert","to": ["58967"]},{"via": "sendet Output an","to": ["57022"]},{"via": "wird unterstützt von","to": ["58265"]},{"via": "wird verfeinert in","to": ["57247"]}]
 ,
-"231566" : [{"via": "assoziiert mit","to": ["58128"]}]
+"68215" : [{"via": "ist Teil von","to": ["57246"]},{"via": "löst aus","to": ["68231"]}]
 ,
-"233687" : [{"via": "<unknown role>","to": ["231732"]}]
+"68231" : [{"via": "ausgelöst von","to": ["68215"]},{"via": "ist Teil von","to": ["57246"]},{"via": "löst aus","to": ["68242"]}]
 ,
-"233682" : [{"via": "<unknown role>","to": ["231740"]}]
+"66968" : [{"via": "ist zusammengesetzt aus","to": ["56970","57091"]},{"via": "realisiert","to": ["58653"]}]
 ,
-"233678" : [{"via": "<unknown role>","to": ["231733","231738","231740"]}]
+"56970" : [{"via": "ausgelöst von","to": ["65238","65999"]},{"via": "ist Teil von","to": ["66968"]},{"via": "ist zusammengesetzt aus","to": ["64755","64760","64770"]},{"via": "löst aus","to": ["65990"]},{"via": "realisiert","to": ["58244","58653"]},{"via": "wird unterstützt von","to": ["57812","58095","58265","58287","58300"]},{"via": "wird verfeinert in","to": ["56971"]}]
 ,
-"233683" : [{"via": "<unknown role>","to": ["231732","231743"]}]
+"64755" : [{"via": "ausgelöst von","to": ["64760"]},{"via": "ist Teil von","to": ["56970"]},{"via": "wird unterstützt von","to": ["57812","58095","58287"]}]
 ,
-"233677" : [{"via": "<unknown role>","to": ["231732"]}]
+"64760" : [{"via": "ausgelöst von","to": ["64770"]},{"via": "hat eine Zuweisung von","to": ["63781"]},{"via": "ist Teil von","to": ["56970"]},{"via": "löst aus","to": ["64755"]},{"via": "wird unterstützt von","to": ["57812","58095","58287","58300"]}]
 ,
-"233278" : [{"via": "aggregiert von","to": ["233303"]},{"via": "assoziiert mit","to": ["233278"]},{"via": "bekommt Input von","to": ["233278"]},{"via": "ist realisiert von","to": ["233294"]},{"via": "realisiert","to": ["233269"]},{"via": "sendet Output an","to": ["233278"]}]
+"64770" : [{"via": "hat eine Zuweisung von","to": ["63716"]},{"via": "ist Teil von","to": ["56970"]},{"via": "löst aus","to": ["64760"]},{"via": "wird unterstützt von","to": ["58265","58300"]}]
 ,
-"233276" : [{"via": "ist zusammengesetzt aus","to": ["233286"]}]
+"57091" : [{"via": "ausgelöst von","to": ["65999","68749"]},{"via": "ist Teil von","to": ["66968"]},{"via": "ist zusammengesetzt aus","to": ["65063","65068"]},{"via": "löst aus","to": ["68735"]},{"via": "realisiert","to": ["58653"]},{"via": "wird unterstützt von","to": ["58265","58307"]},{"via": "wird verfeinert in","to": ["57092"]}]
 ,
-"233269" : [{"via": "ist Teil von","to": ["233286"]},{"via": "ist realisiert von","to": ["233278"]}]
+"65063" : [{"via": "hat eine Zuweisung von","to": ["63716"]},{"via": "ist Teil von","to": ["57091"]},{"via": "löst aus","to": ["65068"]},{"via": "wird unterstützt von","to": ["58265","58307"]}]
 ,
-"233286" : [{"via": "ist Teil von","to": ["233276"]},{"via": "ist zusammengesetzt aus","to": ["233269"]}]
+"65068" : [{"via": "ausgelöst von","to": ["65063"]},{"via": "hat eine Zuweisung von","to": ["63781","65060"]},{"via": "ist Teil von","to": ["57091"]},{"via": "wird unterstützt von","to": ["58307"]}]
 ,
-"233303" : [{"via": "aggregiert","to": ["233278"]},{"via": "ausgelöst von","to": ["233303"]},{"via": "löst aus","to": ["233303"]}]
+"64127" : [{"via": "bekommt Input von","to": ["57147","57207"]},{"via": "ist zusammengesetzt aus","to": ["57152","57213","57235"]},{"via": "löst aus","to": ["64131","65191"]},{"via": "realisiert","to": ["58653"]}]
 ,
-"233294" : [{"via": "ausgelöst von","to": ["233294"]},{"via": "löst aus","to": ["233294"]},{"via": "realisiert","to": ["233278"]}]
+"57152" : [{"via": "ausgelöst von","to": ["65214"]},{"via": "bekommt Input von","to": ["57129","57147","57207"]},{"via": "ist Teil von","to": ["64127"]},{"via": "ist zusammengesetzt aus","to": ["67256","67301"]},{"via": "löst aus","to": ["64131","65191","65224","65999","67299","68679"]},{"via": "realisiert","to": ["58653"]},{"via": "wird unterstützt von","to": ["58265","59280"]},{"via": "wird verfeinert in","to": ["57153"]}]
 ,
-"244477" : [{"via": "<unknown role>","to": ["244476","244480"]}]
+"67256" : [{"via": "hat eine Zuweisung von","to": ["63716"]},{"via": "ist Teil von","to": ["57152"]},{"via": "ist zusammengesetzt aus","to": ["67263","67295"]},{"via": "löst aus","to": ["67301"]}]
 ,
-"244482" : [{"via": "<unknown role>","to": ["244480"]}]
+"67263" : [{"via": "ist Teil von","to": ["67256"]}]
 ,
-"244484" : [{"via": "<unknown role>","to": ["244480"]}]
+"67295" : [{"via": "ist Teil von","to": ["67256"]}]
 ,
-"244476" : [{"via": "<unknown role>","to": ["244477","244480"]}]
+"67301" : [{"via": "ausgelöst von","to": ["67256"]},{"via": "hat eine Zuweisung von","to": ["63716"]},{"via": "ist Teil von","to": ["57152"]},{"via": "wird unterstützt von","to": ["58757"]}]
 ,
-"244480" : [{"via": "<unknown role>","to": ["244476","244477","244482","244484"]}]
+"57213" : [{"via": "ausgelöst von","to": ["65023","68454"]},{"via": "bekommt Input von","to": ["57065","57080"]},{"via": "hat eine Zuweisung von","to": ["63716"]},{"via": "ist Teil von","to": ["64127"]},{"via": "ist zusammengesetzt aus","to": ["63635","63639","63641","63645","63651"]},{"via": "löst aus","to": ["65203","68845"]},{"via": "realisiert","to": ["58653"]},{"via": "wird unterstützt von","to": ["58265","58321","58628","58755","58763","59262","59278","59282"]},{"via": "wird verfeinert in","to": ["57214"]}]
 ,
-"244469" : [{"via": "<unknown role>","to": ["244466","244471"]}]
+"63645" : [{"via": "ausgelöst von","to": ["63639"]},{"via": "ist Teil von","to": ["57213"]},{"via": "löst aus","to": ["63635"]}]
 ,
-"244474" : [{"via": "<unknown role>","to": ["244466"]}]
+"63651" : [{"via": "ausgelöst von","to": ["63641"]},{"via": "ist Teil von","to": ["57213"]},{"via": "löst aus","to": ["63639"]}]
 ,
-"244467" : [{"via": "<unknown role>","to": ["244466"]}]
+"63635" : [{"via": "ausgelöst von","to": ["63645"]},{"via": "ist Teil von","to": ["57213"]},{"via": "wird unterstützt von","to": ["58321"]}]
 ,
-"244466" : [{"via": "<unknown role>","to": ["244467","244469","244471","244474"]}]
+"63639" : [{"via": "ausgelöst von","to": ["63651"]},{"via": "ist Teil von","to": ["57213"]},{"via": "löst aus","to": ["63645"]}]
 ,
-"244471" : [{"via": "<unknown role>","to": ["244466","244469"]}]
+"63641" : [{"via": "ist Teil von","to": ["57213"]},{"via": "löst aus","to": ["63651"]}]
 ,
-"244492" : [{"via": "<unknown role>","to": ["244491"]}]
+"57235" : [{"via": "ausgelöst von","to": ["65203"]},{"via": "bekommt Input von","to": ["57129","57147","57207"]},{"via": "hat eine Zuweisung von","to": ["63716"]},{"via": "ist Teil von","to": ["64127"]},{"via": "ist zusammengesetzt aus","to": ["65197","65205","65208","65210"]},{"via": "löst aus","to": ["64131","65191","65214","65224","65238"]},{"via": "realisiert","to": ["58653"]},{"via": "wird unterstützt von","to": ["58265","59280","59539","59540"]},{"via": "wird verfeinert in","to": ["57236"]}]
 ,
-"244491" : [{"via": "<unknown role>","to": ["244492"]}]
+"65210" : [{"via": "ist Teil von","to": ["57235"]}]
 ,
-"244674" : [{"via": "<unknown role>","to": ["244745"]}]
+"65208" : [{"via": "ist Teil von","to": ["57235"]}]
 ,
-"244710" : [{"via": "<unknown role>","to": ["244646"]}]
+"65197" : [{"via": "ist Teil von","to": ["57235"]}]
 ,
-"244745" : [{"via": "<unknown role>","to": ["244674"]}]
+"65205" : [{"via": "ist Teil von","to": ["57235"]}]
 ,
-"244679" : [{"via": "<unknown role>","to": ["244646","244787"]}]
+"57009" : [{"via": "ausgelöst von","to": ["64655"]},{"via": "hat eine Zuweisung von","to": ["63713"]},{"via": "ist zusammengesetzt aus","to": ["64641","64651","64653","64657"]},{"via": "löst aus","to": ["64647"]},{"via": "realisiert","to": ["59670"]},{"via": "sendet Output an","to": ["57164"]},{"via": "wird unterstützt von","to": ["58307","58422","58424"]},{"via": "wird verfeinert in","to": ["57010"]}]
 ,
-"244787" : [{"via": "<unknown role>","to": ["244679","244806"]}]
+"64657" : [{"via": "ausgelöst von","to": ["64653"]},{"via": "ist Teil von","to": ["57009"]},{"via": "löst aus","to": ["64641"]}]
 ,
-"244646" : [{"via": "<unknown role>","to": ["244679","244710"]}]
+"64653" : [{"via": "ist Teil von","to": ["57009"]},{"via": "löst aus","to": ["64657"]}]
 ,
-"244642" : [{"via": "<unknown role>","to": ["244637"]}]
+"64651" : [{"via": "ausgelöst von","to": ["64641"]},{"via": "ist Teil von","to": ["57009"]},{"via": "wird unterstützt von","to": ["58287"]}]
 ,
-"244806" : [{"via": "<unknown role>","to": ["244666","244787"]}]
+"64641" : [{"via": "ausgelöst von","to": ["64657"]},{"via": "ist Teil von","to": ["57009"]},{"via": "löst aus","to": ["64651"]},{"via": "wird unterstützt von","to": ["57721","58168"]}]
 ,
-"244637" : [{"via": "<unknown role>","to": ["244642"]}]
+"57022" : [{"via": "ausgelöst von","to": ["68154"]},{"via": "bekommt Input von","to": ["57246"]},{"via": "ist zusammengesetzt aus","to": ["67142","67144","67146"]},{"via": "löst aus","to": ["64302","66126"]},{"via": "realisiert","to": ["58967"]},{"via": "sendet Output an","to": ["57249"]},{"via": "wird unterstützt von","to": ["58265"]},{"via": "wird verfeinert in","to": ["57023"]}]
 ,
-"244666" : [{"via": "<unknown role>","to": ["244806"]}]
+"67144" : [{"via": "ausgelöst von","to": ["67142"]},{"via": "hat eine Zuweisung von","to": ["63716"]},{"via": "ist Teil von","to": ["57022"]},{"via": "löst aus","to": ["67146"]},{"via": "wird unterstützt von","to": ["58284"]}]
 ,
-"244821" : [{"via": "aggregiert","to": ["244821","244825","244854","244868","244870","244874","244888"]},{"via": "aggregiert von","to": ["244821"]},{"via": "assoziiert mit","to": ["244856"]},{"via": "ist realisiert von","to": ["244858"]}]
+"67142" : [{"via": "hat eine Zuweisung von","to": ["63716"]},{"via": "ist Teil von","to": ["57022"]},{"via": "löst aus","to": ["67144"]},{"via": "wird unterstützt von","to": ["58284"]}]
 ,
-"244872" : [{"via": "spezialisiert","to": ["244858"]}]
+"67146" : [{"via": "ausgelöst von","to": ["67144"]},{"via": "hat eine Zuweisung von","to": ["66373"]},{"via": "ist Teil von","to": ["57022"]},{"via": "wird unterstützt von","to": ["58001"]}]
 ,
-"244858" : [{"via": "realisiert","to": ["244821"]},{"via": "wird spezialisert durch","to": ["244872"]}]
+"57065" : [{"via": "ausgelöst von","to": ["65027","65037"]},{"via": "bekommt Input von","to": ["57164","57177"]},{"via": "ist zusammengesetzt aus","to": ["65007","65019","65021","65032"]},{"via": "löst aus","to": ["65023"]},{"via": "realisiert","to": ["58654"]},{"via": "sendet Output an","to": ["57213"]},{"via": "wird unterstützt von","to": ["57812","58095","58265","58287","58300","58835","58935","59109","59116","59367","59544"]},{"via": "wird verfeinert in","to": ["57066"]}]
 ,
-"244874" : [{"via": "aggregiert von","to": ["244821"]},{"via": "löst aus","to": ["244870"]}]
+"65007" : [{"via": "ausgelöst von","to": ["65019"]},{"via": "hat eine Zuweisung von","to": ["63713"]},{"via": "ist Teil von","to": ["57065"]},{"via": "ist zusammengesetzt aus","to": ["65012","65030"]},{"via": "löst aus","to": ["65032"]}]
 ,
-"244888" : [{"via": "aggregiert von","to": ["244821"]},{"via": "realisiert","to": ["244856"]},{"via": "zugegriffen von","to": ["244870"]}]
+"65012" : [{"via": "ist Teil von","to": ["65007"]},{"via": "wird unterstützt von","to": ["58287","58300","70315"]}]
 ,
-"244870" : [{"via": "aggregiert von","to": ["244821"]},{"via": "ausgelöst von","to": ["244870","244874"]},{"via": "ist Teil von","to": ["244870"]},{"via": "ist zusammengesetzt aus","to": ["244870"]},{"via": "löst aus","to": ["244870"]},{"via": "realisiert","to": ["244843","244856","244934"]},{"via": "wird unterstützt von","to": ["244854","244868","244940"]},{"via": "zugreift","to": ["244888"]}]
+"65030" : [{"via": "ist Teil von","to": ["65007"]},{"via": "wird unterstützt von","to": ["58287","70368"]}]
 ,
-"244900" : [{"via": "bekommt Input von","to": ["244900"]},{"via": "sendet Output an","to": ["244900"]},{"via": "wird unterstützt von","to": ["244934"]},{"via": "zugewiesen an","to": ["244934"]}]
+"65019" : [{"via": "hat eine Zuweisung von","to": ["63713"]},{"via": "ist Teil von","to": ["57065"]},{"via": "löst aus","to": ["65007"]},{"via": "wird unterstützt von","to": ["58287","70375"]}]
 ,
-"244934" : [{"via": "hat eine Zuweisung von","to": ["244900"]},{"via": "ist realisiert von","to": ["244870"]},{"via": "unterstützt","to": ["244900"]}]
+"65032" : [{"via": "ausgelöst von","to": ["65007"]},{"via": "hat eine Zuweisung von","to": ["63713"]},{"via": "ist Teil von","to": ["57065"]},{"via": "löst aus","to": ["65021"]},{"via": "wird unterstützt von","to": ["57812","58095","58287","70315","70368"]}]
 ,
-"244868" : [{"via": "aggregiert von","to": ["244821"]},{"via": "realisiert","to": ["244856"]},{"via": "unterstützt","to": ["244870"]}]
+"65021" : [{"via": "ausgelöst von","to": ["65032"]},{"via": "hat eine Zuweisung von","to": ["63716"]},{"via": "ist Teil von","to": ["57065"]},{"via": "wird unterstützt von","to": ["58265","58300","70373"]}]
 ,
-"244940" : [{"via": "aggregiert von","to": ["244942"]},{"via": "bekommt Input von","to": ["244940"]},{"via": "ist realisiert von","to": ["244942"]},{"via": "ist zusammengesetzt aus","to": ["244929"]},{"via": "realisiert","to": ["244854"]},{"via": "sendet Output an","to": ["244940"]},{"via": "unterstützt","to": ["244870"]},{"via": "wird unterstützt von","to": ["244854"]}]
+"57171" : [{"via": "ausgelöst von","to": ["65444","66146"]},{"via": "ist zusammengesetzt aus","to": ["65436","65442","65454"]},{"via": "realisiert","to": ["58967"]},{"via": "sendet Output an","to": ["57210","57246"]},{"via": "wird unterstützt von","to": ["57812","58095","58265"]},{"via": "wird verfeinert in","to": ["57172"]}]
 ,
-"244929" : [{"via": "ist Teil von","to": ["244940"]},{"via": "unterstützt","to": ["244942"]},{"via": "zugewiesen an","to": ["244854"]}]
+"65436" : [{"via": "ausgelöst von","to": ["65454"]},{"via": "hat eine Zuweisung von","to": ["64084"]},{"via": "ist Teil von","to": ["57171"]},{"via": "löst aus","to": ["65442"]},{"via": "unterstützt","to": ["65442"]},{"via": "wird unterstützt von","to": ["58095"]}]
 ,
-"244854" : [{"via": "aggregiert von","to": ["244821"]},{"via": "hat eine Zuweisung von","to": ["244929"]},{"via": "ist realisiert von","to": ["244940"]},{"via": "realisiert","to": ["244856"]},{"via": "unterstützt","to": ["244870","244940"]}]
+"65442" : [{"via": "ausgelöst von","to": ["65436"]},{"via": "hat eine Zuweisung von","to": ["63716","66373"]},{"via": "ist Teil von","to": ["57171"]},{"via": "wird unterstützt von","to": ["58265","65436"]}]
 ,
-"244856" : [{"via": "assoziiert mit","to": ["244821"]},{"via": "ist Teil von","to": ["244856"]},{"via": "ist realisiert von","to": ["244825","244854","244868","244870","244888"]},{"via": "ist zusammengesetzt aus","to": ["244856"]},{"via": "unterstützt","to": ["244843"]}]
+"65454" : [{"via": "hat eine Zuweisung von","to": ["63716","66373"]},{"via": "ist Teil von","to": ["57171"]},{"via": "löst aus","to": ["65436"]},{"via": "wird unterstützt von","to": ["58265"]}]
 ,
-"244843" : [{"via": "assoziiert mit","to": ["244837","244845","244847"]},{"via": "ist Teil von","to": ["244843"]},{"via": "ist realisiert von","to": ["244870"]},{"via": "ist zusammengesetzt aus","to": ["244843"]},{"via": "realisiert","to": ["244837"]},{"via": "unterstützt","to": ["244843"]},{"via": "wird unterstützt von","to": ["244843","244856"]}]
+"57164" : [{"via": "ausgelöst von","to": ["64647"]},{"via": "bekommt Input von","to": ["57009"]},{"via": "ist zusammengesetzt aus","to": ["64165","64168","64187"]},{"via": "löst aus","to": ["65037","65819"]},{"via": "realisiert","to": ["58654"]},{"via": "sendet Output an","to": ["57065","57177"]},{"via": "wird unterstützt von","to": ["57188","57340","57356","58287","58309","58331","58873","59018","59020","59107","59113","59442","59444","71113"]},{"via": "wird verfeinert in","to": ["57165"]}]
 ,
-"244825" : [{"via": "aggregiert von","to": ["244821","244942"]},{"via": "realisiert","to": ["244856"]}]
+"64165" : [{"via": "ausgelöst von","to": ["64187"]},{"via": "hat eine Zuweisung von","to": ["63713"]},{"via": "ist Teil von","to": ["57164"]},{"via": "löst aus","to": ["64168"]},{"via": "wird unterstützt von","to": ["57356","58309","58331"]}]
 ,
-"244837" : [{"via": "assoziiert mit","to": ["244843","244845"]},{"via": "ist realisiert von","to": ["244843"]}]
+"64168" : [{"via": "ausgelöst von","to": ["64165"]},{"via": "hat eine Zuweisung von","to": ["63713"]},{"via": "ist Teil von","to": ["57164"]},{"via": "ist zusammengesetzt aus","to": ["64172","64174","64176"]}]
 ,
-"244847" : [{"via": "assoziiert mit","to": ["244843"]}]
+"64172" : [{"via": "ist Teil von","to": ["64168"]},{"via": "löst aus","to": ["65808"]}]
 ,
-"244845" : [{"via": "assoziiert mit","to": ["244837","244843"]}]
+"64174" : [{"via": "ist Teil von","to": ["64168"]}]
 ,
-"244942" : [{"via": "aggregiert","to": ["244825","244940"]},{"via": "realisiert","to": ["244940"]},{"via": "wird unterstützt von","to": ["244929"]}]
+"64176" : [{"via": "ist Teil von","to": ["64168"]}]
 ,
-"245104" : [{"via": "<unknown role>","to": ["245105","245108"]}]
+"64187" : [{"via": "hat eine Zuweisung von","to": ["63713"]},{"via": "ist Teil von","to": ["57164"]},{"via": "löst aus","to": ["64165"]}]
 ,
-"245105" : [{"via": "<unknown role>","to": ["245102","245104","245108"]}]
+"57177" : [{"via": "ausgelöst von","to": ["65819"]},{"via": "bekommt Input von","to": ["57164"]},{"via": "ist zusammengesetzt aus","to": ["65803","65808","65833","65837","65839"]},{"via": "löst aus","to": ["65027"]},{"via": "realisiert","to": ["58654"]},{"via": "sendet Output an","to": ["57065","57080"]},{"via": "wird unterstützt von","to": ["58287","58311","58321","58327","58637","58639","58640","58738","58744","58750","58759","58762"]},{"via": "wird verfeinert in","to": ["57031"]}]
 ,
-"245108" : [{"via": "<unknown role>","to": ["245102","245104","245105"]}]
+"65839" : [{"via": "ausgelöst von","to": ["65837"]},{"via": "hat eine Zuweisung von","to": ["63713"]},{"via": "ist Teil von","to": ["57177"]},{"via": "wird unterstützt von","to": ["58287","58327","58764"]}]
 ,
-"245102" : [{"via": "<unknown role>","to": ["245105","245107","245108"]}]
+"65803" : [{"via": "ausgelöst von","to": ["65833"]},{"via": "hat eine Zuweisung von","to": ["63713"]},{"via": "ist Teil von","to": ["57177"]},{"via": "löst aus","to": ["65837"]},{"via": "wird unterstützt von","to": ["58327"]}]
 ,
-"245107" : [{"via": "<unknown role>","to": ["245102"]}]
+"65808" : [{"via": "ausgelöst von","to": ["64172"]},{"via": "ist Teil von","to": ["57177"]},{"via": "löst aus","to": ["65833"]},{"via": "wird unterstützt von","to": ["58287"]}]
+,
+"65837" : [{"via": "ausgelöst von","to": ["65803"]},{"via": "hat eine Zuweisung von","to": ["64857"]},{"via": "ist Teil von","to": ["57177"]},{"via": "löst aus","to": ["65839"]},{"via": "wird unterstützt von","to": ["58311","58321","58327"]}]
+,
+"65833" : [{"via": "ausgelöst von","to": ["65808"]},{"via": "hat eine Zuweisung von","to": ["63713"]},{"via": "ist Teil von","to": ["57177"]},{"via": "löst aus","to": ["65803"]},{"via": "wird unterstützt von","to": ["58287","58327"]}]
+,
+"57218" : [{"via": "ausgelöst von","to": ["66012"]},{"via": "ist zusammengesetzt aus","to": ["63954","63956","63959","63961"]},{"via": "löst aus","to": ["64320"]},{"via": "realisiert","to": ["58967"]},{"via": "sendet Output an","to": ["57249"]},{"via": "wird unterstützt von","to": ["57642","57812","58095","58265","58300"]},{"via": "wird verfeinert in","to": ["57050"]}]
+,
+"63956" : [{"via": "hat eine Zuweisung von","to": ["64084"]},{"via": "ist Teil von","to": ["57218"]},{"via": "löst aus","to": ["63954"]},{"via": "wird unterstützt von","to": ["57642"]}]
+,
+"63954" : [{"via": "ausgelöst von","to": ["63956"]},{"via": "hat eine Zuweisung von","to": ["64084"]},{"via": "ist Teil von","to": ["57218"]},{"via": "löst aus","to": ["63961"]},{"via": "wird unterstützt von","to": ["57642","57812","58095"]}]
+,
+"63959" : [{"via": "ausgelöst von","to": ["63961"]},{"via": "hat eine Zuweisung von","to": ["63716"]},{"via": "ist Teil von","to": ["57218"]},{"via": "wird unterstützt von","to": ["58265","58300"]}]
+,
+"63961" : [{"via": "ausgelöst von","to": ["63954"]},{"via": "hat eine Zuweisung von","to": ["64084"]},{"via": "ist Teil von","to": ["57218"]},{"via": "löst aus","to": ["63959"]},{"via": "wird unterstützt von","to": ["57642","57812","58095","58300"]}]
+,
+"57651" : [{"via": "ausgelöst von","to": ["67903"]},{"via": "ist zusammengesetzt aus","to": ["64625","64630","64636"]},{"via": "löst aus","to": ["67898"]},{"via": "wird verfeinert in","to": ["57652"]}]
+,
+"64625" : [{"via": "ausgelöst von","to": ["63781"]},{"via": "ist Teil von","to": ["57651"]},{"via": "löst aus","to": ["64630"]},{"via": "wird unterstützt von","to": ["58309","58331"]}]
+,
+"64630" : [{"via": "ausgelöst von","to": ["64625"]},{"via": "ist Teil von","to": ["57651"]},{"via": "löst aus","to": ["64636"]},{"via": "wird unterstützt von","to": ["64271","65751"]}]
+,
+"64636" : [{"via": "ausgelöst von","to": ["64630"]},{"via": "ist Teil von","to": ["57651"]},{"via": "wird unterstützt von","to": ["64271","65751"]}]
+,
+"67864" : [{"via": "sendet Output an","to": ["58287"]},{"via": "unterstützt","to": ["67944"]}]
+,
+"64185" : [{"via": "bekommt Input von","to": ["57812","58095","58287","58307","58327"]},{"via": "sendet Output an","to": ["58287"]}]
+,
+"70315" : [{"via": "hat eine Zuweisung von","to": ["58287"]},{"via": "realisiert","to": ["57155"]},{"via": "unterstützt","to": ["65012","65032"]},{"via": "wird unterstützt von","to": ["70370"]}]
+,
+"70368" : [{"via": "hat eine Zuweisung von","to": ["58287"]},{"via": "unterstützt","to": ["65030","65032"]}]
+,
+"70370" : [{"via": "hat eine Zuweisung von","to": ["58300"]},{"via": "realisiert","to": ["57155"]},{"via": "unterstützt","to": ["70315","70373"]}]
+,
+"70373" : [{"via": "hat eine Zuweisung von","to": ["58265"]},{"via": "realisiert","to": ["58252"]},{"via": "unterstützt","to": ["65021"]},{"via": "wird unterstützt von","to": ["70370"]}]
+,
+"70375" : [{"via": "hat eine Zuweisung von","to": ["58287"]},{"via": "realisiert","to": ["57205"]},{"via": "unterstützt","to": ["65019"]}]
+,
+"71860" : [{"via": "assoziiert mit","to": ["58631","65610"]}]
+,
+"70476" : [{"via": "assoziiert mit","to": ["58631"]}]
+,
+"59168" : [{"via": "realisiert","to": ["57366"]}]
+,
+"59222" : [{"via": "realisiert","to": ["57812"]}]
+,
+"59241" : [{"via": "realisiert","to": ["57812"]}]
+,
+"59376" : [{"via": "realisiert","to": ["58333"]}]
+,
+"59705" : [{"via": "realisiert","to": ["58300"]}]
+,
+"58417" : [{"via": "realisiert","to": ["57721","57812","58095","58307","58309","58331"]}]
+,
+"58415" : [{"via": "realisiert","to": ["58307"]}]
+,
+"58408" : [{"via": "realisiert","to": ["57721","58307"]}]
+,
+"58392" : [{"via": "realisiert","to": ["58168"]}]
+,
+"58410" : [{"via": "realisiert","to": ["57721","58307"]}]
+,
+"58418" : [{"via": "realisiert","to": ["57721","57812","58095","58307","58309","58331"]}]
+,
+"58391" : [{"via": "realisiert","to": ["58168","58300"]}]
+,
+"58416" : [{"via": "realisiert","to": ["57721","58307"]}]
+,
+"58815" : [{"via": "realisiert","to": ["57812","58095","58309","58331"]}]
+,
+"58865" : [{"via": "realisiert","to": ["58309"]}]
+,
+"58821" : [{"via": "realisiert","to": ["58095","58331"]}]
+,
+"58824" : [{"via": "realisiert","to": ["57812","58095","58309","58331"]}]
+,
+"58825" : [{"via": "realisiert","to": ["58095","58331"]}]
+,
+"59189" : [{"via": "realisiert","to": ["58327"]}]
+,
+"59187" : [{"via": "realisiert","to": ["58327"]}]
+,
+"59184" : [{"via": "realisiert","to": ["58327"]}]
+,
+"59188" : [{"via": "realisiert","to": ["58327"]}]
+,
+"64226" : [{"via": "bekommt Input von","to": ["64238","64273"]},{"via": "sendet Output an","to": ["64238","64273"]}]
+,
+"64238" : [{"via": "bekommt Input von","to": ["64226","64258","64273","64293"]},{"via": "sendet Output an","to": ["64226","64273","64293"]}]
+,
+"64248" : [{"via": "sendet Output an","to": ["64273","64293"]}]
+,
+"64258" : [{"via": "bekommt Input von","to": ["64265"]},{"via": "sendet Output an","to": ["58287","64238","64265","64273","64283"]}]
+,
+"64265" : [{"via": "bekommt Input von","to": ["64258"]},{"via": "sendet Output an","to": ["64258","64283"]}]
+,
+"64271" : [{"via": "bekommt Input von","to": ["58309","58331"]},{"via": "ist zusammengesetzt aus","to": ["64293"]},{"via": "realisiert","to": ["65484"]},{"via": "unterstützt","to": ["64630","64636"]},{"via": "zugewiesen an","to": ["65751"]},{"via": "zugreift","to": ["59636"]}]
+,
+"64273" : [{"via": "bekommt Input von","to": ["57356","64226","64238","64248","64258"]},{"via": "sendet Output an","to": ["64226","64238","64293"]}]
+,
+"64293" : [{"via": "bekommt Input von","to": ["57445","57642","58265","58287","58309","58331","64238","64248","64273"]},{"via": "ist Teil von","to": ["64271"]},{"via": "sendet Output an","to": ["58265","64238"]}]
+,
+"64283" : [{"via": "bekommt Input von","to": ["64258","64265"]}]
+,
+"64295" : [{"via": "ist zusammengesetzt aus","to": ["64297"]}]
+,
+"64297" : [{"via": "ist Teil von","to": ["64295"]}]
+,
+"64589" : [{"via": "assoziiert mit","to": ["58300"]}]
+,
+"64582" : [{"via": "assoziiert mit","to": ["58300"]}]
+,
+"58093" : [{"via": "ist eine Verfeinerung von","to": ["58092"]}]
+,
+"58096" : [{"via": "ist eine Verfeinerung von","to": ["58095"]}]
+,
+"58075" : [{"via": "ist eine Verfeinerung von","to": ["58303"]}]
+,
+"58169" : [{"via": "ist eine Verfeinerung von","to": ["58168"]}]
+,
+"58172" : [{"via": "ist eine Verfeinerung von","to": ["58323"]}]
+,
+"58285" : [{"via": "ist eine Verfeinerung von","to": ["58284"]}]
+,
+"58263" : [{"via": "ist eine Verfeinerung von","to": ["58265"]}]
+,
+"58312" : [{"via": "ist eine Verfeinerung von","to": ["58311"]}]
+,
+"58293" : [{"via": "ist eine Verfeinerung von","to": ["58321"]}]
+,
+"58315" : [{"via": "ist eine Verfeinerung von","to": ["58335"]}]
+,
+"58301" : [{"via": "ist eine Verfeinerung von","to": ["58300"]}]
+,
+"56982" : [{"via": "ist eine Verfeinerung von","to": ["58307"]}]
+,
+"57180" : [{"via": "ist eine Verfeinerung von","to": ["57179"]}]
+,
+"57357" : [{"via": "ist eine Verfeinerung von","to": ["57356"]}]
+,
+"57364" : [{"via": "ist eine Verfeinerung von","to": ["58028"]}]
+,
+"57471" : [{"via": "ist eine Verfeinerung von","to": ["58333"]}]
+,
+"57446" : [{"via": "ist eine Verfeinerung von","to": ["57445"]}]
+,
+"57502" : [{"via": "ist eine Verfeinerung von","to": ["58327"]}]
+,
+"57513" : [{"via": "ist eine Verfeinerung von","to": ["58287"]}]
+,
+"57643" : [{"via": "ist eine Verfeinerung von","to": ["57642"]}]
+,
+"57722" : [{"via": "ist eine Verfeinerung von","to": ["57721"]}]
+,
+"57752" : [{"via": "ist eine Verfeinerung von","to": ["58001"]}]
+,
+"57792" : [{"via": "ist eine Verfeinerung von","to": ["58331"]}]
+,
+"57813" : [{"via": "ist eine Verfeinerung von","to": ["57812"]}]
+,
+"57844" : [{"via": "ist eine Verfeinerung von","to": ["58309"]}]
+,
+"58042" : [{"via": "ist eine Verfeinerung von","to": ["58183"]}]
+,
+"58048" : [{"via": "ist eine Verfeinerung von","to": ["58047"]}]
+,
+"58060" : [{"via": "ist eine Verfeinerung von","to": ["58059"]}]
+,
+"58069" : [{"via": "ist eine Verfeinerung von","to": ["58221"]}]
+,
+"58186" : [{"via": "ist eine Verfeinerung von","to": ["58185"]}]
+,
+"58189" : [{"via": "ist eine Verfeinerung von","to": ["58238"]}]
+,
+"58181" : [{"via": "ist eine Verfeinerung von","to": ["58180"]}]
+,
+"58197" : [{"via": "ist eine Verfeinerung von","to": ["58196"]}]
+,
+"58175" : [{"via": "ist eine Verfeinerung von","to": ["58174"]}]
+,
+"58202" : [{"via": "ist eine Verfeinerung von","to": ["58244"]}]
+,
+"58192" : [{"via": "ist eine Verfeinerung von","to": ["58232"]}]
+,
+"58163" : [{"via": "ist eine Verfeinerung von","to": ["58207"]}]
+,
+"58166" : [{"via": "ist eine Verfeinerung von","to": ["58165"]}]
+,
+"58205" : [{"via": "ist eine Verfeinerung von","to": ["58204"]}]
+,
+"58210" : [{"via": "ist eine Verfeinerung von","to": ["58250"]}]
+,
+"58213" : [{"via": "ist eine Verfeinerung von","to": ["58254"]}]
+,
+"58226" : [{"via": "ist eine Verfeinerung von","to": ["58225"]}]
+,
+"57968" : [{"via": "ist eine Verfeinerung von","to": ["58252"]}]
+,
+"56997" : [{"via": "ist eine Verfeinerung von","to": ["57205"]}]
+,
+"57028" : [{"via": "ist eine Verfeinerung von","to": ["58230"]}]
+,
+"57056" : [{"via": "ist eine Verfeinerung von","to": ["58234"]}]
+,
+"57095" : [{"via": "ist eine Verfeinerung von","to": ["57094"]}]
+,
+"57156" : [{"via": "ist eine Verfeinerung von","to": ["57155"]}]
+,
+"57280" : [{"via": "ist eine Verfeinerung von","to": ["57691"]}]
+,
+"57381" : [{"via": "ist eine Verfeinerung von","to": ["58242"]}]
+,
+"57367" : [{"via": "ist eine Verfeinerung von","to": ["57366"]}]
+,
+"57459" : [{"via": "ist eine Verfeinerung von","to": ["57826"]}]
+,
+"57661" : [{"via": "ist eine Verfeinerung von","to": ["57660"]}]
+,
+"57764" : [{"via": "ist eine Verfeinerung von","to": ["57763"]}]
+,
+"57183" : [{"via": "ist eine Verfeinerung von","to": ["57188"]}]
+,
+"57298" : [{"via": "ist eine Verfeinerung von","to": ["57340"]}]
+,
+"64236" : [{"via": "<unknown role>","to": ["64229"]}]
+,
+"64228" : [{"via": "<unknown role>","to": ["64229"]}]
+,
+"64229" : [{"via": "<unknown role>","to": ["64228","64236"]}]
+,
+"67688" : [{"via": "<unknown role>","to": ["67687"]}]
+,
+"67687" : [{"via": "<unknown role>","to": ["67688","67723"]}]
+,
+"67723" : [{"via": "<unknown role>","to": ["67687"]}]
+,
+"57066" : [{"via": "ist eine Verfeinerung von","to": ["57065"]}]
+,
+"63722" : [{"via": "<unknown role>","to": ["63721"]}]
+,
+"63711" : [{"via": "<unknown role>","to": ["63710"]}]
+,
+"63726" : [{"via": "<unknown role>","to": ["63725"]}]
+,
+"63725" : [{"via": "<unknown role>","to": ["63731"]}]
+,
+"63710" : [{"via": "<unknown role>","to": ["63719"]}]
+,
+"63721" : [{"via": "<unknown role>","to": ["63723"]}]
+,
+"65977" : [{"via": "<unknown role>","to": ["65976"]}]
+,
+"65976" : [{"via": "<unknown role>","to": ["64923"]}]
+,
+"57165" : [{"via": "ist eine Verfeinerung von","to": ["57164"]}]
+,
+"57031" : [{"via": "ist eine Verfeinerung von","to": ["57177"]}]
+,
+"68939" : [{"via": "<unknown role>","to": ["68967"]}]
+,
+"68942" : [{"via": "<unknown role>","to": ["68957"]}]
+,
+"68967" : [{"via": "<unknown role>","to": ["68940"]}]
+,
+"68957" : [{"via": "<unknown role>","to": ["64918"]}]
+,
+"57130" : [{"via": "ist eine Verfeinerung von","to": ["57129"]}]
+,
+"57197" : [{"via": "ist eine Verfeinerung von","to": ["57196"]}]
+,
+"57081" : [{"via": "ist eine Verfeinerung von","to": ["57080"]}]
+,
+"57386" : [{"via": "ist eine Verfeinerung von","to": ["57385"]}]
+,
+"57034" : [{"via": "ist eine Verfeinerung von","to": ["57033"]}]
+,
+"57113" : [{"via": "ist eine Verfeinerung von","to": ["57112"]}]
+,
+"57053" : [{"via": "ist eine Verfeinerung von","to": ["57052"]}]
+,
+"57020" : [{"via": "ist eine Verfeinerung von","to": ["57019"]}]
+,
+"68208" : [{"via": "<unknown role>","to": ["68210"]}]
+,
+"68210" : [{"via": "<unknown role>","to": ["64953"]}]
+,
+"57236" : [{"via": "ist eine Verfeinerung von","to": ["57235"]}]
+,
+"57153" : [{"via": "ist eine Verfeinerung von","to": ["57152"]}]
+,
+"57214" : [{"via": "ist eine Verfeinerung von","to": ["57213"]}]
+,
+"57059" : [{"via": "ist eine Verfeinerung von","to": ["57216"]}]
+,
+"57168" : [{"via": "ist eine Verfeinerung von","to": ["57167"]}]
+,
+"57069" : [{"via": "ist eine Verfeinerung von","to": ["57068"]}]
+,
+"57148" : [{"via": "ist eine Verfeinerung von","to": ["57147"]}]
+,
+"57208" : [{"via": "ist eine Verfeinerung von","to": ["57207"]}]
+,
+"57652" : [{"via": "ist eine Verfeinerung von","to": ["57651"]}]
+,
+"57010" : [{"via": "ist eine Verfeinerung von","to": ["57009"]}]
+,
+"67040" : [{"via": "<unknown role>","to": ["67039"]}]
+,
+"67012" : [{"via": "<unknown role>","to": ["67043"]}]
+,
+"67039" : [{"via": "<unknown role>","to": ["67041"]}]
+,
+"67043" : [{"via": "<unknown role>","to": ["64198"]}]
+,
+"57023" : [{"via": "ist eine Verfeinerung von","to": ["57022"]}]
+,
+"57211" : [{"via": "ist eine Verfeinerung von","to": ["57210"]}]
+,
+"57247" : [{"via": "ist eine Verfeinerung von","to": ["57246"]}]
+,
+"57250" : [{"via": "ist eine Verfeinerung von","to": ["57249"]}]
+,
+"57225" : [{"via": "ist eine Verfeinerung von","to": ["57224"]}]
+,
+"57242" : [{"via": "ist eine Verfeinerung von","to": ["57241"]}]
+,
+"67984" : [{"via": "<unknown role>","to": ["67990"]}]
+,
+"67990" : [{"via": "<unknown role>","to": ["63781"]}]
+,
+"57050" : [{"via": "ist eine Verfeinerung von","to": ["57218"]}]
+,
+"57092" : [{"via": "ist eine Verfeinerung von","to": ["57091"]}]
+,
+"56971" : [{"via": "ist eine Verfeinerung von","to": ["56970"]}]
+,
+"57172" : [{"via": "ist eine Verfeinerung von","to": ["57171"]}]
+,
+"71572" : [{"via": "<unknown role>","to": ["71294"]}]
+,
+"71294" : [{"via": "<unknown role>","to": ["59670"]}]
+,
+"71579" : [{"via": "<unknown role>","to": ["71300"]}]
+,
+"71300" : [{"via": "<unknown role>","to": ["58653"]}]
+,
+"71593" : [{"via": "<unknown role>","to": ["71295"]}]
+,
+"71295" : [{"via": "<unknown role>","to": ["58654"]}]
+,
+"65464" : [{"via": "<unknown role>","to": ["65465"]}]
+,
+"65467" : [{"via": "<unknown role>","to": ["65468"]}]
+,
+"65470" : [{"via": "<unknown role>","to": ["65475"]}]
+,
+"65472" : [{"via": "<unknown role>","to": ["65473"]}]
+,
+"65465" : [{"via": "<unknown role>","to": ["59670"]}]
+,
+"65475" : [{"via": "<unknown role>","to": ["58967"]}]
+,
+"65473" : [{"via": "<unknown role>","to": ["58653"]}]
+,
+"65468" : [{"via": "<unknown role>","to": ["58654"]}]
+,
+"71614" : [{"via": "<unknown role>","to": ["71301"]}]
+,
+"71301" : [{"via": "<unknown role>","to": ["58967"]}]
+,
+"57203" : [{"via": "ist eine Verfeinerung von","to": ["57202"]}]
+,
+"75410" : [{"via": "<unknown role>","to": ["75411","75414"]}]
+,
+"75414" : [{"via": "<unknown role>","to": ["75408","75410","75411"]}]
+,
+"75408" : [{"via": "<unknown role>","to": ["75411","75413","75414"]}]
+,
+"75413" : [{"via": "<unknown role>","to": ["75408"]}]
+,
+"75411" : [{"via": "<unknown role>","to": ["75408","75410","75414"]}]
+,
+"75543" : [{"via": "aktiviert","to": ["75541","75548"]},{"via": "aktiviert durch","to": ["75546"]}]
+,
+"75541" : [{"via": "aktiviert durch","to": ["75543","75545"]}]
+,
+"75546" : [{"via": "aktiviert","to": ["75543"]},{"via": "aktiviert durch","to": ["75545"]}]
+,
+"75545" : [{"via": "aktiviert","to": ["75541","75546"]},{"via": "aktiviert durch","to": ["75548"]}]
+,
+"75548" : [{"via": "aktiviert","to": ["75545"]},{"via": "aktiviert durch","to": ["75543","75551"]}]
+,
+"75551" : [{"via": "aktiviert","to": ["75548"]}]
+,
+"75578" : [{"via": "aktiviert","to": ["75580"]}]
+,
+"75589" : [{"via": "aktiviert","to": ["75590"]},{"via": "aktiviert durch","to": ["75583"]}]
+,
+"75590" : [{"via": "aktiviert durch","to": ["75589"]}]
+,
+"75583" : [{"via": "aktiviert","to": ["75589"]},{"via": "aktiviert durch","to": ["75582"]}]
+,
+"75582" : [{"via": "aktiviert","to": ["75583"]},{"via": "aktiviert durch","to": ["75587"]}]
+,
+"75580" : [{"via": "aktiviert","to": ["75587"]},{"via": "aktiviert durch","to": ["75578"]}]
+,
+"75587" : [{"via": "aktiviert","to": ["75582"]},{"via": "aktiviert durch","to": ["75580"]}]
 };
