@@ -11,6 +11,7 @@ Die regelmäßig veröffentlichten Arbeitsergebnisse umfassen sowohl Liefergegen
 **Übersicht**
 
 - [Arbeitsergebnisse aus den Vorhaben des FIT-AB](#vorhaben)
+  - [Einheitliche Verwendung von Geodaten für Zuständigkeiten im Portalverbund](#einheitliche-verwendung-von-geodaten-für-zuständigkeiten-im-portalverbund)
   - [Föderale IT-Architekturrichtlinien](#föderale-it-architekturrichtlinien-architekturrichtlinien)
   - [Zielarchitektur Postfach- und Kommunikationslösungen](#zapuk)
   - [Pilotierung Messenger-Kommunikationskanal für die G2C-Kommunikation](#g2c-kommunikation)
@@ -25,6 +26,12 @@ Die regelmäßig veröffentlichten Arbeitsergebnisse umfassen sowohl Liefergegen
   - [FIT-Connect](#fit-connect)
 
 ## Arbeitsergebnisse aus den Vorhaben des FIT-AB {#vorhaben}
+
+### Einheitliche Verwendung von Geodaten für Zuständigkeiten im Portalverbund
+Die Zuständigkeitsfindung von Verwaltungsportalen und Onlinediensten auf Basis von verwaltungspolitischen Gebieten wurde für verschiedene Anwendungsfälle als nicht präzise genug bewertet. In einigen Fällen gibt es Zuordnungen, welche auf Geodaten basieren (z.B. Schulbezirke, Kehrbezirke, Finanzamtsbezirke, Polizeireviere).
+Das Vorhaben hat hierfür verschiedene Anwendungsfälle untersucht, ein einheitliches Zieldesign entworfen und damit ein Orientierungsdokument erstellt, welches die untersuchten Anwendungsfälle, notwendige Komponenten, Standardisierungsbedarfe und Änderungsbedarfe der föderalen IT-Landschaft beschreibt.
+
+- <a href={useBaseUrl("/assets/pdf/fit-ab_dokumente/orientierung_geodaten_v1.00.pdf")} target="_blank" rel="noopener noreferrer">Orientierungsdokument zur einheutlichen Verwendung von Geodaten für Zuständigkeiten im Portalverbund (1,5 MB, pdf)</a>
 
 ### Föderale IT-Architekturrichtlinien {#architekturrichtlinien}
 Das Architekturboard definiert die föderalen IT-Architekturrichtlinien und entwickelt diese weiter. Die Richtlinien gelten für alle laufenden und neuen Projekte und Vorhaben, die Einfluss auf die föderale IT-Landschaft haben.
