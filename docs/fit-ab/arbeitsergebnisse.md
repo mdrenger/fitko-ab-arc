@@ -29,9 +29,10 @@ Die regelmäßig veröffentlichten Arbeitsergebnisse umfassen sowohl Liefergegen
 ## Arbeitsergebnisse aus den Vorhaben des FIT-AB {#vorhaben}
 
 ### Adressvalidierung{#adressvalidierung}
-Im Rahmen der Digitalisierung von Antrags- und Fachverfahren erfolgt bei der Adresserfassung, Adressbearbeitung und Bekanntgabe bislang keine einheitliche Prüfung auf postalische Richtigkeit der Adressen. Bei Bund, Ländern und Kommunen sind für diese Aufgabe unterschiedliche Services im Einsatz, teils aber auch gar keine. Beim Einsatz unterschiedlicher Adress-Services ist nicht sichergestellt, dass diese zu den gleichen Ergebnissen führen.
+Im Rahmen der Digitalisierung von Antrags- und Fachverfahren erfolgt bei der Adresserfassung, Adressbearbeitung und Bekanntgabe bislang keine einheitliche Prüfung auf postalische Richtigkeit der Adressen. Bei Bund, Ländern und Kommunen sind für diese Aufgabe unterschiedliche Services im Einsatz, teils aber auch gar keine. Beim Einsatz unterschiedlicher Adress-Services ist nicht sichergestellt, dass diese zu den gleichen Ergebnissen führen. 
 Es gibt bislang weder einheitlich beschriebenen Anforderungen an eine Lösung für Adressvalidierungen bei der Digitalisierung von Verwaltungsleistungen, noch Standards für Schnittstellen zu Adressprüfungsdiensten.
-Adressvaliderungsdienste werden durch viele Behörden separat eingekauft, was zu höheren personellen und finanziellen Aufwänden führt, als bei Bereitstellung einer einheitlichen Lösung.
+Das Vorhaben "Adressvalidierung" des Föderalen IT-Architekturboards hat für dieses bestehende Problem Lösungsvarianten erarbeitet.
+
 
 - <a href={useBaseUrl("/assets/pdf/fit-ab_dokumente/Adressdatenstandards_FIT-AB.pdf")} target="_blank" rel="noopener noreferrer">Adressdatenstandards (pdf)</a>
 
