@@ -11,7 +11,8 @@ Die regelmäßig veröffentlichten Arbeitsergebnisse umfassen sowohl Liefergegen
 **Übersicht**
 
 - [Arbeitsergebnisse aus den Vorhaben des FIT-AB](#vorhaben)
-  - [Einheitliche Verwendung von Geodaten für Zuständigkeiten im Portalverbund](#einheitliche-verwendung-von-geodaten-für-zuständigkeiten-im-portalverbund)
+  - [Einheitliche Verwendung von Geodaten für Zuständigkeiten im Portalverbund](#geodaten)
+  - [Adressvalidierung](#adressvalidierung)
   - [Föderale IT-Architekturrichtlinien](#föderale-it-architekturrichtlinien-architekturrichtlinien)
   - [Zielarchitektur Postfach- und Kommunikationslösungen](#zapuk)
   - [Pilotierung Messenger-Kommunikationskanal für die G2C-Kommunikation](#g2c-kommunikation)
@@ -27,7 +28,23 @@ Die regelmäßig veröffentlichten Arbeitsergebnisse umfassen sowohl Liefergegen
 
 ## Arbeitsergebnisse aus den Vorhaben des FIT-AB {#vorhaben}
 
-### Einheitliche Verwendung von Geodaten für Zuständigkeiten im Portalverbund
+### Adressvalidierung{#adressvalidierung}
+*hier wird ein Einleitungstext ergänzt*
+
+
+- <a href={useBaseUrl("/assets/pdf/fit-ab_dokumente/Adressdatenstandards_FIT-AB.pdf")} target="_blank" rel="noopener noreferrer">Adressdatenstandards (pdf)</a>
+
+- <a href={useBaseUrl("/assets/pdf/fit-ab_dokumente/Dokumentation_Vorhaben_Adressvalidierung_FIT-AB.pdf")} target="_blank" rel="noopener noreferrer">Dokumentation Vorhaben Adressvalidierung (pdf)</a>
+
+- <a href={useBaseUrl("/assets/pdf/fit-ab_dokumente/Vorhaben_Adressvalidierung_Adressdaten_FIT-AB.pdf")} target="_blank" rel="noopener noreferrer">Vorhaben Adressvalidierung: Adressdaten (pdf)</a>
+
+- <a href={useBaseUrl("/assets/pdf/fit-ab_dokumente/Vorhaben_Adressvalidierung_Lösungsvarianten_FIT-AB.pdf")} target="_blank" rel="noopener noreferrer">Vorhaben Adressvalidierung: Lösungsvarianten (pdf)</a>
+
+- <a href={useBaseUrl("/assets/pdf/fit-ab_dokumente/FA_Adressvalidierung_FIT-AB.pdf")} target="_blank" rel="noopener noreferrer">Vorhaben Adressvalidierung: Funktionale Anforderungen (pdf)</a>
+
+- <a href={useBaseUrl("/assets/pdf/fit-ab_dokumente/NFA_Adressvalidierung_FIT-AB.pdf")} target="_blank" rel="noopener noreferrer">Vorhaben Adressvalidierung: Nicht-funktionale Anforderungen (pdf)</a>
+
+### Einheitliche Verwendung von Geodaten für Zuständigkeiten im Portalverbund{#geodaten}
 Die Zuständigkeitsfindung von Verwaltungsportalen und Onlinediensten auf Basis von verwaltungspolitischen Gebieten wurde für verschiedene Anwendungsfälle als nicht präzise genug bewertet. In einigen Fällen gibt es Zuordnungen, welche auf Geodaten basieren (z.B. Schulbezirke, Kehrbezirke, Finanzamtsbezirke, Polizeireviere).
 Das Vorhaben hat hierfür verschiedene Anwendungsfälle untersucht, ein einheitliches Zieldesign entworfen und damit ein Orientierungsdokument erstellt, welches die untersuchten Anwendungsfälle, notwendige Komponenten, Standardisierungsbedarfe und Änderungsbedarfe der föderalen IT-Landschaft beschreibt.
 
