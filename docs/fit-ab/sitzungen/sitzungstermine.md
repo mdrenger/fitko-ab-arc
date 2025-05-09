@@ -81,6 +81,25 @@ Regelsitzungen des FIT-AB finden ca. 6 mal im Jahr statt. Außerhalb der Regelsi
 
 ### Sondersitzungen
 
-|Datum|Unterlagen|
-|-|-|
-|24. Februar: Postfach- und Kommunikationslösungen|*Unterlagen der Sondersitzung werden nach der Sitzung hier veröffentlicht*|
+<table>
+  <thead>
+    <tr>
+      <th>Datum</th>
+      <th>Unterlagen</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>27. und 28. Februar, Präsenzsitzung in Frankfurt (FITKO)</td>
+      <td>
+        <ul>
+          <li>
+            <a href={useBaseUrl('/assets/pdf/fit-ab_dokumente/sondersitzung/250209_begleitpräsentation_zapuk.pdf')} target="_blank" rel="noopener noreferrer">
+              Begleitpräsentation Sondersitzung Zielarchitektur Postfach- und Kommunikationslösungen
+            </a>
+          </li>
+          </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
