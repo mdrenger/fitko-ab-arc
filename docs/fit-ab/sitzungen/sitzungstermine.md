@@ -98,7 +98,7 @@ Regelsitzungen des FIT-AB finden ca. 6 mal im Jahr statt. Außerhalb der Regelsi
               Begleitpräsentation Sondersitzung Zielarchitektur Postfach- und Kommunikationslösungen
             </a>
           </li>
-          </ul>
+        </ul>
       </td>
     </tr>
   </tbody>
