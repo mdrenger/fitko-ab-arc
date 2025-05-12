@@ -8,12 +8,16 @@ Somit werden Auswahlprozesse beschleunigt, Fehlentscheidungen reduziert und Besc
 Das [Architekturboard](https://www.fitko.de/foederale-koordination/gremienarbeit/foederales-it-architekturboard) definiert die föderalen IT-Architekturrichtlinien und entwickelt diese weiter.
 Die Richtlinien gelten für alle laufenden und neuen Projekte und Vorhaben, die Einfluss auf die föderale IT-Landschaft haben.
 
-In der aktuellen Fassung werden die strategischen Architekturrichtlinien definiert (siehe [Kapitel 5](#5-strategische-architekturrichtlinien)).
-Die Einhaltung dieser Vorgaben dient unmittelbar der Erreichung der vereinbarten Ziele zur Digitalisierung der Verwaltung.
-
 Die verpflichtende Anwendung der Architekturrichtlinien wurde vom IT-Planungsrat mit [Beschluss 2021/37](https://www.it-planungsrat.de/beschluss/beschluss-2021-37) verbindlich festgelegt.
 
 Feedback und Anregungen nehmen wir gerne auch über den [Issue-Tracker zur Föderalen IT-Infrastruktur](https://gitlab.opencode.de/fitko/feedback/-/issues/?label_name%5B%5D=F%C3%B6derale%20IT-Architekturrichtlinien) entgegen.
+:::
+
+:::danger Hinweis
+
+Die untenstehende Version der Föderalen Architekturrichtlinie (vormals: Föderale Architekturrichtlinie**n**) ist nicht mehr aktuell.
+Mit [Beschluss 2025/17](https://www.it-planungsrat.de/beschluss/beschluss-2025-17) hat der IT-Planungsrat die Version 1.9.0 der Föderalen IT-Architekturrichtlinie beschlossen.
+
 :::
 
 -----
