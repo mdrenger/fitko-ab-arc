@@ -63,7 +63,7 @@ module.exports = {
     },
   },
   plugins: [
-    '@cmfcmf/docusaurus-search-local',
+    require.resolve('docusaurus-lunr-search'),
     'docusaurus-plugin-sass',
     async function myPlugin(context, options) {
       return {
