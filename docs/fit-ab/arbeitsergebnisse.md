@@ -11,8 +11,8 @@ Die regelmäßig veröffentlichten Arbeitsergebnisse umfassen sowohl Liefergegen
 **Übersicht**
 
 - [Arbeitsergebnisse aus den Vorhaben des FIT-AB](#vorhaben)
-  - [Einheitliche Verwendung von Geodaten für Zuständigkeiten im Portalverbund](#geodaten)
   - [Adressvalidierung](#adressvalidierung)
+  - [Einheitliche Verwendung von Geodaten für Zuständigkeiten im Portalverbund](#geodaten)
   - [Föderale IT-Architekturrichtlinien](#föderale-it-architekturrichtlinien-architekturrichtlinien)
   - [Zielarchitektur Postfach- und Kommunikationslösungen](#zapuk)
   - [Pilotierung Messenger-Kommunikationskanal für die G2C-Kommunikation](#g2c-kommunikation)
@@ -28,36 +28,35 @@ Die regelmäßig veröffentlichten Arbeitsergebnisse umfassen sowohl Liefergegen
 
 ## Arbeitsergebnisse aus den Vorhaben des FIT-AB {#vorhaben}
 
-### Adressvalidierung{#adressvalidierung}
-Im Rahmen der Digitalisierung von Antrags- und Fachverfahren erfolgt bei der Adresserfassung, Adressbearbeitung und Bekanntgabe bislang keine einheitliche Prüfung auf postalische Richtigkeit der Adressen. Bei Bund, Ländern und Kommunen sind für diese Aufgabe unterschiedliche Services im Einsatz, teils aber auch gar keine. Beim Einsatz unterschiedlicher Adress-Services ist nicht sichergestellt, dass diese zu den gleichen Ergebnissen führen. 
-Es gibt bislang weder einheitlich beschriebenen Anforderungen an eine Lösung für Adressvalidierungen bei der Digitalisierung von Verwaltungsleistungen, noch Standards für Schnittstellen zu Adressprüfungsdiensten.
+### Adressvalidierung {#adressvalidierung}
+Im Rahmen der Digitalisierung von Antrags- und Fachverfahren erfolgt bei der Adresserfassung, Adressbearbeitung und Bekanntgabe bislang keine einheitliche Prüfung auf postalische Richtigkeit der Adressen. Bei Bund, Ländern und Kommunen sind für diese Aufgabe unterschiedliche Services im Einsatz, teils aber auch gar keine. Beim Einsatz unterschiedlicher Adress-Services ist nicht sichergestellt, dass diese zu den gleichen Ergebnissen führen. Es gab bislang weder einheitlich beschriebene Anforderungen an eine Lösung für Adressvalidierungen bei der Digitalisierung von Verwaltungsleistungen, noch Standards für Schnittstellen zu Adressprüfungsdiensten. 
 Das Vorhaben "Adressvalidierung" des Föderalen IT-Architekturboards hat für dieses bestehende Problem Lösungsvarianten erarbeitet.
 
-
-- <a href={useBaseUrl("/assets/pdf/fit-ab_dokumente/Adressdatenstandards_FIT-AB.pdf")} target="_blank" rel="noopener noreferrer">Adressdatenstandards (pdf)</a>
-
 - <a href={useBaseUrl("/assets/pdf/fit-ab_dokumente/Dokumentation_Vorhaben_Adressvalidierung_FIT-AB.pdf")} target="_blank" rel="noopener noreferrer">Dokumentation Vorhaben Adressvalidierung (pdf)</a>
-
-- <a href={useBaseUrl("/assets/pdf/fit-ab_dokumente/Vorhaben_Adressvalidierung_Adressdaten_FIT-AB.pdf")} target="_blank" rel="noopener noreferrer">Vorhaben Adressvalidierung: Adressdaten (pdf)</a>
-
-- <a href={useBaseUrl("/assets/pdf/fit-ab_dokumente/Vorhaben_Adressvalidierung_Lösungsvarianten_FIT-AB.pdf")} target="_blank" rel="noopener noreferrer">Vorhaben Adressvalidierung: Lösungsvarianten (pdf)</a>
 
 - <a href={useBaseUrl("/assets/pdf/fit-ab_dokumente/FA_Adressvalidierung_FIT-AB.pdf")} target="_blank" rel="noopener noreferrer">Vorhaben Adressvalidierung: Funktionale Anforderungen (pdf)</a>
 
 - <a href={useBaseUrl("/assets/pdf/fit-ab_dokumente/NFA_Adressvalidierung_FIT-AB.pdf")} target="_blank" rel="noopener noreferrer">Vorhaben Adressvalidierung: Nicht-funktionale Anforderungen (pdf)</a>
 
-### Einheitliche Verwendung von Geodaten für Zuständigkeiten im Portalverbund{#geodaten}
+- <a href={useBaseUrl("/assets/pdf/fit-ab_dokumente/Adressdatenstandards_FIT-AB.pdf")} target="_blank" rel="noopener noreferrer">Adressdatenstandards (pdf)</a>
+
+- <a href={useBaseUrl("/assets/pdf/fit-ab_dokumente/Vorhaben_Adressvalidierung_Adressdaten_FIT-AB.pdf")} target="_blank" rel="noopener noreferrer">Vorhaben Adressvalidierung: Adressdaten (pdf)</a>
+
+- <a href={useBaseUrl("/assets/pdf/fit-ab_dokumente/Vorhaben_Adressvalidierung_Lösungsvarianten_FIT-AB.pdf")} target="_blank" rel="noopener noreferrer">Vorhaben Adressvalidierung: Lösungsvarianten (pdf)</a>
+
+### Einheitliche Verwendung von Geodaten für Zuständigkeiten im Portalverbund {#geodaten}
 Die Zuständigkeitsfindung von Verwaltungsportalen und Onlinediensten auf Basis von verwaltungspolitischen Gebieten wurde für verschiedene Anwendungsfälle als nicht präzise genug bewertet. In einigen Fällen gibt es Zuordnungen, welche auf Geodaten basieren (z.B. Schulbezirke, Kehrbezirke, Finanzamtsbezirke, Polizeireviere).
 Das Vorhaben hat hierfür verschiedene Anwendungsfälle untersucht, ein einheitliches Zieldesign entworfen und damit ein Orientierungsdokument erstellt, welches die untersuchten Anwendungsfälle, notwendige Komponenten, Standardisierungsbedarfe und Änderungsbedarfe der föderalen IT-Landschaft beschreibt.
 
-- <a href={useBaseUrl("/assets/pdf/fit-ab_dokumente/orientierung_geodaten_v1.00.pdf")} target="_blank" rel="noopener noreferrer">Orientierungsdokument zur einheutlichen Verwendung von Geodaten für Zuständigkeiten im Portalverbund (1,5 MB, pdf)</a>
+- <a href={useBaseUrl("/assets/pdf/fit-ab_dokumente/orientierung_geodaten_v1.00.pdf")} target="_blank" rel="noopener noreferrer">Orientierungsdokument zur einheitlichen Verwendung von Geodaten für Zuständigkeiten im Portalverbund (pdf)</a>
 
-### Föderale IT-Architekturrichtlinien {#architekturrichtlinien}
-Das Architekturboard definiert die föderalen IT-Architekturrichtlinien und entwickelt diese weiter. Die Richtlinien gelten für alle laufenden und neuen Projekte und Vorhaben, die Einfluss auf die föderale IT-Landschaft haben.
+### Föderale IT-Architekturrichtlinie {#architekturrichtlinien}
+Der IT-Planungsrat hat das Föderale IT-Architekturboard beauftragt die föderale IT-Architekturrichtlinie zu definieren und weiterzuenetwickeln. Diese soll stetig fortgeschrieben und an an den aktuellen Stand der Technik anzupassen. 
+Die Richtlinie gilt für alle laufenden und neuen Projekte und Vorhaben, die Einfluss auf die föderale IT-Landschaft haben. Darüber hinaus richtet sie sich an private und öffentliche IT-Dienstleister sowie Verantwortliche in Bund und Ländern. 
+Ferner soll die Richtlinien den IT-Planungsrat dabei unterstützen, die IT-Architektur von Bund und Ländern aktiv zu steuern. Sie dient als Basis für weitere, domänenspezifische Richtlinien, die sukzessive erarbeitet werden.
 
-Darüber hinaus richten sie sich an private und öffentliche IT-Dienstleister:innen sowie Verantwortliche in Bund und Ländern. Ferner sollen die Richtlinien den IT-Planungsrat dabei unterstützen, die IT-Architektur von Bund und Ländern aktiv zu steuern. Sie dienen als Basis für weitere, domänenspezifische Richtlinien, die sukzessive erarbeitet werden.
 
-- [Zu den föderalen IT-Architekturrichtlinien](https://docs.fitko.de/fit/policies/foederale-it-architekturrichtlinien/)
+- [Zur föderalen IT-Architekturrichtlinie](https://www.it-planungsrat.de/fileadmin/beschluesse/2025/Beschluss_2025_17_F%C3%B6derale_IT-Architekturrichtlinie_Version_1.9.0.pdf)
 
 ### Zielarchitektur Postfach- und Kommunikationslösungen {#zapuk}
 
