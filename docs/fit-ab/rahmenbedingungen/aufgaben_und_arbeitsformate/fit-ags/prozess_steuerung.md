@@ -13,7 +13,7 @@ Die untenstehende Abbildung ist eine High-Level-Sicht auf den Prozess für Statu
 [Abbildung 3: High-Level-Prozess Status-Updates]
 
 
-Der detaillierte Prozessablauf mit visualisierten und verschriftlichten Prozessschritten kann [hier](https://nextcloud.fitko.de/f/1921431) heruntergeladen werden.
+Der detaillierte Prozessablauf mit visualisierten und verschriftlichten Prozessschritten kann [hier](https://nextcloud.fitko.de/f/1916719) heruntergeladen werden.
 
 :::info
 In der Darstellung sind Links eingebettet, auf die nur FIT-AB-Mitglieder Zugriff haben. 
