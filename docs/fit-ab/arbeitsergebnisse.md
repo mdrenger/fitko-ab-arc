@@ -11,6 +11,7 @@ Die regelmäßig veröffentlichten Arbeitsergebnisse umfassen sowohl Liefergegen
 **Übersicht**
 
 - [Arbeitsergebnisse aus den Vorhaben des FIT-AB](#vorhaben)
+  - [Entwicklung und Verprobung der föderalen Referenzearchitektur am Beispiel des Antragsmanagements](#referenzarchitektur)
   - [Adressvalidierung](#adressvalidierung)
   - [Einheitliche Verwendung von Geodaten für Zuständigkeiten im Portalverbund](#geodaten)
   - [Föderale IT-Architekturrichtlinien](#föderale-it-architekturrichtlinien-architekturrichtlinien)
@@ -27,6 +28,13 @@ Die regelmäßig veröffentlichten Arbeitsergebnisse umfassen sowohl Liefergegen
   - [FIT-Connect](#fit-connect)
 
 ## Arbeitsergebnisse aus den Vorhaben des FIT-AB {#vorhaben}
+
+### Entwicklung und Verprobung der föderalen Referenzearchitektur am Beispiel des Antragsmanagements {#referenzarchitektur}
+
+Eine Referenzarchitektur ist eine standardisierte, wiederverwendbare Architekturvorlage, die als Orientierungshilfe für die Gestaltung und Entwicklung von IT-Systemen dient. Sie definiert grundlegende Strukturen, Komponenten, Schnittstellen und Prinzipien, die eine effiziente, skalierbare und interoperable IT-Landschaft fördern.
+Im Rahmen des Vorhabens "Entwicklung und Verprobung der föderalen Referenzearchitektur am Beispiel des Antragsmanagements" hat das Föderale IT-Architekturboard den IST Zustand für den Wertstrom "Inanspruchnahme einer digitalen Verwaltungseistung" modelliert und die Anwendung der Methodik evaluiert. Die entstandenen Modellierungen können zur Analyse und Bewertung der IT Infrastruktur genutzt werden und sind Grundlage für die weitere Bebauungsplanung.
+
+- Die Ergebnisse des Vorhabens sind [hier](https://docs.fitko.de/fit/referenzarchitekturen/) veröffentlicht.
 
 ### Adressvalidierung {#adressvalidierung}
 Im Rahmen der Digitalisierung von Antrags- und Fachverfahren erfolgt bei der Adresserfassung, Adressbearbeitung und Bekanntgabe bislang keine einheitliche Prüfung auf postalische Richtigkeit der Adressen. Bei Bund, Ländern und Kommunen sind für diese Aufgabe unterschiedliche Services im Einsatz, teils aber auch gar keine. Beim Einsatz unterschiedlicher Adress-Services ist nicht sichergestellt, dass diese zu den gleichen Ergebnissen führen. Es gab bislang weder einheitlich beschriebene Anforderungen an eine Lösung für Adressvalidierungen bei der Digitalisierung von Verwaltungsleistungen, noch Standards für Schnittstellen zu Adressprüfungsdiensten. 
