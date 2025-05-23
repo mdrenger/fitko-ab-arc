@@ -16,11 +16,13 @@ Die regelmäßig veröffentlichten Arbeitsergebnisse umfassen sowohl Liefergegen
   - [Einheitliche Verwendung von Geodaten für Zuständigkeiten im Portalverbund](#geodaten)
   - [Föderale IT-Architekturrichtlinien](#föderale-it-architekturrichtlinien-architekturrichtlinien)
   - [Zielarchitektur Postfach- und Kommunikationslösungen](#zapuk)
-  - [Pilotierung Messenger-Kommunikationskanal für die G2C-Kommunikation](#g2c-kommunikation)
+  - [Pilotierung Messenger-Kommunikationskanal für die G2C-Kommunikation](#g2ckommunikation)
   - [EfA-Mindestanforderungen](#efa-mindestanforderungen)
   - [Dokumentation der föderalen IT-Landschaft](#föderale-it-landschaft)
   - [Orientierung für die Parametrisierung](#efa-parametrisierung)
   - [Fähigkeitenlandkarte](#fähigkeitenlandkarte)
+  - [Statusmonitor](#statusmonitor-statusmonitor)
+  - [Glossar](#glossar-glossar)
 - [Projekte, die durch das föderale Architekturboard begleitet werden](#projekte)
   - [OZG-Hub](#ozg-hub)
   - [Bezahldienstschnittstelle](#bezahldienstschnittstelle)
@@ -36,7 +38,7 @@ Im Rahmen des Vorhabens "Entwicklung und Verprobung der föderalen Referenzearch
 
 - Die Ergebnisse des Vorhabens sind [hier](https://docs.fitko.de/fit/referenzarchitekturen/) veröffentlicht.
 
-### Adressvalidierung {#adressvalidierung}
+### Adressvalidierung 
 Im Rahmen der Digitalisierung von Antrags- und Fachverfahren erfolgt bei der Adresserfassung, Adressbearbeitung und Bekanntgabe bislang keine einheitliche Prüfung auf postalische Richtigkeit der Adressen. Bei Bund, Ländern und Kommunen sind für diese Aufgabe unterschiedliche Services im Einsatz, teils aber auch gar keine. Beim Einsatz unterschiedlicher Adress-Services ist nicht sichergestellt, dass diese zu den gleichen Ergebnissen führen. Es gab bislang weder einheitlich beschriebene Anforderungen an eine Lösung für Adressvalidierungen bei der Digitalisierung von Verwaltungsleistungen, noch Standards für Schnittstellen zu Adressprüfungsdiensten. 
 Das Vorhaben "Adressvalidierung" des Föderalen IT-Architekturboards hat für dieses bestehende Problem Lösungsvarianten erarbeitet.
 
@@ -73,7 +75,7 @@ Auf der openCode-Plattform erfolgt im März und April 2025 zudem ein öffentlich
 
 - [Zielarchitektur Postfach- und Kommunikationslösungen auf openCode](https://gitlab.opencode.de/it-planungsrat/fit-ab/zapuk)
 
-### Pilotierung Messenger-Kommunikationskanal für die G2C-Kommunikation {#g2c-kommunikation}
+### Pilotierung Messenger-Kommunikationskanal für die G2C-Kommunikation {#g2ckommunikation}
 
 Alle Arbeits- und Zwischenergebnisse aus dem Vorhaben werden fortlaufend über ein [öffentlich zugängliches openCode-Repository](https://gitlab.opencode.de/fitko/g2x-matrix-pilot) veröffentlicht.
 Dies soll einen offenen Beteiligungsprozess im Sinne eines Open Development Process schon vor Projektstart ermöglichen.
@@ -121,9 +123,19 @@ Die föderale IT-Fähigkeitenlandkarte ist eine strukturierte Zusammenstellung v
 
 - <a href={useBaseUrl("/assets/pdf/fit-ab_dokumente/Fähigkeitenlandkarte_v1.0.pdf")} target="_blank" rel="noopener noreferrer">Fähigkeitenlandkarte zur Entwicklung und planvollen Umsetzung einer föderalen IT-Strategie Deutschlands (Version 1.0) (1 MB, pdf)</a>
 
-:::info In Arbeit
-Arbeitsergebnisse aus weiteren Vorhaben werden an dieser Stelle noch ergänzt.
-:::
+### Statusmonitor {#statusmonitor}
+1) Fachliche Definition der Inhalte der Statusnachrichten und nachnutzbare technische Definition der Statusnachrichten: 
+Im Rahmen des PoC Statusmonitor wurde gemeinsam mit der FITKO der fachliche Inhalt der Statusnachrichten erarbeitet. Darauf basierend wurde eine nachnutzbare technische Definition für Statusmeldungen in Form eines JSON Schemas entwickelt. 
+Dieses Datenschema liegt auch der Umsetzung des Statusmonitors in BundID/ZBP zu Grunde, ist aber unabhängig von der konkreten Implementierung. 
+Das Datenschema finden Sie [hier](http://schema.fitko.de/statusmonitor/status-schema/0.9.0/status-update.schema.json).
+
+2)  Testbarer PoC in einer geeigneten Testumgebung:
+Im Rahmen des PoC Statusmonitor wurden der Statusmonitor in der BundID implementiert und steht auf der BundID Integrationstest-Umgebung für Tests zur Verfügung. Weitere Informationen zur Anbindung an den Statusmonitor finden sich [in der Dokumentation zu BundID/ZBP](https://ssp.id.bund.de/ip?id=downloads).
+
+### Glossar {#glossar}
+Im Rahmen der Auarbeitung unterschiedlicher Vorhaben wurde deutlich, dass (Fach-)Begriffe bislang nicht eindeutig definiert sind und Raum für verschiedene Interpretationen zusallen. Das Föderale IT-Architekturboard hat aufgrund dieser Erkenntnis das Vorhaben "Glossar" ins Leben gerufen.   
+Den aktuellen Stand des Glossars finden Sie auf der Seite [Terminologie des Föderalen IT-Architekturmanagements](../glossary.md) und auf [openCode](https://gitlab.opencode.de/it-planungsrat/fit-ab/terminology/).  
+
 
 ## Projekte, die durch das föderale Architekturboard begleitet werden {#projekte}
 
