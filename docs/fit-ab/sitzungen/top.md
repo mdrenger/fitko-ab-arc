@@ -44,7 +44,7 @@ Neue Tagesordnungspunkte können im [Sitzungsmanagement-Tracker des Föderalen A
 ![Einsehen aller TOPs und Sondersitzungen 2](/images/abbildungen-fit-ab/06_Clickanleitung.png)
 
 
-### Anmeldung für die erstmalige Registrierung auf openCode
+## Anmeldung für die erstmalige Registrierung auf openCode
 1.	FIT-AB-Mitglieder legen Account auf [openCode](https://opencode.de/de/registrieren) an.  
 *Zum Einloggen wird eine Authenticator-App benötigt. Wir empfehlen für iOS „FreeOTP“ und für Android „Aegis“*
 
@@ -55,7 +55,7 @@ Neue Tagesordnungspunkte können im [Sitzungsmanagement-Tracker des Föderalen A
 3. FIT-AB-Office erteilt User Zugang zum Sitzungsmanagement auf OpenCode (*erst nach Mitteilung des Usernamens möglich*)  
 
 
-### Timeline für Regelsitzungen
+## Timeline für Regelsitzungen
 Eine detaillierte Prozessbeschreibung für Regelsitzungen ist hier einsehbar (*nur für FIT-AB-Mitglieder*): [Prozess Regelsitzungen](https://nextcloud.fitko.de/f/1916713https://nextcloud.fitko.de/f/1916713) 
 
 **3 Wochen vor Sitzung:** Frist zur Einreichung von TOP. Bei TOP mit angestrebter Beschlussfassung des FIT-AB **muss** zur Einreichfrist ein Entwurf des Beschlussvorschlages im jeweiligen Issue des TOP auf OpenCode angegeben werden. 
