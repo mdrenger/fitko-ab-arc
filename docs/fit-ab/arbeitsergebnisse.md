@@ -134,7 +134,7 @@ Im Rahmen des PoC Statusmonitor wurden der Statusmonitor in der BundID implement
 
 ### Glossar {#glossar}
 Im Rahmen der Auarbeitung unterschiedlicher Vorhaben wurde deutlich, dass (Fach-)Begriffe bislang nicht eindeutig definiert sind und Raum für verschiedene Interpretationen zusallen. Das Föderale IT-Architekturboard hat aufgrund dieser Erkenntnis das Vorhaben "Glossar" ins Leben gerufen.   
-Den aktuellen Stand des Glossars finden Sie auf der Seite [Terminologie des Föderalen IT-Architekturmanagements](../glossary.md) und auf [openCode](https://gitlab.opencode.de/it-planungsrat/fit-ab/terminology/).
+Den aktuellen Stand des Glossars finden Sie auf der Seite [Terminologie des Föderalen IT-Architekturmanagements](../glossary.md) und auf [openCode](https://gitlab.opencode.de/it-planungsrat/fit-ab/terminology/).  
 
 
 ## Projekte, die durch das föderale Architekturboard begleitet werden {#projekte}
