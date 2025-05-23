@@ -45,13 +45,14 @@ Neue Tagesordnungspunkte können im [Sitzungsmanagement-Tracker des Föderalen A
 
 
 ### Anmeldung für die erstmalige Registrierung auf openCode
-1.	FIT-AB-Mitglieder legen Account auf [openCode](https://opencode.de/de/registrieren) an 
+1.	FIT-AB-Mitglieder legen Account auf [openCode](https://opencode.de/de/registrieren) an.  
 *Zum Einloggen wird eine Authenticator-App benötigt. Wir empfehlen für iOS „FreeOTP“ und für Android „Aegis“*
 
-2. FIT-AB-Mitglieder melden Usernamen per E-Mail an [FIT-AB-Office](Mailto:architekturboard-office@lists.fitko.net) 
-*Tipp: Username kann hier geändert werden: https://gitlab.opencode.de/-/profile/account*
+2. FIT-AB-Mitglieder melden Usernamen per E-Mail an [FIT-AB-Office](Mailto:architekturboard-office@lists.fitko.net)  
+**Tipp**: Username kann [hier](https://gitlab.opencode.de/-/profile/account ) geändert werden. 
 
-3. FIT-AB-Office erteilt User Zugang zum Sitzungsmanagement auf OpenCode (erst nach Mitteilung des Usernamens möglich)
+
+3. FIT-AB-Office erteilt User Zugang zum Sitzungsmanagement auf OpenCode (*erst nach Mitteilung des Usernamens möglich*)  
 
 
 ### Timeline für Regelsitzungen
