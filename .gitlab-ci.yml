@@ -24,6 +24,10 @@ build:
     - export GITLAB_PROJECT_PATH=$CI_PROJECT_PATH # used by docusaurus (see docusaurus.config.js)
     # - yarn docusaurus parse
     # - yarn docusaurus glossary
+
+    # Add logo to BizzDesign subpages
+    - 'if ! grep -q "fitko-logo-v1" static/referenzarchitekturen/js/insite.js; then echo -e "\n$(cat src/scripts/append_logo.js)" >> static/referenzarchitekturen/js/insite.js; fi'
+
     - yarn build
   artifacts:
     expose_as: 'Built Documentation'
