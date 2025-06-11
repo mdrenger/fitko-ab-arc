@@ -54,6 +54,7 @@ module.exports = {
         {to: 'policies/', label: 'Vorgaben/Richtlinien', position: 'left'},
         {to: 'fit-ab/', label: 'FIT-Architekturboard', position: 'left'},
         {to: 'fit-sb/', label: 'FIT-Standardisierungsboard', position: 'left'},
+        {to: 'fit-referenz/', label: 'Refrenzarchitektur', position: 'left'},
         {to: 'glossary/', label: 'Glossar', position: 'left'},
       ],
     },

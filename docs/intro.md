@@ -3,8 +3,7 @@ sidebar_class_name: hidden
 slug: /
 ---
 
-# Dokumentation zur Föderalen IT
-
+# 
 Diese Online-Dokumentation wird entwickelt und betrieben von der Föderalen IT-Kooperation (FITKO).  
 Sie vermittelt einen Überblick über verschiedene Themen im Kontext der Föderalen IT. Sie unterstützt bei der Entwicklung von IT-Systemen von Bund, Ländern und Kommunen.
 
@@ -37,6 +36,16 @@ Die Online-Dokumentation umfasst derzeit die folgenden Themenbereiche:
         <div className="panel">
           <div className="panel__text">
             <h4>Föderales IT-Standardisierungs&shy;board</h4>
+            <p>Dokumentation der defi&shy;nierten Prozesse und ver&shy;wendeten Werkzeuge.</p>
+          </div>
+        </div>
+      </a>
+    </div>
+     <div className="panel-wrap col col--4 stdb">
+      <a href="fit-referenz/">
+        <div className="panel">
+          <div className="panel__text">
+            <h4>Refrenzarchitektur</h4>
             <p>Dokumentation der defi&shy;nierten Prozesse und ver&shy;wendeten Werkzeuge.</p>
           </div>
         </div>
