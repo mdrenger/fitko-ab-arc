@@ -1,7 +1,6 @@
 module.exports = {
     sbSidebar: [
         'fit-referenz/index',
-        
         {
             type: 'category',
             label: 'Online Dokumentation Referenzarchitekturen',
@@ -10,15 +9,7 @@ module.exports = {
                 id: 'fit-referenz/Online-Dokumentation',
             },
             items: [
-                {
-                    type: 'category',
-                    label: 'Referenzarchitektur Inanspruchnahme einer digitalen Verwaltungsleistung',
-                    link: {
-                        type: 'doc',
-                        id: 'fit-referenz/RefeenzarchitekturIV',
-                    },
-                },        
-
+                'fit-referenz/Online-Dokumentation-Referenzarchitekturen'
             ]
         },
  {
@@ -34,7 +25,7 @@ module.exports = {
                     label: 'Referenzarchitektur Inanspruchnahme einer digitalen Verwaltungsleistung',
                     link: {
                         type: 'doc',
-                        id: 'fit-sb/processes/basics/index',
+                        id: 'fit-referenz/referenzarchitektur-digitale-verwaltung',
                     },
                     items: [
                         'fit-referenz/changelog',
