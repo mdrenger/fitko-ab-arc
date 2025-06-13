@@ -17,7 +17,7 @@ module.exports = {
             label: 'Archimate Downloads',
             link: {
                 type: 'doc',
-                id: 'fit-sb/processes/index',
+                id: 'fit-referenz/Archimate-downloads',
             },
             items: [
                 {

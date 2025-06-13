@@ -1,5 +1,5 @@
 ---
-title: Online Dokumentation zu Refrenzarchitekturen
+title: Online Dokumentation zu Referenzarchitekturen
 ---
 
 # Online Dokumentation zu Refrenzarchitekturen

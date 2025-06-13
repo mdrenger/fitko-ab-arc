@@ -14,4 +14,4 @@ Die untenstehende Tabelle enthält Links zu verfügbaren Referenzarchitekturen s
 
 | Datum | Version | Changelog | Download |
 |-------|---------|-----------|----------|
-| –     | –       | –         | [Zur HTML-Version](https://docs.fitko.de/fit/referenzarchitekturen/index.html#inanspruchnahme-einer-digitalen-verwaltungsleistung) |
+| –     | –       | –         | [Download](https://docs.fitko.de/fit/referenzarchitekturen/index.html#inanspruchnahme-einer-digitalen-verwaltungsleistung) |
