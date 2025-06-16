@@ -1,5 +1,5 @@
 ---
-title: Refrenzarchitekturen
+title: Referenzarchitekturen
 ---
 
 # Referenzarchitektur Inanspruchnahme einer digitalen Verwaltungsleistung

@@ -1,5 +1,5 @@
 ---
-title: Refrenzarchitekturen
+title: Referenzarchitekturen
 ---
 
 # Refrenzarchitekturen
