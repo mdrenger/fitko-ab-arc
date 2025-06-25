@@ -6,10 +6,10 @@ module.exports = {
             label: 'Online Dokumentation Referenzarchitekturen',
             link: {
                 type: 'doc',
-                id: 'fit-referenz/Online-Dokumentation',
+                id: 'fit-referenz/Online-dokumentation',
             },
             items: [
-                'fit-referenz/Online-Dokumentation-Referenzarchitekturen'
+                'fit-referenz/online-dokumentation-referenzarchitekturen'
             ]
         },
  {
@@ -17,7 +17,7 @@ module.exports = {
             label: 'Archimate Downloads',
             link: {
                 type: 'doc',
-                id: 'fit-referenz/Archimate-downloads',
+                id: 'fit-referenz/archimate-downloads',
             },
             items: [
                 {
