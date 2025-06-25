@@ -2,7 +2,8 @@
 title: Referenzarchitektur Inanspruchnahme einer digitalen Verwaltungsleistung
 ---
 
-# Online Dokumentation zu Refrenzarchitekturen
+# Referenzarchitektur Inanspruchnahme einer digitalen Verwaltungsleistung
+---
 
 ## Einleitung
 
@@ -14,4 +15,4 @@ Die untenstehende Tabelle enthält Links zu verfügbaren Referenzarchitekturen s
 
 | Datum | Version | Changelog | Download |
 |-------|---------|-----------|----------|
-| –     | –       | –         | [Download](https://docs.fitko.de/fit/referenzarchitekturen/index.html#inanspruchnahme-einer-digitalen-verwaltungsleistung) |
+| –     | –       | –         | [Download](/downloads/archimate-export.zip) |

@@ -16,7 +16,7 @@ Im Folgenden finden Sie relevante Dokumente zum Download.
 
 | Titel | Beschreibung | Download |
 |-------|--------------|----------|
-| Handbuch Referenzarchitektur v1.04 | Enthält die ausführliche Dokumentation der Referenzarchitektur inklusive Anwendungsbeispielen. | [Download](/downloads/archimate-export.xml) |
+| Handbuch Referenzarchitektur v1.04 | Enthält die ausführliche Dokumentation der Referenzarchitektur inklusive Anwendungsbeispielen. | [Download](/downloads/250411_Handbuch Referenzarchitektur_v1.04.pdf) |
 
 
 :::tip Hinweis

@@ -1,5 +1,5 @@
 ---
-title: Referenzarchitektur Inanspruchnahme einer digitalen Verwaltungsleistung
+title: Online Dokumentation zu Refrenzarchitekturen
 ---
 
 # Online Dokumentation zu Refrenzarchitekturen
