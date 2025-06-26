@@ -6,7 +6,7 @@ module.exports = {
             label: 'Online Dokumentation Referenzarchitekturen',
             link: {
                 type: 'doc',
-                id: 'fit-referenz/Online-dokumentation',
+                id: 'fit-referenz/online-dokumentation',
             },
             items: [
                 'fit-referenz/online-dokumentation-referenzarchitekturen'
