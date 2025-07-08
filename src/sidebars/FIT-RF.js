@@ -3,10 +3,10 @@ module.exports = {
         'fit-referenz/index',
         {
             type: 'category',
-            label: 'Elemente der Reterenzarchitektur',
+            label: 'Referenzarchitektur',
             link: {
                 type: 'doc',
-                id: 'fit-referenz/elemente-referenzarchitekur',
+                id: 'fit-referenz/index',
             },
             items: [
                'fit-referenz/sichten',   
