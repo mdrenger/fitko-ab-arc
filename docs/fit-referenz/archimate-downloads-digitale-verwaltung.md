@@ -1,17 +1,16 @@
 ---
-title: Referenzarchitektur Inanspruchnahme einer digitalen Verwaltungsleistung
+title: Archimate Downloads
 ---
 
-# Referenzarchitektur Inanspruchnahme einer digitalen Verwaltungsleistung
----
 
-## Einleitung
 
-Diese Seite bietet eine Übersicht über digitale Referenzarchitekturen im Kontext der öffentlichen Verwaltung. Ziel ist es, standardisierte, wiederverwendbare Architekturen bereitzustellen, die eine effiziente, interoperable und zukunftssichere Umsetzung digitaler Verwaltungsleistungen unterstützen.
+# Archimate-Downloads: Inanspruchnahme einer digitalen Verwaltungsleistung
 
-Die untenstehende Tabelle enthält Links zu verfügbaren Referenzarchitekturen sowie direkten Zugriff auf deren HTML-Dokumentationen.
+*hier ein paar einleitende Worte ergänzen u.a. wozu das notwendig ist*
 
-## Übersicht der Referenzarchitekturen
+
+Die untenstehende Tabelle enthält Links zum Download der Archimate-Dateien zur Referenzarchitektur "Inanspruchnahme einer digitalen Verwaltungsleistung"
+
 
 | Datum | Version | Changelog | Download |
 |-------|---------|-----------|----------|

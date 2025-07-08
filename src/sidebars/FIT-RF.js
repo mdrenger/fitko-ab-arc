@@ -1,6 +1,5 @@
 module.exports = {
     sbSidebar: [
-        'fit-referenz/index',
         {
             type: 'category',
             label: 'Referenzarchitektur',
