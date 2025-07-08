@@ -6,7 +6,7 @@ module.exports = {
             label: 'Elemente der Reterenzarchitektur',
             link: {
                 type: 'doc',
-                id: 'fit-referenz/index',
+                id: 'fit-referenz/elemente-referenzarchitekur',
             },
             items: [
                'fit-referenz/sichten',   
@@ -17,32 +17,32 @@ module.exports = {
             ]
         },
         {
-            type: 'doc',
-            id: 'fit-referenz/weiterfuerende-links-informationen',      // Übersicht / Auswahl
-            label: 'Weiterführende Links und Informationen',
-       },
-        {
             type: 'category',
-            label: 'Online Dokumentation Referenzarchitektur',
+            label: 'Dokumentation Referenzarchitektur',
             link: {
                 type: 'doc',
-                id: 'fit-referenz/index',
+                id: 'fit-referenz/online-dokumentation',
             },
             items: [
                 {
-            type: 'category',
-            label: 'Inanspruchnahme einer digitalen Verwaltungsleistung',
-            link: {
-                type: 'doc',
-                id: 'fit-referenz/index',
-            },
-            items: [
-               'fit-referenz/archimate-downloads-digitale-verwaltung',   
-               'fit-referenz/changelog-downloads-digitale-verwaltung',  
-            ]
-        },
+                    type: 'category',
+                    label: 'Inanspruchnahme einer digitalen Verwaltungsleistung',
+                    link: {
+                        type: 'doc',
+                        id: 'fit-referenz/referenzarchitektur-digitale-verwaltung',
+                    },
+                    items: [
+                        'fit-referenz/archimate-downloads-digitale-verwaltung',   
+                        'fit-referenz/changelog-downloads-digitale-verwaltung',  
+                    ]
+                },
             ]
         },
         'fit-referenz/download',
+        {
+            type: 'doc',
+            id: 'fit-referenz/weiterfuerende-links-informationen',
+            label: 'Weiterführende Links und Informationen',
+        },
     ],
 }
