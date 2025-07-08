@@ -3,7 +3,8 @@ title: Elemente der Referenzarchitektur
 ---
 
 ## Elemente der Referenzarchitektur
-Die Referenzarchitektur besteht aus verschiedenen Sichten, die wiederum Werströme, Prozesse, Architektur- und Lösungsbausteine enthalten können. Sie bilden so verschiedene Perspektiven auf einen Verwaltungsvorgang ab. 
+
+Die Referenzarchitekturen bestehen aus verschiedenen Sichten, die wiederum Werströme, Prozesse, Architektur- und Lösungsbausteine enthalten können. Sie bilden so verschiedene Perspektiven auf einen Verwaltungsvorgang ab. 
 
 Sie finden die Definition der verschiedenen Elemente unter folgenden Seiten: 
  - [Sichten](sichten.md)
