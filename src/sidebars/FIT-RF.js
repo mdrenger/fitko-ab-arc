@@ -1,11 +1,12 @@
 module.exports = {
     sbSidebar: [
+        'fit-referenz/index',
         {
             type: 'category',
-            label: 'Referenzarchitektur',
+            label: 'Elemente der Referenzarchitektur',
             link: {
                 type: 'doc',
-                id: 'fit-referenz/index',
+                id: 'fit-referenz/elemente-referenzarchitektur',
             },
             items: [
                'fit-referenz/sichten',   
