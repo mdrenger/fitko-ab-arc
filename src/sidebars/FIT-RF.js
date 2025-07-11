@@ -38,6 +38,17 @@ module.exports = {
                 },
             ]
         },
+        {
+            type: 'category',
+            label: 'Videos',
+            link: {
+                type: 'doc',
+                id: 'fit-referenz/videos',
+            },
+            items: [
+               'fit-referenz/video'     
+            ]
+        },
         'fit-referenz/download',
         {
             type: 'doc',
