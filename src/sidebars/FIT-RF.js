@@ -49,7 +49,7 @@ module.exports = {
                'fit-referenz/video'     
             ]
         },
-        'fit-referenz/download',
+        'fit-referenz/archimate-downloads',
         {
             type: 'doc',
             id: 'fit-referenz/weiterfuerende-links-informationen',
