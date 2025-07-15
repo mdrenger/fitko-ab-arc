@@ -1,0 +1,10 @@
+button {
+  border: none;
+  background: transparent;
+}
+
+.table-of-contents a {
+  &:hover {
+    text-decoration: none;
+  }
+}

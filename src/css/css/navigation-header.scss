@@ -1,0 +1,53 @@
+
+@font-face {
+    font-family: Prompt;
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url("../../static/assets/fonts/fitko/prompt-v5-latin-regular.eot");
+    src: local(""),
+      url("../../static/assets/fonts/fitko/prompt-v5-latin-regular.eot?#iefix") format("embedded-opentype"),
+      url("../../static/assets/fonts/fitko/prompt-v5-latin-regular.woff2") format("woff2"),
+      url("../../static/assets/fonts/fitko/prompt-v5-latin-regular.woff") format("woff"),
+      url("../../static/assets/fonts/fitko/prompt-v5-latin-regular.ttf") format("truetype"),
+      url("../../static/assets/fonts/fitko/prompt-v5-latin-regular.svg#Prompt") format("svg")
+  }
+  @font-face {
+    font-family: Prompt;
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url("../../static/assets/fonts/fitko/prompt-v5-latin-600.eot");
+    src: local(""),
+      url("../../static/assets/fonts/fitko/prompt-v5-latin-600.eot?#iefix") format("embedded-opentype"),
+      url("../../static/assets/fonts/fitko/prompt-v5-latin-600.woff2") format("woff2"),
+      url("../../static/assets/fonts/fitko/prompt-v5-latin-600.woff") format("woff"),
+      url("../../static/assets/fonts/fitko/prompt-v5-latin-600.ttf") format("truetype"),
+      url("../../static/assets/fonts/fitko/prompt-v5-latin-600.svg#Prompt") format("svg")
+  }
+  
+  @layer base {
+    .portal-header {
+      font-family: Prompt, sans-serif;
+      min-height: 26px;
+      z-index: 300;
+      
+      nav {
+        min-height: 26px;
+        font-size: 0.8rem;
+        a {
+          color: #000;
+          text-decoration: none;
+        }
+      }
+  
+      ul {
+        @apply list-none ml-8;
+      }
+    }
+  }
+  
+  .navbar-sidebar--show .navbar-sidebar {
+    transform: translateZ(0);
+    top: 40px;
+  }

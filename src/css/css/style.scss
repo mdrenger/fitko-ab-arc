@@ -1,0 +1,75 @@
+@use "sass:meta";
+@use "absendermarke";
+@use "navbar";
+@use "navigation-header";
+@use 'additional/utility-patterns.scss' as *;
+@use 'additional/theme.scss' as *;
+@use 'additional/reset-docusaurus-default-style.scss' as *;
+@use "fonts";
+
+@tailwind base; // If not commented breaks the classic theme
+
+@layer base {
+  *,
+  ::before,
+  ::after {
+    border-width: 0;
+    border-style: solid;
+    // border-color: theme('borderColor.DEFAULT', currentColor);
+  }
+
+  button:focus {
+    outline: 1px dotted;
+    outline: 5px auto -webkit-focus-ring-color;
+  }
+}
+
+@tailwind components;
+
+@tailwind utilities;
+
+html, body {
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  font-family: 'Open Sans', sans-serif;
+  line-height: 1.3;
+}
+
+.alert a,
+.admonition,
+.admonition-icon svg {
+  color: var(--ifm-font-color-base);
+  fill: var(--ifm-font-color-base);
+  stroke: var(--ifm-font-color-base);
+}
+
+.center {
+  text-align: center;
+}
+
+img {
+  color: red; /* color of alt text for images with invalid src url */
+}
+
+.main-wrapper > .container {
+  min-width: calc(100vh - 406px);
+}
+
+/* FAQList styles */
+.toc-inline {
+  ul.table-of-contents, li {
+    list-style: none;
+  }
+}
+
+.faq-anchor {
+  position: relative;
+  top: -70px;
+}
+
+/* import css-vars directly from mosaic theme */
+@import '~@stoplight/mosaic/themes/default.css';
+.json-schema-viewer {
+  /* load via meta-load in wrapper class, to prevent css leaking to rest of the site */
+  @include meta.load-css('../../node_modules/@stoplight/mosaic/styles.css');
+}

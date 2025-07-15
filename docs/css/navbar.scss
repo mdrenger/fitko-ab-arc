@@ -1,0 +1,18 @@
+// hide navbar logo on big screens (see Navbar/index.js for the big one)
+@screen lg {
+  .navbar__brand {
+    display: none;
+  }
+}
+
+@screen sm {
+  a.navbar__link::after {
+    content: none !important;
+  }
+}
+
+@screen 2xl {
+  a.navbar__link::after {
+    content: ' ' !important;
+  }
+}

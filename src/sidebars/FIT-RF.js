@@ -46,10 +46,9 @@ module.exports = {
                 id: 'fit-referenz/videos',
             },
             items: [
-               'fit-referenz/video'     
+               'fit-referenz/video-tutorial'     
             ]
         },
-        'fit-referenz/archimate-downloads',
         {
             type: 'doc',
             id: 'fit-referenz/weiterfuerende-links-informationen',
