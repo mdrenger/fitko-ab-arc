@@ -2,6 +2,6 @@
 title: Videos
 ---
 
-# video
+# Video
 
 ---
