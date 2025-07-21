@@ -1,4 +1,5 @@
 import React from "react";
+import useBaseUrl from '@docusaurus/useBaseUrl';
 
 interface VideoCardProps {
     videoUrl: any;
@@ -11,12 +12,15 @@ interface VideoCardProps {
 }
 
 export const VideoCard: React.FC<VideoCardProps> = ({videoUrl, videoAbout, title, inhalt, tags, link, linkText}) => {
+    const isAbsoluteUrl = /^(?:[a-z]+:)?\/\//i.test(videoUrl);
+    const finalVideoUrl = isAbsoluteUrl ? videoUrl : useBaseUrl(videoUrl);
+
     return (
         <div className="bg-white border border-gray-300 rounded-lg shadow-lg flex flex-col">
             <div className="flex">
                 <video
                     data-title={title}
-                    src={videoUrl}
+                    src={finalVideoUrl}
                     about={videoAbout}
                     className="w-full rounded-t-lg"
                     controls
