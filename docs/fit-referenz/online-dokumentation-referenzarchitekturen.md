@@ -1,16 +1,22 @@
 ---
-title: Online Dokumentation zu Refrenzarchitekturen
+title: Online Dokumentation Referenzarchitekturen
 ---
 
 # Online Dokumentation zu Refrenzarchitekturen
 
-Willkommen zur Online-Dokumentation der Referenzarchitekturen. Hier finden Sie Informationen zu verschiedenen Referenzarchitekturen für digitale Verwaltungsleistungen.
+Willkommen zur Online-Dokumentation "Referenzarchitekturen". Hier finden Sie Informationen zu verschiedenen Referenzarchitekturen für digitale Verwaltungsleistungen. 
 
-Auf den folgenden Seiten finden sich Informationen und Downloads zur Referenzarchitektur *"Inanspruchnahme einer digitalen Verwaltungsleistung"*
+Sie können zu jeder verfügbaren Referenzarchitektur einzelne [Sichten](sichten.md), [Wertströme](wertstroeme.md), [Prozesse](prozesse.md), [Architektur-](architekturbausteine.md) und [Lösungsbausteine](loesungsbausteine.md) einsehen. Darüber hinaus stehen alle Elemente der verfügbaren Referenzarchitekturen auch als [Archimate-Download](./elemente-referenzarchitektur.md) zur Verfügung. Neben den Inhalten der jeweiligen Referenzarchitektur finden Sie auch einen Überblick über die vorgenommenen Änderungen nach der Erstveröffentlichung im Change Log jeder Referenzarchitektur.
 
+:::info
+Auf den folgenden Seiten finden Sie Informationen und Downloads zur Referenzarchitektur *"Inanspruchnahme einer digitalen Verwaltungsleistung"*.
+Weitere Referenzarchitekturen befinden sich derzeit in Ausarbeitung.
+:::
 
-## Unterseitenstruktur
+## Übersicht der Referenzarchitekturen
+Die untenstehende Tabelle enthält Links zu verfügbaren Referenzarchitekturen sowie direkten Zugriff auf deren HTML-Dokumentationen.
 
-### [Referenzarchitektur: Inanspruchnahme einer digitalen Verwaltungsleistung](https://docs.fitko.de/fit/referenzarchitekturen/index.html#inanspruchnahme-einer-digitalen-verwaltungsleistung)
+| Datum | Version | Referenzarchitektur | Download |
+|-------|---------|-----------|----------|
+| –     | 1.0 | Inanspruchnahme einer Digitalen Verwaltungsleistung | [Download](\arc\static\downloads\archimate-export.zip) |
 
-> Klicken Sie auf den Link oben, um direkt zum HTML-Export der Referenzarchitektur zu springen (Tab: **Inanspruchnahme einer digitalen Verwaltungsleistung**).

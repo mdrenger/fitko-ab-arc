@@ -12,7 +12,7 @@ module.exports = {
                'fit-referenz/sichten',   
                'fit-referenz/wertstroeme', 
                'fit-referenz/prozesse',
-               'fit-referenz/archtekturbausteine',  
+               'fit-referenz/architekturbausteine',  
                'fit-referenz/loesungsbausteine',     
             ]
         },
@@ -21,7 +21,7 @@ module.exports = {
             label: 'Dokumentation Referenzarchitektur',
             link: {
                 type: 'doc',
-                id: 'fit-referenz/online-dokumentation',
+                id: 'fit-referenz/online-dokumentation-referenzarchitekturen',
             },
             items: [
                 {

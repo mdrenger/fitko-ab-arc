@@ -3,9 +3,12 @@ title: Elemente der Referenzarchitektur
 ---
 
 ## Elemente der Referenzarchitektur
+Die Referenzarchitekturen bestehen aus verschiedenen Sichten, die wiederum Werströme, Prozesse, Architektur- und Lösungsbausteine enthalten können. Sie bilden so verschiedene Perspektiven auf einen Verwaltungsvorgang ab.
 
-Die Referenzarchitekturen bestehen aus verschiedenen Sichten, die wiederum Werströme, Prozesse, Architektur- und Lösungsbausteine enthalten können. Sie bilden so verschiedene Perspektiven auf einen Verwaltungsvorgang ab. 
+### Archimate
+Im Rahmen der hier vorliegenden Referenzarchitektur wird Archimate als Modellierungssprache verwendet. Archimate ist eine standardisierte Sprache zur grafischen Modellierung von IT-Architekturen. Sie ermöglicht die strukturierte Darstellung der Zusammenhänge zwischen Strategie, Geschäftsprozessen, Anwendungen und Technologien und bietet damit eine gemeinsame Semantik für Verwaltung und IT.
 
+### Elemente der Referenzarchitekturen
 Sie finden die Definition der verschiedenen Elemente unter folgenden Seiten: 
  - [Sichten](sichten.md)
  - [Wertströme](wertstroeme.md)
