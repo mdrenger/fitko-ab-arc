@@ -12,7 +12,7 @@ Das Tutorial bietet Ihnen Informationen zu:
 - Einführung in die Navigationsmöglichkeiten durch die Sichten
 
 
-Detailliertere Informationen zu den einzelnen Sichten, Wertströmen, Prozesse, Architektur- und Lösungsbausteinen sowie eine kurze Einführung in die Referenzarchitektur im Allgemeinen finden Sie im [Handbuch](LINK).
+Detailliertere Informationen zu den einzelnen Sichten, Wertströmen, Prozesse, Architektur- und Lösungsbausteinen sowie eine kurze Einführung in die Referenzarchitektur im Allgemeinen finden Sie im Handbuch.
 
 ---
 

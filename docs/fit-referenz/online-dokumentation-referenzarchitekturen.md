@@ -18,5 +18,5 @@ Die untenstehende Tabelle enthält Links zu verfügbaren Referenzarchitekturen s
 
 | Datum | Version | Referenzarchitektur | Download |
 |-------|---------|-----------|----------|
-| –     | 1.0 | Inanspruchnahme einer Digitalen Verwaltungsleistung | [Download](\arc\static\downloads\archimate-export.zip) |
+| –     | 1.0 | Inanspruchnahme einer Digitalen Verwaltungsleistung | [Download](../../static/downloads/archimate-export.zip) |
 
