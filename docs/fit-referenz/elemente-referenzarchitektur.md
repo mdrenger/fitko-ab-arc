@@ -13,5 +13,5 @@ Sie finden die Definition der verschiedenen Elemente unter folgenden Seiten:
  - [Sichten](sichten.md)
  - [Wertströme](wertstroeme.md)
  - [Prozesse](prozesse.md)
- - [Architekturbausteine](archtekturbausteine.md)
+ - [Architekturbausteine](architekturbausteine.md)
  - [Lösungsbausteine](loesungsbausteine.md)
