@@ -14,4 +14,6 @@ Die Merkmale eines Architekturbausteins sind:
 
 Architekturbausteine werden in der Architekturerstellung genutzt, um ein strukturiertes, modulares und effizientes Design zu ermöglichen. Sie sind die Grundlage für **Lösungsbausteine** (*Solution Building Blocks, SBBs*), die die konkreten Implementierungen darstellen.
 
+
+![FIT-AB im FIT-AM](/images/referenzarchitekturen/01_archtekturbausteine.png)
 ---

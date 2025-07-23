@@ -14,4 +14,6 @@ Die Merkmale eines Lösungsbausteins sind:
 
 Lösungsbausteine ermöglichen die praktische Umsetzung einer Architekturvision, indem sie auf Architekturbausteinen basieren und diese mit realen Technologien und Produkten realisieren.
 
+![FIT-AB im FIT-AM](/images/referenzarchitekturen/loesungsbausteine.png)
+
 ---

@@ -46,7 +46,7 @@ module.exports = {
                 id: 'fit-referenz/videos',
             },
             items: [
-               'fit-referenz/video-tutorial'     
+               
             ]
         },
         {

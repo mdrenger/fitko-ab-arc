@@ -13,5 +13,5 @@ Die Merkmale eines Prozesses sind:
 -   Messbar: Kann hinsichtlich Effizienz, Qualität und Leistung bewertet werden.
 
 In TOGAF werden **Prozesse oft mit Wertströmen** in Verbindung gebracht, da sie detailliert beschreiben, welche Schritte zur Umsetzung eines Wertstroms erforderlich sind.
-
+![FIT-AB im FIT-AM](/images/referenzarchitekturen/02_prozesse.png)
 ---

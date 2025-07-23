@@ -14,4 +14,6 @@ Die Merkmale eines Wertstroms sind:
 
 Wertströme helfen der Verwaltung, ihre Geschäftsprozesse besser zu verstehen und mit der IT-Architektur in Einklang zu bringen, um eine wertorientierte, effiziente Transformation zu ermöglichen.
 
+![FIT-AB im FIT-AM](/images/referenzarchitekturen/03_wertstrom.png)
+
 ---
