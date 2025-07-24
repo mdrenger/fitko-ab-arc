@@ -14,3 +14,4 @@ Stattdessen werden Sichten genutzt, um:
 -   Entscheidungen nachvollziehbar zu dokumentieren
 
 ---
+![FIT-AB im FIT-AM](/images/referenzarchitekturen/03_sichten.png)

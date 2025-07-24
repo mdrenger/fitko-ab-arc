@@ -1,8 +1,8 @@
 ---
-title: Archtekturbausteine
+title: Architekturbausteine
 ---
 
-# Archtekturbausteine
+# Architekturbausteine
 
 Ein **Architekturbaustein** (*Architecture Building Block, ABB*) ist gemäß TOGAF (*The Open Group Architecture Framework*) eine grundlegende Komponente der Verwaltungsarchitektur, die bestimmte Geschäfts-, Daten-, Anwendungs- oder Technologieanforderungen erfüllt. Architekturbausteine stellen generische Lösungen dar, die in unterschiedlichen Architekturen wiederverwendet werden können.
 
