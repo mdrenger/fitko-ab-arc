@@ -26,7 +26,5 @@ import { VideoCard } from "@site/src/components/VideoCard";
      title=" Bizzdesign Horizzon"
      inhalt="Die Einweisung zeigt die grundlegende Nutzung und Navigation der Plattform Bizzdesign Horrizon, einschließlich Spracheinstellung, Zugriff auf Sichten, Referenzarchitekturen, Applikationsinformationen, Wertströme, Prozessansichten, sowie die Nutzung von Auswertungen und Favoritenfunktionen"
     tags="Business Design Horizon, IT-Architektur, Plattformnutzung ,Prozessmanagement,Anwendungsübersicht"
-    link="https://docs.fitko.de/fit-connect/docs/organisation-tasks/video-entscheider"
-    linkText="https://docs.fitko.de/fit-connect/docs/organisation-tasks/video-entscheider"
   />
 </div>

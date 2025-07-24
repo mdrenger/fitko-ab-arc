@@ -36,12 +36,7 @@ export const VideoCard: React.FC<VideoCardProps> = ({videoUrl, videoAbout, title
                         <dt className="font-bold text-right text-gray-900">Tags</dt>
                         <dd className="text-gray-700 col-span-3 ">{tags}</dd>
                     </div>
-                    <div className="grid grid-cols-4 gap-4 text-sm mt-2">
-                        <dt className="font-bold text-right text-gray-900">Verwendung</dt>
-                        <dd className="text-gray-700 col-span-3 ">
-                            <a href={link}>{linkText}</a>
-                        </dd>
-                    </div>
+                   
                 </dl>
             </div>
         </div>
