@@ -40,10 +40,10 @@ module.exports = {
         },
         {
             type: 'category',
-            label: 'Videos',
+            label: 'Video',
             link: {
                 type: 'doc',
-                id: 'fit-referenz/videos',
+                id: 'fit-referenz/video',
             },
             items: [
                

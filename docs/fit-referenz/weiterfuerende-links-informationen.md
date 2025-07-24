@@ -1,5 +1,5 @@
 ---
-title: Weiterführende Informationen
+title: Weiterführende Links und Informationen
 ---
 
 

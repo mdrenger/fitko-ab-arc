@@ -6,7 +6,7 @@ title: Online Dokumentation Referenzarchitekturen
 
 Willkommen zur Online-Dokumentation "Referenzarchitekturen". Hier finden Sie Informationen zu verschiedenen Referenzarchitekturen für digitale Verwaltungsleistungen. 
 
-Sie können zu jeder verfügbaren Referenzarchitektur einzelne [Sichten](sichten.md), [Wertströme](wertstroeme.md), [Prozesse](prozesse.md), [Architektur-](architekturbausteine.md) und [Lösungsbausteine](loesungsbausteine.md) einsehen. Darüber hinaus stehen alle Elemente der verfügbaren Referenzarchitekturen auch als [Archimate-Download](./elemente-referenzarchitektur.md) zur Verfügung. Neben den Inhalten der jeweiligen Referenzarchitektur finden Sie auch einen Überblick über die vorgenommenen Änderungen nach der Erstveröffentlichung im Change Log jeder Referenzarchitektur.
+Sie können zu jeder verfügbaren Referenzarchitektur einzelne [Sichten](sichten.md), [Wertströme](wertstroeme.md), [Prozesse](prozesse.md), [Architektur-](architekturbausteine.md) und [Lösungsbausteine](loesungsbausteine.md) einsehen. Darüber hinaus stehen alle Elemente der verfügbaren Referenzarchitekturen auch als [Archimate](./elemente-referenzarchitektur.md) Download zur Verfügung. Neben den Inhalten der jeweiligen Referenzarchitektur finden Sie auch einen Überblick über die vorgenommenen Änderungen nach der Erstveröffentlichung im Change Log jeder Referenzarchitektur.
 
 :::info
 Auf den folgenden Seiten finden Sie Informationen und Downloads zur Referenzarchitektur *"Inanspruchnahme einer digitalen Verwaltungsleistung"*.
