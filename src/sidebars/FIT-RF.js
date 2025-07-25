@@ -18,7 +18,7 @@ module.exports = {
     },
     {
       type: 'category',
-      label: 'Dokumentation Referenzarchitektur',
+      label: 'Dokumentation Referenzarchitekturen',
       link: {
         type: 'doc',
         id: 'fit-referenz/online-dokumentation-referenzarchitekturen',
