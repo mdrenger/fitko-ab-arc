@@ -17,6 +17,6 @@ Weitere Referenzarchitekturen befinden sich derzeit in Ausarbeitung.
 Die untenstehende Tabelle enthält Links zu verfügbaren Referenzarchitekturen.
 
 | Referenzarchitektur | Link |
-|-------|---------|-----------|----------|
+|-----------|----------|
 | Inanspruchnahme einer Digitalen Verwaltungsleistung | [Link](./referenzarchitektur-digitale-verwaltung.md) |
 
