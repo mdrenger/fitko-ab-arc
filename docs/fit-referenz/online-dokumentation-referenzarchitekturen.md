@@ -14,9 +14,9 @@ Weitere Referenzarchitekturen befinden sich derzeit in Ausarbeitung.
 :::
 
 ## Übersicht der Referenzarchitekturen
-Die untenstehende Tabelle enthält Links zu verfügbaren Referenzarchitekturen sowie direkten Zugriff auf deren HTML-Dokumentationen.
+Die untenstehende Tabelle enthält Links zu verfügbaren Referenzarchitekturen.
 
-| Datum | Version | Referenzarchitektur | Download |
+| Referenzarchitektur | Link |
 |-------|---------|-----------|----------|
-| –     | 1.0 | Inanspruchnahme einer Digitalen Verwaltungsleistung | [Download](../../static/downloads/archimate-export.zip) |
+| Inanspruchnahme einer Digitalen Verwaltungsleistung | [Link](./referenzarchitektur-digitale-verwaltung.md) |
 
