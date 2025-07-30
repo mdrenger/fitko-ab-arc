@@ -6,7 +6,7 @@ module.exports = {
       label: 'Elemente der Referenzarchitektur',
       link: {
         type: 'doc',
-        id: 'fit-referenz/elemente-referenzarchitektur',
+        id: 'fit-referenz/elemente_refarc',
       },
       items: [
         'fit-referenz/sichten',
@@ -21,7 +21,7 @@ module.exports = {
       label: 'Dokumentation Referenzarchitekturen',
       link: {
         type: 'doc',
-        id: 'fit-referenz/online-dokumentation-referenzarchitekturen',
+        id: 'fit-referenz/index_referenzarchitekturen',
       },
       items: [
         {
@@ -29,11 +29,11 @@ module.exports = {
           label: 'Inanspruchnahme einer digitalen Verwaltungsleistung',
           link: {
             type: 'doc',
-            id: 'fit-referenz/referenzarchitektur-digitale-verwaltung',
+            id: 'fit-referenz/refarc_inanspruchnahme',
           },
           items: [
-            'fit-referenz/archimate-downloads-digitale-verwaltung',
-            'fit-referenz/changelog-downloads-digitale-verwaltung',
+            'fit-referenz/archimate_inanspruchnahme',
+            'fit-referenz/changelog_inanspruchnahme',
           ]
         },
       ]
@@ -56,7 +56,7 @@ module.exports = {
     },
     {
       type: 'doc',
-      id: 'fit-referenz/weiterfuerende-links-informationen',
+      id: 'fit-referenz/weiterfuerende_links',
       label: 'Weiterführende Links und Informationen',
     },
   ],
