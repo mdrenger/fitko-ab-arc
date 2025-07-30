@@ -51,8 +51,8 @@ module.exports = {
     },
     {
       type: 'doc',
-      id: 'fit-referenz/handbuch',
-      label: 'Download',
+      id: 'fit-referenz/downloads',
+      label: 'Dokumente zum Download',
     },
     {
       type: 'doc',

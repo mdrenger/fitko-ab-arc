@@ -14,4 +14,4 @@ Die Merkmale eines Prozesses sind:
 
 In TOGAF werden **Prozesse oft mit Wertströmen** in Verbindung gebracht, da sie detailliert beschreiben, welche Schritte zur Umsetzung eines Wertstroms erforderlich sind.
 
-![FIT-AB im FIT-AM](/images/referenzarchitekturen/02_prozesse.png)
+![FIT-AB im FIT-AM](/images/referenzarchitekturen/prozesse.svg)
