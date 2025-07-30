@@ -21,7 +21,7 @@ module.exports = {
       label: 'Dokumentation Referenzarchitekturen',
       link: {
         type: 'doc',
-        id: 'fit-referenz/index_referenzarchitekturen',
+        id: 'fit-referenz/dokumentation_refarc/index_referenzarchitekturen',
       },
       items: [
         {
