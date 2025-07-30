@@ -10,8 +10,8 @@ Im Rahmen der hier vorliegenden Referenzarchitektur wird Archimate als Modellier
 
 ### Elemente der Referenzarchitekturen
 Sie finden die Definition der verschiedenen Elemente unter folgenden Seiten: 
- - [Sichten](sichten.md)
- - [Wertströme](wertstroeme.md)
- - [Prozesse](prozesse.md)
- - [Architekturbausteine](architekturbausteine.md)
- - [Lösungsbausteine](loesungsbausteine.md)
+ - [Sichten](../elemente_refarc/sichten.md)
+ - [Wertströme](../elemente_refarc/wertstroeme.md)
+ - [Prozesse](../elemente_refarc/prozesse.md)
+ - [Architekturbausteine](../elemente_refarc/architekturbausteine.md)
+ - [Lösungsbausteine](../elemente_refarc/loesungsbausteine.md)

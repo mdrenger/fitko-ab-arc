@@ -4,7 +4,7 @@ title: Video Tutorial
 
 # Video Tutorial
 
-Im folgenden Video finden Sie ein kurzes Tutorial zur Referenzarchitektur und die Navigation durch die verschiedenen [Sichten](sichten.md).
+Im folgenden Video finden Sie ein kurzes Tutorial zur Referenzarchitektur und die Navigation durch die verschiedenen [Sichten](../fit-referenz/elemente_refarc/sichten.md).
 
 Das Tutorial bietet Ihnen Informationen zu:
 - Einführungen zu den Inhalten und Zielen der verschiedenen Sichten
