@@ -2,7 +2,7 @@
 title: Lösungsbausteine
 ---
 
-import { ImageCaption } from "@site/src/components/ImageCaption";
+import ImageCaption from "@site/src/components/ImageCaption";
 
 # Lösungsbausteine
 
@@ -19,3 +19,4 @@ Lösungsbausteine ermöglichen die praktische Umsetzung einer Architekturvision,
 
 ![FIT-AB im FIT-AM](/images/referenzarchitekturen/loesungsbaustein.svg)
 <ImageCaption text="Lösungsbausteine" />
+---
