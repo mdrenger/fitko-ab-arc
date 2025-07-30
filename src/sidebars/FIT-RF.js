@@ -6,14 +6,14 @@ module.exports = {
       label: 'Elemente der Referenzarchitektur',
       link: {
         type: 'doc',
-        id: 'fit-referenz/elemente_refarc',
+        id: 'fit-referenz/elemente_refarc/index_elemente_refarc',
       },
       items: [
-        'fit-referenz/sichten',
-        'fit-referenz/wertstroeme',
-        'fit-referenz/prozesse',
-        'fit-referenz/architekturbausteine',
-        'fit-referenz/loesungsbausteine',
+        'fit-referenz/elemente_refarc/sichten',
+        'fit-referenz/elemente_refarc/wertstroeme',
+        'fit-referenz/elemente_refarc/prozesse',
+        'fit-referenz/elemente_refarc/architekturbausteine',
+        'fit-referenz/elemente_refarc/loesungsbausteine',
       ]
     },
     {
@@ -29,11 +29,11 @@ module.exports = {
           label: 'Inanspruchnahme einer digitalen Verwaltungsleistung',
           link: {
             type: 'doc',
-            id: 'fit-referenz/refarc_inanspruchnahme',
+            id: 'fit-referenz/dokumentation_refarc/inanspruchnahme/refarc_inanspruchnahme',
           },
           items: [
-            'fit-referenz/archimate_inanspruchnahme',
-            'fit-referenz/changelog_inanspruchnahme',
+            'fit-referenz/dokumentation_refarc/inanspruchnahme/archimate_inanspruchnahme',
+            'fit-referenz/dokumentation_refarc/inanspruchnahme/changelog_inanspruchnahme',
           ]
         },
       ]
