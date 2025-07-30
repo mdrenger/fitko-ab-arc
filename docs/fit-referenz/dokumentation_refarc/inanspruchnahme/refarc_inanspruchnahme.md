@@ -11,7 +11,7 @@ Die Referenzarchitektur **„Inanspruchnahme einer digitalen Verwaltungsleistung
 Sie dokumentiert bestehende Architekturelemente, deren Zusammenwirken sowie die gegenwärtig eingesetzten Prozesse, Fachverfahren, Basisdienste, Schnittstellen und technologischen Plattformen, die Bürger:innen, Unternehmen und Verwaltungsträger:innen bei der digitalen Antragstellung und -bearbeitung unterstützen. 
 
 :::tip Hier geht's zur Referenzarchitektur  
-[Den aktuellen Stand der Referenzarchitektur "Inanspruchnahme einer digitalen Verwaltungsleistung finden Sie hier](https://docs.fitko.de/fit/referenzarchitekturen/index.html)
+[Den aktuellen Stand der Referenzarchitektur "Inanspruchnahme einer digitalen Verwaltungsleistung finden Sie hier!](https://docs.fitko.de/fit/referenzarchitekturen/index.html)
 :::
 
 
