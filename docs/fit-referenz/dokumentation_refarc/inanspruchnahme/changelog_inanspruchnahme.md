@@ -1,49 +1,22 @@
 ---
-title: Changelog Digitale Verwaltung
----
-
-# Changelog Digitale Verwaltung
-
+title: Changelog Referenzarchitektur "Inanspruchnahme einer digitalen Verwaltungsleistung"
 ---
 
 
 # Changelog
 
-> ⚠️ Dieses Changelog bezieht sich auf die **Test-Umgebung** von FIT-Connect.  
-> Weitere Changelogs sind verfügbar für das [Java SDK](#) und das [.NET SDK](#).
+Im folgenden finden Sie Informationen über die Aktualisierung der Referenzarchitektur "Inanspruchnahme einer digitalen Verwaltungsleistung". Durch den Changelog werden Änderungen zwischen den Versionen transparent für Sie dargestellt. 
 
-## [TT.MM.JJJJ]
+## [25.08.2025]
 
-### [Komponente] [Versionsnummer]
+### [Referenzarchitektur "Inanspruchnahme einer digitalen Verwaltungsleistung] [1.0]
 
 - Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 - Integer nec odio. Praesent libero. Sed cursus ante dapibus diam.
 
 **Release-Zeitpunkte:**
 
-| Umgebung | Datum     |
-|----------|-----------|
-| TEST     | TT.MM.JJJJ |
-| STAGE    | TT.MM.JJJJ |
-| PROD     | TT.MM.JJJJ |
+| Versionsnummer | Changes                 | Datum  |
+|----------------|-------------------------|------------|
+| 1.0 | *Veröffentlichung der Version 1.0* | 25.08.2025 |
 
----
-
-## [TT.MM.JJJJ]
-
-### [Komponente] [Versionsnummer]
-
-- Sed nisi. Nulla quis sem at nibh elementum imperdiet.
-- Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta.
-
-**Release-Zeitpunkte:**
-
-| Umgebung | Datum     |
-|----------|-----------|
-| TEST     | TT.MM.JJJJ |
-| STAGE    | TT.MM.JJJJ |
-| PROD     | TT.MM.JJJJ |
-
----
-
-> ✏️ *Platzhalter: Ersetzen Sie alle eckigen Klammern inkl. Inhalt sowie den Blindtext durch reale Werte.*
