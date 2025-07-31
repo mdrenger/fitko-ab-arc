@@ -15,7 +15,7 @@ Stattdessen werden Sichten genutzt, um:
 -   Entscheidungen nachvollziehbar zu dokumentieren
 
 ---
-<a href="/images/referenzarchitekturen/sichten.svg" target="_blank">
-  <img src="/images/referenzarchitekturen/sichten.svg" alt="Beispiel: Sichten " width="300" />
+<a href={useBaseUrl('/images/referenzarchitekturen/sichten.svg')} target="_blank">
+  <img src={useBaseUrl('/images/referenzarchitekturen/sichten.svg')} alt="Beispiel: Sichten" width="300" />
 </a>
 
