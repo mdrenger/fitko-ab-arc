@@ -16,6 +16,6 @@ Stattdessen werden Sichten genutzt, um:
 
 ---
 <a href={useBaseUrl('/images/referenzarchitekturen/sichten.svg')} target="_blank">
-  <img src={useBaseUrl('/images/referenzarchitekturen/sichten.svg')} alt="Beispiel: Sichten" width="600" />
+  <img src={useBaseUrl('/images/referenzarchitekturen/sichten.svg')} alt="Beispiel: Sichten" width="800" />
 </a>
 
