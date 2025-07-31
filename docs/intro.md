@@ -45,7 +45,7 @@ Die Online-Dokumentation umfasst derzeit die folgenden Themenbereiche:
       <a href="fit-referenz/">
         <div className="panel">
           <div className="panel__text">
-            <h4>Refrenzarchitektur</h4>
+            <h4>Referenzarchitektur</h4>
             <p>Dokumentation der defi&shy;nierten Prozesse und ver&shy;wendeten Werkzeuge.</p>
           </div>
         </div>
