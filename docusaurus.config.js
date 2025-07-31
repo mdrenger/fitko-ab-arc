@@ -1,10 +1,10 @@
-/** @type {import('@docusaurus/types').DocusaurusConfig} */
-
 const baseUrl = process.env.DOCUSAURUS_BASE_URL || '/'
 const gitBranch = process.env.GIT_BRANCH || 'main'
 const gitlabUrl = process.env.GITLAB_SERVER_URL || 'https://gitlab.opencode.de'
 const gitlabProjectPath = process.env.GITLAB_PROJECT_PATH
+const plausibleDomain = process.env.PLAUSIBLE_DOMAIN || 'docs.fitko.de'
 
+/** @type {import('@docusaurus/types').DocusaurusConfig} */
 
 module.exports = {
   title: 'Dokumentation zur Föderalen IT',
@@ -64,6 +64,16 @@ module.exports = {
 `,
     },
   },
+  future: {
+    v4: {
+      removeLegacyPostBuildHeadAttribute: true, // required for ssgWorkerThreads
+    },
+    experimental_faster: {
+      rspackBundler: true, // required flag
+      rspackPersistentCache: true, // new flag
+      ssgWorkerThreads: true, // worker threads flag
+    },
+  },
   plugins: [
     '@cmfcmf/docusaurus-search-local',
     'docusaurus-plugin-sass',
@@ -77,6 +87,13 @@ module.exports = {
           return postcssOptions;
         },
       };
+    },
+  ],
+  scripts: [
+    {
+      src: 'https://plausible.io/js/script.js', 
+      defer: true, 
+      'data-domain': plausibleDomain,
     },
   ],
   presets: [

@@ -15,16 +15,24 @@ build:
   variables:
     GIT_BRANCH: $CI_COMMIT_REF_NAME
   before_script:
-    - yarn cache clean
     - yarn
     - yarn clear
   script:
     - export DOCUSAURUS_BASE_URL="/$PROJECT_SLUG/" && [[ "$CI_COMMIT_REF_NAME" != "main" ]] && export DOCUSAURUS_BASE_URL="/$PROJECT_SLUG/!$CI_MERGE_REQUEST_IID/"
     - export GITLAB_SERVER_URL=$CI_SERVER_URL # used by docusaurus (see docusaurus.config.js)
     - export GITLAB_PROJECT_PATH=$CI_PROJECT_PATH # used by docusaurus (see docusaurus.config.js)
+    - export PLAUSIBLE_DOMAIN=$PLAUSIBLE_DOMAIN # used by docusaurus (see docusaurus.config.js)
     # - yarn docusaurus parse
     # - yarn docusaurus glossary
+
+    # Add logo to BizzDesign subpages
+    - 'if ! grep -q "fitko-logo-v1" static/referenzarchitekturen/js/insite.js; then echo -e "\n$(cat src/scripts/append_logo.js)" >> static/referenzarchitekturen/js/insite.js; fi'
+
     - yarn build
+  cache:
+    key: yarn-lock
+    paths:
+      - node_modules/.cache
   artifacts:
     expose_as: 'Built Documentation'
     paths:
