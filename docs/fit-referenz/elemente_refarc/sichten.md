@@ -2,6 +2,7 @@
 title: Sichten
 ---
 import useBaseUrl from '@docusaurus/useBaseUrl';
+import ImageCaption from "@site/src/components/ImageCaption";
 
 # Sichten
 

@@ -21,5 +21,5 @@ Lösungsbausteine ermöglichen die praktische Umsetzung einer Architekturvision,
 <a href={useBaseUrl('/images/referenzarchitekturen/loesungsbaustein.svg')} target="_blank">
   <img src={useBaseUrl('/images/referenzarchitekturen/loesungsbaustein.svg')} alt="Beispiel: Lösungsbausteine" width="1000" />
 </a>
-<ImageCaption text="Beispiel: Lösungsbausteine" />
+<ImageCaption text="Beispiel: Lösungsbaustein" />
 
