@@ -14,4 +14,7 @@ Stattdessen werden Sichten genutzt, um:
 -   Entscheidungen nachvollziehbar zu dokumentieren
 
 ---
-![FIT-AB im FIT-AM](/images/referenzarchitekturen/sichten.svg)
+<a href="/images/referenzarchitekturen/sichten.svg" target="_blank">
+  <img src="/images/referenzarchitekturen/sichten.svg" alt="Beispiel: Sichten " width="300" />
+</a>
+
