@@ -64,7 +64,16 @@ module.exports = {
 `,
     },
   },
- 
+  future: {
+    v4: {
+      removeLegacyPostBuildHeadAttribute: true, // required for ssgWorkerThreads
+    },
+    experimental_faster: {
+      rspackBundler: true, // required flag
+      rspackPersistentCache: true, // new flag
+      ssgWorkerThreads: true, // worker threads flag
+    },
+  },
   plugins: [
     '@cmfcmf/docusaurus-search-local',
     'docusaurus-plugin-sass',
