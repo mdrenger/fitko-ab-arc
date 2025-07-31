@@ -15,7 +15,6 @@ build:
   variables:
     GIT_BRANCH: $CI_COMMIT_REF_NAME
   before_script:
-    - yarn cache clean
     - yarn
     - yarn clear
   script:
@@ -30,6 +29,10 @@ build:
     - 'if ! grep -q "fitko-logo-v1" static/referenzarchitekturen/js/insite.js; then echo -e "\n$(cat src/scripts/append_logo.js)" >> static/referenzarchitekturen/js/insite.js; fi'
 
     - yarn build
+  cache:
+    key: yarn-lock
+    paths:
+      - node_modules/.cache
   artifacts:
     expose_as: 'Built Documentation'
     paths:
