@@ -14,7 +14,7 @@ Dem Föderalen IT-Architekturboard gehören aktuell folgende Mitglieder an:
   - Baden-Württemberg
   - Bayern
   - Hessen
-  - Hansestadt Hamburg
+  - Freien und Hansestadt Hamburg
   - Mecklenburg-Vorpommern
   - Niedersachsen
   - Nordrhein-Westfalen
