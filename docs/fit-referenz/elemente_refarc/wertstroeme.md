@@ -17,5 +17,6 @@ Wertströme helfen der Verwaltung, ihre Geschäftsprozesse besser zu verstehen u
 
 ---
 <a href={useBaseUrl('/images/referenzarchitekturen/wertstromansicht.svg')} target="_blank">
-  <img src={useBaseUrl('/images/referenzarchitekturen/wertstromansicht.svg')} alt="Beispiel: Wertströme" width="850" />
+  <img src={useBaseUrl('/images/referenzarchitekturen/wertstromansicht.svg')} alt="Beispiel: Wertströme" width="1000" />
 </a>
+<ImageCaption text="Beispiel: Wertstrom" />

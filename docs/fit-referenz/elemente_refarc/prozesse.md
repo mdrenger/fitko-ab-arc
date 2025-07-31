@@ -16,7 +16,7 @@ Die Merkmale eines Prozesses sind:
 In TOGAF werden **Prozesse oft mit Wertströmen** in Verbindung gebracht, da sie detailliert beschreiben, welche Schritte zur Umsetzung eines Wertstroms erforderlich sind.
 
 <a href={useBaseUrl('/images/referenzarchitekturen/prozesse.svg')} target="_blank">
-  <img src={useBaseUrl('/images/referenzarchitekturen/prozesse.svg')} alt="Beispiel: Prozesse" width="850" />
+  <img src={useBaseUrl('/images/referenzarchitekturen/prozesse.svg')} alt="Beispiel: Prozesse" width="1000" />
 </a>
-
+<ImageCaption text="Beispiel: Prozesse" />
 
