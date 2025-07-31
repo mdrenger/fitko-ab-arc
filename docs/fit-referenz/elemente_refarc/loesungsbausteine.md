@@ -1,7 +1,7 @@
 ---
 title: Lösungsbausteine
 ---
-
+import useBaseUrl from '@docusaurus/useBaseUrl';
 import ImageCaption from "@site/src/components/ImageCaption";
 
 # Lösungsbausteine
@@ -17,6 +17,9 @@ Die Merkmale eines Lösungsbausteins sind:
 
 Lösungsbausteine ermöglichen die praktische Umsetzung einer Architekturvision, indem sie auf Architekturbausteinen basieren und diese mit realen Technologien und Produkten realisieren.
 
-![FIT-AB im FIT-AM](/images/referenzarchitekturen/loesungsbaustein.svg)
-<ImageCaption text="Lösungsbausteine" />
 ---
+<a href={useBaseUrl('/images/referenzarchitekturen/loesungsbaustein.svg')} target="_blank">
+  <img src={useBaseUrl('/images/referenzarchitekturen/loesungsbaustein.svg')} alt="Beispiel: Lösungsbausteine" width="850" />
+</a>
+<ImageCaption text="Lösungsbausteine" />
+

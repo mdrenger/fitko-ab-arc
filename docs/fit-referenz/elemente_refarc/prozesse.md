@@ -1,6 +1,7 @@
 ---
 title: Prozesse
 ---
+import useBaseUrl from '@docusaurus/useBaseUrl';
 
 # Prozesse
 
@@ -14,4 +15,8 @@ Die Merkmale eines Prozesses sind:
 
 In TOGAF werden **Prozesse oft mit Wertströmen** in Verbindung gebracht, da sie detailliert beschreiben, welche Schritte zur Umsetzung eines Wertstroms erforderlich sind.
 
-![FIT-AB im FIT-AM](/images/referenzarchitekturen/prozesse.svg)
+<a href={useBaseUrl('/images/referenzarchitekturen/prozesse.svg')} target="_blank">
+  <img src={useBaseUrl('/images/referenzarchitekturen/prozesse.svg')} alt="Beispiel: Prozesse" width="850" />
+</a>
+
+
