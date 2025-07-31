@@ -21,5 +21,7 @@ Architekturbausteine werden in der Architekturerstellung genutzt, um ein struktu
 <a href={useBaseUrl('/images/referenzarchitekturen/applikationsübersicht.svg')} target="_blank">
   <img src={useBaseUrl('/images/referenzarchitekturen/applikationsübersicht.svg')} alt="Beispiel: Architekturbausteine" width="1000" />
 </a>
+<br>
+</br>
 <ImageCaption text="Beispiel: Architekturbausteine" />
 

@@ -19,5 +19,7 @@ In TOGAF werden **Prozesse oft mit Wertströmen** in Verbindung gebracht, da sie
 <a href={useBaseUrl('/images/referenzarchitekturen/prozesse.svg')} target="_blank">
   <img src={useBaseUrl('/images/referenzarchitekturen/prozesse.svg')} alt="Beispiel: Prozesse" width="1000" />
 </a>
+<br>
+</br>
 <ImageCaption text="Beispiel: Prozesse" />
 
