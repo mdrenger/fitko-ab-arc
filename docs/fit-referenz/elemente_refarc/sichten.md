@@ -1,6 +1,7 @@
 ---
 title: Sichten
 ---
+import useBaseUrl from '@docusaurus/useBaseUrl';
 
 # Sichten
 
