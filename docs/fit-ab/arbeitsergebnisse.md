@@ -21,8 +21,8 @@ Die regelmäßig veröffentlichten Arbeitsergebnisse umfassen sowohl Liefergegen
   - [Dokumentation der föderalen IT-Landschaft](#föderale-it-landschaft)
   - [Orientierung für die Parametrisierung](#efa-parametrisierung)
   - [Fähigkeitenlandkarte](#fähigkeitenlandkarte)
-  - [Statusmonitor](#statusmonitor-statusmonitor)
-  - [Glossar](#glossar-glossar)
+  - [Statusmonitor](#statusmonitor)
+  - [Glossar](#glossar)
 - [Projekte, die durch das föderale Architekturboard begleitet werden](#projekte)
   - [OZG-Hub](#ozg-hub)
   - [Bezahldienstschnittstelle](#bezahldienstschnittstelle)
@@ -81,7 +81,7 @@ Das Vorhaben freut sich über weiteres Feedback und Anregungen über den [Issue-
 
 - [Pilotierung Messenger-Kommunikationskanal für die G2C-Kommunikation auf openCode](https://gitlab.opencode.de/fitko/g2x-matrix-pilot)
 
-### EfA-Mindestanforderungen
+### EfA-Mindestanforderungen {#efa-mindestanforderungen}
 Die EfA-Mindestanforderungen definieren Vorgaben zur Umsetzung von Online-Services nach dem „Einer für Alle“-Prinzip. Die EfA-Mindestanforderungen sind ein Nachnutzungsstandard im Sinne des [§ 6 Nr. 3d des Verwaltungsabkommen zur Umsetzung des Onlinezugangsgesetzes](https://docs.fitko.de/fit/policies/verwaltungsabkommen-ozg/#p6).
 
 Gemäß Beschluss der Abteilungsleiterrunde vom 8.12.2020 [leider nicht-öffentlich] werden die EfA-Mindestanforderungen durch das Architekturboard des IT-Planungsrats fortgeschrieben. Die Beschlussfassung über Fortschreibungen erfolgt durch die Abteilungsleiterrunde.
@@ -112,7 +112,7 @@ Die Veröffentlichung in diesem frühen Stadium erfolgt, um Anmerkungen und Anre
 - <a href={useBaseUrl("/assets/pdf/fit-ab_dokumente/20230227_FITKO-Orientierung_Parametrisierung_v0.80.pdf")} target="_blank" rel="noopener noreferrer">Orientierung Parametrisierung (Version0.80) (Version 1.01) (1 MB, pdf)</a>
 - [Dokumentation zur EfA-Parametrisierung auf dem Föderalen Entwicklungsportal](https://docs.fitko.de/efa-parametrisierung/)
 
-### Fähigkeitenlandkarte
+### Fähigkeitenlandkarte {#fähigkeitenlandkarte}
 Die föderale IT-Fähigkeitenlandkarte ist eine strukturierte Zusammenstellung von Fähig­keiten, die vom föderalen IT-Architekturboard als notwendig für die Erarbeitung und Umsetzung einer föderalen IT-Strategie – und damit für die Weiterentwicklung der föde­ralen IT-Landschaft – erachtet werden. Die Fähigkeiten sind hierbei als grundsätzlich er­forderliche Vermögen der Gesamtheit der daran beteiligten Akteure zu verstehen, losge­löst von ihrer konkreten Implementierung. Die Beschreibung der einzelnen Fähigkeiten er­folgte im Hinblick auf die besonderen Herausforderungen des föderalen Kontextes. Anhand der gegebenen Beschreibungen kann eine Analyse vorgenommen werden, inwie­fern die genannten Fähigkeiten bereits in der Gruppe der beteiligten Organisationen (fö­derale IT-Gruppe) vorhanden sind und für welche Fähigkeiten ein Entwicklungsbedarf be­steht. Hierfür und für ein entsprechendes weiteres Vorgehen wird im Dokument ein grundsätzlicher Verfahrensvorschlag aufgeführt.
 
 - <a href={useBaseUrl("/assets/pdf/fit-ab_dokumente/Fähigkeitenlandkarte_v1.0.pdf")} target="_blank" rel="noopener noreferrer">Fähigkeitenlandkarte zur Entwicklung und planvollen Umsetzung einer föderalen IT-Strategie Deutschlands (Version 1.0) (1 MB, pdf)</a>
@@ -124,7 +124,7 @@ Dieses Datenschema liegt auch der Umsetzung des Statusmonitors in BundID/ZBP zu 
 Das Datenschema finden Sie [hier](http://schema.fitko.de/statusmonitor/status-schema/0.9.0/status-update.schema.json).
 
 2)  Testbarer PoC in einer geeigneten Testumgebung:
-Im Rahmen des PoC Statusmonitor wurden der Statusmonitor in der BundID implementiert und steht auf der BundID Integrationstest-Umgebung für Tests zur Verfügung. Weitere Informationen zur Anbindung an den Statusmonitor finden sich [in der Dokumentation zu BundID/ZBP](https://ssp.id.bund.de/ip?id=downloads).
+Im Rahmen des PoC Statusmonitor wurden der Statusmonitor in der BundID implementiert und steht auf der BundID Integrationstest-Umgebung für Tests zur Verfügung. Weitere Informationen zur Anbindung an den Statusmonitor finden sich [in der Dokumentation zu BundID/ZBP](https://ssp.id.bund.de/ip/de/rest-zentrales-b%C3%BCrgerpostfach-zbp?id=kb_article_view&sys_kb_id=45a368f9a904da10da9ffad76907e1fa).
 
 ### Glossar {#glossar}
 Im Rahmen der Ausarbeitung unterschiedlicher Vorhaben wurde deutlich, dass (Fach-)Begriffe bislang nicht eindeutig definiert sind und Raum für verschiedene Interpretationen zusallen. Das Föderale IT-Architekturboard hat aufgrund dieser Erkenntnis das Vorhaben "Glossar" ins Leben gerufen.   
@@ -133,11 +133,11 @@ Den aktuellen Stand des Glossars finden Sie auf der Seite [Terminologie des Föd
 
 ## Projekte, die durch das föderale Architekturboard begleitet werden {#projekte}
 
-### OZG-Hub
+### OZG-Hub {#ozg-hub}
 Der OZG-Hub ist ein integratives System, das ermöglichen soll, Online-Dienste (Antragsverfahren) schnell und standardisiert zu erstellen und online verfügbar zu machen. Der OZG-Hub bietet dafür alle erforderlichen Werkzeuge in einer Umgebung.
 Die Anbindung an alle relevanten Schnittstellen ist möglich und erfolgt über eine zentrale Komponente.
 
-### Bezahldienstschnittstelle
+### Bezahldienstschnittstelle {#bezahldienstschnittstelle}
 Wenn Bürger:innen online einen Antrag an die Verwaltung stellen, können Gebühren anfallen. Diese Gebühren könnten idealerweise direkt online bezahlt werden, wie es im Internet üblich ist. Damit sich nicht jeder Online-Dienst um Schnittstellen zu Bezahldiensten (z. B. Paypal) kümmern muss, soll eine zentrale Schnittstelle entwickelt werden, die von allen anderen nachgenutzt werden kann.
 
 - [Standard XBezahldienste auf der Informationsplattform für Föderale IT-Standards](https://docs.fitko.de/fit-standards/xbezahldienste/)
@@ -147,7 +147,7 @@ Der IT-Planungsrat hat in seiner 32. Sitzung die Arbeitsgruppe „Cloud Computin
 In seiner 33. Sitzung hat er mit [Beschluss 2020/54](https://www.it-planungsrat.de/beschluss/beschluss-2020-54) das Konzept der „Deutschen Verwaltungscloud Strategie (DVS)“ verabschiedet.
 Das Vorhaben erarbeitet u. a. offene Standards und Schnittstellen, um kritische Abhängigkeiten aufzulösen als Beitrag zur Stärkung der digitalen Souveränität.
 
-### Projekt FIT-Connect
+### Projekt FIT-Connect {#fit-connect}
 Ein zentraler Baustein der föderalen IT-Architektur ist FIT-Connect.
 Im Auftrag des IT-Planungsrats erarbeitete die FITKO mit diesem Projekt eine Plattform zur Vernetzung der an der OZG-Leistungserbringung beteiligten Akteur:innen.
 Das umfasst den Aufbau einer einheitlichen Infrastruktur, Möglichkeiten für unkomplizierten Datenaustausch und die Bereitstellung einer Entwicklungsumgebung.
