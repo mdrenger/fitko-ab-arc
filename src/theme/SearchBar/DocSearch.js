@@ -503,7 +503,7 @@ class DocSearch {
                     '<a href="$2" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation(); window.open(\'$2\', \'_blank\'); return false;">$1</a>'
                 );
                 
-                // Bold: **text** or __text__ -> <strong>text</strong>
+                // Bold: **text** or __text__ -> <strong>text</strong
                 processedText = processedText.replace(/(\*\*|__)(.*?)\1/g, '<strong>$2</strong>');
                 
                 // Italic: *text* or _text_ -> <em>text</em>
