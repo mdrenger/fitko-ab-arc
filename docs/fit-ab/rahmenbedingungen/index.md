@@ -6,6 +6,10 @@ titel: "Rahmenbedingungen"
 
 Auf den folgenden Unterseiten werden die wesentlichen fachlichen, organisatorischen und prozessualen Arbeitsgrundlagen des FIT-AB zusammengefasst. 
 
+:::tip Arbeitsgrundlage des Föderalen IT-Architekturmanagement (FIT-AM)
+Arbeitsgrundlage des FIT-AM ist das vom IT-Planungsrat in [Beschluss 2024/26](https://www.it-planungsrat.de/beschluss/beschluss-2024-26) verabschiedete Rahmenkonzept „Föderales IT-Architekturmanagement“.
+:::
+
 In [**Gründung und Handlungsrahmen**](./handlungsrahmen.md)  finden Sie einen Überblick über organisatorische Eckdaten und fachlich-konzeptuelle Grundlagen zum Gegenstands- und Zuständigkeitsbereich des FIT-AB und eine Einordnung des FIT-AB in die Domäne des Föderalen IT-Architekturmanagements (FIT-AM).
 
 Die Unterseite [**Architekturrelevanz**](./architectural-relevance.md) definiert den Begriff „Architekturrelevanz“, wie er im Kontext der Sitzungsvorbereitung von architekturrelevanten Beschlüssen des IT-Planungsrates verwendet wird.

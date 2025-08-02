@@ -25,11 +25,11 @@ Neue Tagesordnungspunkte können im [Sitzungsmanagement-Tracker des Föderalen A
 
 ![Neuen Tagesordnungspunkt für eine Regelsitzung anmelden/ Anmeldung einer Sondersitzung](/images/abbildungen-fit-ab/01_Clickanleitung.png)
 
-**Schritt 2**: Füllen Sie die Vorlage **vollständig** aus und reichen Sie den TOP für die Regelsitzung/ die Anmeldung einer Sondersitzung durch das Clicken auf "Create issue" ein:
+**Schritt 2**: Füllen Sie die Vorlage **vollständig** aus und reichen Sie den TOP für die Regelsitzung/ die Anmeldung einer Sondersitzung durch das Clicken auf "Create issue" ein. Bei TOP mit Beschlussfassung des FIT-AB **muss** zur Einreichfrist der Entwurf des Beschlussvorschlages mit abgegeben werden:
 
 ![TOP einreichen/ Sondersitzung Anmelden](/images/abbildungen-fit-ab/02_Clickanleitung.png)
 
-**Schritt 3** (*optional*): Das erstellte Issue, also der TOP für die Regelsitzung oder die angemeldete Sondersitzung, kann von allen FIT-AB-Mitgliedern eingesehen und kommentiert werden. Die Kommentare der FIT-AB-Mitglieder sind öffentlich einsehbar:
+**Schritt 3** (*optional*): Das erstellte Issue, also der TOP für die Regelsitzung oder die angemeldete Sondersitzung, kann von allen FIT-AB-Mitgliedern eingesehen und kommentiert werden. Die Kommentare sind nur von FIT-AB-Mitgliedern einsehbar.
 
 ![Einsicht und Kommentierung durch FIT-AB-Mitglieder](/images/abbildungen-fit-ab/03_Clickanleitung.png)
 
@@ -43,17 +43,28 @@ Neue Tagesordnungspunkte können im [Sitzungsmanagement-Tracker des Föderalen A
 
 ![Einsehen aller TOPs und Sondersitzungen 2](/images/abbildungen-fit-ab/06_Clickanleitung.png)
 
-Sie finden eine detailliertere Anleitung zur initialen Registrierung auf openCode und zur Nutzung des Sitzungsmanagement-Trackers auch [hier](https://nextcloud.fitko.de/f/1916748) (*nur für FIT-AB-Mitglieder*).
+
+## Anleitung für die erstmalige Registrierung auf openCode
+1.	FIT-AB-Mitglieder legen Account auf [openCode](https://opencode.de/de/registrieren) an.  
+*Zum Einloggen wird eine Authenticator-App benötigt. Wir empfehlen für iOS „FreeOTP“ und für Android „Aegis“*
+
+2. FIT-AB-Mitglieder melden Usernamen per E-Mail an [FIT-AB-Office](Mailto:architekturboard-office@lists.fitko.net)  
+**Tipp**: Username kann [hier](https://gitlab.opencode.de/-/profile/account ) geändert werden. 
+
+3. FIT-AB-Office erteilt User Zugang zum Sitzungsmanagement auf OpenCode (*erst nach Mitteilung des Usernamens möglich*)  
+
 
 ## Timeline für Regelsitzungen
+Eine detaillierte Prozessbeschreibung für Regelsitzungen ist hier einsehbar (*nur für FIT-AB-Mitglieder*): [Prozess Regelsitzungen](https://nextcloud.fitko.de/f/1916713https://nextcloud.fitko.de/f/1916713) 
 
-**3 Wochen vor Sitzung:** Frist zur Einreichung von TOP
+**3 Wochen vor Sitzung:** Frist zur Einreichung von TOP. Bei TOP mit angestrebter Beschlussfassung des FIT-AB **muss** zur Einreichfrist ein Entwurf des Beschlussvorschlages im jeweiligen Issue des TOP auf OpenCode angegeben werden. 
 
 **2 Wochen vor Sitzung:** Bekanntgabe der Agenda durch Vorsitz
 
-**1 Woche vor Sitzung:** Dokumentenfreeze: Erforderliche Unterlagen müssen eingereicht sein
+**1 Woche vor Sitzung:** Dokumentenfreeze: Erforderliche Unterlagen müssen eingereicht sein. Bei TOP mit Beschlussfassung des FIT-AB **muss** die Sitzungsunterlage einen Beschlussvorschlag beinhalten.
 
 ## Timeline für Sondersitzungen
+Eine detaillierte Prozessbeschreibung für Sondersitzungen ist hier einsehbar (nur für FIT-AB-Mitglieder): [Prozess Sondersitzungen](https://nextcloud.fitko.de/f/1916716)
 
 **5 Tage vor Sitzung:** Dokumentenfreeze: Erforderliche Unterlagen müssen eingereicht sein
 

@@ -1,10 +1,10 @@
-/** @type {import('@docusaurus/types').DocusaurusConfig} */
-
 const baseUrl = process.env.DOCUSAURUS_BASE_URL || '/'
 const gitBranch = process.env.GIT_BRANCH || 'main'
 const gitlabUrl = process.env.GITLAB_SERVER_URL || 'https://gitlab.opencode.de'
 const gitlabProjectPath = process.env.GITLAB_PROJECT_PATH
+const plausibleDomain = process.env.PLAUSIBLE_DOMAIN || 'docs.fitko.de'
 
+/** @type {import('@docusaurus/types').DocusaurusConfig} */
 
 module.exports = {
   title: 'Dokumentation zur Föderalen IT',
@@ -62,6 +62,16 @@ module.exports = {
       copyright: `Diese Seite ist Teil des <a href="https://docs.fitko.de/">Föderalen Entwicklungsportals</a>. Verantwortlich für die Inhalte der Seite sind die jeweiligen Autoren. Wenn nicht anders vermerkt, sind die Inhalte dieser Webseite lizenziert unter der <a href="https://creativecommons.org/licenses/by/4.0/deed.de">Creative Commons Namensnennung 4.0 International Public License (CC BY 4.0)</a>. Die technische Infrastruktur wird betrieben durch die FITKO. Es gilt das <a href="https://www.fitko.de/impressum">Impressum der FITKO</a> und die <a href="https://fitko.de/datenschutz">Datenschutzerklärung der FITKO</a> mit der Maßgabe, dass kein Tracking durchgeführt wird und keine Cookies gesetzt werden.`,
     },
   },
+  future: {
+    v4: {
+      removeLegacyPostBuildHeadAttribute: true, // required for ssgWorkerThreads
+    },
+    experimental_faster: {
+      rspackBundler: true, // required flag
+      rspackPersistentCache: true, // new flag
+      ssgWorkerThreads: true, // worker threads flag
+    },
+  },
   plugins: [
     require.resolve('docusaurus-lunr-search'),
     'docusaurus-plugin-sass',
@@ -75,6 +85,13 @@ module.exports = {
           return postcssOptions;
         },
       };
+    },
+  ],
+  scripts: [
+    {
+      src: 'https://plausible.io/js/script.js', 
+      defer: true, 
+      'data-domain': plausibleDomain,
     },
   ],
   presets: [
