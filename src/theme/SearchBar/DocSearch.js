@@ -441,41 +441,31 @@ class DocSearch {
             // Process the description text to handle Markdown formatting
             const descriptionText = item.shortDescription || item.description || "";
             
+            // Remove Markdown links from the description text BEFORE processing with marked
+            // This prevents the "[object Object]" error and ensures clean text
+            const textWithoutLinks = descriptionText.replace(/\[([^\]]+)\]\(([^)]+)\)/g, '$1');
+            
             // Process Markdown formatting
             let renderedDescription = "";
             
             try {
                 // First convert Markdown to HTML using marked
-                const rawHtml = /** @type {string} */ (marked.parse(descriptionText, {
+                const rawHtml = /** @type {string} */ (marked.parse(textWithoutLinks, {
                     breaks: true,
                     gfm: true,
                     async: false
                 }));
                 
-                // Then modify the HTML to add onclick handlers to links
+                // Add the necessary class to the paragraph tag for styling
                 renderedDescription = rawHtml.replace(
-                    /<a\s+href="([^"]+)"([^>]*)>/g,
-                    '<a href="$1" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation(); window.open(\'$1\', \'_blank\'); return false;" $2>'
+                    /<p>/g,
+                    '<p class="algolia-docsearch-suggestion--text">'
                 );
             } catch (error) {
                 console.error("Error rendering Markdown:", error);
                 
-                // Fallback to simple regex replacement if marked fails
-                let processedText = descriptionText;
-                
-                // Links: [text](url) -> <a href="url">text</a> with onclick handler
-                processedText = processedText.replace(
-                    /\[([^\]]+)\]\(([^)]+)\)/g,
-                    '<a href="$2" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation(); window.open(\'$2\', \'_blank\'); return false;">$1</a>'
-                );
-                
-                // Bold: **text** or __text__ -> <strong>text</strong
-                processedText = processedText.replace(/(\*\*|__)(.*?)\1/g, '<strong>$2</strong>');
-                
-                // Italic: *text* or _text_ -> <em>text</em>
-                processedText = processedText.replace(/(\*|_)(.*?)\1/g, '<em>$2</em>');
-                
-                renderedDescription = processedText;
+                // Fallback to simple text with the correct class
+                renderedDescription = `<p class="algolia-docsearch-suggestion--text">${textWithoutLinks}</p>`;
             }
 
             // Translate resource types to German

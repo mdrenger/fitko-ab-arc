@@ -241,6 +241,14 @@
   word-break: normal !important; /* Prevent unwanted word breaks */
 }
 
+/* Ensure text wrapping for federal search results */
+.algolia-docsearch-suggestion--text {
+  word-break: break-word !important;
+  word-wrap: break-word !important;
+  white-space: normal !important;
+  max-width: 100% !important;
+}
+
 /* Override subcategory text alignment */
 .algolia-docsearch-suggestion--subcategory-column-text {
   display: block !important;
@@ -435,7 +443,6 @@
   min-width: 420px !important;
   max-width: 60vw !important;
   box-sizing: border-box !important;
-  display: block !important;
   right: auto !important; /* Prevent right alignment issues */
   left: 0 !important; /* Align from left */
 }
@@ -607,8 +614,9 @@
   width: auto !important;
   min-width: 520px !important;
   max-width: 70vw !important;
-  display: block !important;
 }
+.aa-dropdown-menu {display: block !important;}
+
 
 .ds-dataset-0,
 .ds-suggestions {
@@ -621,3 +629,5 @@
     transform: rotate(360deg);
   }
 }
+
+.algolia-autocomplete .ds-dropdown-menu { background-color: #fff !important;}

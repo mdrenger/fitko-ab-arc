@@ -53,7 +53,7 @@ const templates = {
           <div class="${suggestionPrefix}--content">
             <div class="${suggestionPrefix}--title">{{title}}</div>
             {{#text}}
-              <div class="${suggestionPrefix}--text" onclick="event.stopPropagation();">{{{text}}}</div>
+              {{{text}}}
             {{/text}}
           </div>
         </div>
