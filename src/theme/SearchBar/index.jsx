@@ -28,7 +28,6 @@ const initAlgolia = ({
   setIsLoadingFederal,
   baseUrl,
 }) => {
-  console.log(`[initAlgolia] Initializing search with mode: ${searchMode}, loading: ${isLoadingFederal}, results: ${federalResults.length}`);
   if (docsearchInstance) {
     docsearchInstance.destroy();
   }
@@ -63,12 +62,10 @@ const initAlgolia = ({
     federalResults,
     isLoadingFederal,
     onSwitchToLocal: (currentQuery) => {
-      console.log('[onSwitchToLocal] callback triggered.');
       setSearchMode('local');
       setCurrentFederalQuery(currentQuery);
     },
     onSwitchToFederal: (query) => {
-      console.log('[onSwitchToFederal] callback triggered.');
       setSearchMode('federal');
       setCurrentFederalQuery(query);
       setIsLoadingFederal(true);
@@ -83,6 +80,7 @@ const initAlgolia = ({
 };
 
 const Search = props => {
+  /** @type {React.RefObject<HTMLInputElement>} */
   const searchBarRef = useRef(null);
   const [indexReady, setIndexReady] = useState(false);
   const history = useHistory();
@@ -98,8 +96,6 @@ const Search = props => {
 
   useEffect(() => {
     if (!indexReady) return;
-
-    console.log(`[useEffect] Re-initializing search. Dependencies:`, { searchMode, federalResults: federalResults.length, isLoadingFederal });
     
     initAlgolia({
       .../** @type {any} */ (searchData.current),
@@ -136,12 +132,12 @@ const Search = props => {
 
     const getSearchDoc = () =>
       process.env.NODE_ENV === "production" && pluginData?.fileNames?.searchDoc
-        ? fetch(`${assetUrl}${pluginData.fileNames.searchDoc}`).then(res => res.json())
+        ? fetch(`${assetUrl}${pluginData['fileNames'].searchDoc}`).then(res => res.json())
         : Promise.resolve({ searchDocs: [], options: {} });
 
     const getLunrIndex = () =>
       process.env.NODE_ENV === "production" && pluginData?.fileNames?.lunrIndex
-        ? fetch(`${assetUrl}${pluginData.fileNames.lunrIndex}`).then(res => res.json())
+        ? fetch(`${assetUrl}${pluginData['fileNames'].lunrIndex}`).then(res => res.json())
         : Promise.resolve([]);
 
     Promise.all([

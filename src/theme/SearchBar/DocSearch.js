@@ -20,9 +20,9 @@ class DocSearch {
             hint: false,
             autoselect: true
         },
-        transformData = null,
-        queryHook = null,
-        handleSelected = null,
+        transformData = (hits) => hits,
+        queryHook = (query) => query,
+        handleSelected = () => {},
         enhancedSearchInput = false,
         layout = "column",
         maxHits = 5,
@@ -34,12 +34,11 @@ class DocSearch {
         onSwitchToLocal = null, // Callback to switch back to local search
         onSwitchToFederal = null // Callback to switch to federal search
     }) {
-        console.log('[DocSearch constructor] Initializing with:', { searchMode, currentFederalQuery, isLoadingFederal, federalResults: federalResults?.length });
         // Initialize federal search, but don't block constructor
         // We'll handle initialization in getAutocompleteSource if needed
         setTimeout(() => {
             initializeFederalSearch()
-                .then(() => console.log("Federal search initialized successfully"))
+                .then(() => {}) // Federal search initialized successfully
                 .catch(err => console.error("Failed to init federal search on DocSearch construct", err));
         }, 1000); // Delay initialization to avoid blocking UI and allow other resources to load first
         this.input = DocSearch.getInputFromSelector(inputSelector);
@@ -86,40 +85,21 @@ class DocSearch {
             }
         ]);
 
-        const customHandleSelected = handleSelected;
-        this.handleSelected = customHandleSelected ? customHandleSelected : this.handleSelected;
+        this.handleSelected = handleSelected;
 
         // We prevent default link clicking if a custom handleSelected is defined
-        if (customHandleSelected) {
-            $(".algolia-autocomplete").on("click", ".ds-suggestions a", event => {
-                event.preventDefault();
-            });
-        }
+        $(".algolia-autocomplete").on("click", ".ds-suggestions a", event => {
+            event.preventDefault();
+        });
 
-        // Add debug logging for events
-        console.log('Setting up autocomplete event handlers');
-        
         // Bind the handleSelected method with the correct 'this' context
         const boundHandleSelected = this.handleSelected.bind(this, this.autocomplete.autocomplete);
         
         // Add debug wrapper around the handler
-        const debugHandleSelected = (event, suggestion, datasetNumber, context = {}) => {
-            console.log('autocomplete:selected event triggered with:', {
-                suggestion,
-                datasetNumber,
-                context
-            });
-            
-            // Call the actual handler
-            boundHandleSelected(event, suggestion, datasetNumber, context);
-        };
-        
-        this.autocomplete.on("autocomplete:selected", debugHandleSelected);
+        this.autocomplete.on("autocomplete:selected", boundHandleSelected);
         
         // Add direct click handler for federal trigger and back to local trigger
         $('.algolia-autocomplete').on('click', '.federal-search-trigger-item', (event) => {
-            console.log('Direct click on federal trigger item detected');
-            
             // Prevent default link behavior
             event.preventDefault();
             
@@ -129,15 +109,7 @@ class DocSearch {
             const isBackToLocalTrigger = $target.hasClass('back-to-local-trigger');
             const query = $target.data('query') || '';
             
-            console.log('Click details:', {
-                isFederalTrigger,
-                isBackToLocalTrigger,
-                query
-            });
-            
             if (isFederalTrigger) {
-                console.log('Federal trigger clicked directly');
-                
                 // Update internal state
                 this.searchMode = 'federal';
                 
@@ -146,8 +118,6 @@ class DocSearch {
                     this.onSwitchToFederal(query);
                 }
             } else if (isBackToLocalTrigger) {
-                console.log('Back to local trigger clicked directly');
-                
                 // Update internal state
                 this.searchMode = 'local';
                 this.federalResults = [];
@@ -212,7 +182,6 @@ class DocSearch {
      */
     destroy() {
         if (this.autocomplete) {
-            console.log('Destroying autocomplete instance');
             this.autocomplete.autocomplete.destroy();
         }
         // Remove any other manually added event listeners if necessary
@@ -281,15 +250,11 @@ class DocSearch {
                 // eslint-disable-next-line no-param-reassign
                 query = queryHook(query) || query;
             }
-            console.log(`[getAutocompleteSource] Mode: ${this.searchMode}, Query: ${query}`);
 
             // Check if we're in federal search mode
             if (this.searchMode === 'federal') {
-                console.log('[getAutocompleteSource] Federal mode detected.', { resultsCount: this.federalResults?.length, isLoading: this.isLoadingFederal });
-                
                 // Try to initialize federal search if needed
                 if (this.isLoadingFederal) {
-                    console.log('Federal search is still loading...');
                     callback([{
                         isFederalLoading: true,
                         isLocalResult: false,
@@ -316,13 +281,11 @@ class DocSearch {
                 }
                 
                 // Format federal results for display
-                console.log('About to format federal results:', this.federalResults);
                 // Assign to 'output' directly, as used in subsequent logic
                 const output = this.formatFederalResults(this.federalResults, query);
                 
                 // Add a "Back to local search" trigger at the END
                 if (query && query.trim() !== "") {
-                    console.log('Adding back to local trigger to the end');
                     const backToLocalTrigger = {
                         isBackToLocalTrigger: true,
                         isLocalResult: false, // Added
@@ -355,29 +318,12 @@ class DocSearch {
                     // The 'output' array at this point will contain results from formatFederalResults
                     // (i.e., either a "no results" message, or a category header + items).
                     // The loading state (where 'output' might not be from formatFederalResults) is handled before this block.
+                    output.unshift(backToLocalTrigger);
                     output.push(backToLocalTrigger);
                 }
                 
                 // Return federal results
-                console.log('Returning formatted federal results to autocomplete:', output);
-                if (output.length > 0) {
-                    console.log('First item in output:', output[0]);
-                }
-                
-                // Debug: Check if the template is correctly handling the results
-                try {
-                    if (output.length > 0) {
-                        const template = Hogan.compile(templates.suggestion);
-                        console.log('Template compiled successfully');
-                        const renderedTemplate = template.render(output[0]); // Render first item for debug
-                        console.log('First item rendered template:', renderedTemplate);
-                    }
-                } catch (error) {
-                    console.error('Error rendering template:', error);
-                }
-                
                 callback(output);
-                console.log('Callback called with federal results');
                 return;
             }
 
@@ -418,6 +364,7 @@ class DocSearch {
                         isTextOrSubcategoryNonEmpty: true,
                     };
                     // Add as the last item, or strategically if templates.js groups by category
+                    formattedHits.unshift(federalTrigger);
                     formattedHits.push(federalTrigger);
                 }
                 callback(formattedHits);
@@ -427,11 +374,9 @@ class DocSearch {
 
     // New method to format federal search results in a way compatible with the template
     formatFederalResults(federalResults, query) {
-        console.log('Formatting federal results for query:', query, federalResults);
         const output = [];
 
         if (!federalResults || !Array.isArray(federalResults) || federalResults.length === 0) {
-            console.log('No federal results to format, returning "no results" message.');
             output.push({
                 isFederalNoResults: true,
                 isLocalResult: false,
@@ -457,7 +402,6 @@ class DocSearch {
         }
 
         // Add a proper category header for "Föderales Entwicklungsportal"
-        console.log('Adding "Föderales Entwicklungsportal" category header.');
         output.push({
             isSimpleCategoryHeader: false,
             isLocalResult: false,
@@ -489,8 +433,6 @@ class DocSearch {
 
         // Format each actual federal result item - ensure the same structure as local results
         items.forEach((item, index) => {
-            console.log(`Formatting FEP item ${index}:`, item);
-
             let resultUrl = '#';
             if (item.link) {
                 resultUrl = item.link.startsWith('http') ? item.link : `https://docs.fitko.de${item.link}`;
@@ -581,7 +523,6 @@ class DocSearch {
             console.log(`Formatted FEP item ${index}:`, formattedItem);
         });
         
-        console.log('All formatted federal output (header + items):', output);
         return output;
     }
 
