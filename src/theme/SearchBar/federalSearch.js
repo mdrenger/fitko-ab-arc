@@ -53,18 +53,19 @@ export async function initializeFederalSearch() {
     
     federalSearchData = data;
     
-    // Configure Fuse.js for fuzzy search
-    fuseInstance = new Fuse(federalSearchData, {
-      keys: [
-        { name: 'name', weight: 1.0 },
-        { name: 'shortDescription', weight: 0.7 },
-        { name: 'text', weight: 0.5 }
-      ],
-      includeScore: true,
-      threshold: 0.4, // Lower threshold = stricter matching
-      ignoreLocation: true,
-      useExtendedSearch: true,
-    });
+    // Configure Fuse.js for fuzzy search (matching federal portal settings)
+   fuseInstance = new Fuse(federalSearchData, {
+     keys: [
+       { name: 'name', weight: 1.0 },
+       { name: 'shortDescription', weight: 0.7 },
+       { name: 'text', weight: 0.5 }
+     ],
+     includeScore: true,
+     threshold: 0.33, // Match federal portal setting
+     distance: 1000, // Match federal portal setting
+     ignoreLocation: true,
+     useExtendedSearch: true,
+   });
     
     lastFetchTime = now;
     return { federalSearchData, fuseInstance };
