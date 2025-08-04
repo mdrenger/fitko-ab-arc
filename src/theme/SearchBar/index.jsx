@@ -109,6 +109,7 @@ const Search = props => {
           console.log('Updating DocSearch instance searchMode to local');
           docsearchInstance.searchMode = 'local';
           docsearchInstance.federalResults = []; // Clear federal results in DocSearch instance
+          docsearchInstance.isLoadingFederal = false;
           console.log('DocSearch instance searchMode is now:', docsearchInstance.searchMode);
         } else {
           console.log('docsearchInstance not available, cannot update searchMode');
