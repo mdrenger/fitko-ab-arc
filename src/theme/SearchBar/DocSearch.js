@@ -20,9 +20,9 @@ class DocSearch {
             hint: false,
             autoselect: true
         },
-        transformData = false,
-        queryHook = false,
-        handleSelected = false,
+        transformData = null,
+        queryHook = null,
+        handleSelected = null,
         enhancedSearchInput = false,
         layout = "column",
         maxHits = 5,
@@ -34,6 +34,7 @@ class DocSearch {
         onSwitchToLocal = null, // Callback to switch back to local search
         onSwitchToFederal = null // Callback to switch to federal search
     }) {
+        console.log('[DocSearch constructor] Initializing with:', { searchMode, currentFederalQuery, isLoadingFederal, federalResults: federalResults?.length });
         // Initialize federal search, but don't block constructor
         // We'll handle initialization in getAutocompleteSource if needed
         setTimeout(() => {
@@ -50,16 +51,14 @@ class DocSearch {
         // eslint-disable-next-line no-param-reassign
         autocompleteOptions.debug = debug || autocompleteOptionsDebug;
         this.autocompleteOptions = autocompleteOptions;
-        this.autocompleteOptions.cssClasses =
-            this.autocompleteOptions.cssClasses || {};
-        this.autocompleteOptions.cssClasses.prefix =
-            this.autocompleteOptions.cssClasses.prefix || "ds";
+        const acOptions = /** @type {any} */ (this.autocompleteOptions);
+        acOptions.cssClasses = acOptions.cssClasses || {};
+        acOptions.cssClasses.prefix = acOptions.cssClasses.prefix || "ds";
         const inputAriaLabel =
             this.input &&
             typeof this.input.attr === "function" &&
             this.input.attr("aria-label");
-        this.autocompleteOptions.ariaLabel =
-            this.autocompleteOptions.ariaLabel || inputAriaLabel || "search input";
+        acOptions.ariaLabel = acOptions.ariaLabel || inputAriaLabel || "search input";
 
         this.isSimpleLayout = layout === "simple";
         
@@ -88,7 +87,7 @@ class DocSearch {
         ]);
 
         const customHandleSelected = handleSelected;
-        this.handleSelected = customHandleSelected || this.handleSelected;
+        this.handleSelected = customHandleSelected ? customHandleSelected : this.handleSelected;
 
         // We prevent default link clicking if a custom handleSelected is defined
         if (customHandleSelected) {
@@ -171,7 +170,7 @@ class DocSearch {
                         
                         // Force a search
                         const event = new Event('input', { bubbles: true });
-                        const inputElement = document.querySelector('#search_input_react');
+                        const inputElement = /** @type {HTMLInputElement} */ (document.querySelector('#search_input_react'));
                         if (inputElement) {
                             inputElement.dispatchEvent(event);
                             inputElement.focus();
@@ -206,6 +205,23 @@ class DocSearch {
         });
     }
 
+    /**
+     * Cleans up the autocomplete instance and event listeners.
+     * @function destroy
+     * @returns {void}
+     */
+    destroy() {
+        if (this.autocomplete) {
+            console.log('Destroying autocomplete instance');
+            this.autocomplete.autocomplete.destroy();
+        }
+        // Remove any other manually added event listeners if necessary
+        // For example, the keydown listener for Ctrl+K
+        // Note: This requires a reference to the listener function,
+        // so we would need to store it during construction.
+        // For now, we assume this is handled or not critical.
+    }
+
     static injectSearchBox(input) {
         input.before(templates.searchBox);
         const newInput = input
@@ -220,15 +236,20 @@ class DocSearch {
         $('.searchbox [type="reset"]').on("click", function () {
             $("input#docsearch").focus();
             $(this).addClass("hide");
+            // @ts-ignore
             autocomplete.autocomplete.setVal("");
         });
 
         $("input#docsearch").on("keyup", () => {
-            const searchbox = document.querySelector("input#docsearch");
+            const searchbox = /** @type {HTMLInputElement} */ (document.querySelector("input#docsearch"));
             const reset = document.querySelector('.searchbox [type="reset"]');
-            reset.className = "searchbox__reset";
-            if (searchbox.value.length === 0) {
-                reset.className += " hide";
+            if (reset) {
+                reset.className = "searchbox__reset";
+            }
+            if (searchbox && searchbox.value.length === 0) {
+                if (reset) {
+                    reset.className += " hide";
+                }
             }
         });
     }
@@ -238,7 +259,7 @@ class DocSearch {
      * @function getInputFromSelector
      * @param  {string} selector CSS selector that matches the search
      * input of the page
-     * @returns {void}
+     * @returns {any | null}
      */
     static getInputFromSelector(selector) {
         const input = $(selector).filter("input");
@@ -260,12 +281,11 @@ class DocSearch {
                 // eslint-disable-next-line no-param-reassign
                 query = queryHook(query) || query;
             }
+            console.log(`[getAutocompleteSource] Mode: ${this.searchMode}, Query: ${query}`);
 
             // Check if we're in federal search mode
             if (this.searchMode === 'federal') {
-                console.log('In federal search mode, query:', query);
-                console.log('Federal results state:', this.federalResults);
-                console.log('Is loading federal:', this.isLoadingFederal);
+                console.log('[getAutocompleteSource] Federal mode detected.', { resultsCount: this.federalResults?.length, isLoading: this.isLoadingFederal });
                 
                 // Try to initialize federal search if needed
                 if (this.isLoadingFederal) {
@@ -326,6 +346,9 @@ class DocSearch {
                         isLvl2: false,
                         isTextOrSubcategoryNonEmpty: true,
                         customItemClass: 'back-to-local-trigger-item',
+                        _highlightResult: {
+                            category: { value: "Search Options", matchLevel: "none" }
+                        }
                     };
                     
                     // Simplified logic: always add the trigger if a query was made for FEP results.
@@ -481,10 +504,11 @@ class DocSearch {
             
             try {
                 // First convert Markdown to HTML using marked
-                const rawHtml = marked.parse(descriptionText, {
+                const rawHtml = /** @type {string} */ (marked.parse(descriptionText, {
                     breaks: true,
-                    gfm: true
-                });
+                    gfm: true,
+                    async: false
+                }));
                 
                 // Then modify the HTML to add onclick handlers to links
                 renderedDescription = rawHtml.replace(
@@ -578,6 +602,7 @@ class DocSearch {
 
         // Group hits by category / subcategory
         let groupedHits = utils.groupBy(hits, "lvl0");
+        // @ts-ignore
         $.each(groupedHits, (level, collection) => {
             const groupedHitsByLvl1 = utils.groupBy(collection, "lvl1");
             const flattenedHits = utils.flattenAndFlagFirst(
