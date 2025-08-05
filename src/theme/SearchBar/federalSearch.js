@@ -11,7 +11,7 @@ import Fuse from 'fuse.js'; // Make sure to install: yarn add fuse.js
 const FEP_FEDERAL_PORTAL_BASE_URL = 'https://docs.fitko.de';
 
 // Local data path for federal search (updated by CI/CD pipeline)
-const LOCAL_FEDERAL_DATA_PATH = '/data/federal-portal/de.json';
+export const LOCAL_FEDERAL_DATA_PATH = '/data/federal-portal/de.json';
 
 // Cache for federal search data and Fuse instance
 let federalSearchData = null;
@@ -25,7 +25,14 @@ export async function initializeFederalSearch(baseUrl) {
   const finalBaseUrl = baseUrl ?? '/';
   try {
     // Load data from the local file (updated by CI/CD pipeline)
-    const dataUrl = `${finalBaseUrl}${LOCAL_FEDERAL_DATA_PATH.startsWith('/') ? LOCAL_FEDERAL_DATA_PATH.substring(1) : LOCAL_FEDERAL_DATA_PATH}`;
+    let dataUrl = finalBaseUrl;
+    if (!dataUrl.includes(LOCAL_FEDERAL_DATA_PATH)) {
+      if (dataUrl === '/') {
+        dataUrl = LOCAL_FEDERAL_DATA_PATH;
+      } else {
+        dataUrl = `${dataUrl.endsWith('/') ? dataUrl : `${dataUrl}/`}${LOCAL_FEDERAL_DATA_PATH.substring(1)}`;
+      }
+    }
     console.log('Loading federal search data from local file:', dataUrl);
     let data = [];
     

@@ -13,7 +13,6 @@ class DocSearch {
         searchIndex,
         inputSelector,
         debug = false,
-        baseUrl = '/',
         queryDataCallback = null,
         autocompleteOptions = {
             debug: false,
@@ -36,11 +35,6 @@ class DocSearch {
     }) {
         // Initialize federal search, but don't block constructor
         // We'll handle initialization in getAutocompleteSource if needed
-        setTimeout(() => {
-            initializeFederalSearch()
-                .then(() => {}) // Federal search initialized successfully
-                .catch(err => console.error("Failed to init federal search on DocSearch construct", err));
-        }, 1000); // Delay initialization to avoid blocking UI and allow other resources to load first
         this.input = DocSearch.getInputFromSelector(inputSelector);
         this.queryDataCallback = queryDataCallback || null;
         const autocompleteOptionsDebug =
@@ -69,7 +63,7 @@ class DocSearch {
         this.onSwitchToLocal = onSwitchToLocal;
         this.onSwitchToFederal = onSwitchToFederal;
 
-        this.client = new LunrSearchAdapter(searchDocs, searchIndex, baseUrl, maxHits);
+        this.client = new LunrSearchAdapter(searchDocs, searchIndex, maxHits);
 
         if (enhancedSearchInput) {
             this.input = DocSearch.injectSearchBox(this.input);

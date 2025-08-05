@@ -2,10 +2,9 @@ import lunr from "@generated/lunr.client";
 lunr.tokenizer.separator = /[\s\-/]+/;
 
 class LunrSearchAdapter {
-    constructor(searchDocs, searchIndex, baseUrl = '/', maxHits) {
+    constructor(searchDocs, searchIndex, maxHits) {
         this.searchDocs = searchDocs;
         this.lunrIndex = lunr.Index.load(searchIndex);
-        this.baseUrl = baseUrl;
         this.maxHits = maxHits;
     }
 

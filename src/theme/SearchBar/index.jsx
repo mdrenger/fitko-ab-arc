@@ -4,10 +4,13 @@ import { useHistory } from "@docusaurus/router";
 import useDocusaurusContext from "@docusaurus/useDocusaurusContext";
 import { usePluginData } from '@docusaurus/useGlobalData';
 import useIsBrowser from "@docusaurus/useIsBrowser";
+import useBaseUrl from '@docusaurus/useBaseUrl';
 import { HighlightSearchResults } from "./HighlightSearchResults";
 import "./SearchBar.scss"; // Import our custom SCSS file
 import {
   searchFederal,
+  initializeFederalSearch,
+  LOCAL_FEDERAL_DATA_PATH,
 } from "./federalSearch"; // Assuming federalSearch.js is in the same directory
 
 let docsearchInstance = null;
@@ -35,7 +38,6 @@ const initAlgolia = ({
   docsearchInstance = new DocSearch({
     searchDocs,
     searchIndex,
-    baseUrl,
     inputSelector: "#search_input_react",
     handleSelected: (_input, _event, suggestion) => {
       if (!suggestion || suggestion.isFederalTrigger || suggestion.isBackToLocalTrigger) return;
@@ -93,6 +95,12 @@ const Search = props => {
   const pluginData = usePluginData('docusaurus-lunr-search');
   const isBrowser = useIsBrowser();
   const { baseUrl = "" } = siteConfig;
+  // Effect to pre-load federal search data
+  useEffect(() => {
+    if (isBrowser) {
+      initializeFederalSearch(baseUrl);
+    }
+  }, [isBrowser, baseUrl]);
 
   useEffect(() => {
     if (!indexReady) return;
@@ -121,7 +129,7 @@ const Search = props => {
       }
     }, 100);
 
-  }, [indexReady, searchMode, federalResults, isLoadingFederal]);
+  }, [indexReady, searchMode, federalResults, isLoadingFederal, baseUrl]);
 
   const loadInitialData = useCallback(() => {
     if (indexReady || !isBrowser) return;
