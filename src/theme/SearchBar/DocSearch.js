@@ -392,35 +392,37 @@ class DocSearch {
             return output;
         }
 
-        // Add a proper category header for "Föderales Entwicklungsportal"
-        output.push({
-            isSimpleCategoryHeader: false,
-            isLocalResult: false,
-            isFederalTrigger: false,
-            isBackToLocalTrigger: false,
-            isFederalLoading: false,
-            isFederalNoResults: false,
-            isFederalResult: false,
-            isCategoryHeader: true,
-            isSubCategoryHeader: false,
-            title: "",
-            category: "Föderales Entwicklungsportal",
-            subcategory: "",
-            url: "#",
-            isLvl0: true,
-            isLvl1: false,
-            isLvl2: false,
-            isTextOrSubcategoryNonEmpty: true,
-            _highlightResult: {
-                category: { value: "Föderales Entwicklungsportal", matchLevel: "none" }
-            }
-        });
 
         // Extract items from Fuse.js results if needed
         const items = federalResults.map(result => {
             // Check if this is a Fuse.js result with an 'item' property
             return result.item || result;
         });
+
+        if (items.length > 0) {
+            output.push({
+                isSimpleCategoryHeader: false,
+                isLocalResult: false,
+                isFederalTrigger: false,
+                isBackToLocalTrigger: false,
+                isFederalLoading: false,
+                isFederalNoResults: false,
+                isFederalResult: false,
+                isCategoryHeader: true,
+                isSubCategoryHeader: false,
+                title: "Föderales Entwicklungsportal",
+                category: "Föderales Entwicklungsportal",
+                subcategory: "",
+                url: "#",
+                isLvl0: true,
+                isLvl1: false,
+                isLvl2: false,
+                isTextOrSubcategoryNonEmpty: true,
+                _highlightResult: {
+                    category: { value: "Föderales Entwicklungsportal", matchLevel: "none" }
+                }
+            });
+        }
 
         // Format each actual federal result item - ensure the same structure as local results
         items.forEach((item, index) => {
