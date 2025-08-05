@@ -17,7 +17,7 @@ fetch-federal-data:
   variables:
     GIT_STRATEGY: clone
   before_script:
-    - apk add --no-cache curl
+    - apk add --no-cache curl git
   script:
     - |
       # Download the latest data from the remote URL
