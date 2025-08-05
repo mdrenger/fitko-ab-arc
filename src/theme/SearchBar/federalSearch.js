@@ -21,14 +21,15 @@ let fuseInstance = null;
  * Initialize federal search by fetching and caching data
  * This can be called early to preload data
  */
-export async function initializeFederalSearch() {
+export async function initializeFederalSearch(baseUrl) {
   try {
     // Load data from the local file (updated by CI/CD pipeline)
-    console.log('Loading federal search data from local file:', LOCAL_FEDERAL_DATA_PATH);
+    const dataUrl = `${baseUrl}${LOCAL_FEDERAL_DATA_PATH.startsWith('/') ? LOCAL_FEDERAL_DATA_PATH.substring(1) : LOCAL_FEDERAL_DATA_PATH}`;
+    console.log('Loading federal search data from local file:', dataUrl);
     let data = [];
     
     try {
-      const response = await fetch(LOCAL_FEDERAL_DATA_PATH);
+      const response = await fetch(dataUrl);
       if (!response.ok) {
         console.error(`Failed to fetch local federal search data: ${response.status} ${response.statusText}`);
         // Provide fallback empty data to prevent further errors
@@ -70,7 +71,7 @@ export async function initializeFederalSearch() {
  * @param {number} limit - Maximum number of results to return
  * @returns {Promise<Array>} - Promise resolving to array of search results
  */
-export async function searchFederal(query, limit = 10) {
+export async function searchFederal(query, baseUrl, limit = 10) {
   if (!query || query.trim() === '') {
     console.log('Empty query, returning empty results');
     return [];
@@ -83,7 +84,7 @@ export async function searchFederal(query, limit = 10) {
     if (!fuseInstance) {
       console.log('Fuse instance not initialized, initializing now...');
       try {
-        await initializeFederalSearch();
+        await initializeFederalSearch(baseUrl);
       } catch (initError) {
         console.error('Failed to initialize federal search:', initError);
         return []; // Return empty results if initialization fails

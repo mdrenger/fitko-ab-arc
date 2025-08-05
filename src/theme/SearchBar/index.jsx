@@ -69,7 +69,7 @@ const initAlgolia = ({
       setSearchMode('federal');
       setCurrentFederalQuery(query);
       setIsLoadingFederal(true);
-      searchFederal(query)
+      searchFederal(query, baseUrl)
         .then(results => {
           setFederalResults(results);
         })
