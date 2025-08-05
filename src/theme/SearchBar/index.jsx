@@ -71,7 +71,7 @@ const initAlgolia = ({
       setSearchMode('federal');
       setCurrentFederalQuery(query);
       setIsLoadingFederal(true);
-      searchFederal(query, baseUrl)
+      searchFederal(query)
         .then(results => {
           setFederalResults(results);
         })
@@ -87,6 +87,7 @@ const Search = props => {
   const [indexReady, setIndexReady] = useState(false);
   const history = useHistory();
   const { siteConfig } = useDocusaurusContext();
+  const { baseUrl } = siteConfig;
   const [searchMode, setSearchMode] = useState('local');
   const [currentFederalQuery, setCurrentFederalQuery] = useState('');
   const [federalResults, setFederalResults] = useState([]);
@@ -94,13 +95,13 @@ const Search = props => {
   const searchData = useRef(null);
   const pluginData = usePluginData('docusaurus-lunr-search');
   const isBrowser = useIsBrowser();
-  const { baseUrl = "" } = siteConfig;
+  const federalDataUrl = useBaseUrl(LOCAL_FEDERAL_DATA_PATH);
   // Effect to pre-load federal search data
   useEffect(() => {
     if (isBrowser) {
-      initializeFederalSearch(baseUrl);
+      initializeFederalSearch(federalDataUrl);
     }
-  }, [isBrowser, baseUrl]);
+  }, [isBrowser, federalDataUrl]);
 
   useEffect(() => {
     if (!indexReady) return;
@@ -116,7 +117,6 @@ const Search = props => {
       setCurrentFederalQuery,
       setFederalResults,
       setIsLoadingFederal,
-      baseUrl,
     });
 
     setTimeout(() => {
@@ -129,7 +129,7 @@ const Search = props => {
       }
     }, 100);
 
-  }, [indexReady, searchMode, federalResults, isLoadingFederal, baseUrl]);
+  }, [indexReady, searchMode, federalResults, isLoadingFederal]);
 
   const loadInitialData = useCallback(() => {
     if (indexReady || !isBrowser) return;
@@ -140,12 +140,12 @@ const Search = props => {
 
     const getSearchDoc = () =>
       process.env.NODE_ENV === "production" && pluginData?.fileNames?.searchDoc
-        ? fetch(`${assetUrl}${pluginData['fileNames'].searchDoc}`).then(res => res.json())
+        ? fetch(`${assetUrl}${pluginData?.fileNames?.searchDoc}`).then(res => res.json())
         : Promise.resolve({ searchDocs: [], options: {} });
 
     const getLunrIndex = () =>
       process.env.NODE_ENV === "production" && pluginData?.fileNames?.lunrIndex
-        ? fetch(`${assetUrl}${pluginData['fileNames'].lunrIndex}`).then(res => res.json())
+        ? fetch(`${assetUrl}${pluginData?.fileNames?.lunrIndex}`).then(res => res.json())
         : Promise.resolve([]);
 
     Promise.all([
@@ -161,7 +161,7 @@ const Search = props => {
       searchData.current = { searchDocs, searchIndex: lunrIndexData, DocSearch, options };
       setIndexReady(true);
     }).catch(err => console.error("Error loading DocSearch dependencies:", err));
-  }, [indexReady, isBrowser, siteConfig, baseUrl, pluginData]);
+  }, [indexReady, isBrowser, siteConfig, pluginData, baseUrl]);
 
   const toggleSearchIconClick = useCallback(
     (e) => {

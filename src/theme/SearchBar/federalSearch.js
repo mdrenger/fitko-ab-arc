@@ -21,18 +21,13 @@ let fuseInstance = null;
  * Initialize federal search by fetching and caching data
  * This can be called early to preload data
  */
-export async function initializeFederalSearch(baseUrl) {
-  const finalBaseUrl = baseUrl ?? '/';
+export async function initializeFederalSearch(dataUrl) {
+  if (!dataUrl) {
+    console.error('No dataUrl provided for federal search initialization');
+    return;
+  }
   try {
-    // Load data from the local file (updated by CI/CD pipeline)
-    let dataUrl = finalBaseUrl;
-    if (!dataUrl.includes(LOCAL_FEDERAL_DATA_PATH)) {
-      if (dataUrl === '/') {
-        dataUrl = LOCAL_FEDERAL_DATA_PATH;
-      } else {
-        dataUrl = `${dataUrl.endsWith('/') ? dataUrl : `${dataUrl}/`}${LOCAL_FEDERAL_DATA_PATH.substring(1)}`;
-      }
-    }
+    // Load data from the provided URL
     console.log('Loading federal search data from local file:', dataUrl);
     let data = [];
     
@@ -79,7 +74,7 @@ export async function initializeFederalSearch(baseUrl) {
  * @param {number} limit - Maximum number of results to return
  * @returns {Promise<Array>} - Promise resolving to array of search results
  */
-export async function searchFederal(query, baseUrl, limit = 10) {
+export async function searchFederal(query, limit = 10) {
   if (!query || query.trim() === '') {
     console.log('Empty query, returning empty results');
     return [];
@@ -90,13 +85,10 @@ export async function searchFederal(query, baseUrl, limit = 10) {
     
     // Initialize if not already done
     if (!fuseInstance) {
-      console.log('Fuse instance not initialized, initializing now...');
-      try {
-        await initializeFederalSearch(baseUrl);
-      } catch (initError) {
-        console.error('Failed to initialize federal search:', initError);
-        return []; // Return empty results if initialization fails
-      }
+      // Data should be pre-loaded by the time a search is performed.
+      // If not, it's an issue with the initialization logic in the component.
+      console.error('Federal search is not initialized. Data should be preloaded.');
+      return [];
     }
     
     // Check if we have data and a valid Fuse instance
