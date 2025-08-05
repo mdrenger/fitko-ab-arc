@@ -14,8 +14,6 @@ workflow: # don't run branch pipelines except for main branch
 fetch-federal-data:
   stage: build
   image: alpine:latest
-  only:
-    - schedules
   variables:
     GIT_STRATEGY: clone
   before_script:
@@ -51,7 +49,7 @@ fetch-federal-data:
         exit 1
       fi
   rules:
-    - when: always
+    - if: $CI_PIPELINE_SOURCE == "schedule"
 
 build:
   stage: build
