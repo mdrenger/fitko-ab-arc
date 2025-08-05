@@ -57,6 +57,7 @@ build:
   variables:
     GIT_BRANCH: $CI_COMMIT_REF_NAME
   before_script:
+    - apk add --no-cache curl
     - yarn
     - yarn clear
   script:
