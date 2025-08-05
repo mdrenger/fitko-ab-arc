@@ -1,40 +1,30 @@
 /**
  * Federal Search functionality for Docusaurus
  * 
- * This module handles fetching, caching, and searching data from the Federal Portal.
+ * This module handles searching data from the Federal Portal.
+ * Data is updated regularly by CI/CD pipeline.
  */
 
 import Fuse from 'fuse.js'; // Make sure to install: yarn add fuse.js
 
-// Constants for Federal Portal URLs
-// TEMPORARILY DISABLED due to CORS issues
-// const FEP_FEDERAL_PORTAL_SEARCH_URL_DE = 'https://preview.docs.fitko.dev/entwicklungsportal/197/search-data/de.json';
+// Base URL for federal portal
 const FEP_FEDERAL_PORTAL_BASE_URL = 'https://docs.fitko.de';
 
-// ALWAYS use local data path for now to avoid CORS issues
+// Local data path for federal search (updated by CI/CD pipeline)
 const LOCAL_FEDERAL_DATA_PATH = '/data/federal-portal/de.json';
 
 // Cache for federal search data and Fuse instance
 let federalSearchData = null;
 let fuseInstance = null;
-let lastFetchTime = 0;
-const CACHE_DURATION = 3600000; // 1 hour in milliseconds
 
 /**
  * Initialize federal search by fetching and caching data
  * This can be called early to preload data
  */
 export async function initializeFederalSearch() {
-  const now = Date.now();
-  
-  // Return cached data if it's fresh enough
-  if (federalSearchData && fuseInstance && (now - lastFetchTime < CACHE_DURATION)) {
-    return { federalSearchData, fuseInstance };
-  }
-  
   try {
-    // ALWAYS use local data to avoid CORS issues
-    console.log('Using local federal search data from', LOCAL_FEDERAL_DATA_PATH);
+    // Load data from the local file (updated by CI/CD pipeline)
+    console.log('Loading federal search data from local file:', LOCAL_FEDERAL_DATA_PATH);
     let data = [];
     
     try {
@@ -67,7 +57,6 @@ export async function initializeFederalSearch() {
      useExtendedSearch: true,
    });
     
-    lastFetchTime = now;
     return { federalSearchData, fuseInstance };
   } catch (error) {
     console.error('Error initializing federal search:', error);
