@@ -284,27 +284,25 @@ class DocSearch {
                 // Assign to 'output' directly, as used in subsequent logic
                 const output = this.formatFederalResults(this.federalResults, query);
                 
-                // Add a "Back to local search" trigger at the END
+                // Add a "Back to local search" trigger at the top and bottom
                 if (query && query.trim() !== "") {
                     const backToLocalTrigger = {
                         isBackToLocalTrigger: true,
-                        isLocalResult: false, // Added
+                        title: `Zurück zu lokalen Suchergebnissen für '${query}'`,
+                        query: query,
+                        url: '#back-to-local-' + encodeURIComponent(query),
                         isFederalTrigger: false,
+                        isLocalResult: false,
                         isFederalLoading: false,
                         isFederalNoResults: false,
                         isFederalResult: false,
+                        isSimpleCategoryHeader: false,
                         isCategoryHeader: false,
                         isSubCategoryHeader: false,
-                        isSimpleCategoryHeader: false,
-                        categoryName: "",
-
-                        title: `Zurück zu lokalen Suchergebnissen für '${query}'`,
-                        query: query,
-                        category: "Search Options",
+                        category: " ",
                         subcategory: " ",
                         text: "",
-                        url: '#back-to-local-' + encodeURIComponent(query),
-                        isLvl0: true,
+                        isLvl0: false,
                         isLvl1: false,
                         isLvl2: false,
                         isTextOrSubcategoryNonEmpty: true,
@@ -314,10 +312,9 @@ class DocSearch {
                         }
                     };
                     
-                    // Simplified logic: always add the trigger if a query was made for FEP results.
                     // The 'output' array at this point will contain results from formatFederalResults
                     // (i.e., either a "no results" message, or a category header + items).
-                    // The loading state (where 'output' might not be from formatFederalResults) is handled before this block.
+                    // The loading state is handled before this block.
                     output.unshift(backToLocalTrigger);
                     output.push(backToLocalTrigger);
                 }
