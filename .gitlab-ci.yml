@@ -42,6 +42,7 @@ fetch-federal-data:
         git config --global user.name "GitLab Runner"
         git add "static/data/federal-portal/de.json"
         git commit -m "Update federal search data from scheduled job" || echo "No changes to commit"
+        git remote set-url origin "https://gitlab-ci-token:$GIT_PUSH_TOKEN@$CI_SERVER_HOST/$CI_PROJECT_PATH.git"
         git push origin HEAD:$CI_COMMIT_REF_NAME || echo "Push failed, likely no changes"
         echo "Data updated and committed successfully."
       else
