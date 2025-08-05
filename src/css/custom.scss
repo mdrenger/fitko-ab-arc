@@ -52,7 +52,7 @@
 
   /* fix Tailwind unwanted overrides */
   h1:first-child {
-    @apply font-bold text-5xl;
+    @apply font-bold text-4xl;
   }
 
   h1 {
@@ -69,6 +69,12 @@
 
   h4 {
     @apply font-bold;
+  }
+
+  @screen sm {
+    h1:first-child {
+      @apply font-bold text-5xl;
+    }
   }
 
   ul, ol {
