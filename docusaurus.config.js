@@ -16,6 +16,7 @@ module.exports = {
   customFields: {
     feedbackUrl: `${gitlabUrl}/${gitlabProjectPath}/-/issues`,
     sourceCodeUrl: `${gitlabUrl}/${gitlabProjectPath}`,
+    plausibleDomain: plausibleDomain,
   },
   i18n: {
     defaultLocale: 'de',

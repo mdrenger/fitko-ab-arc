@@ -11,6 +11,7 @@ import {
   searchFederal,
   initializeFederalSearch,
   LOCAL_FEDERAL_DATA_PATH,
+  setFederalPortalDomain,
 } from "./federalSearch"; // Assuming federalSearch.js is in the same directory
 
 let docsearchInstance = null;
@@ -112,9 +113,13 @@ const Search = props => {
   // Effect to pre-load federal search data
   useEffect(() => {
     if (isBrowser) {
+      // Set the federal portal domain from the site configuration
+      const plausibleDomain = String(siteConfig?.customFields?.plausibleDomain || 'docs.fitko.de');
+      setFederalPortalDomain(plausibleDomain);
+      
       initializeFederalSearch(federalDataUrl);
     }
-  }, [isBrowser, federalDataUrl]);
+  }, [isBrowser, federalDataUrl, siteConfig]);
 
   useEffect(() => {
     if (!indexReady) return;

@@ -7,15 +7,21 @@
 
 import Fuse from 'fuse.js'; // Make sure to install: yarn add fuse.js
 
-// Base URL for federal portal
-const FEP_FEDERAL_PORTAL_BASE_URL = 'https://docs.fitko.de';
-
 // Local data path for federal search (updated by CI/CD pipeline)
 export const LOCAL_FEDERAL_DATA_PATH = '/data/federal-portal/de.json';
 
 // Cache for federal search data and Fuse instance
 let federalSearchData = null;
 let fuseInstance = null;
+let federalPortalBaseUrl = 'https://docs.fitko.de';
+
+/**
+ * Set the federal portal base URL
+ * @param {string} domain - The domain to use for the federal portal
+ */
+export function setFederalPortalDomain(domain) {
+  federalPortalBaseUrl = `https://${domain || 'docs.fitko.de'}`;
+}
 
 /**
  * Initialize federal search by fetching and caching data
@@ -109,8 +115,8 @@ export function getFederalResultUrl(result) {
     return '#';
   }
   
-  // Always use the production URL for now
-  return `${FEP_FEDERAL_PORTAL_BASE_URL}${result.link}`;
+  // Use the configured federal portal URL
+  return `${federalPortalBaseUrl}${result.link}`;
 }
 
 /**
