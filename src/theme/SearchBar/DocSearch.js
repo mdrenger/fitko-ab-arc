@@ -464,8 +464,6 @@ class DocSearch {
                     '<p class="algolia-docsearch-suggestion--text">'
                 );
             } catch (error) {
-                console.error("Error rendering Markdown:", error);
-                
                 // Fallback to simple text with the correct class
                 renderedDescription = `<p class="algolia-docsearch-suggestion--text">${textWithoutLinks}</p>`;
             }
@@ -512,7 +510,6 @@ class DocSearch {
                 }
             };
             output.push(formattedItem);
-            console.log(`Formatted FEP item ${index}:`, formattedItem);
         });
         
         return output;
@@ -609,7 +606,6 @@ class DocSearch {
             return url;
         } else if (anchor) return `#${hit.anchor}`;
         /* eslint-disable */
-        console.warn("no anchor nor url for : ", JSON.stringify(hit));
         /* eslint-enable */
         return null;
     }
@@ -627,13 +623,9 @@ class DocSearch {
     }
 
     handleSelected(input, event, suggestion, datasetNumber, context = {}) {
-        console.log('handleSelected called with suggestion:', suggestion);
-        console.log('this.searchMode before:', this.searchMode);
-        console.log('this.onSwitchToLocal available:', !!this.onSwitchToLocal);
         
         // Handle "Back to local search" trigger
         if (suggestion.isBackToLocalTrigger && this.onSwitchToLocal) {
-            console.log('Back to local search trigger clicked');
             event.preventDefault();
             
             // Keep the current query in the input field
@@ -645,11 +637,9 @@ class DocSearch {
             // Update internal state
             this.searchMode = 'local';
             this.federalResults = []; // Clear federal results
-            console.log('this.searchMode after update:', this.searchMode);
             
             // Call the callback to update state in index.jsx
             this.onSwitchToLocal(currentQuery);
-            console.log('onSwitchToLocal callback called');
             
             // Force refresh of the dropdown with local results
             setTimeout(() => {
@@ -669,7 +659,6 @@ class DocSearch {
 
         // Handle federal trigger
         if (suggestion.isFederalTrigger && suggestion.query) {
-            console.log('Federal trigger clicked in handleSelected');
             event.preventDefault();
             
             // The main handling is in index.jsx, but we'll also update our internal state
@@ -677,10 +666,7 @@ class DocSearch {
             
             // Call the onSwitchToFederal callback if it exists
             if (this.onSwitchToFederal) {
-                console.log('Calling onSwitchToFederal with query:', suggestion.query);
                 this.onSwitchToFederal(suggestion.query);
-            } else {
-                console.warn('onSwitchToFederal callback not available');
             }
             
             return;
@@ -688,15 +674,11 @@ class DocSearch {
         
         // Handle federal results
         if (suggestion.isFederalResult) {
-            console.log('Federal result clicked:', suggestion);
             event.preventDefault();
             
             // For federal results, we want to open in a new tab
             if (suggestion.url && suggestion.url !== '#') {
-                console.log('Opening federal result URL in new tab:', suggestion.url);
                 window.open(suggestion.url, '_blank');
-            } else {
-                console.warn('Federal result has no valid URL:', suggestion);
             }
             
             return;
