@@ -23,25 +23,20 @@ let fuseInstance = null;
  */
 export async function initializeFederalSearch(dataUrl) {
   if (!dataUrl) {
-    console.error('No dataUrl provided for federal search initialization');
     return;
   }
   try {
     // Load data from the provided URL
-    console.log('Loading federal search data from local file:', dataUrl);
     let data = [];
     
     try {
       const response = await fetch(dataUrl);
       if (!response.ok) {
-        console.error(`Failed to fetch local federal search data from ${dataUrl}: ${response.status} ${response.statusText}`);
         // Provide fallback empty data to prevent further errors
       } else {
         data = await response.json();
-        console.log('Successfully loaded local federal search data, found', data.length, 'items');
       }
     } catch (error) {
-      console.error('Error loading local federal search data:', error);
       // Provide fallback empty data
     }
     
@@ -62,7 +57,6 @@ export async function initializeFederalSearch(dataUrl) {
     
     return { federalSearchData, fuseInstance };
   } catch (error) {
-    console.error('Error initializing federal search:', error);
     throw error;
   }
 }
@@ -75,41 +69,32 @@ export async function initializeFederalSearch(dataUrl) {
  */
 export async function searchFederal(query, limit = 10) {
   if (!query || query.trim() === '') {
-    console.log('Empty query, returning empty results');
     return [];
   }
   
   try {
-    console.log(`Searching federal data for: "${query}"`);
-    
     // Initialize if not already done
     if (!fuseInstance) {
       // Data should be pre-loaded by the time a search is performed.
       // If not, it's an issue with the initialization logic in the component.
-      console.error('Federal search is not initialized. Data should be preloaded.');
       return [];
     }
     
     // Check if we have data and a valid Fuse instance
     if (!federalSearchData || !Array.isArray(federalSearchData) || federalSearchData.length === 0) {
-      console.warn('No federal search data available');
       return [];
     }
     
     if (!fuseInstance) {
-      console.error('Fuse instance still not available after initialization');
       return [];
     }
     
     // Perform search with Fuse.js
-    console.log(`Performing search with limit: ${limit}`);
     const results = fuseInstance.search(query, { limit });
-    console.log(`Found ${results.length} results`);
     
     // Return results, sorted by score (lower is better)
     return results.sort((a, b) => a.score - b.score);
   } catch (error) {
-    console.error('Error searching federal data:', error);
     return []; // Return empty array on error
   }
 }

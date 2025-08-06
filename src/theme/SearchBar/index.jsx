@@ -63,7 +63,7 @@ const initAlgolia = ({
             tempDoc.innerHTML = matchedWordResult[0];
             wordToHighlight = tempDoc.textContent || '';
           }
-        } catch (e) { console.error("Error extracting highlight:", e); }
+        } catch (e) { /* Error extracting highlight */ }
       }
       history.push(url, { highlightState: { wordToHighlight } });
     },
@@ -226,7 +226,7 @@ const Search = props => {
       // @ts-ignore
       searchData.current = { searchDocs, searchIndex: lunrIndexData, DocSearch, options };
       setIndexReady(true);
-    }).catch(err => console.error("Error loading DocSearch dependencies:", err));
+    }).catch(err => { /* Error loading DocSearch dependencies */ });
   }, [indexReady, isBrowser, siteConfig, pluginData, baseUrl]);
 
   const toggleSearchIconClick = useCallback(
