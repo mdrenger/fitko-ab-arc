@@ -31,7 +31,8 @@ class DocSearch {
         federalResults = [],
         isLoadingFederal = false,
         onSwitchToLocal = null, // Callback to switch back to local search
-        onSwitchToFederal = null // Callback to switch to federal search
+        onSwitchToFederal = null, // Callback to switch to federal search
+        onFederalQueryChange = null // Callback to handle query changes in federal mode
     }) {
         // Initialize federal search, but don't block constructor
         // We'll handle initialization in getAutocompleteSource if needed
@@ -62,6 +63,7 @@ class DocSearch {
         this.isLoadingFederal = isLoadingFederal;
         this.onSwitchToLocal = onSwitchToLocal;
         this.onSwitchToFederal = onSwitchToFederal;
+        this.onFederalQueryChange = onFederalQueryChange;
 
         this.client = new LunrSearchAdapter(searchDocs, searchIndex, maxHits);
 
@@ -247,6 +249,13 @@ class DocSearch {
 
             // Check if we're in federal search mode
             if (this.searchMode === 'federal') {
+                // Update the current federal query
+                this.currentFederalQuery = query;
+                
+                // Notify parent component of query change if callback exists
+                if (this.onFederalQueryChange) {
+                    this.onFederalQueryChange(query);
+                }
                 // Try to initialize federal search if needed
                 if (this.isLoadingFederal) {
                     callback([{

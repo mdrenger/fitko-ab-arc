@@ -86,6 +86,9 @@ const initAlgolia = ({
         })
         .catch(() => setFederalResults([]))
         .finally(() => setIsLoadingFederal(false));
+    },
+    onFederalQueryChange: (query) => {
+      setCurrentFederalQuery(query);
     }
   });
 };
@@ -99,6 +102,7 @@ const Search = props => {
   const { baseUrl } = siteConfig;
   const [searchMode, setSearchMode] = useState('local');
   const [currentFederalQuery, setCurrentFederalQuery] = useState('');
+  // @ts-ignore
   const [federalResults, setFederalResults] = useState([]);
   const [isLoadingFederal, setIsLoadingFederal] = useState(false);
   const searchData = useRef(null);
@@ -115,6 +119,8 @@ const Search = props => {
   useEffect(() => {
     if (!indexReady) return;
     
+    // Only recreate the DocSearch instance when essential properties change
+    // Don't recreate when federalResults or isLoadingFederal change
     initAlgolia({
       .../** @type {any} */ (searchData.current),
       history,
@@ -138,7 +144,53 @@ const Search = props => {
       }
     }, 100);
 
-  }, [indexReady, searchMode, federalResults, isLoadingFederal]);
+  }, [indexReady, searchMode]); // Removed federalResults and isLoadingFederal from dependencies
+
+  // Effect to handle federal search when query changes
+  useEffect(() => {
+    if (!indexReady || searchMode !== 'federal' || !currentFederalQuery.trim()) return;
+    
+    // Only perform search if the query has changed and we're not already loading
+    if (!isLoadingFederal) {
+      setIsLoadingFederal(true);
+      searchFederal(currentFederalQuery)
+        .then(results => {
+          // @ts-ignore
+          setFederalResults(results);
+        })
+        .catch(() => {
+          // @ts-ignore
+          setFederalResults([]);
+        })
+        .finally(() => setIsLoadingFederal(false));
+    }
+  }, [currentFederalQuery, searchMode]); // Trigger when currentFederalQuery changes
+
+  // Effect to update DocSearch instance with new federal results
+  useEffect(() => {
+    if (searchMode === 'federal' && docsearchInstance) {
+      // Update the DocSearch instance's internal state with new results
+      docsearchInstance.federalResults = federalResults;
+      docsearchInstance.isLoadingFederal = isLoadingFederal;
+      docsearchInstance.currentFederalQuery = currentFederalQuery;
+      
+      // Trigger a refresh of the dropdown if it's open
+      const inputElement = document.getElementById('search_input_react');
+      if (inputElement && docsearchInstance?.autocomplete?.autocomplete) {
+        // Get current value and refresh the dropdown
+        // @ts-ignore
+        const currentValue = inputElement.value;
+        if (currentValue) {
+          // Trigger a new search to refresh the results
+          setTimeout(() => {
+            if (docsearchInstance?.autocomplete?.autocomplete) {
+              docsearchInstance.autocomplete.autocomplete.open();
+            }
+          }, 10);
+        }
+      }
+    }
+  }, [federalResults, isLoadingFederal, currentFederalQuery, searchMode]);
 
   const loadInitialData = useCallback(() => {
     if (indexReady || !isBrowser) return;
@@ -148,12 +200,16 @@ const Search = props => {
     const assetUrl = pluginConfigOptions?.assetUrl || baseUrl;
 
     const getSearchDoc = () =>
+      // @ts-ignore
       process.env.NODE_ENV === "production" && pluginData?.fileNames?.searchDoc
+        // @ts-ignore
         ? fetch(`${assetUrl}${pluginData?.fileNames?.searchDoc}`).then(res => res.json())
         : Promise.resolve({ searchDocs: [], options: {} });
 
     const getLunrIndex = () =>
+      // @ts-ignore
       process.env.NODE_ENV === "production" && pluginData?.fileNames?.lunrIndex
+        // @ts-ignore
         ? fetch(`${assetUrl}${pluginData?.fileNames?.lunrIndex}`).then(res => res.json())
         : Promise.resolve([]);
 
@@ -167,6 +223,7 @@ const Search = props => {
       const { searchDocs, options } = searchDocFile || { searchDocs: [], options: {} };
       if (!searchDocs || searchDocs.length === 0) return;
       
+      // @ts-ignore
       searchData.current = { searchDocs, searchIndex: lunrIndexData, DocSearch, options };
       setIndexReady(true);
     }).catch(err => console.error("Error loading DocSearch dependencies:", err));
