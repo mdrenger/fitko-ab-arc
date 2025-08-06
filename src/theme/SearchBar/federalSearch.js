@@ -50,15 +50,14 @@ export async function initializeFederalSearch(dataUrl) {
     // Configure Fuse.js for fuzzy search (matching federal portal settings)
    fuseInstance = new Fuse(federalSearchData, {
      keys: [
-       { name: 'name', weight: 1.0 },
-       { name: 'shortDescription', weight: 0.7 },
-       { name: 'text', weight: 0.5 }
+       { name: 'name', weight: 3.0 },
+       { name: 'shortDescription', weight: 2.0 },
+       { name: 'text', weight: 1.0 }
      ],
      includeScore: true,
-     threshold: 0.33, // Match federal portal setting
-     distance: 1000, // Match federal portal setting
-     ignoreLocation: true,
-     useExtendedSearch: true,
+     threshold: 0.25,
+     distance: 750,
+     ignoreLocation: false,
    });
     
     return { federalSearchData, fuseInstance };
