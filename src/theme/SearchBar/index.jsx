@@ -41,9 +41,18 @@ const initAlgolia = ({
     inputSelector: "#search_input_react",
     handleSelected: (_input, _event, suggestion) => {
       if (!suggestion || suggestion.isFederalTrigger || suggestion.isBackToLocalTrigger) return;
+      
       const url = suggestion.url || "/";
       _input.setVal('');
       _event.target.blur();
+
+      // Handle federal search results
+      if (suggestion.isFederalResult) {
+        window.open(url, '_blank', 'noopener,noreferrer');
+        return;
+      }
+
+      // Handle local search results
       let wordToHighlight = '';
       if (options.highlightResult) {
         try {
