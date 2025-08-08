@@ -55,7 +55,7 @@ Neue Tagesordnungspunkte können im [Sitzungsmanagement-Tracker des Föderalen A
 
 
 ## Timeline für Regelsitzungen
-Eine detaillierte Prozessbeschreibung für Regelsitzungen ist hier einsehbar (*nur für FIT-AB-Mitglieder*): [Prozess Regelsitzungen](https://nextcloud.fitko.de/f/1916713https://nextcloud.fitko.de/f/1916713) 
+Eine detaillierte Prozessbeschreibung für Regelsitzungen ist hier einsehbar (*nur für FIT-AB-Mitglieder*): [Prozess Regelsitzungen](https://nextcloud.fitko.de/f/1916713) 
 
 **3 Wochen vor Sitzung:** Frist zur Einreichung von TOP. Bei TOP mit angestrebter Beschlussfassung des FIT-AB **muss** zur Einreichfrist ein Entwurf des Beschlussvorschlages im jeweiligen Issue des TOP auf OpenCode angegeben werden. 
 
