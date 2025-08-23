@@ -47,11 +47,13 @@ fetch-federal-data:
         git push origin HEAD:$CI_COMMIT_REF_NAME || echo "Push failed, likely no changes"
         echo "Data updated and committed successfully."
       else
-        echo "::warning:: Failed to download federal search data. Using old data."
-        exit 0
+        echo "::warning:: Failed to download federal search data. The scheduled update was skipped."
+        exit 66
       fi
   rules:
     - if: $CI_PIPELINE_SOURCE == "schedule"
+  allow_failure:
+    exit_codes: 66
 
 build:
   stage: build
@@ -63,6 +65,7 @@ build:
     - yarn
     - yarn clear
   script:
+    - FETCH_FAILED=0
     - export DOCUSAURUS_BASE_URL="/$PROJECT_SLUG/" && [[ "$CI_COMMIT_REF_NAME" != "main" ]] && export DOCUSAURUS_BASE_URL="/$PROJECT_SLUG/!$CI_MERGE_REQUEST_IID/"
     - export GITLAB_SERVER_URL=$CI_SERVER_URL # used by docusaurus (see docusaurus.config.js)
     - export GITLAB_PROJECT_PATH=$CI_PROJECT_PATH # used by docusaurus (see docusaurus.config.js)
@@ -80,10 +83,11 @@ build:
       else
         echo "Running regular build, fetching latest federal data..."
         mkdir -p static/data/federal-portal/
-        curl -s -f -o static/data/federal-portal/de.json "$FEP_FEDERAL_PORTAL_SEARCH_URL_DE" || echo "::warning:: Failed to fetch data, using existing local data"
+        curl -s -f -o static/data/federal-portal/de.json "$FEP_FEDERAL_PORTAL_SEARCH_URL_DE" || { echo "::warning:: Failed to fetch data, using existing local data"; FETCH_FAILED=1; }
       fi
 
     - yarn build
+    - if [ $FETCH_FAILED -eq 1 ]; then exit 66; fi
   cache:
     key: yarn-lock
     paths:
@@ -95,6 +99,8 @@ build:
     expire_in: 30 days
   rules:
     - if: $CI_PIPELINE_SOURCE != "schedule"
+  allow_failure:
+    exit_codes: 66
 
 upload:preview:
   stage: upload
