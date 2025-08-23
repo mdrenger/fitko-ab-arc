@@ -23,10 +23,7 @@ fetch-federal-data:
     - |
       # Download the latest data from the remote URL
       echo "Fetching latest federal search data..."
-      curl -s -f -o /tmp/federal-data.json "$FEP_FEDERAL_PORTAL_SEARCH_URL_DE"
-      
-      # Check if the download was successful
-      if [ $? -eq 0 ]; then
+      if curl -s -f -o /tmp/federal-data.json "$FEP_FEDERAL_PORTAL_SEARCH_URL_DE"; then
         # Check if the downloaded data differs from the current file
         if [ -f "static/data/federal-portal/de.json" ]; then
           if cmp -s "static/data/federal-portal/de.json" /tmp/federal-data.json; then
