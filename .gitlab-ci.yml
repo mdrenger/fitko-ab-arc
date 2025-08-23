@@ -23,7 +23,7 @@ fetch-federal-data:
     - |
       # Download the latest data from the remote URL
       echo "Fetching latest federal search data..."
-      curl -s -o /tmp/federal-data.json "$FEP_FEDERAL_PORTAL_SEARCH_URL_DE"
+      curl -s -f -o /tmp/federal-data.json "$FEP_FEDERAL_PORTAL_SEARCH_URL_DE"
       
       # Check if the download was successful
       if [ $? -eq 0 ]; then
@@ -47,8 +47,8 @@ fetch-federal-data:
         git push origin HEAD:$CI_COMMIT_REF_NAME || echo "Push failed, likely no changes"
         echo "Data updated and committed successfully."
       else
-        echo "Failed to download federal search data."
-        exit 1
+        echo "::warning:: Failed to download federal search data. Using old data."
+        exit 0
       fi
   rules:
     - if: $CI_PIPELINE_SOURCE == "schedule"
@@ -80,7 +80,7 @@ build:
       else
         echo "Running regular build, fetching latest federal data..."
         mkdir -p static/data/federal-portal/
-        curl -s -o static/data/federal-portal/de.json "$FEP_FEDERAL_PORTAL_SEARCH_URL_DE" || echo "Failed to fetch data, using existing local data"
+        curl -s -f -o static/data/federal-portal/de.json "$FEP_FEDERAL_PORTAL_SEARCH_URL_DE" || echo "::warning:: Failed to fetch data, using existing local data"
       fi
 
     - yarn build
