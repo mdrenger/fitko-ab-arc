@@ -23,7 +23,8 @@ fetch-federal-data:
     - |
       # Download the latest data from the remote URL
       echo "Fetching latest federal search data..."
-      if curl -s -f -o /tmp/federal-data.json "$FEP_FEDERAL_PORTAL_SEARCH_URL_DE"; then
+      SEARCH_URL="https://${PLAUSIBLE_DOMAIN:-docs.fitko.de}/entwicklungsportal/search-data/de.json"
+      if curl -s -f -o /tmp/federal-data.json "$SEARCH_URL"; then
         # Check if the downloaded data differs from the current file
         if [ -f "static/data/federal-portal/de.json" ]; then
           if cmp -s "static/data/federal-portal/de.json" /tmp/federal-data.json; then
@@ -80,7 +81,8 @@ build:
       else
         echo "Running regular build, fetching latest federal data..."
         mkdir -p static/data/federal-portal/
-        curl -s -f -o static/data/federal-portal/de.json "$FEP_FEDERAL_PORTAL_SEARCH_URL_DE" || { echo "::warning:: Failed to fetch data, using existing local data"; FETCH_FAILED=1; }
+        SEARCH_URL="https://${PLAUSIBLE_DOMAIN:-docs.fitko.de}/entwicklungsportal/search-data/de.json"
+        curl -s -f -o static/data/federal-portal/de.json "$SEARCH_URL" || { echo "::warning:: Failed to fetch data, using existing local data"; FETCH_FAILED=1; }
       fi
 
     - yarn build

@@ -1,3 +1,2 @@
 variables:
   PROJECT_SLUG: fit
-  FEP_FEDERAL_PORTAL_SEARCH_URL_DE: https://docs.fitko.de/entwicklungsportal/search-data/xy.json
