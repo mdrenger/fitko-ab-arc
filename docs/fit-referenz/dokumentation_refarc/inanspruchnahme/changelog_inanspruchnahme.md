@@ -7,12 +7,12 @@ title: Changelog Referenzarchitektur "Inanspruchnahme einer digitalen Verwaltung
 
 Im folgenden finden Sie Informationen über die Aktualisierung der Referenzarchitektur "Inanspruchnahme einer digitalen Verwaltungsleistung". Durch den Changelog werden Änderungen zwischen den Versionen transparent für Sie dargestellt. 
 
-## [25.08.2025]
+## 25.08.2025
 
-### [Referenzarchitektur "Inanspruchnahme einer digitalen Verwaltungsleistung] [1.0]
+### Referenzarchitektur "Inanspruchnahme einer digitalen Verwaltungsleistung [1.0]
 
-- Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-- Integer nec odio. Praesent libero. Sed cursus ante dapibus diam.
+- Veröffentlichung Version 1.0 des IST-Zustands für die "Inanspruchname einer digitalen Verwaltungsleistung"
+
 
 **Release-Zeitpunkte:**
 
