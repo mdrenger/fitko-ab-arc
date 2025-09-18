@@ -16,6 +16,7 @@ module.exports = {
   customFields: {
     feedbackUrl: `${gitlabUrl}/${gitlabProjectPath}/-/issues`,
     sourceCodeUrl: `${gitlabUrl}/${gitlabProjectPath}`,
+    plausibleDomain: plausibleDomain,
   },
   i18n: {
     defaultLocale: 'de',
@@ -65,7 +66,7 @@ module.exports = {
   },
 
   plugins: [
-    '@cmfcmf/docusaurus-search-local',
+    require.resolve('docusaurus-lunr-search'),
     'docusaurus-plugin-sass',
     async function myPlugin(context, options) {
       return {

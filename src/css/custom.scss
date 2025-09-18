@@ -52,7 +52,7 @@
 
   /* fix Tailwind unwanted overrides */
   h1:first-child {
-    @apply font-bold text-5xl;
+    @apply font-bold text-4xl;
   }
 
   h1 {
@@ -71,6 +71,12 @@
     @apply font-bold;
   }
 
+  @screen sm {
+    h1:first-child {
+      @apply font-bold text-5xl;
+    }
+  }
+
   ul, ol {
     margin: 0 0 var(--ifm-list-margin);
     padding-left: var(--ifm-list-left-padding);
@@ -78,7 +84,7 @@
   }
   
   a {
-    @apply text-blue-500;
+    @apply text-itplr_blau-4;
 
     img, svg {
       @apply inline-block;

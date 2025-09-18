@@ -1,0 +1,669 @@
+/**
+ * Custom SearchBar styles, including overrides and additions for docusaurus-lunr-search.
+ */
+
+/* Base Algolia CSS variables (from original DocSearch theme, might be useful) */
+:root {
+  --aa-search-input-height: 44px;
+  --aa-input-icon-size: 20px;
+  --aa-base-unit: 16;
+  --aa-spacing-factor: 1;
+  --aa-spacing: calc(var(--aa-base-unit) * var(--aa-spacing-factor) * 1px);
+  --aa-spacing-half: calc(var(--aa-spacing) / 2);
+  --aa-panel-max-height: 650px;
+  --aa-base-z-index: 100; /* Default Docusaurus navbar is 10, modal is 100+ */
+  --aa-font-size: calc(var(--aa-base-unit) * 1px);
+  --aa-font-family: var(--ifm-font-family-base);
+  --aa-font-weight-medium: var(--ifm-font-weight-semibold);
+  --aa-font-weight-semibold: var(--ifm-font-weight-bold);
+  --aa-font-weight-bold: var(--ifm-font-weight-heavy);
+  --aa-icon-size: 20px;
+  --aa-icon-stroke-width: 1.6;
+  --aa-text-color-rgb: var(--ifm-font-color-base-rgb);
+  --aa-text-color-alpha: 1;
+  --aa-primary-color-rgb: var(--ifm-color-primary-rgb);
+  --aa-primary-color-alpha: 0.2; /* For highlights/selections */
+  --aa-muted-color-rgb: var(--ifm-color-emphasis-600-rgb);
+  --aa-muted-color-alpha: 1;
+  --aa-panel-border-color-rgb: var(--ifm-color-emphasis-300-rgb);
+  --aa-panel-border-color-alpha: 1;
+  --aa-input-border-color-rgb: var(--ifm-color-emphasis-300-rgb);
+  --aa-input-border-color-alpha: 1;
+  --aa-background-color-rgb: var(--ifm-background-color-rgb);
+  --aa-background-color-alpha: 1;
+  --aa-input-background-color-rgb: var(--ifm-background-surface-color-rgb);
+  --aa-input-background-color-alpha: 1;
+  --aa-selected-color-rgb: var(--ifm-color-primary-rgb); /* Use primary for selection */
+  --aa-selected-color-alpha: 0.1; /* Softer selection background */
+  --aa-search-result-header-background: #003B5C; /* itplr_blau-1 */
+  
+  /* Docusaurus specific overrides if needed */
+  --aa-search-input-height: 36px; /* Match Docusaurus navbar input height */
+  --aa-panel-shadow: var(--ifm-global-shadow-lw);
+  --aa-overlay-color-rgb: 0,0,0; /* Example: black overlay */
+  --aa-overlay-color-alpha: 0.5;
+}
+
+/* Styles for the Federal Search Trigger item in autocomplete.js dropdown */
+.federal-search-trigger-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 0.6em 1em; // Adjust padding to match other .ds-suggestion items
+  cursor: pointer;
+  line-height: 1.4; 
+  border-top: 1px solid rgba(var(--aa-panel-border-color-rgb), var(--aa-panel-border-color-alpha)); // Separator
+
+  &:hover {
+    background-color: rgba(var(--aa-selected-color-rgb), var(--aa-selected-color-alpha));
+  }
+
+  .federal-trigger-icon svg {
+    width: 1em; 
+    height: 1em;
+    vertical-align: middle;
+    margin-right: 0.75em;
+    fill: rgba(var(--aa-muted-color-rgb), var(--aa-muted-color-alpha)); 
+  }
+
+  .federal-trigger-text {
+    flex-grow: 1;
+    color: rgba(var(--aa-text-color-rgb), var(--aa-text-color-alpha));
+    font-size: 0.9em;
+  }
+
+  .federal-trigger-action-text {
+    font-size: 0.85em;
+    color: rgba(var(--aa-muted-color-rgb), var(--aa-muted-color-alpha)); 
+    margin-left: 1em;
+    white-space: nowrap;
+  }
+}
+
+/* Ensure the main search input uses Docusaurus variables for consistency */
+/* This targets the input rendered by the swizzled index.jsx */
+.navbar__search-input#search_input_react {
+  background-color: var(--ifm-navbar-search-input-background-color);
+  color: var(--ifm-navbar-search-input-color);
+  border-color: var(--ifm-color-emphasis-300);
+  height: var(--aa-search-input-height); // Use Algolia variable for consistency with dropdown
+  
+  &::placeholder {
+    color: var(--ifm-navbar-search-input-placeholder-color);
+  }
+}
+
+/* Styles for federal search results if displayed directly in the panel */
+.federal-search-results-panel {
+  padding: 0;
+  max-height: calc(var(--aa-panel-max-height) - 50px);
+  overflow-y: auto;
+}
+
+/* Fix for the dropdown menu to ensure all results are visible */
+.algolia-autocomplete .ds-dropdown-menu {
+  max-height: 80vh !important; /* Force height limit */
+  overflow-y: auto !important; /* Force scrolling */
+  width: auto !important; /* Allow natural width */
+  min-width: 520px !important; /* Reduced by 20% as requested */
+  max-width: 70vw !important; /* Limit to 70% of viewport width */
+  position: absolute !important;
+  top: 100% !important;
+  z-index: var(--aa-base-z-index) !important;
+  box-sizing: border-box !important;
+  padding: 8px !important; /* Add some padding around all results */
+}
+
+/* Ensure all search results are displayed in a vertical list */
+.algolia-autocomplete .ds-dropdown-menu [class^="ds-dataset-"] {
+  display: block !important;
+  width: 100% !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  box-sizing: border-box !important;
+  border-radius: 0 !important;
+}
+
+/* Fix for the layout of federal search results */
+.algolia-autocomplete .ds-dropdown-menu .ds-suggestions {
+  display: block !important; /* Use block instead of flex */
+  width: 100% !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  max-height: var(--aa-panel-max-height) !important;
+  overflow-y: auto !important;
+}
+
+/* Force display: block for all suggestions (both federal and local) */
+.algolia-autocomplete .aa-suggestion {
+  display: block !important;
+  width: 100% !important;
+  clear: both !important;
+  float: none !important;
+}
+
+/* Remove any extra spacing between items */
+.algolia-docsearch-suggestion {
+  display: block !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+}
+
+/* Fix for the subcategory column */
+.algolia-docsearch-suggestion--subcategory-column {
+  width: 30% !important; /* Slightly reduced to ensure no wrapping */
+  float: left !important;
+  text-align: right !important;
+  padding-right: 15px !important;
+  display: flex !important;
+  align-items: center !important;
+  min-height: 100% !important;
+}
+
+/* Fix for the content column */
+.algolia-docsearch-suggestion--content {
+  width: 70% !important; /* Increased to ensure no wrapping */
+  float: right !important;
+  display: block !important;
+  padding-top: 0.8em !important;
+  padding-bottom: 0.8em !important;
+}
+
+/* Fix for the first result entry - ensure consistent padding */
+.algolia-docsearch-suggestion:first-child .algolia-docsearch-suggestion--content {
+  padding-top: 0.6em !important;
+}
+
+/* -------- Unified two-column flex layout (overrides all earlier floats) -------- */
+/* Category headers - full width row with proper styling */
+.algolia-docsearch-suggestion--category-header {
+  display: block !important;
+  width: 100% !important;
+  padding: 8px 10px !important;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  font-weight: bold !important;
+  background-color: var(--aa-search-result-header-background) !important;
+  color: white !important;
+  z-index: 10 !important;
+  position: relative !important;
+  float: none !important;
+  text-align: left !important; /* Ensure text is left-aligned */
+}
+
+/* Set up the wrapper as a flex container */
+.algolia-docsearch-suggestion--wrapper {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: stretch !important; /* Changed from center to stretch to fill height */
+  padding: 10px 0 !important;
+  min-height: 38px !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important; /* Ensure no wrapping */
+  float: none !important;
+  clear: both !important;
+  white-space: normal !important; /* Allow text to wrap within columns */
+}
+
+/* Force consistent styling for the subcategory column */
+.algolia-docsearch-suggestion--subcategory-column {
+  flex: 0 0 30% !important; /* Slightly reduced to ensure no wrapping */
+  max-width: 30% !important;
+  min-width: 30% !important;
+  padding: 0 15px 0 0 !important;
+  box-sizing: border-box !important;
+  text-align: right !important;
+  float: none !important;
+  display: flex !important;
+  justify-content: flex-end !important;
+  align-items: center !important;
+  white-space: normal !important; /* Allow text to wrap within column */
+  overflow: visible !important; /* Ensure content is not cut off */
+  word-break: normal !important; /* Prevent unwanted word breaks */
+}
+
+/* Force consistent styling for the content column */
+.algolia-docsearch-suggestion--content {
+  flex: 0 0 70% !important; /* Increased to ensure no wrapping */
+  max-width: 70% !important;
+  min-width: 70% !important;
+  padding: 0 0 0 15px !important;
+  box-sizing: border-box !important;
+  float: none !important;
+  border-left: 1px solid rgba(var(--aa-panel-border-color-rgb), var(--aa-panel-border-color-alpha)) !important;
+  white-space: normal !important; /* Allow text to wrap within column */
+  overflow: visible !important; /* Ensure content is not cut off */
+  word-break: normal !important; /* Prevent unwanted word breaks */
+}
+
+/* Ensure text wrapping for federal search results */
+.algolia-docsearch-suggestion--text {
+  word-break: break-word !important;
+  word-wrap: break-word !important;
+  white-space: normal !important;
+  max-width: 100% !important;
+}
+
+/* Override subcategory text alignment */
+.algolia-docsearch-suggestion--subcategory-column-text {
+  display: block !important;
+  text-align: right !important;
+  width: 100% !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+}
+
+/* Extra styling to fix the first result */
+.algolia-docsearch-suggestion--category-header + .algolia-docsearch-suggestion--wrapper,
+.aa-suggestion:first-child .algolia-docsearch-suggestion--wrapper {
+  margin-top: 5px !important;
+}
+
+/* Ensure category headers are displayed properly and at full width */
+.algolia-docsearch-suggestion--category-header {
+  width: 100% !important;
+  display: block !important;
+  box-sizing: border-box !important;
+  padding: 8px 14px !important;
+  margin: 0 !important;
+  text-align: left !important; /* Ensure text is left-aligned */
+  color: white !important; /* Ensure text is white */
+  background-color: var(--aa-search-result-header-background) !important; /* Ensure background is correct */
+}
+
+/* Style for the federal search trigger */
+.federal-search-trigger-item,
+.back-to-local-trigger {
+  display: block !important;
+  padding: 10px !important;
+  text-decoration: none !important;
+  border-bottom: 1px solid rgba(var(--aa-panel-border-color-rgb), var(--aa-panel-border-color-alpha));
+  color: var(--ifm-link-color) !important;
+  font-weight: var(--ifm-font-weight-semibold);
+  
+  &:hover {
+    background-color: rgba(var(--aa-selected-color-rgb), var(--aa-selected-color-alpha));
+  }
+}
+
+/* Fix vertical alignment of text */
+.algolia-docsearch-suggestion--subcategory-column-text {
+  vertical-align: middle !important;
+  display: inline-block !important;
+}
+
+/* Fix for the title */
+.algolia-docsearch-suggestion--title {
+  margin-top: 0 !important;
+}
+
+/* Clear floats */
+.algolia-docsearch-suggestion--wrapper::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Federal search results should match local search results */
+.algolia-autocomplete .ds-dropdown-menu .ds-suggestions {
+  max-height: var(--aa-panel-max-height);
+  overflow-y: auto;
+  display: block !important;
+  width: 100% !important;
+}
+
+/* Force the use of block layout for dropdown suggestions */
+.algolia-autocomplete .ds-dropdown-menu [class^="ds-dataset-"] {
+  display: block !important;
+  width: 100% !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+}
+
+/* Make federal search results look exactly like local search results */
+.algolia-docsearch-suggestion.federal-search-item {
+  display: block;
+  padding: 0;
+  border-radius: 0;
+  margin-bottom: 0;
+  cursor: pointer;
+  border-bottom: 1px solid rgba(var(--aa-panel-border-color-rgb), var(--aa-panel-border-color-alpha));
+  text-decoration: none !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+
+  &:last-child {
+    border-bottom: none;
+  }
+
+  &:hover {
+    background-color: rgba(var(--aa-selected-color-rgb), var(--aa-selected-color-alpha));
+    text-decoration: none !important;
+  }
+}
+
+/* Make federal search results look more like local search results */
+.algolia-autocomplete .ds-dropdown-menu .ds-suggestions {
+  width: 100% !important;
+  
+  /* Ensure federal items use the same base styling as local suggestions */
+  [class*="algolia-docsearch-suggestion"] {
+    display: block !important;
+    text-decoration: none !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    float: none !important;
+
+    /* Ensure wrapper is always flex */
+    .algolia-docsearch-suggestion--wrapper {
+      display: flex !important;
+      flex-direction: row !important;
+      flex-wrap: nowrap !important;
+      width: 100% !important;
+    }
+
+    &:hover {
+      background-color: rgba(var(--aa-selected-color-rgb), var(--aa-selected-color-alpha));
+      text-decoration: none !important;
+    }
+  }
+
+  /* Style for category headers in search results (applies to both local and federal) */
+  .algolia-docsearch-suggestion--category-header {
+    background-color: var(--aa-search-result-header-background) !important;
+    color: white !important; /* Ensuring white text on the blue background */
+    padding: 8px 10px !important;
+    font-weight: var(--ifm-font-weight-bold) !important;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    z-index: 10 !important; /* Ensure it's above other elements */
+    width: 100% !important;
+    display: block !important;
+    box-sizing: border-box !important;
+    position: relative !important;
+    float: none !important;
+    text-align: left !important; /* Ensure text is left-aligned */
+
+    &:first-child {
+      margin-top: 0 !important;
+    }
+
+    &:hover {
+      background-color: var(--aa-search-result-header-background) !important;
+      color: white !important;
+    }
+  }
+}
+
+/* Make sure the back to local trigger is clearly visible */
+.back-to-local-trigger {
+  background-color: rgba(var(--aa-background-color-rgb), var(--aa-background-color-alpha));
+  border-bottom: 1px solid rgba(var(--aa-panel-border-color-rgb), var(--aa-panel-border-color-alpha));
+  font-weight: var(--ifm-font-weight-semibold);
+  
+  &:hover {
+    background-color: rgba(var(--aa-selected-color-rgb), var(--aa-selected-color-alpha));
+  }
+}
+
+/* Loading, Error, No Results for Federal Search (if shown in panel) */
+.federal-search-loading,
+.federal-search-error,
+.federal-search-no-results {
+  padding: 1em;
+  text-align: center;
+  color: rgba(var(--aa-muted-color-rgb), var(--aa-muted-color-alpha));
+  max-height: none; /* Ensure these messages are fully visible */
+}
+
+.federal-search-loading-spinner {
+  width: 1.5rem;
+  height: 1.5rem;
+  border: 2px solid rgba(var(--aa-muted-color-rgb), 0.2);
+  border-top-color: rgba(var(--aa-primary-color-rgb), 1);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 0.5em auto; /* Add bottom margin */
+}
+
+/* Fix scrolling issues in dropdown menu */
+.algolia-autocomplete .ds-dropdown-menu {
+  max-height: 80vh !important; /* Limit height to 80% of viewport height */
+  overflow-y: auto !important; /* Enable vertical scrolling */
+  position: absolute !important;
+  top: 100% !important;
+  z-index: var(--aa-base-z-index) !important;
+  width: auto !important; /* Allow it to be as wide as needed */
+  min-width: 420px !important;
+  max-width: 60vw !important;
+  box-sizing: border-box !important;
+  right: auto !important; /* Prevent right alignment issues */
+  left: 0 !important; /* Align from left */
+}
+
+/* Ensure content is visible and scrollable */
+.algolia-autocomplete .aa-dropdown-menu {
+  overflow-y: auto !important;
+  max-height: 80vh !important;
+}
+
+/* Ensure each suggestion takes full width */
+.aa-suggestion {
+  width: 100% !important;
+  display: block !important;
+  clear: both !important;
+  float: none !important;
+}
+
+/* Ensure proper flexbox structure inside each suggestion */
+.algolia-docsearch-suggestion--wrapper {
+  width: 100% !important;
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  box-sizing: border-box !important;
+  padding: 8px 0 !important;
+}
+
+/* Fix for the first item */
+.ds-dataset-0 .aa-suggestion:first-child {
+  display: block !important;
+  width: 100% !important;
+  clear: both !important;
+}
+
+/* Force all suggestions to be block elements */
+.aa-suggestion {
+  display: block !important;
+  width: 100% !important;
+  float: none !important;
+  clear: both !important;
+}
+
+/* Extra specificity for federal search results */
+.ds-dropdown-menu .ds-suggestions .aa-suggestion {
+  display: block !important;
+  width: 100% !important;
+  float: none !important;
+  clear: both !important;
+  
+  .algolia-docsearch-suggestion {
+    width: 100% !important;
+    display: block !important;
+    float: none !important;
+    clear: both !important;
+  }
+}
+
+/* Ensure federal search results have the same styling as local search */
+.algolia-autocomplete .ds-dataset-0 .isFederalResult .algolia-docsearch-suggestion--category-header,
+.algolia-autocomplete .ds-dropdown-menu .isFederalResult + .algolia-docsearch-suggestion--category-header {
+  display: block !important;
+  width: 100% !important;
+  background-color: var(--aa-search-result-header-background) !important;
+  color: white !important;
+  padding: 8px 10px !important;
+  font-weight: var(--ifm-font-weight-bold) !important;
+  margin: 0 !important;
+}
+
+/* Override for algolia-autocomplete structure to ensure proper layout */
+.algolia-autocomplete {
+  position: static !important; /* Allow dropdown to position freely */
+  
+  .ds-dropdown-menu {
+    width: auto !important;
+    min-width: 520px !important;
+    max-width: 70vw !important;
+    
+    &:before {
+      display: none !important; /* Remove arrow */
+    }
+  }
+}
+
+/* Fix for the wrapper to ensure it works for federal results */
+.algolia-docsearch-suggestion--wrapper {
+  display: flex !important;
+  width: 100% !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  box-sizing: border-box !important;
+  float: none !important;
+  clear: both !important;
+}
+
+/* Additional fixes for federal search results */
+.algolia-autocomplete .ds-dropdown-menu [data-ds-index="0"] {
+  width: 100% !important;
+  display: block !important;
+}
+
+/* Ensure content is properly laid out */
+.algolia-docsearch-suggestion__main {
+  display: block !important;
+  width: 100% !important;
+}
+
+/* Fix for any leftover flex issues */
+.aa-suggestion,
+.ds-suggestions,
+[class^="ds-dataset-"],
+.algolia-docsearch-suggestion {
+  display: block !important;
+  width: 100% !important;
+  float: none !important;
+  clear: both !important;
+}
+
+/* Ensure wrapper is always flex */
+.algolia-docsearch-suggestion--wrapper {
+  display: flex !important;
+  width: 100% !important;
+  float: none !important;
+  clear: both !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+}
+
+/* Force the autocomplete dropdown to use a single column layout for federal search */
+.algolia-autocomplete.algolia-autocomplete-right .aa-dropdown-menu,
+.algolia-autocomplete.algolia-autocomplete-left .aa-dropdown-menu {
+  min-width: 520px !important; /* Reduced by 20% as requested */
+  max-width: 70vw !important; /* Limit to 70% of viewport width */
+}
+
+/* Ensure federal search results appear properly */
+.algolia-docsearch-suggestion.isFederalResult {
+  display: block !important;
+  width: 100% !important;
+  float: none !important;
+  clear: both !important;
+  padding: 0 8px !important;
+}
+
+/* Fix for federal search display */
+.ds-dataset-1 {
+  width: 100% !important;
+  display: block !important;
+}
+
+/* Style federal results to match local search appearance */
+.aa-dropdown-menu {
+  .aa-dataset-1 {
+    display: block !important;
+    width: 100% !important;
+  }
+  
+  .aa-suggestion {
+    display: block !important;
+    width: 100% !important;
+  }
+}
+
+/* Ensure that all elements take appropriate width in the dropdown */
+.aa-dropdown-menu,
+.ds-dropdown-menu {
+  width: auto !important;
+  min-width: 520px !important;
+  max-width: 70vw !important;
+}
+.aa-dropdown-menu {display: block !important;}
+
+
+.ds-dataset-0,
+.ds-suggestions {
+  width: 100% !important;
+  display: block !important;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.algolia-autocomplete .ds-dropdown-menu { background-color: #fff !important;}
+
+/* Responsive adjustments for small screens */
+@media (max-width: 768px) {
+  .algolia-autocomplete .ds-dropdown-menu,
+  .algolia-autocomplete.algolia-autocomplete-right .aa-dropdown-menu,
+  .algolia-autocomplete.algolia-autocomplete-left .aa-dropdown-menu {
+    min-width: 100vw !important;
+    max-width: 100vw !important;
+    right: 0 !important;
+    top: calc(100% + 5px) !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+  }
+
+  .algolia-autocomplete .ds-dropdown-menu .algolia-docsearch-suggestion--wrapper .algolia-docsearch-suggestion--subcategory-column {
+    display: none !important;
+  }
+
+  .algolia-autocomplete .ds-dropdown-menu .algolia-docsearch-suggestion--wrapper .algolia-docsearch-suggestion--content {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: 1 !important;
+    border-left: none !important;
+    padding: 0 10px !important; /* Reset padding on the container */
+  }
+
+  /* Apply padding directly to the text elements for better control */
+  .algolia-autocomplete .ds-dropdown-menu .algolia-docsearch-suggestion--wrapper .algolia-docsearch-suggestion--content .algolia-docsearch-suggestion--title,
+  .algolia-autocomplete .ds-dropdown-menu .algolia-docsearch-suggestion--wrapper .algolia-docsearch-suggestion--content .algolia-docsearch-suggestion--text {
+    padding-left: 0.8em !important;
+  }
+
+  .algolia-autocomplete .ds-dropdown-menu .algolia-docsearch-suggestion--category-header {
+    padding-left: 0.25em !important;
+  }
+}

@@ -7,7 +7,8 @@ html[class*=" docs-doc-id-fit-sb"] h4 {font-size: 1.15rem;}
 
 /* Adjust svg sizes */
 .svg-width100>svg {
-    width:100%;
+    width: 100%;
+    max-width: 100%;
     height: auto;
     margin-bottom:1rem;
 }
@@ -15,6 +16,7 @@ html[class*=" docs-doc-id-fit-sb"] h4 {font-size: 1.15rem;}
   text-align: center;
 }
 .svg-max-width-900>svg {
+  width: 100%;
   max-width: 900px;
   height: auto;
   margin-bottom:1rem;

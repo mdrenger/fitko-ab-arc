@@ -8,6 +8,50 @@ workflow: # don't run branch pipelines except for main branch
   rules:
     - if: $CI_PIPELINE_SOURCE == "merge_request_event" # merge request pipeline
     - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH # branch pipeline only for main
+    - if: $CI_PIPELINE_SOURCE == "schedule" # schedule pipeline
+
+# Job to fetch and update federal search data
+fetch-federal-data:
+  stage: build
+  # Use 'alpine/git', so no need to install git
+  image: alpine/git:latest
+  variables:
+    GIT_STRATEGY: clone
+  before_script:
+    - apk add --no-cache curl
+  script:
+    - |
+      # Download the latest data from the remote URL
+      echo "Fetching latest federal search data..."
+      SEARCH_URL="https://${PLAUSIBLE_DOMAIN:-docs.fitko.de}/entwicklungsportal/search-data/de.json"
+      if curl -s -f -o /tmp/federal-data.json "$SEARCH_URL"; then
+        # Check if the downloaded data differs from the current file
+        if [ -f "static/data/federal-portal/de.json" ]; then
+          if cmp -s "static/data/federal-portal/de.json" /tmp/federal-data.json; then
+            echo "Data is unchanged, no commit needed."
+            exit 0
+          fi
+        fi
+        
+        # Copy the new data to the static folder
+        cp /tmp/federal-data.json "static/data/federal-portal/de.json"
+        
+        # Commit and push the updated data
+        git config --global user.email "gitlab-runner@$CI_SERVER_HOST"
+        git config --global user.name "GitLab Runner"
+        git add "static/data/federal-portal/de.json"
+        git commit -m "Update federal search data from scheduled job" || echo "No changes to commit"
+        git remote set-url origin "https://gitlab-ci-token:$GIT_PUSH_TOKEN@$CI_SERVER_HOST/$CI_PROJECT_PATH.git"
+        git push origin HEAD:$CI_COMMIT_REF_NAME || echo "Push failed, likely no changes"
+        echo "Data updated and committed successfully."
+      else
+        echo "::warning:: Failed to download federal search data. The scheduled update was skipped."
+        exit 66
+      fi
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "schedule"
+  allow_failure:
+    exit_codes: 66
 
 build:
   stage: build
@@ -15,9 +59,11 @@ build:
   variables:
     GIT_BRANCH: $CI_COMMIT_REF_NAME
   before_script:
+    - apk add --no-cache curl
     - yarn
     - yarn clear
   script:
+    - FETCH_FAILED=0
     - export DOCUSAURUS_BASE_URL="/$PROJECT_SLUG/" && [[ "$CI_COMMIT_REF_NAME" != "main" ]] && export DOCUSAURUS_BASE_URL="/$PROJECT_SLUG/!$CI_MERGE_REQUEST_IID/"
     - export GITLAB_SERVER_URL=$CI_SERVER_URL # used by docusaurus (see docusaurus.config.js)
     - export GITLAB_PROJECT_PATH=$CI_PROJECT_PATH # used by docusaurus (see docusaurus.config.js)
@@ -28,7 +74,19 @@ build:
     # Add logo to BizzDesign subpages
     - 'if ! grep -q "fitko-logo-v1" static/referenzarchitekturen/js/insite.js; then echo -e "\n$(cat src/scripts/append_logo.js)" >> static/referenzarchitekturen/js/insite.js; fi'
 
+    # Fetch federal data for this build (in case it's not already up-to-date)
+    - |
+      if [ "$CI_PIPELINE_SOURCE" = "schedule" ]; then
+        echo "Running scheduled build, data should be up-to-date."
+      else
+        echo "Running regular build, fetching latest federal data..."
+        mkdir -p static/data/federal-portal/
+        SEARCH_URL="https://${PLAUSIBLE_DOMAIN:-docs.fitko.de}/entwicklungsportal/search-data/de.json"
+        curl -s -f -o static/data/federal-portal/de.json "$SEARCH_URL" || { echo "::warning:: Failed to fetch data, using existing local data"; FETCH_FAILED=1; }
+      fi
+
     - yarn build
+    - if [ $FETCH_FAILED -eq 1 ]; then exit 66; fi
   cache:
     key: yarn-lock
     paths:
@@ -39,7 +97,9 @@ build:
       - build/
     expire_in: 30 days
   rules:
-    - when: always
+    - if: $CI_PIPELINE_SOURCE != "schedule"
+  allow_failure:
+    exit_codes: 66
 
 upload:preview:
   stage: upload
@@ -59,6 +119,8 @@ upload:preview:
     - job: build
       artifacts: false # don't fetch artifacts from build job
   rules:
+    - if: $CI_PIPELINE_SOURCE == "schedule"
+      when: never
     - if: $CI_COMMIT_BRANCH != $CI_DEFAULT_BRANCH
 
 upload:production:
@@ -77,6 +139,8 @@ upload:production:
     - job: build
       artifacts: false # don't fetch artifacts from build job
   rules:
+    - if: $CI_PIPELINE_SOURCE == "schedule"
+      when: never
     - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
 
 stop:preview:
