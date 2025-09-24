@@ -11,4 +11,5 @@ Die untenstehende Tabelle enthält Links zum Download der ArchiMate-Dateien zur 
 
 | Datum | Referenzarchitektur | Download |
 |-------|---------|----------|
-| 25.08.2025| Inanspruchnahme einer digitalen Verwaltungsleistung| [Download](/downloads/250723_archimate_export.zip) |
+| 24.09.2025| Inanspruchnahme einer digitalen Verwaltungsleistung| [Download](downloads/250723_archimate_export.zip) |
+| 25.08.2025| Inanspruchnahme einer digitalen Verwaltungsleistung| [Download](/downloads/archimate-export.zip) |
